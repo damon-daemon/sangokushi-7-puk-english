@@ -1589,6 +1589,9 @@ WBK3I.16.5	Gold
 WBK3I.16.6	@74e5f0
 WBK3I.16.7	Food
 WBK3I.16.8	All troops
+WBK3I.17.0	Joint force
+WBK3I.17.1	Target city
+WBK3I.17.2	Duration
 WBK3I.18.0	- Production requirements -
 WBK3I.18.1	City gold
 WBK3I.18.2	City tech

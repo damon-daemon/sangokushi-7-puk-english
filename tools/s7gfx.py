@@ -1022,6 +1022,10 @@ def _cyan(r, g, b):                 # G_SG battle planning screen: pale cyan let
 
 LABEL_ROW[('IKTM.1', 0)] = LABEL_ROW_IKTM1
 
+# WBK3I.17 joint attack scroll: dark teal labels left of the three fields on a flat tan plate
+ITEMS['WBK3I.17'] = [[dict(box=(30, y - 4, 120, y + 18), center='box', cap=10, min_px=7, mode='dark', wrap=False,
+                           area='box', erase='common')] for y in (105, 129, 153)]
+
 
 def labels(key, tex):
     pal = tex.pal

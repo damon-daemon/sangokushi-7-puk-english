@@ -118,13 +118,9 @@ python -m venv .venv
 
 ## Known issues
 
-- The historical event banners and the ending screens are still in Chinese.
-- The joint attack note (three labels) is still in Chinese.
 - Some labels are squeezed to fit narrow boxes, and many are abbreviated; the map markers use
   two-letter abbreviations (Or = ore, Lu = lumber, Ho = horses, Le = leather, Ra = rattan,
   Su = sulfur, Ni = nitrate).
-- Battle plan screen: an empty joint army shows as "－－－ arm", and the left panel shows
-  "Main armyUnit leader" without a space.
 - Tested under Proton on Linux; Windows has not been tested yet.
 
 Bug reports with a screenshot and where it happened are welcome.

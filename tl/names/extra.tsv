@@ -25,3 +25,6 @@
 徐幹	Xu Gan
 阮藉	Ruan Ji
 三國志Ⅶ威力加強版	Romance of the Three Kingdoms VII with Power Up Kit	U
+
+# Whole-string fixes (no game text): empty army slot "－－－－" + " army" -> "----"
+－－－－ army	----	U

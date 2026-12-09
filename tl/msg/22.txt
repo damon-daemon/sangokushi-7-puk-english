@@ -1,0 +1,246 @@
+@22.0
+Retreat {02}{01}f to {02}=e?{05}{05}{05}
+
+@22.1
+Retreat {02}{01}f to {02}=e? {02}{01}f's Status will become Officer. Proceed?{05}{05}{05}
+
+@22.2
+Retreat {02}{01}f to {02}=e? Prefect {02}{02}f of {02}=e will become an Officer. Proceed?{05}{05}{05}
+
+@22.3
+{02}{01}f has retreated to {02}=e.{05}{05}{05}
+
+@22.4
+The officers captured by {02}{01}f were released.{05}{05}{05}
+
+@22.5
+Durability %d -> %d{05}{05}{05}
+
+@22.6
+{02}{01}f occupied a stronghold. The defender's Morale is now %d.{05}{05}{05}
+
+@22.7
+{02}{01}f occupied a stronghold.{05}{05}{05}
+
+@22.8
+The attacker completed "%s". Attacker Morale is now %3d, defender Morale %3d.{05}{05}{05}
+
+@22.9
+{01}S{02}{ca}%6How is that! {02}=e has fallen! Well, {02})e? Now you know my might.{05}{05}{05}Yes! {02}=e has fallen! Victory is ours!{05}{05}{05}{02}=e has fallen! We have won this battle!{05}{05}{05}Victory! Tell the whole army: {02}=e is ours!{05}{05}{05}Well done! At last {02}=e has fallen. Beat the drums of victory!{05}{05}{05}Hmm... At last {02}=e has fallen. Victory is ours!{05}{05}{05}
+
+@22.10
+{05}{05}{04}{02}{01}{f5}{06}&{02}{01}{96}{04}>%4{06}&{02}{c9}%30Hmm... So that wretch {02})e has fled. A pity!{05}{05}{05}{01}S{02}{ca}%5{02})e has fled with tail between legs! Cheer our victory, everyone!{05}{05}{05}Oh... The enemy Commander has fled with tail between legs!{05}{05}{05}Oh... The Commander, {02})e, has fled.{05}{05}{05}Look, their Commander has fled! Cheer our victory!{05}{05}{05}Oh... Their Commander has actually fled. The battle is decided.{05}{05}{05}
+
+@22.11
+{05}{05}{04}{02}{01}{f5}{06}&{02}{01}{96}{04}>%4{06}&{02}{c9}%30Oh... {02})e's army has lost the will to fight and fled!{05}{05}{05}{01}S{02}{ca}%5Victory is ours! The enemy has lost the will to fight and collapsed.{05}{05}{05}Oh... The enemy soldiers have lost heart and begun to flee!{05}{05}{05}Yes! We have won. The enemy lost heart and fled in disarray!{05}{05}{05}Beat the drums of victory! The enemy has lost the will to fight. We have won!{05}{05}{05}Victory! The enemy lost heart and collapsed on every front.{05}{05}{05}
+
+@22.12
+{05}{05}{04}{02}{01}{f5}{06}&{02}{01}{96}{04}>%4{06}&{02}{c9}%30{02})e, you whelp, your army is wiped out. Now you know you are no match for me.{05}{05}{05}{01}S{02}{ca}%5The enemy's main force is wiped out! We have won.{05}{05}{05}Well? Your main force is wiped out. Give up, {02})e.{05}{05}{05}Yes! The enemy's main force is wiped out. Victory is ours!{05}{05}{05}Ah, cheer our victory! Now {02})e knows what we can do!{05}{05}{05}Well done, the enemy units are destroyed. Come, beat the drums of victory!{05}{05}{05}
+
+@22.13
+{05}{05}{04}{02}{01}{f5}{06}&{02}{01}{96}{04}>%4{06}&{02}{c9}%30{02})e, at last I have you. Prepare to die!{05}{05}{05}{01}S{02}{ca}%5We captured the enemy ruler, {02})e. We have won this battle!{05}{05}{05}Yes! We captured the enemy Commander, {02})e!{05}{05}{05}Well done! We captured the ruler, {02})e!{05}{05}{05}We captured the enemy Commander! Cheer our victory, everyone!{05}{05}{05}Hmm... We captured the enemy Commander! We have won this battle!{05}{05}{05}
+
+@22.14
+{01}S{02}{ca}%5The enemy ruler, {02})e, is dead! The battle is decided.{05}{05}{05}Yes! We slew the enemy Commander, {02})e!{05}{05}{05}Well done! We took the head of the enemy Commander, {02})e!{05}{05}{05}The Commander is slain! We have {02})e's head. Celebrate our victory!{05}{05}{05}Yes! We slew the enemy Commander! We have won this battle!{05}{05}{05}
+
+@22.15
+{05}{05}{04}{02}{01}{f6}{06}&{02}{01}{96}{04}{7b}%4has died.{05}{05}{05}has died.{05}{05}{05}
+
+@22.16
+{05}{05}{04}{02}{01}{f5}{06}&{02}{01}{96}{04}>%4{06}&{02}{c9}%30{02})e, I will never give up {02}=e. We shall fight again!{05}{05}{05}{01}S{02}{ca}%5Thanks to everyone's efforts, we have won!{05}{05}{05}We will never hand over {02}=e! {02})e, we await you any time!{05}{05}{05}Well done! We have held {02}=e!{05}{05}{05}Ah, we held out... We have won this time.{05}{05}{05}At last we have won. Cheer our victory, everyone!{05}{05}{05}
+
+@22.17
+The Commander who can issue delegation orders has left the field. Please change the units' delegation.{05}{05}{05}
+
+@22.18
+Note: if you choose "OK" with units still delegated, you cannot control or order them in the field battle.{05}{05}{05}
+
+@22.19
+Some units on the field are still delegated. Finish changing delegation anyway?{05}{05}{05}
+
+@22.20
+Choose a unit to give orders to.{05}{05}{05}
+
+@22.21
+Orders for {02}{01}f's unit: choose the target point.{05}{05}{05}
+
+@22.22
+Ordered {02}{01}f to attack {02}{02}f.{05}{05}{05}
+
+@22.23
+Ordered {02}{01}f to guard %s.{05}{05}{05}
+
+@22.24
+Ordered {02}{01}f to occupy %s.{05}{05}{05}
+
+@22.25
+Ordered {02}{01}f to stand by.{05}{05}{05}
+
+@22.26
+Ordered {02}{01}f to move to %s.{05}{05}{05}
+
+@22.28
+{C11}, please attack the unit of enemy officer {02}{03}f and wipe it out.{05}{05}{05}
+
+@22.29
+{05}{05}{04}{02}{01}{f6}{C11}, please attack the unit of enemy officer {02}{03}f and wipe it out.{05}{05}{05}{C11}, attack the unit of enemy officer {02}{03}f and wipe it out.{05}{05}{05}
+
+@22.31
+{C11}, please go and guard our %s. It may be the enemy's target.{05}{05}{05}
+
+@22.32
+{05}{05}{04}{02}{01}{f6}{C11}, please go and guard our %s. It seems to be the enemy's target.{05}{05}{05}{C11}, go and guard our %s. It seems to be the enemy's target.{05}{05}{05}
+
+@22.34
+{C11}, please go and occupy the enemy's %s, as our battle plan requires.{05}{05}{05}
+
+@22.35
+{05}{05}{04}{02}{01}{f6}{C11}, please go and occupy the enemy's %s, as our battle plan requires.{05}{05}{05}{C11}, go and occupy the enemy's %s, as our battle plan requires.{05}{05}{05}
+
+@22.37
+{C11}, please stand by where you are.{05}{05}{05}
+
+@22.38
+{05}{05}{04}{02}{01}{f6}{C11}, please stand by at your present position.{05}{05}{05}{C11}, stand by at your present position.{05}{05}{05}
+
+@22.40
+{C11}, please move to %s.{05}{05}{05}
+
+@22.41
+{05}{05}{04}{02}{01}{f6}{C11}, please move to %s.{05}{05}{05}{C11}, move to %s.{05}{05}{05}
+
+@22.42
+{C22043}, please give orders to the whole army.{05}{05}{05}
+
+@22.43
+{05}{05}{04}{02}{01}d{04}=204Madame Zhurong{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{02}{01}f{05}{05}{05}{02}{01}f{05}{05}{05}
+
+@22.44
+{C22043}, please give orders to the units.{05}{05}{05}
+
+@22.45
+{05}{05}{04}{02}{01}k{04}=8{J22046}{05}{05}{05}We now launch an all-out attack. I hope you will join us too, {C11}.{05}{05}{05}
+
+@22.46
+We now launch an all-out attack. Come with us, {C11}!{05}{05}{05}
+
+@22.47
+Commander {C0} asks you to join the "All-out attack". Join?{05}{05}{05}
+
+@22.48
+{01}S{02}{ca}%2All-out attack on {02}{02}f's army holding {02}=e! Charge!{05}{05}{05}Walls like these mean nothing to me. Come, whole army, all-out attack!{05}{05}{05}
+
+@22.49
+{01}S{02}{ca}%2Attack the enemy outside the walls with all our might! Charge!{05}{05}{05}All-out attack on the enemy outside the walls! We must hold {02}=e at all costs!{05}{05}{05}
+
+@22.50
+{C11}, take {02}=e in one push!{05}{05}{05}
+
+@22.51
+Good. At your command, {C11}, we will crush the enemy outside the walls.{05}{05}{05}
+
+@22.52
+{05}{05}{04}{02}{01}k{04}=8{J22053}{05}{05}{05}Next we attack the gate with all our might. I do hope you will join us, {C11}!{05}{05}{05}
+
+@22.53
+Next we break the gate. Come with us, {C11}!{05}{05}{05}
+
+@22.54
+Commander {C0} asks you to join the "All break gate". Join?{05}{05}{05}
+
+@22.55
+{01}S{02}{ca}%2Whole army, attack! Break the walls of {02}=e! Charge!{05}{05}{05}All units, attack the walls and gate of {02}=e together!{05}{05}{05}
+
+@22.56
+Follow me, everyone! Take {02}=e in one push.{05}{05}{05}
+
+@22.57
+{C0}, which unit will you attack?{05}{05}{05}
+
+@22.58
+Our unit will attack {02}{02}f's unit! Take good aim!{05}{05}{05}
+
+@22.59
+Target: {02}{02}f's unit. Loose arrows!{05}{05}{05}
+
+@22.60
+Attack {02}{02}f's unit! Kill them all!{05}{05}{05}
+
+@22.61
+{02}=e Defense: %d -> %d{05}{05}{05}
+
+@22.62
+{02}=e Defense: %d -> %d{0a}{02}{01}f: %d -> %d{05}{05}{05}
+
+@22.63
+This unit, ready! Attack the walls! Charge!{05}{05}{05}
+
+@22.64
+This unit will hold its position for now and watch.{05}{05}{05}
+
+@22.65
+{C11}, carry out %s at once.{05}{05}{05}
+
+@22.66
+{01}S{02}{ca}%2Yes!{05}{05}{05}Yes, as you command.{05}{05}{05}
+
+@22.67
+{C11}, use a plot that helps us in this battle.{05}{05}{05}
+
+@22.68
+Cancel the plot?{05}{05}{05}
+
+@22.69
+As things stand, there is nothing we can do.{05}{05}{05}
+
+@22.70
+I see. Then it cannot be helped.{05}{05}{05}
+
+@22.71
+Tell all units to act as each sees fit.{05}{05}{05}
+
+@22.72
+Tell all units to act on their own judgment.{05}{05}{05}
+
+@22.73
+{05}{05}{04}{02}{01}k{04}=8{J22074}{05}{05}{05}The whole army will stand by and watch the enemy. I hope you will obey too, {C11}!{05}{05}{05}
+
+@22.74
+The whole army will stand by for now to watch the enemy. {C11}, you must obey as well!{05}{05}{05}
+
+@22.75
+Commander {C0} orders "All stand by". Accept?{05}{05}{05}
+
+@22.76
+End orders for all our units?{05}{05}{05}
+
+@22.77
+Watch the enemy's movements first. All units, stand by.{05}{05}{05}
+
+@22.78
+{C11}, what are you thinking? You are so slow!{05}{05}{05}
+
+@22.79
+Which city should {02}{01}f retreat to?{05}{05}{05}
+
+@22.80
+Retreat all our units?{05}{05}{05}
+
+@22.81
+Which city should the officers of the defending main army retreat to?{05}{05}{05}
+
+@22.82
+All units retreat to {02}=e. {02}{01}f, Prefect of {02}>e, will become an Officer. Proceed?{05}{05}{05}
+
+@22.83
+All units retreat to {02}=e. {02}{01}f, Prefect of {02}=e, will become an Officer. Proceed?{05}{05}{05}
+
+@22.84
+All units retreat to {02}=e?{05}{05}{05}
+
+@22.85
+There is no point fighting on... All units, retreat!{05}{05}{05}
+
+@22.86
+All units of %s begin to retreat.{05}{05}{05}
+

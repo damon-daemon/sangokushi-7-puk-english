@@ -1,0 +1,363 @@
+@50.0
+{01}S{02}{ca}%2{C11}, broadening one's knowledge is important. I know! Go and explore %s in {02}{0b}e, and tell me your impressions.{05}{05}{05}{C11}, for the sake of your future, you should visit famous sites. I know! Go and see %s in {02}{0b}e, then report back to me.{05}{05}{05}
+
+@50.1
+The goal will be to explore %s, with a deadline of %d, Month %d (about %d months). Agreed?{05}{05}{05}
+
+@50.2
+{05}{05}{04}{02}{d7}{04}{7b}%6Instead of exploring %s, set no goal until Month 7. Agreed?{05}{05}{05}Instead of exploring %s, set no goal until Month 1 next year. Agreed?{05}{05}{05}
+
+@50.3
+{01}S{02}{ca}%2I see no value in exploring %s.{05}{05}{05}I can think of nothing more worthwhile than taking this chance to explore %s.{05}{05}{05}
+
+@50.4
+{01}S{02}{ca}%2What a pity. I believe it is an officer's duty to visit historic sites and deepen his understanding...{05}{05}{05}I meant to give him a rest. But he does not appreciate my good intentions.{05}{05}{05}
+
+@50.5
+{01}S{02}{ca}%2Understood. I will go and see %s myself.{05}{05}{05}Understood. I will visit the historic site and deepen my understanding.{05}{05}{05}
+
+@50.6
+%d, Month %d: %s has been explored.{05}{05}{05}
+
+@50.7
+{01}S{02}{ca}%2%s was a rare experience.{05}{05}{05}Exploring %s was very worthwhile.{05}{05}{05}
+
+@50.8
+{01}S{02}{ca}%2{C11}, how was %s?{05}{05}{05}{C11}, was %s where you expected it to be?{05}{05}{05}
+
+@50.9
+{01}S{02}{ca}%2Yes. There was much to learn. It was very worthwhile.{05}{05}{05}Seeing once is better than hearing a hundred times. Exploring %s was very worthwhile.{05}{05}{05}
+
+@50.10
+{01}S{02}{ca}%2{C11}, %s was truly extraordinary. I cannot forget it.{05}{05}{05}{C11}, %s was truly worth seeing. Thank you for giving me this chance.{05}{05}{05}
+
+@50.11
+{01}S{02}{ca}%2Worthwhile, was it? Put what you learned to good use.{05}{05}{05}I see. So it was a good experience for you, {C11}?{05}{05}{05}
+
+@50.12
+Exploring %s yielded information on {02}=e.{05}{05}{05}
+
+@50.13
+%d, Month %d: The deadline has passed. %s was not explored.{05}{05}{05}
+
+@50.14
+{01}S{02}{ca}%2Where on earth is %s...?{05}{05}{05}In the end I never found %s. What a pity.{05}{05}{05}
+
+@50.15
+{01}S{02}{ca}%2{C11}, what became of %s?{05}{05}{05}{C11}, was %s where you expected it to be?{05}{05}{05}
+
+@50.16
+{01}S{02}{ca}%2Where in {02}{0b}e could it be? I never found it. A great pity.{05}{05}{05}No one would tell me where %s was, so I could not find it.{05}{05}{05}
+
+@50.17
+{01}S{02}{ca}%2{C11}, I did not know where %s was, so I could not visit it.{05}{05}{05}No one would tell me where %s was, so I could not find it.{05}{05}{05}
+
+@50.18
+{01}S{02}{ca}%2You gave me this rare chance, and I came back with nothing. What a pity.{05}{05}{05}What a pity. Will you look for another chance to visit %s?{05}{05}{05}
+
+@50.19
+%d, Month %d: The goal is void, as you are now under another force.{05}{05}{05}
+
+@50.20
+%d, Month %d: The goal is void, as your force has changed.{05}{05}{05}
+
+@50.21
+{C11}, for now, winning the hearts of the people of {02}=e should come first. The people's strength has helped us greatly!{05}{05}{05}
+
+@50.22
+The goal will be to win the people of {02}=e, with a deadline of %d, Month %d (about %d months). Agreed?{05}{05}{05}
+
+@50.23
+{05}{05}{04}{02}{d7}{04}{7b}%6Instead of winning the people of {02}=e, set no goal until Month 7. Agreed?{05}{05}{05}Instead of winning the people of {02}=e, set no goal until Month 1 next year. Agreed?{05}{05}{05}
+
+@50.24
+{01}S{02}{ca}%2I think it is too early for that now.{05}{05}{05}Even without the people's hearts, I think I can manage.{05}{05}{05}
+
+@50.25
+{01}S{02}{ca}%2What a pity.{05}{05}{05}You understand nothing! If we ignore the people's will, it is we who will suffer.{05}{05}{05}
+
+@50.26
+{01}S{02}{ca}%2Understood. I will win the hearts of the people of {02}=e, you will see.{05}{05}{05}Leave it to me! I will patrol {02}=e and win the people over.{05}{05}{05}
+
+@50.27
+%d, Month %d: The people of {02}=e have been won over.{05}{05}{05}
+
+@50.28
+{01}S{02}{ca}%2The people of {02}=e are fully on our side. There will be no riots. You can rest easy.{05}{05}{05}There is no one in {02}=e who does not know my name! My efforts were worth it.{05}{05}{05}
+
+@50.29
+In {02}=e, no one's fame can match yours, {C11}.{05}{05}{05}
+
+@50.30
+I think it was worth the effort, for the plans ahead.{05}{05}{05}
+
+@50.31
+{01}S{02}{ca}%2{C11}, I patrolled {02}=e and won the people's hearts.{05}{05}{05}{C11}, I went all over {02}=e and at last won the people's hearts.{05}{05}{05}
+
+@50.32
+{01}S{02}{ca}%2I see. You worked so hard for the good of the state.{05}{05}{05}With the people's hearts won, domestic affairs become easier. Never forget that.{05}{05}{05}
+
+@50.33
+%d, Month %d: The deadline has passed. The people of {02}=e were not won over.{05}{05}{05}
+
+@50.34
+{01}S{02}{ca}%2Did I not try hard enough...?{05}{05}{05}The people did not understand what I meant to do. What a pity.{05}{05}{05}
+
+@50.35
+{C11}, moving the hearts of the people is so very hard!{05}{05}{05}
+
+@50.36
+It is only that I did not try hard enough.{05}{05}{05}
+
+@50.37
+{C11}, I could not win the people over. I am very sorry.{05}{05}{05}
+
+@50.38
+{01}S{02}{ca}%2You gave me this chance to reach the people, and I came back with nothing. What a pity.{05}{05}{05}Without the people's help, we cannot overcome our troubles.{05}{05}{05}
+
+@50.39
+%d, Month %d: The goal is void, as you are now under another force.{05}{05}{05}
+
+@50.40
+%d, Month %d: The goal is void, as your force has changed.{05}{05}{05}
+
+@50.41
+%d, Month %d: The goal is void, as {02}=e has been taken by another force.{05}{05}{05}
+
+@50.42
+Losing {02}=e was my mistake, not yours. I will not hold you to account. Do not trouble yourself over the people's hearts.{05}{05}{05}
+
+@50.43
+{C11}, a tiger has been attacking the people lately. If you kill this tiger, I will reward you.{05}{05}{05}
+
+@50.44
+The goal is to kill the tiger, with a deadline of %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@50.45
+{05}{05}{04}{02}{d7}{04}{7b}%6Instead of hunting the tiger, set no goal until Month 7. Agreed?{05}{05}{05}Instead of hunting the tiger, set no goal until Month 1 next year. Agreed?{05}{05}{05}
+
+@50.46
+{05}{05}{04}{02}{01}{96}{04}{7b}%4{J50047}{05}{05}{05}{01}S{02}{ca}%2This is no time to be hunting tigers. Surely there are more important things to do.{05}{05}{05}I think there are others besides me who could hunt the tiger.{05}{05}{05}
+
+@50.47
+Fighting a tiger would take more lives than I have. Forgive me, but I must refuse.{05}{05}{05}I will not throw my life away on this.{05}{05}{05}
+
+@50.48
+{05}{05}{04}{02}{02}{96}{04}{7b}%4{J50049}{05}{05}{05}{01}S{02}{ca}%2You refuse? What a pity.{05}{05}{05}Even a great hero like you fears a tiger, {C11}? What a pity.{05}{05}{05}
+
+@50.49
+{01}S{02}{ca}%2I knew you would not want to. Just as I expected!{05}{05}{05}You refuse? Was I wrong to ask you?{05}{05}{05}
+
+@50.50
+{01}S{02}{ca}%2Understood. I will catch the tiger without fail.{05}{05}{05}Leave it to me! I will kill the tiger and return.{05}{05}{05}
+
+@50.51
+%d, Month %d: The tiger has been killed.{05}{05}{05}
+
+@50.52
+{01}S{02}{ca}%2However many tigers come, I do not care.{05}{05}{05}The tiger was fierce, but I managed to kill it.{05}{05}{05}
+
+@50.53
+Word that you killed the tiger with your own hands has spread everywhere, {C11}.{05}{05}{05}
+
+@50.54
+I see. Truly a blessing from the heavens.{05}{05}{05}
+
+@50.55
+{01}S{02}{ca}%2{C11}, as you expected, I have killed the tiger and returned.{05}{05}{05}{C11}, I have caught the tiger and returned.{05}{05}{05}
+
+@50.56
+{01}S{02}{ca}%2Well done, {C11}. The people are pleased too.{05}{05}{05}I must think more highly of your abilities, {C11}.{05}{05}{05}
+
+@50.57
+%d, Month %d: The deadline has passed. The tiger was not killed.{05}{05}{05}
+
+@50.58
+{01}S{02}{ca}%2I said from the start that I could never kill a tiger.{05}{05}{05}Even I think it was foolish of me to take on a fight with a tiger.{05}{05}{05}
+
+@50.59
+{C11}, how did the tiger hunt go?{05}{05}{05}
+
+@50.60
+{01}S{02}{ca}%2A tiger is not something one fights lightly.{05}{05}{05}Now that you have heard that, what do you intend to do?{05}{05}{05}
+
+@50.61
+{01}S{02}{ca}%2{C11}, I could not kill the tiger. I am very sorry.{05}{05}{05}I am very sorry. I should have brought back good news.{05}{05}{05}
+
+@50.62
+{01}S{02}{ca}%2Not even you could do it, {C11}? I had high hopes for you. This is a great disappointment.{05}{05}{05}A pity, but it cannot be helped.{05}{05}{05}
+
+@50.63
+%d, Month %d: The goal is void, as you are now under another force.{05}{05}{05}
+
+@50.64
+%d, Month %d: The goal is void, as your force has changed.{05}{05}{05}
+
+@50.65
+I wish to master the Stigma skill. Now is the best time. What do you think?{05}{05}{05}
+
+@50.66
+{C11}, what should I do now?{05}{05}{05}
+
+@50.67
+My lord, I think you should master the Stigma skill. They say only the chosen can acquire it.{05}{05}{05}
+
+@50.68
+You have what it takes to master the Stigma skill. Can you find a way to help me master it?{05}{05}{05}
+
+@50.69
+The goal will be to gain the "Stigma" skill, with a deadline of %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@50.70
+{05}{05}{04}{02}{d7}{04}{7b}%6Instead of gaining the "Stigma" skill, set no goal until Month 7. Agreed?{05}{05}{05}Instead of gaining the "Stigma" skill, set no goal until Month 1 next year. Agreed?{05}{05}{05}
+
+@50.71
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J50072}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J50073}{05}{05}{05}{01}S{02}{ca}%2I lack what it takes to learn the "Stigma" skill. Do not waste the effort.{05}{05}{05}There are other things to do. Focus on what you can do!{05}{05}{05}
+
+@50.72
+{01}S{02}{ca}%2You want me to learn Stigma? I could never learn it.{05}{05}{05}Me, master the Stigma skill? You honor me far too much.{05}{05}{05}
+
+@50.73
+{01}S{02}{ca}%2I simply do not have what it takes to earn Stigma.{05}{05}{05}I do not think I could pass the trials of mastering Stigma.{05}{05}{05}
+
+@50.74
+{05}{05}{04}{02}{02}k{04}=8{J50075}{05}{05}{05}{01}S{02}{ca}%2I believe you have the gift, {C11}. A pity.{05}{05}{05}No interest in the Stigma skill? Then it cannot be helped.{05}{05}{05}
+
+@50.75
+{01}S{02}{ca}%2I shall take my leave. I am very sorry.{05}{05}{05}That is a pity.{05}{05}{05}
+
+@50.76
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J50077}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J50078}{05}{05}{05}From now on, strive harder to master the Stigma skill.{05}{05}{05}
+
+@50.77
+{01}S{02}{ca}%2Bless is a skill fit for a conqueror. We must have it.{05}{05}{05}It is well worth the effort!{05}{05}{05}
+
+@50.78
+{01}S{02}{ca}%2Leave it to me. I will master the secrets of Stigma.{05}{05}{05}Understood. I will return with the Stigma skill mastered.{05}{05}{05}
+
+@50.79
+%d, Month %d: The "Stigma" skill has been gained.{05}{05}{05}
+
+@50.80
+Hard training has paid off and Stigma is learned. It has been brought to perfection.{05}{05}{05}
+
+@50.81
+{C11}, congratulations on mastering the Stigma skill. It opened my eyes.{05}{05}{05}
+
+@50.82
+The time has come at last to test the true worth of Stigma. In truth, I have long awaited it.{05}{05}{05}
+
+@50.83
+{01}S{02}{ca}%2{C11}, I have learned the Stigma skill and returned.{05}{05}{05}{C11}, the Stigma skill is ours at last.{05}{05}{05}
+
+@50.84
+{01}S{02}{ca}%2{C11}, well done. Make full use of its power from now on.{05}{05}{05}{C11}, your daily training has paid off. Lend me your strength from now on, too.{05}{05}{05}
+
+@50.85
+%d, Month %d: The deadline has passed. The "Stigma" skill was not gained.{05}{05}{05}
+
+@50.86
+{01}S{02}{ca}%2It seems I lack the strength to gain Stigma on my own.{05}{05}{05}It seems that on my own, no matter how hard I try, I cannot do it.{05}{05}{05}
+
+@50.87
+Even someone like you could not learn Stigma, {C11}?{05}{05}{05}
+
+@50.88
+{01}S{02}{ca}%2I never thought the road would be so hard... A pity, but it cannot be helped.{05}{05}{05}I fell short in some ways. A pity, but it cannot be helped.{05}{05}{05}
+
+@50.89
+{01}S{02}{ca}%2{C11}, I am very sorry. I could not learn the Stigma skill.{05}{05}{05}I tried my best, but I have failed your expectations.{05}{05}{05}
+
+@50.90
+{01}S{02}{ca}%2If even you could not learn it, {C11}, it cannot be helped. But your efforts will be rewarded. Do not lose heart.{05}{05}{05}I see. A pity, but it cannot be helped.{05}{05}{05}
+
+@50.91
+%d, Month %d: The goal is void, as you are now under another force.{05}{05}{05}
+
+@50.92
+%d, Month %d: The goal is void, as your force has changed.{05}{05}{05}
+
+@50.93
+{02}{01}f has the gift of taming Sacred Beasts. Shall we obtain a Sacred Beast?{05}{05}{05}
+
+@50.94
+{C11}, what do you think I need now?{05}{05}{05}
+
+@50.95
+Even a hand that cannot wield the Stigma skill might yet command a Sacred Beast at will. That would serve us well.{05}{05}{05}
+
+@50.96
+You have the gift of commanding Sacred Beasts. Obtain one without fail, and make it serve our army.{05}{05}{05}
+
+@50.97
+The goal will be to obtain a Sacred Beast, with a deadline of %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@50.98
+{05}{05}{04}{02}{d7}{04}{7b}%6Instead of obtaining a Sacred Beast, set no goal until Month 7. Agreed?{05}{05}{05}Instead of obtaining a Sacred Beast, set no goal until Month 1 next year. Agreed?{05}{05}{05}
+
+@50.99
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J50100}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J50101}{05}{05}{05}I am not confident that I could command a Sacred Beast...{05}{05}{05}
+
+@50.100
+I will show you that I can unify the land with these two hands, without the power of any legendary creature.{05}{05}{05}
+
+@50.101
+I lack the skill to command a Sacred Beast. Forgive me, but I must refuse.{05}{05}{05}
+
+@50.102
+{05}{05}{04}{02}{02}k{04}=8{J50103}{05}{05}{05}Those are strong words... But if you say so, {C11}, it cannot be helped.{05}{05}{05}
+
+@50.103
+I spoke rashly. Forgive my rudeness.{05}{05}{05}
+
+@50.104
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J50105}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J50106}{05}{05}{05}Since the Stigma skill is now ours, let us make full use of it! Begin training to command a Sacred Beast at will!{05}{05}{05}
+
+@50.105
+With a Sacred Beast, we would have nothing to fear.{05}{05}{05}
+
+@50.106
+Leave it to me! I will obtain a Sacred Beast without fail.{05}{05}{05}
+
+@50.107
+%d, Month %d: A legendary creature has been obtained.{05}{05}{05}
+
+@50.108
+The legendary creature is mine now. I truly hope it will soon show its true power.{05}{05}{05}
+
+@50.109
+I am overjoyed that we obtained a Sacred Beast.{05}{05}{05}
+
+@50.110
+This is the fruit of hard work. The creature's true power has yet to show itself. I am overjoyed.{05}{05}{05}
+
+@50.111
+{C11}, I have obtained a Sacred Beast.{05}{05}{05}
+
+@50.112
+{C11}, well done. Make full use of the power you have gained.{05}{05}{05}
+
+@50.113
+%d, Month %d: The deadline has passed. No legendary creature was obtained.{05}{05}{05}
+
+@50.114
+Obtaining a Sacred Beast is very hard. I could not do it.{05}{05}{05}
+
+@50.115
+Even someone like you could not obtain a Sacred Beast, {C11}?{05}{05}{05}
+
+@50.116
+A pity, but it cannot be helped. I was a fool to rely on a Sacred Beast.{05}{05}{05}
+
+@50.117
+{C11}, I am very sorry. I could not obtain a Sacred Beast.{05}{05}{05}
+
+@50.118
+If that is where all the effort led, it cannot be helped. I hope you will prove yourself in the future.{05}{05}{05}
+
+@50.119
+%d, Month %d: The goal is void, as you are now under another force.{05}{05}{05}
+
+@50.120
+%d, Month %d: The goal is void, as your force has changed.{05}{05}{05}
+

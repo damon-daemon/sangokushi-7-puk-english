@@ -1,0 +1,231 @@
+@10.1
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J10002}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J10004}{05}{05}{05}{05}{05}{04}{02}{03}k{04}=8{J10005}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J10006}{05}{05}{05}{01}S{02}{ca}%4{C32} will surely spy on {02}=e without trouble.{05}{05}{05}If {C32} spies on {02}=e, it is sure to succeed.{05}{05}{05}I think spying on {02}=e will go smoothly.{05}{05}{05}{C32} can surely handle spying on {02}=e.{05}{05}{05}
+
+@10.2
+{05}{05}{04}{02}{02}d{04}={02}{03}d{J10003}{05}{05}{05}{01}S{02}{ca}%3For spying on {02}=e, I am confident in my skills.{05}{05}{05}I will surely succeed in spying on {02}=e.{05}{05}{05}I will not fail in spying on {02}=e.{05}{05}{05}
+
+@10.3
+{01}S{02}{ca}%3Spying on {02}=e? That is all too easy.{05}{05}{05}Spying on {02}=e? It should succeed.{05}{05}{05}Spying on {02}=e? I will never fail.{05}{05}{05}
+
+@10.4
+{01}S{02}{ca}%2If we send {C32} to spy on {02}=e, it should succeed.{05}{05}{05}{C32} should be able to gather intelligence on {02}=e.{05}{05}{05}
+
+@10.5
+{01}S{02}{ca}%2I think {C32} can gather intelligence on {02}=e.{05}{05}{05}{C32} should be able to learn about {02}=e.{05}{05}{05}
+
+@10.6
+{01}S{02}{ca}%2I can safely leave spying on {02}=e to you.{05}{05}{05}{C11}, you should have no trouble learning about {02}=e.{05}{05}{05}
+
+@10.7
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J10008}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J10010}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J10012}{05}{05}{05}{05}{05}{04}{02}{03}k{04}=8{J10011}{05}{05}{05}{01}S{02}{ca}%3{C32} can surely gather intelligence on {02}=e again.{05}{05}{05}If {C32} takes charge, spying on {02}=e should succeed.{05}{05}{05}{C32} should be able to learn about {02}=e again.{05}{05}{05}
+
+@10.8
+{05}{05}{04}{02}{02}d{04}={02}{03}d{J10009}{05}{05}{05}{01}S{02}{ca}%3Consider it done. I am confident I can learn about {02}=e.{05}{05}{05}I will gather intelligence on {02}=e without fail.{05}{05}{05}Consider it done. I will never fail at spying in {02}=e.{05}{05}{05}
+
+@10.9
+{01}S{02}{ca}%3Leave it to me, and I will learn about {02}=e again.{05}{05}{05}Consider it done. Learning about {02}=e is simple.{05}{05}{05}Consider it done. Learning about {02}=e is not hard.{05}{05}{05}
+
+@10.10
+{01}S{02}{ca}%2If {C32} takes charge, we should learn about {02}=e again.{05}{05}{05}{C32} should be able to learn about {02}=e again.{05}{05}{05}
+
+@10.11
+{01}S{02}{ca}%2If {C32} takes charge, spying on {02}=e should succeed.{05}{05}{05}{C32} should be able to learn about {02}=e again.{05}{05}{05}
+
+@10.12
+{05}{05}{04}{02}{02}k{04}=8{J10013}{05}{05}{05}{01}S{02}{ca}%2I can safely leave spying on {02}=e to you.{05}{05}{05}If you go, {C11}, spying on {02}=e should go smoothly.{05}{05}{05}
+
+@10.13
+{01}S{02}{ca}%2I can safely leave spying on {02}=e to you.{05}{05}{05}If you take charge, {C11}, we should learn about {02}=e again.{05}{05}{05}
+
+@10.15
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J10016}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J10018}{05}{05}{05}{05}{05}{04}{02}{03}k{04}=8{J10019}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J10020}{05}{05}{05}{01}S{02}{ca}%5Learning about {02}=e will not be easy, I fear.{05}{05}{05}Sending {C32} to gather intelligence on {02}=e? Too hard a task, surely.{05}{05}{05}Spying on {02}=e may well fail.{05}{05}{05}If {C32} spies on {02}=e, I fear it will fail.{05}{05}{05}Spying on {02}=e seems too hard a task for {C32}.{05}{05}{05}
+
+@10.16
+{05}{05}{04}{02}{02}d{04}={02}{03}d{J10017}{05}{05}{05}{01}S{02}{ca}%2If I gather intelligence on {02}=e, I may fail.{05}{05}{05}Gathering intelligence on {02}=e is very hard for me.{05}{05}{05}
+
+@10.17
+If I go to gather intelligence on {02}=e, I may fail...{05}{05}{05}
+
+@10.18
+{01}S{02}{ca}%2If {C32} gathers intelligence on {02}=e, I would not be surprised if it failed.{05}{05}{05}Gathering intelligence on {02}=e seems a little too hard for {C32}.{05}{05}{05}
+
+@10.19
+{01}S{02}{ca}%2Gathering intelligence on {02}=e may be hard for {C32}.{05}{05}{05}{C32} could not possibly learn about {02}=e.{05}{05}{05}
+
+@10.20
+{05}{05}{04}{02}{02}k{04}=5{J10021}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J10021}{05}{05}{05}{01}S{02}{ca}%3I have a feeling we may learn nothing about {02}=e.{05}{05}{05}Sending you to gather intelligence on {02}=e, {C11}? That is asking too much.{05}{05}{05}{C11}, gathering intelligence on {02}=e is too heavy a task for you.{05}{05}{05}
+
+@10.21
+{01}S{02}{ca}%2Even if you go, {C11}, learning about {02}=e will be hard.{05}{05}{05}Even if you go, {C11}, gathering intelligence on {02}=e is a stretch.{05}{05}{05}
+
+@10.22
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J10023}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J10024}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J10026}{05}{05}{05}{05}{05}{04}{02}{03}k{04}=8{J10025}{05}{05}{05}{01}S{02}{ca}%3{C32} would probably fail. To gather more intelligence, I think we should send someone else.{05}{05}{05}To learn about {02}=e again, I think we should find someone else.{05}{05}{05}Our agents are already inside, but learning about {02}=e will still be very hard for {C32}.{05}{05}{05}
+
+@10.23
+{05}{05}{04}{02}{02}d{04}={02}{03}dI may not be able to learn about {02}=e again...{05}{05}{05}{C32} may not be able to learn about {02}=e again...{05}{05}{05}
+
+@10.24
+{C32} may not be able to learn about {02}=e again...{05}{05}{05}
+
+@10.25
+{01}S{02}{ca}%2Even if {C32} goes, learning about {02}=e again will be hard.{05}{05}{05}Even with {C32}, learning about {02}=e again will be hard, I think.{05}{05}{05}
+
+@10.26
+{05}{05}{04}{02}{02}k{04}=8{J10027}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=5{J10028}{05}{05}{05}{01}S{02}{ca}%2Even if you go, {C11}, learning about {02}=e again will be hard.{05}{05}{05}Learning about {02}=e again will be hard even for you, {C11}.{05}{05}{05}
+
+@10.27
+{01}S{02}{ca}%2Even if you go, {C11}, learning about {02}=e again will be hard.{05}{05}{05}Even if you go, {C11}, learning about {02}=e again is a stretch.{05}{05}{05}
+
+@10.28
+{01}S{02}{ca}%2Even if you go, {C11}, learning about {02}=e again will be hard.{05}{05}{05}Learning about {02}=e again is a stretch, I think, even for you, {C11}.{05}{05}{05}
+
+@10.29
+{01}S{02}{ca}%3{C11}, slip into {02}=e and gather intelligence.{05}{05}{05}{C11}, can you find out about {02}=e?{05}{05}{05}I want to know about {02}=e. {C11}, go and find out.{05}{05}{05}
+
+@10.30
+{C10031} asks to go to {02}=e to Spy. Approve?{05}{05}{05}
+
+@10.31
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@10.32
+{05}{05}{04}{02}{01}s{04}>%85{J10033}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J10034}{05}{05}{05}{01}S{02}{ca}%3Rest assured.{05}{05}{05}Understood. I will do my best.{05}{05}{05}I will do it well.{05}{05}{05}
+
+@10.33
+{01}S{02}{ca}%3Rest assured.{05}{05}{05}Rest assured. This is just what I do best.{05}{05}{05}Rest assured. Leave it to me.{05}{05}{05}
+
+@10.34
+{01}S{02}{ca}%3Rest assured.{05}{05}{05}That is easily done.{05}{05}{05}Rest assured. I will gather intelligence on {02}=e without fail.{05}{05}{05}
+
+@10.35
+{05}{05}{04}{02}{01}s{04}<%30{06}&{02}{c9}%60{J10036}{05}{05}{05}{01}S{02}{ca}%5I am truly sorry, but I cannot do this.{05}{05}{05}I have no heart for it. Allow me to decline.{05}{05}{05}I am truly sorry, but I have other duties and cannot spare the time.{05}{05}{05}I am truly sorry, but I must disappoint you this time.{05}{05}{05}Allow me to decline this time. Next time I will not let you down.{05}{05}{05}
+
+@10.36
+{01}S{02}{ca}%4I am truly sorry, but this kind of work is not my strength.{05}{05}{05}I am truly sorry, but I will not take on so dangerous a task.{05}{05}{05}I am truly sorry, but I have other things to do and cannot spare the time.{05}{05}{05}I am truly sorry, but I must disappoint you this time.{05}{05}{05}
+
+@10.37
+{01}S{02}{ca}%4That is a great pity.{05}{05}{05}Then I will ask you another time.{05}{05}{05}I see. It cannot be helped. I will find someone else.{05}{05}{05}Is spying on {02}=e too hard for you?{05}{05}{05}
+
+@10.38
+{05}{05}{04}{02}{01}d{04}={02}{02}d{02}=e has been spied on successfully.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{02}=e has been spied on successfully.{05}{05}{05}{01}S{02}{ca}%3I have brought back intelligence from {02}=e.{05}{05}{05}I have just finished spying on {02}=e.{05}{05}{05}Sorry to keep you waiting. I bring intelligence on {02}=e.{05}{05}{05}
+
+@10.39
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J10040}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8How shameful. Spying on {02}=e has failed.{05}{05}{05}{01}S{02}{ca}%3I am truly sorry. I could learn nothing about {02}=e.{05}{05}{05}How shameful. Spying on {02}=e has failed.{05}{05}{05}I am truly sorry. I could not get into {02}=e.{05}{05}{05}
+
+@10.40
+{05}{05}{04}{02}{01}s{04}{7d}%55{02}=e was too much for my spying. I never expected it...{05}{05}{05}{01}S{02}{ca}%2I could learn nothing about {02}=e.{05}{05}{05}Spying on {02}=e has failed.{05}{05}{05}
+
+@10.41
+Spying on {02}=e succeeded.{05}{05}{05}
+
+@10.42
+Spying succeeded in the following cities: %s{05}{05}{05}
+
+@10.43
+Spying on {02}=e failed.{05}{05}{05}
+
+@10.44
+Rest?{05}{05}{05}
+
+@10.45
+{05}{05}{04}{02}{02}k{04}=8{C11}, will you help produce %s?{05}{05}{05}{01}S{02}{ca}%3{C11}, will you help produce %s?{05}{05}{05}{C11}, will you produce %s?{05}{05}{05}I want more %s. {C11}, will you help produce it?{05}{05}{05}
+
+@10.46
+{C10047} asks to carry out Production. Approve?{05}{05}{05}
+
+@10.47
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@10.48
+{05}{05}{04}{02}{01}k{04}=8A fine idea. Leave the rest to me.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J10049}{05}{05}{05}{01}S{02}{ca}%3Rest assured.{05}{05}{05}Understood. I will do my best.{05}{05}{05}When you ask in person, {C11}, how could I refuse?{05}{05}{05}
+
+@10.49
+{01}S{02}{ca}%3Rest assured.{05}{05}{05}That is easily done.{05}{05}{05}Rest assured. I will start production at once.{05}{05}{05}
+
+@10.50
+{05}{05}{04}{02}{01}k{04}=8{J10051}{05}{05}{05}{01}S{02}{ca}%5I am truly sorry, but allow me to decline this time.{05}{05}{05}I cannot agree. I do not think the time is right.{05}{05}{05}I am truly sorry, but I have other things to do and cannot get away.{05}{05}{05}I am truly sorry, but I must disappoint you this time.{05}{05}{05}Let it go this time. Next time I will not let you down.{05}{05}{05}
+
+@10.51
+{01}S{02}{ca}%2Kind of you to ask, but I am busy. Find someone else.{05}{05}{05}Not now.{05}{05}{05}
+
+@10.52
+{05}{05}{04}{02}{02}k{04}=8{J10053}{05}{05}{05}{01}S{02}{ca}%3That is a great pity.{05}{05}{05}Very well. I will ask you another time.{05}{05}{05}I see. It cannot be helped. I will find someone else.{05}{05}{05}
+
+@10.53
+{01}S{02}{ca}%3I overstepped. I am truly sorry.{05}{05}{05}Forgive me.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@10.54
+%s has been produced.{05}{05}{05}
+
+@10.55
+{05}{05}{04}{02}{02}k{04}=8{J10056}{05}{05}{05}{01}S{02}{ca}%2Hmm, this is very good indeed.{05}{05}{05}Hmm, how imposing.{05}{05}{05}
+
+@10.56
+{01}S{02}{ca}%2Beautiful.{05}{05}{05}Oh, fine work.{05}{05}{05}
+
+@10.57
+Let us produce %s. {C10058}{05}{05}{05}
+
+@10.58
+{01}S{02}{ca}%3{C10060}, I did a fine job.{05}{05}{05}{C10060}, equipped like this, it looks splendid.{05}{05}{05}{C10060}, very nice.{05}{05}{05}
+
+@10.59
+{05}{05}{04}{02}{01}{f6}{06}&{02}{01}{96}{04}{7b}%4Well then{05}{05}{05}Look{05}{05}{05}
+
+@10.60
+{05}{05}{04}{02}{01}{f6}Oh{05}{05}{05}Hmm{05}{05}{05}
+
+@10.61
+{C11}, I give you the %s.{05}{05}{05}
+
+@10.62
+{05}{05}{04}{02}{01}k{04}=8Ah, I gladly accept it.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{J10063}{05}{05}{05}{01}S{02}{ca}%2What an honor.{05}{05}{05}Thank you very much.{05}{05}{05}
+
+@10.63
+{01}S{02}{ca}%3What an honor.{05}{05}{05}With the %s, I will win new glory.{05}{05}{05}Oh, thank you! With the %s, no one can stand against me.{05}{05}{05}Oh, thank you! I want to take the %s into battle right away.{05}{05}{05}
+
+@10.64
+I have received the %s.{05}{05}{05}
+
+@10.65
+Infantry can now attack with arrows.{05}{05}{05}
+
+@10.66
+Rattan Armor units can now be formed.{05}{05}{05}
+
+@10.67
+Cavalry can now be formed. Combined with Barding and Iron Armor, Heavy Cavalry can be formed.{05}{05}{05}
+
+@10.68
+Combined with Horse and Iron Armor, Heavy Cavalry can be formed.{05}{05}{05}
+
+@10.69
+Combined with Horse and Barding, Heavy Cavalry can be formed.{05}{05}{05}
+
+@10.70
+Crossbow units can now be formed.{05}{05}{05}
+
+@10.71
+Crossbow units can now fire arrows twice in a row.{05}{05}{05}
+
+@10.72
+Siege Towers can now be formed.{05}{05}{05}
+
+@10.73
+Catapults can now be formed.{05}{05}{05}
+
+@10.74
+Catapults can now make Fire Cannon attacks.{05}{05}{05}
+
+@10.75
+Elephant units can now be formed.{05}{05}{05}
+
+@10.76
+Elephants gain attack and defense against Infantry.{05}{05}{05}
+
+@10.77
+Faster movement on rivers and shallows.{05}{05}{05}
+
+@10.78
+Faster movement at sea.{05}{05}{05}
+

@@ -1,0 +1,105 @@
+@6.0
+{05}{05}{04}{02}{01}n{04}{7d}%5{06}&{02}{c9}%30{C11}, in honor of your deeds, I appoint you {02}3e General.{05}{05}{05}{05}{05}{04}{02}{01}|{04}{7d}%95{06}&{02}{c9}%30{C11}, in honor of your constant loyalty, I now appoint you {02}3e General.{05}{05}{05}{01}S{02}{ca}%3{C11}, in hope of great feats from you on the battlefield, I appoint you {02}3e General.{05}{05}{05}{C11}, from this day on, I appoint you {02}3e General.{05}{05}{05}{C11}, I appoint you {02}3e General. I expect great things of you.{05}{05}{05}
+
+@6.1
+{01}S{02}{ca}%4I accept the title of {02}3e General.{05}{05}{05}What an honor! I will strive twice as hard each day to be worthy of the title {02}3e General.{05}{05}{05}{C6002} I will work all the harder to live up to your hopes, {C11}.{05}{05}{05}{C6002} I swear my loyalty to you will never change, {C11}.{05}{05}{05}
+
+@6.2
+{05}{05}{04}{02}{01}{f6}{06}&{02}{01}{96}{04}{7b}%4What an honor.{05}{05}{05}Ah, what an honor.{05}{05}{05}
+
+@6.3
+{05}{05}{04}{02}{01}{96}{04}>%4{J6004}{05}{05}{05}{05}{05}{04}{02}{01}p{04}>%80{J6004}{05}{05}{05}{01}S{02}{ca}%4What an honor! The title of {02}3e General was my dream.{05}{05}{05}I will strive twice as hard each day to be worthy of the name {02}3e General.{05}{05}{05}What an honor! I will work hard each day to live up to your hopes, {C11}.{05}{05}{05}I accept, and I will work hard to be worthy of the title {02}3e General.{05}{05}{05}
+
+@6.4
+{01}S{02}{ca}%5What an honor! From now on I will fight all the harder on the battlefield.{05}{05}{05}What an honor! I will do my best to be worthy of the name {02}3e General.{05}{05}{05}What an honor! As {02}3e General, I will surely serve you even better.{05}{05}{05}What an honor! Just watch: in the next battle I will do great things.{05}{05}{05}This is truly an honor! Now that I am {02}3e General, I will not fail your hopes.{05}{05}{05}
+
+@6.5
+{01}S{02}{ca}%3{C11}, it seems the post of {02}3e General is beyond you. I order you demoted to {02}4e General. Work your way back up.{05}{05}{05}{C11}, it seems you cannot handle being {02}3e General. You are demoted to {02}4e General. Strive to rise again.{05}{05}{05}{C11}, it seems you are not suited to be {02}3e General. I did not want this, but I have no choice but to demote you to {02}4e General.{05}{05}{05}
+
+@6.6
+{05}{05}{04}{02}{01}|{04}<%70{J6007}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{J6007}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}<%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%50{J6007}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%20{J6007}{05}{05}{05}{01}S{02}{ca}%4Well, it can't be helped. Better to work than to sulk. I will do my best as {02}4e General.{05}{05}{05}Well, I must strive twice as hard...{05}{05}{05}Well, I must try even harder.{05}{05}{05}Well, no choice. I will be a good {02}4e General first, then start over.{05}{05}{05}
+
+@6.7
+{01}S{02}{ca}%3Hmm, why demote me... I do not understand what you mean by this.{05}{05}{05}The real meaning of this demotion is that you no longer need someone like me, isn't it?{05}{05}{05}You demoted me! What do you mean by this!{05}{05}{05}
+
+@6.8
+{05}{05}{04}{02}{01}|{04}<%70{J6009}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{J6009}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}<%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%50{J6009}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%20{J6009}{05}{05}{05}{01}S{02}{ca}%4My ability is limited. I will serve as {02}4e General.{05}{05}{05}I am truly sorry. I lacked the ability.{05}{05}{05}I am truly sorry. I will work harder to live up to your hopes.{05}{05}{05}I lacked the ability. From now on I will be a good {02}4e General.{05}{05}{05}
+
+@6.9
+{01}S{02}{ca}%4{C11}, why? Demoted... What bad luck.{05}{05}{05}What! You demote me!? What are you thinking, {C11}?{05}{05}{05}Curses!! How could I be demoted...{05}{05}{05}Why!? Why demote me!{05}{05}{05}
+
+@6.10
+{01}S{02}{ca}%3{C11}, perhaps being {02}3e General is too heavy a burden for you. I relieve you of that post. Work harder, and in time I will restore you.{05}{05}{05}{C11}, it seems the heavy duty of {02}3e General is too much for you. I relieve you of the post. Start again, one step at a time.{05}{05}{05}{C11}, it seems you are not suited to be {02}3e General. I did not want this, but I must strip you of the title {02}3e General.{05}{05}{05}
+
+@6.11
+{05}{05}{04}{02}{01}|{04}<%70{J6012}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{J6012}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}<%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%50{J6012}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%20{J6012}{05}{05}{05}{01}S{02}{ca}%4Well, it can't be helped. I will do my best from now on.{05}{05}{05}I have no one to blame but myself... I must strive twice as hard...{05}{05}{05}Well, I must try even harder.{05}{05}{05}Well, no choice. I will work to rise again and be a worthy {02}3e General.{05}{05}{05}
+
+@6.12
+{01}S{02}{ca}%4Have I, {02}{01}f, done something wrong?{05}{05}{05}Hmm, why dismiss me... I do not understand what you mean by this.{05}{05}{05}The real meaning of this dismissal is that you no longer need someone like me, isn't it?{05}{05}{05}You dismiss me! What are you thinking?{05}{05}{05}
+
+@6.13
+{05}{05}{04}{02}{01}|{04}<%70{J6014}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{J6014}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}<%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%50{J6014}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%20{J6014}{05}{05}{05}{01}S{02}{ca}%4I am truly sorry to have failed your hopes.{05}{05}{05}I am truly sorry. I lacked the ability.{05}{05}{05}I am truly sorry. I will work hard and not let you down again.{05}{05}{05}I lacked the ability. If I am forgiven, I will work to win back the post of {02}3e General.{05}{05}{05}
+
+@6.14
+{01}S{02}{ca}%5{C11}, why dismiss me? What bad luck!{05}{05}{05}What! You dismiss me!? What are you thinking, {C11}?{05}{05}{05}Curses!! How could I be dismissed...{05}{05}{05}Why!? Why dismiss me?{05}{05}{05}Have I, {02}{01}f, done something wrong?{05}{05}{05}
+
+@6.15
+{05}{05}{04}{02}{02}k{04}=8{J6016}{05}{05}{05}{C11}, I would like you to sell some food for gold.{05}{05}{05}
+
+@6.16
+{C11}, the city is short of gold. Could you sell %d food for me to raise more?{05}{05}{05}
+
+@6.17
+{C6018} asks to go and sell food. Accept?{05}{05}{05}
+
+@6.19
+{05}{05}{04}{02}{01}k{04}=8{J6020}{05}{05}{05}{01}S{02}{ca}%2As you command. I will make sure we have the gold, without fail.{05}{05}{05}Leave it to me.{05}{05}{05}
+
+@6.20
+Very well.{05}{05}{05}
+
+@6.21
+{05}{05}{04}{02}{01}k{04}=8{J6022}{05}{05}{05}{01}S{02}{ca}%2I am sorry. I have urgent business.{05}{05}{05}I am sorry.{05}{05}{05}
+
+@6.22
+This is no time for that.{05}{05}{05}
+
+@6.23
+{05}{05}{04}{02}{02}k{04}=8{J6024}{05}{05}{05}{01}S{02}{ca}%3Hmm, I see. It can't be helped.{05}{05}{05}Hmm, that is a pity. Very well, I will send someone else.{05}{05}{05}That is a pity.{05}{05}{05}
+
+@6.24
+{01}S{02}{ca}%2I am truly sorry.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@6.25
+{05}{05}{04}{02}{01}d{04}={02}{02}dFood sold.{05}{05}{05}Food sold.{05}{05}{05}
+
+@6.26
+{05}{05}{04}{02}{02}k{04}=8{J6027}{05}{05}{05}{05}{05}{04}{02}{02}{ac}{C11}, I need your trading skill. Could you buy %d food for me?{05}{05}{05}{C11}, I would like you to buy %d food.{05}{05}{05}
+
+@6.27
+{C11}, the city is short of food. Could you buy %d food for me?{05}{05}{05}
+
+@6.28
+{C6029} asks to go and buy food. Accept?{05}{05}{05}
+
+@6.30
+{05}{05}{04}{02}{01}k{04}=8{J6031}{05}{05}{05}{05}{05}{04}{02}{01}{ac}Leave it to me. I will talk the merchants into a low price.{05}{05}{05}{01}S{02}{ca}%2As you command. I will lay in food against any need.{05}{05}{05}Leave it to me.{05}{05}{05}
+
+@6.31
+Very well.{05}{05}{05}
+
+@6.32
+{05}{05}{04}{02}{01}k{04}=8{J6033}{05}{05}{05}{01}S{02}{ca}%2I am sorry. I have urgent business.{05}{05}{05}I am sorry.{05}{05}{05}
+
+@6.33
+This is no time for that.{05}{05}{05}
+
+@6.34
+{05}{05}{04}{02}{02}k{04}=8{J6035}{05}{05}{05}{01}S{02}{ca}%3Hmm, I see. It can't be helped.{05}{05}{05}Hmm, that is a pity. Very well, I will send someone else.{05}{05}{05}That is a pity.{05}{05}{05}
+
+@6.35
+{01}S{02}{ca}%2I am truly sorry.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@6.36
+{05}{05}{04}{02}{01}d{04}={02}{02}dFood bought.{05}{05}{05}Food bought.{05}{05}{05}
+

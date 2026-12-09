@@ -1,0 +1,438 @@
+@47.0
+Fled after failing to assassinate {02}{02}f.{05}{05}{05}
+
+@47.1
+Followed {02}{02}f into independence; stayed in {02}=e.{05}{05}{05}
+
+@47.2
+Invited by the newly independent {02}{02}f, but refused.{05}{05}{05}
+
+@47.3
+Accepted an invitation to serve the newly independent {02}{02}f.{05}{05}{05}
+
+@47.4
+{02}{02}f, Prefect of {02}=e, rose against {02}{03}f and founded a new force.{05}{05}{05}
+
+@47.5
+{02}{02}f rebelled in {02}=e and founded a new force.{05}{05}{05}
+
+@47.6
+{02}{02}f rebelled in {02}=e, overthrew {02}{03}f and founded a new force.{05}{05}{05}
+
+@47.7
+Left {02}{02}f's service for {02}{03}f's.{05}{05}{05}
+
+@47.8
+Entered {02}{03}f's service.{05}{05}{05}
+
+@47.9
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J47010}{05}{05}{05}{02}{01}f visited the Emperor in {02}=e as envoy of {02}{02}f.{05}{05}{05}
+
+@47.10
+{02}{01}f went to {02}=e to visit the Emperor.{05}{05}{05}
+
+@47.11
+Obtained the Bronze Sparrow.{05}{05}{05}
+
+@47.12
+Lost the Bronze Sparrow.{05}{05}{05}
+
+@47.13
+{02}{02}f, Prefect of {02}=e, rebelled and founded a new force.{05}{05}{05}
+
+@47.14
+{02}{02}f rebelled in {02}=e and founded a new force.{05}{05}{05}
+
+@47.15
+The alliance between {02}{02}f and {02}{03}f was broken off.{05}{05}{05}
+
+@47.16
+The alliance between {02}{02}f and {02}{03}f was broken off.{05}{05}{05}
+
+@47.17
+Became a ronin.{05}{05}{05}
+
+@47.18
+Appointed Tactician by {02}{02}f.{05}{05}{05}
+
+@47.19
+Dismissed as Tactician by {02}{02}f.{05}{05}{05}
+
+@47.20
+Obtained the Imperial Seal.{05}{05}{05}
+
+@47.21
+Lost the Imperial Seal.{05}{05}{05}
+
+@47.22
+Joined {02}{02}f's revolt in {02}=e, but it failed. Became a ronin.{05}{05}{05}
+
+@47.23
+{02}{02}f rebelled in {02}=e and founded a new force.{05}{05}{05}
+
+@47.24
+{02}{02}f rebelled. {02}{03}f was beheaded.{05}{05}{05}
+
+@47.25
+Rebelled in {02}=e and founded a new force.{05}{05}{05}
+
+@47.26
+Rebelled in {02}=e, executed {02}{02}f and founded a new force.{05}{05}{05}
+
+@47.27
+Rebelled in {02}=e, but failed and fled.{05}{05}{05}
+
+@47.28
+{02}{02}f raised an army in {02}=e.{05}{05}{05}
+
+@47.29
+Raised an army in {02}=e and founded a new force.{05}{05}{05}
+
+@47.30
+Persuaded by {02}{02}f, left {02}{04}f to join {02}{03}f.{05}{05}{05}
+
+@47.31
+{02}{01}f took over {02}{02}f's post.{05}{05}{05}
+
+@47.32
+Relieved as Prefect after a transfer.{05}{05}{05}
+
+@47.33
+Dismissed by {02}{02}f; became a ronin.{05}{05}{05}
+
+@47.34
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J47035}{05}{05}{05}{02}{01}f went to {02}{03}f's land as envoy of {02}{02}f to urge surrender.{05}{05}{05}
+
+@47.35
+{02}{01}f went to {02}{03}f's land to urge surrender.{05}{05}{05}
+
+@47.36
+{02}{02}f made {02}{03}f surrender.{05}{05}{05}
+
+@47.37
+{02}{02}f accepted {02}{03}f's call to surrender.{05}{05}{05}
+
+@47.38
+{02}{02}f took over {02}{03}f's post.{05}{05}{05}
+
+@47.39
+{02}{02}f died of illness in {02}=e.{05}{05}{05}
+
+@47.40
+{02}{02}f was executed by {02}{03}f.{05}{05}{05}
+
+@47.41
+{02}{02}f died of illness in {02}=e.{05}{05}{05}
+
+@47.42
+{02}{02}f, based in {02}=e, was executed by {02}{03}f.{05}{05}{05}
+
+@47.43
+{02}{01}f went to {02}{02}f's land to propose a joint attack on {02}=e.{05}{05}{05}
+
+@47.44
+Received the Nine Bestowments.{05}{05}{05}
+
+@47.45
+Lost the Nine Bestowments.{05}{05}{05}
+
+@47.46
+{02}{02}f surrendered to {02}{03}f.{05}{05}{05}
+
+@47.47
+{02}{02}f's force vanished from the land.{05}{05}{05}
+
+@47.48
+Betrayed {02}{02}f for {02}{03}f. {02}=e came under {02}{03}f's rule.{05}{05}{05}
+
+@47.49
+Followed {02}{02}f in revolt; stayed in {02}=e.{05}{05}{05}
+
+@47.50
+Fled {02}=e for {02}>e.{05}{05}{05}
+
+@47.51
+Answering {02}{03}f's plot, rose against {02}{02}f.{05}{05}{05}
+
+@47.52
+{02}{01}f's child {02}{02}f came of age.{05}{05}{05}
+
+@47.53
+Went to {02}=e and entered {02}{02}f's service.{05}{05}{05}
+
+@47.54
+Went to {02}{02}f's land as an envoy of goodwill.{05}{05}{05}
+
+@47.55
+Appointed {02}3e General by {02}{02}f.{05}{05}{05}
+
+@47.56
+Removed as {02}3e General by {02}{02}f.{05}{05}{05}
+
+@47.57
+Demoted to {02}3e General by {02}{02}f.{05}{05}{05}
+
+@47.58
+Recommended by {02}{02}f, hired by {02}{03}f.{05}{05}{05}
+
+@47.59
+Recommended by {02}{02}f, left {02}{04}f to serve {02}{03}f.{05}{05}{05}
+
+@47.60
+Appointed Prefect of {02}=e by {02}{02}f.{05}{05}{05}
+
+@47.61
+Removed as Prefect of {02}=e by {02}{02}f.{05}{05}{05}
+
+@47.62
+Found in {02}=e by {02}{02}f and hired by {02}{03}f.{05}{05}{05}
+
+@47.63
+Persuaded by {02}{02}f, left {02}{03}f to serve {02}{04}f.{05}{05}{05}
+
+@47.64
+In the battle of {02}{02}f vs {02}{03}f, {02}{02}f lost and {02}=e fell.{05}{05}{05}
+
+@47.65
+In the battle of {02}{02}f vs {02}{03}f, {02}{02}f won.{05}{05}{05}
+
+@47.66
+Lost a duel with {02}{02}f.{05}{05}{05}
+
+@47.67
+Defeated {02}{02}f in a duel.{05}{05}{05}
+
+@47.68
+{02}=e of {02}{02}f was taken by {02}{03}f's army.{05}{05}{05}
+
+@47.69
+In the battle of {02}{02}f vs {02}{03}f, {02}{02}f was defeated.{05}{05}{05}
+
+@47.70
+In the battle of {02}{02}f vs {02}{03}f, {02}{02}f won and took {02}=e.{05}{05}{05}
+
+@47.71
+{02}{02}f's army took {02}=e.{05}{05}{05}
+
+@47.72
+Captured by {02}{02}f's army, then hired.{05}{05}{05}
+
+@47.73
+{02}{02}f took the Han Emperor under protection.{05}{05}{05}
+
+@47.74
+{02}{02}f's force was destroyed.{05}{05}{05}
+
+@47.75
+{02}{02}f was assassinated by {02}{03}f.{05}{05}{05}
+
+@47.76
+Failed to assassinate {02}{02}f.{05}{05}{05}
+
+@47.77
+Assassinated {02}{02}f.{05}{05}{05}
+
+@47.78
+Fled {02}=e for {02}>e.{05}{05}{05}
+
+@47.79
+Won the Tournament, defeating {02}{02}f.{05}{05}{05}
+
+@47.80
+Faced a peasant revolt in {02}=e.{05}{05}{05}
+
+@47.81
+{02}{02}f extended the alliance with {02}{03}f.{05}{05}{05}
+
+@47.82
+The alliance between {02}{02}f and {02}{03}f expired.{05}{05}{05}
+
+@47.83
+{02}{02}f formed an alliance with {02}{03}f.{05}{05}{05}
+
+@47.84
+Rewarded for loyalty to {02}{02}f.{05}{05}{05}
+
+@47.85
+An epidemic swept {02}=e.{05}{05}{05}
+
+@47.86
+An epidemic swept {02}=e.{05}{05}{05}
+
+@47.87
+Joined {02}{02}f's revolt in {02}=e and helped it succeed.{05}{05}{05}
+
+@47.88
+Joined {02}{02}f's revolt in {02}=e, but it failed.{05}{05}{05}
+
+@47.89
+{02}{02}f rebelled in {02}=e, but was crushed and fled.{05}{05}{05}
+
+@47.90
+{02}{02}f rebelled in {02}=e, but was crushed and beheaded.{05}{05}{05}
+
+@47.91
+Fought {02}{02}f's revolt, but failed and fled {02}=e for {02}>e.{05}{05}{05}
+
+@47.92
+Fought {02}{02}f's revolt, but failed to crush it.{05}{05}{05}
+
+@47.93
+Helped crush {02}{02}f's revolt in {02}=e.{05}{05}{05}
+
+@47.94
+Moved from {02}=e to {02}>e.{05}{05}{05}
+
+@47.95
+A bumper harvest in {02}=e.{05}{05}{05}
+
+@47.96
+Moved from {02}=e to {02}>e.{05}{05}{05}
+
+@47.97
+Locusts ravaged {02}=e.{05}{05}{05}
+
+@47.98
+Locusts ravaged {02}=e.{05}{05}{05}
+
+@47.99
+Won the Poetry Contest.{05}{05}{05}
+
+@47.100
+Floods struck {02}=e.{05}{05}{05}
+
+@47.101
+{02}{02}f refused {02}{03}f's proposal of a joint attack on {02}=e.{05}{05}{05}
+
+@47.102
+{02}{02}f's proposal of a joint attack on {02}=e was refused by {02}{03}f.{05}{05}{05}
+
+@47.103
+{02}{02}f proposed a joint attack on {02}=e to {02}{03}f, who agreed.{05}{05}{05}
+
+@47.104
+{02}{02}f refused {02}{03}f's request to form an allied army.{05}{05}{05}
+
+@47.105
+{02}{02}f accepted {02}{03}f's proposal of a joint attack on {02}=e.{05}{05}{05}
+
+@47.106
+{02}{02}f, Prefect of {02}=e, defected to {02}{03}f.{05}{05}{05}
+
+@47.107
+Heavy snow struck {02}=e.{05}{05}{05}
+
+@47.108
+Won a promise to defect from {02}{03}f, retainer of {02}{02}f.{05}{05}{05}
+
+@47.109
+{05}{05}{04}{02}{02}k{04}=6{06}&{02}{01}k{04}=8On {02}{02}f's proposal, won a promise to defect from {02}{03}f.{05}{05}{05}On {02}{02}f's orders, won a promise to defect from {02}{03}f.{05}{05}{05}
+
+@47.110
+{05}{05}{04}{02}{02}d{04}={02}{03}dWas won over by {02}{03}f.{05}{05}{05}Was won over by {02}{03}f, retainer of {02}{02}f.{05}{05}{05}
+
+@47.111
+Asked to serve {02}{02}f in {02}=e, but was refused.{05}{05}{05}
+
+@47.112
+Recommended {02}{02}f to {02}{03}f, who hired him.{05}{05}{05}
+
+@47.113
+Recommended {02}{02}f to {02}{03}f, who won him away from {02}{04}f.{05}{05}{05}
+
+@47.114
+A typhoon struck {02}=e.{05}{05}{05}
+
+@47.115
+Found {02}{02}f while exploring {02}=e.{05}{05}{05}
+
+@47.116
+Killed a tiger while hunting with {02}{02}f in {02}=e.{05}{05}{05}
+
+@47.117
+Went to {02}=e and hired {02}{02}f.{05}{05}{05}
+
+@47.118
+Lured {02}{02}f away from {02}{03}f and hired him.{05}{05}{05}
+
+@47.119
+Found {02}{02}f in {02}=e and hired him.{05}{05}{05}
+
+@47.120
+Defeated {02}{02}f's unit.{05}{05}{05}
+
+@47.121
+Honored for the greatest deeds in battle.{05}{05}{05}
+
+@47.122
+{02}{02}f's army attacked {02}=e. The defenders abandoned {02}=e without a fight.{05}{05}{05}
+
+@47.123
+Attacked {02}=e; {02}{02}f abandoned {02}=e without a fight and it was taken.{05}{05}{05}
+
+@47.124
+Captured by {02}{02}f's army, but released.{05}{05}{05}
+
+@47.125
+{02}{02}f's army was attacked by {02}{03}f's army; {02}=e fell.{05}{05}{05}
+
+@47.126
+{02}{03}f's army attacked {02}=e, but {02}{02}f's army drove it back.{05}{05}{05}
+
+@47.127
+With {02}{02}f's allied army, attacked {02}{03}f's army holding {02}=e.{05}{05}{05}
+
+@47.128
+With {02}{02}f's allied army, fought {02}{03}f's army in the battle of {02}Qe.{05}{05}{05}
+
+@47.129
+As reinforcements for {02}{02}f, defended {02}=e against {02}{03}f's army.{05}{05}{05}
+
+@47.130
+As reinforcements for {02}{02}f, fought {02}{03}f's army in the battle of {02}Qe.{05}{05}{05}
+
+@47.131
+Defeated the unit of enemy adviser {02}{02}f.{05}{05}{05}
+
+@47.132
+Defended {02}=e against {02}{03}f's army.{05}{05}{05}
+
+@47.133
+Fought in the battle of {02}Qe, {02}{02}f vs {02}{03}f.{05}{05}{05}
+
+@47.134
+As adviser, defended {02}=e against {02}{03}f's army.{05}{05}{05}
+
+@47.135
+As adviser, fought in the battle of {02}Qe, {02}{02}f vs {02}{03}f.{05}{05}{05}
+
+@47.136
+As commander, defended {02}=e against {02}{03}f's army.{05}{05}{05}
+
+@47.137
+As commander, fought in the battle of {02}Qe, {02}{02}f vs {02}{03}f.{05}{05}{05}
+
+@47.138
+Attacked {02}=e, held by {02}{03}f's army.{05}{05}{05}
+
+@47.139
+Fought in the battle of {02}Qe, {02}{02}f vs {02}{03}f.{05}{05}{05}
+
+@47.140
+As adviser, attacked {02}=e, held by {02}{03}f's army.{05}{05}{05}
+
+@47.141
+As adviser, fought in the battle of {02}Qe, {02}{02}f vs {02}{03}f.{05}{05}{05}
+
+@47.142
+As commander, attacked {02}=e, held by {02}{03}f's army.{05}{05}{05}
+
+@47.143
+As commander, fought in the battle of {02}Qe, {02}{02}f vs {02}{03}f.{05}{05}{05}
+
+@47.144
+{02}{02}f refused {02}{03}f's request for reinforcements.{05}{05}{05}
+
+@47.145
+Defeated the unit of enemy general {02}{02}f.{05}{05}{05}
+

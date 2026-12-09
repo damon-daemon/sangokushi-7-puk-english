@@ -1,0 +1,615 @@
+@45.0
+When his father died suddenly, all was left to Sun Ce, who gave the Imperial Seal to Yuan Shu.{05}{05}{05}
+
+@45.1
+With the troops and horses he got in exchange, he attacked Liu Yao.{05}{05}{05}
+
+@45.2
+Now we begin our attack on Yangzhou. The enemy is many, but poorly led and low in morale: a mere rabble. Fight well!{05}{05}{05}
+
+@45.3
+That enemy officer is Sun Ce, their commander! I'll have your life!{05}{05}{05}
+
+@45.4
+Try it if you dare! I'll finish you first!{05}{05}{05}
+
+@45.5
+Sun Ce and Taishi Ci fought on, evenly matched.{05}{05}{05}
+
+@45.6
+But no matter how long they fought, neither could win.{05}{05}{05}
+
+@45.7
+Ah... Taishi Ci stays his hand.{05}{05}{05}
+
+@45.8
+What, are those your men? I can't be captured here. We'll finish this later! Next time we meet, we settle it!{05}{05}{05}
+
+@45.9
+The duel between the two ended in a draw.{05}{05}{05}
+
+@45.10
+I am Jiang Qin! I heard that General Sun Jian's son Sun Ce was at war, so I came at once!{05}{05}{05}
+
+@45.11
+We used to be river pirates. Now we have come to join General Sun Ce.{05}{05}{05}
+
+@45.12
+The units of Jiang Qin and Zhou Tai joined Sun Ce's army.{05}{05}{05}
+
+@45.13
+Chen Wu, what good will come of risking your life for Liu Yao? Why not serve my lord Sun Ce instead?{05}{05}{05}
+
+@45.14
+...You are right, Zhou Yu. There is no future with Liu Yao. Very well, I will serve Sun Ce.{05}{05}{05}
+
+@45.15
+Chen Wu defected to Sun Ce's army.{05}{05}{05}
+
+@45.16
+Sun Ce's attack was fierce. The fall of the castle was only a matter of time.{05}{05}{05}
+
+@45.17
+Taishi Ci fled in the one direction free of enemy troops.{05}{05}{05}
+
+@45.18
+Taishi Ci is about to escape.{05}{05}{05}
+
+@45.19
+We must take Taishi Ci alive. Do not kill him. Everyone, be careful!{05}{05}{05}
+
+@45.20
+That night, just as Zhou Yu had foreseen, Taishi Ci tried to break out.{05}{05}{05}
+
+@45.21
+But Zhou Yu had already laid an ambush there. Taishi Ci fell into the trap and was taken alive.{05}{05}{05}
+
+@45.22
+We meet again, Taishi Ci.{05}{05}{05}
+
+@45.23
+It has come to this. Enough talk. Just kill me!{05}{05}{05}
+
+@45.24
+If I wanted you dead, you would be dead. You are a rare man of honor who served the wrong lord; Liu Yao could never use you well. Will you serve me?{05}{05}{05}
+
+@45.25
+...Very well! From now on, I follow General Sun Ce.{05}{05}{05}
+
+@45.26
+Taishi Ci surrendered to Sun Ce's army.{05}{05}{05}
+
+@45.27
+Liu Yao's troops really are a rabble... But that enemy officer is no ordinary man. Tomorrow I want to fight him one on one. What do you say, Zhou Yu?{05}{05}{05}
+
+@45.28
+What did you say? You are the commander, you can't!{05}{05}{05}
+
+@45.29
+Ha ha, I'm only joking. Don't worry.{05}{05}{05}
+
+@45.30
+Cao Cao at last marched out to unify the land, with an army said to be a million strong.{05}{05}{05}
+
+@45.31
+He would first conquer Jingzhou, then attack Wu.{05}{05}{05}
+
+@45.32
+Wu argued over whether to fight or surrender; in the end, Sun Quan chose war.{05}{05}{05}
+
+@45.33
+To defeat Cao Cao's great army, as Zhou Yu says, only fire will do. Zhou Yu, the fate of Wu rests on you.{05}{05}{05}
+
+@45.34
+Preparations are almost complete. All that remains is to make the enemy trust Huang Gai...{05}{05}{05}
+
+@45.35
+Unused to the southern climate, Cao Cao's soldiers fell to a plague.{05}{05}{05}
+
+@45.36
+...I cannot let this war drag on. It must be won quickly.{05}{05}{05}
+
+@45.37
+To fool Cao Cao, Huang Gai resorted to a ruse of self-injury and took a hundred strokes of the rod.{05}{05}{05}
+
+@45.38
+Huang Gai's convincing act left the enemy officers Cai He and Cai Zhong without a doubt.{05}{05}{05}
+
+@45.39
+Kan Ze, will you go to Cao Cao as my envoy? Tell him I wish to surrender.{05}{05}{05}
+
+@45.40
+Leave it to me. If you can take a hundred strokes, General, I can risk my life too.{05}{05}{05}
+
+@45.41
+If you are found out, you will lose your head... Be very careful.{05}{05}{05}
+
+@45.42
+Kan Ze went to Cao Cao's camp and had an audience with him.{05}{05}{05}
+
+@45.43
+What? Huang Gai wants to surrender? Kan Ze, what proof do you have?{05}{05}{05}
+
+@45.44
+I do. Here is Huang Gai's letter. Please read it.{05}{05}{05}
+
+@45.45
+...... This is a trap. Behead this man!{05}{05}{05}
+
+@45.46
+Ha ha ha! Cao Cao is as suspicious as they say. Victory is right before him, and he refuses it.{05}{05}{05}
+
+@45.47
+Nonsense. This letter names no date. If his surrender were sincere, he would of course say on which day he will come.{05}{05}{05}
+
+@45.48
+That is the proof that it is genuine. Can a man defect whenever he likes? He must wait for his chance, so no date can be promised. It is simple.{05}{05}{05}
+
+@45.49
+...I see. There is some sense in what you say.{05}{05}{05}
+
+@45.50
+A secret letter from Cai He and Cai Zhong reached Cao Cao.{05}{05}{05}
+
+@45.51
+After reading it, Cao Cao fully believed Kan Ze's words.{05}{05}{05}
+
+@45.52
+Master Kan Ze, forgive me for earlier. Give my regards to old General Huang.{05}{05}{05}
+
+@45.53
+Kan Ze's eloquence made Cao Cao fully believe the reports of Cai He and Cai Zhong. Kan Ze returned to Huang Gai.{05}{05}{05}
+
+@45.54
+All went well. Cao Cao believed every word.{05}{05}{05}
+
+@45.55
+Did he! Well done. I am deeply grateful.{05}{05}{05}
+
+@45.56
+That day was the best for the fire attack. Huang Gai sent Cao Cao a secret letter.{05}{05}{05}
+
+@45.57
+Cao Cao received the letter, read it, and was sure of victory.{05}{05}{05}
+
+@45.58
+But as Huang Gai's ships drew near, something suspicious was noticed.{05}{05}{05}
+
+@45.59
+But it was too late. Huang Gai's fire sent Cao Cao's army fleeing in panic.{05}{05}{05}
+
+@45.60
+The time has come... Now for the final battle...{05}{05}{05}
+
+@45.61
+O Heaven! Grant victory to us and to Wu.{05}{05}{05}
+
+@45.62
+Zhuge Liang raised his hands to Heaven in prayer. As if Heaven had heard him, the weather and the wind changed.{05}{05}{05}
+
+@45.63
+Though badly beaten at Chibi, Cao Cao did not give up his attack on Wu.{05}{05}{05}
+
+@45.64
+Cao Cao attacks Wu to avenge Chibi. But we have built a fort here at Ruxu and will defend it with all our might. Cao Cao's army is worn out from its long march, its morale is low and plague is spreading. Take your time; we will surely win. Everyone, do your best!{05}{05}{05}
+
+@45.65
+After its long march to defeat Wu, Cao Cao's army was clearly showing its fatigue.{05}{05}{05}
+
+@45.66
+At this rate, morale will keep falling...{05}{05}{05}
+
+@45.67
+Faced with his soldiers' growing discontent, Cao Cao was at a loss.{05}{05}{05}
+
+@45.68
+The night before, Cao Cao had a dream: there was a sun in the sky, and then a second sun beside it.{05}{05}{05}
+
+@45.69
+A strange dream. Is it a good omen or a bad one?{05}{05}{05}
+
+@45.70
+Cao Cao noticed that the scenery here was exactly as in his dream, and the dream came back to him.{05}{05}{05}
+
+@45.71
+In the sunlight, a man on horseback appeared.{05}{05}{05}
+
+@45.72
+Oh, that is Sun Quan!{05}{05}{05}
+
+@45.73
+Traitor Cao, why do you invade my land?{05}{05}{05}
+
+@45.74
+You defy the court. I come by imperial decree to punish you.{05}{05}{05}
+
+@45.75
+It is you who want to destroy me, with your false decrees! The one who defies the Emperor is you, Cao Cao!{05}{05}{05}
+
+@45.76
+Curses, you insolent whelp... Seize Sun Quan!!{05}{05}{05}
+
+@45.77
+Cao Cao fell for the enemy's provocation, and his great army was thrown into confusion.{05}{05}{05}
+
+@45.78
+Liu Bei has won Xichuan, so he should return Jingzhou to Wu.{05}{05}{05}
+
+@45.79
+But Liu Bei did not keep his promise, so Sun Quan ordered Lu Meng to attack Jingzhou.{05}{05}{05}
+
+@45.80
+Now is our chance to take Jingzhou. Guan Yu is busy fighting Wei and careless of us. Guan Yu himself is formidable, but if his officers Fu Shiren and Mi Fang defect, we can win. If they help us from within, the battle will turn our way! Master Yu Fan, I hear you and Fu Shiren come from the same town. Please go and win him over.{05}{05}{05}
+
+@45.81
+Yu Fan and Fu Shiren had known each other since childhood.{05}{05}{05}
+
+@45.82
+Yu Fan went to see Fu Shiren to persuade him to defect.{05}{05}{05}
+
+@45.83
+Ah, Fu Shiren, it has been a long time.{05}{05}{05}
+
+@45.84
+Yu Fan!! It has been years.{05}{05}{05}
+
+@45.85
+I hear you were once sentenced to death over a fire. At this rate, if you don't die in battle, Guan Yu will have you executed.{05}{05}{05}
+
+@45.86
+...{05}{05}{05}
+
+@45.87
+Why not serve Wu? I mean you no harm. Do you still not trust me?{05}{05}{05}
+
+@45.88
+...Very well. From today, I am an officer of Wu.{05}{05}{05}
+
+@45.89
+And so Fu Shiren went over to Wu.{05}{05}{05}
+
+@45.90
+Yu Fan had Fu Shiren persuade Mi Fang to defect as well.{05}{05}{05}
+
+@45.91
+Fu Shiren, you are on good terms with Mi Fang, aren't you? Persuade him to join Wu too. You belong to Wu now; for our victory, see that this is done.{05}{05}{05}
+
+@45.92
+But he has followed Liu Bei for many years. He won't surrender easily.{05}{05}{05}
+
+@45.93
+Not so! Send a man posing as Guan Yu's envoy to Mi Fang, and he will defect easily.{05}{05}{05}
+
+@45.94
+...Really? Then it will be simple.{05}{05}{05}
+
+@45.95
+Fu Shiren went to see Mi Fang.{05}{05}{05}
+
+@45.96
+Mi Fang, I have something to discuss with you... Why not surrender to Wu?{05}{05}{05}
+
+@45.97
+How can you say such a thing!! My loyalty to the King of Hanzhong will never waver!{05}{05}{05}
+
+@45.98
+But Wu has the upper hand in this war now. If you don't surrender, you are a dead man.{05}{05}{05}
+
+@45.99
+Just then, a man claiming to be Guan Yu's envoy arrived.{05}{05}{05}
+
+@45.100
+"The battle is deadlocked and we are short of food. Send 100,000 bushels of provisions at once."{05}{05}{05}
+
+@45.101
+The order was impossible to carry out, and Mi Fang's face clouded over.{05}{05}{05}
+
+@45.102
+Fu Shiren suddenly drew his sword and cut the envoy down.{05}{05}{05}
+
+@45.103
+What have you done! Why did you kill General Guan Yu's envoy!!{05}{05}{05}
+
+@45.104
+I did it for you. Now you are free of Guan Yu.{05}{05}{05}
+
+@45.105
+This... There is no other way...{05}{05}{05}
+
+@45.106
+And so Mi Fang turned traitor too.{05}{05}{05}
+
+@45.107
+Guan Yu was dead... At the news, Liu Bei could not bear the blow and collapsed.{05}{05}{05}
+
+@45.108
+Then he flew into a towering rage.{05}{05}{05}
+
+@45.109
+Liu Bei led an army of 750,000 against Wu.{05}{05}{05}
+
+@45.110
+Liu Bei attacks us to avenge Guan Yu. At this rate, Wu will fall. I give Lu Xun full command of this battle. All of you, obey his orders.{05}{05}{05}
+
+@45.111
+The enemy is strong, but Wu's strength is its navy, and Wu's navy has no equal. We will strike with fire when the chance comes. Until then, be patient.{05}{05}{05}
+
+@45.112
+Why must we fight the Shu army? Weren't we all on the same side?{05}{05}{05}
+
+@45.113
+Because Mi Fang and Fu Shiren betrayed General Guan Yu.{05}{05}{05}
+
+@45.114
+Then why don't we kill them and surrender to the Shu army?{05}{05}{05}
+
+@45.115
+Meanwhile, in the tent of Mi Fang and Fu Shiren...{05}{05}{05}
+
+@45.116
+I just heard that the soldiers mean to kill us and surrender to Shu.{05}{05}{05}
+
+@45.117
+What! This is bad. This war is to avenge General Guan Yu. What if we kill Ma Zhong, who killed him, and go back to Liu Bei?{05}{05}{05}
+
+@45.118
+Then all should be well. Let's kill Ma Zhong and return to the Shu camp.{05}{05}{05}
+
+@45.119
+Mi Fang and Fu Shiren killed Ma Zhong and surrendered to the Shu army.{05}{05}{05}
+
+@45.120
+Everyone, the time has come. The enemy is in disarray: attack now!{05}{05}{05}
+
+@45.121
+Lu Xun's fire attack engulfed the Shu army in flames, throwing the enemy into utter chaos.{05}{05}{05}
+
+@45.122
+Lost deep in the mountains, Guan Xing came upon a house.{05}{05}{05}
+
+@45.123
+A house in these mountains... Who could live here?{05}{05}{05}
+
+@45.124
+Why, a general! What has happened to you?{05}{05}{05}
+
+@45.125
+I lost my way during the battle. May I stay the night here?{05}{05}{05}
+
+@45.126
+By all means. Come, this way.{05}{05}{05}
+
+@45.127
+Invited inside, Guan Xing saw a portrait of Guan Yu hanging there.{05}{05}{05}
+
+@45.128
+Th-this is my father!! Why does an old man like you keep my father's portrait!?{05}{05}{05}
+
+@45.129
+What... You are General Guan's son? General Guan once governed this land. We keep his portrait in gratitude for his kindness.{05}{05}{05}
+
+@45.130
+I see... Such reverence would gladden my father in the next world.{05}{05}{05}
+
+@45.131
+Late in the night, someone knocked at the door.{05}{05}{05}
+
+@45.132
+Open up! I am Pan Zhang, an officer of Wu. I seek lodging for the night.{05}{05}{05}
+
+@45.133
+What, Pan Zhang! Curse you, my father's enemy! Prepare to die!!{05}{05}{05}
+
+@45.134
+Caught off guard, Pan Zhang was slain by Guan Xing.{05}{05}{05}
+
+@45.135
+My father must have guided me here. Thank you, old man. I have avenged my father with my own hands...{05}{05}{05}
+
+@45.136
+Guan Xing slew Pan Zhang, his father's enemy.{05}{05}{05}
+
+@45.137
+Are there any warriors among the Nanman? Hey! Come and test yourself against me!{05}{05}{05}
+
+@45.138
+I am Sha Moke! Mind your manners, man of Wu!{05}{05}{05}
+
+@45.139
+Zhou Tai and Sha Moke fought a tremendous duel.{05}{05}{05}
+
+@45.140
+As anger at Dong Zhuo's tyranny grew, Cao Cao sent a call to arms to the lords of the land to rise against him.{05}{05}{05}
+
+@45.141
+The allied army against Dong Zhuo marched on Luoyang, where he was, and reached Hulao Pass.{05}{05}{05}
+
+@45.142
+The enemy has killed Hua Xiong and their spirits are high, but they are still a rabble. If Lu Bu takes the field, he will crush them easily. Everyone, help Lu Bu defeat the rebels!{05}{05}{05}
+
+@45.143
+Halt, Lu Bu! I, Zhang Fei, challenge you! Prepare to die!{05}{05}{05}
+
+@45.144
+Fool! Begone if you value your life!{05}{05}{05}
+
+@45.145
+So you dodged that! Now die on my serpent spear! Take this!!{05}{05}{05}
+
+@45.146
+His tiger whiskers bristling, Zhang Fei fought with all his might, but Lu Bu met him calmly, without a change of face.{05}{05}{05}
+
+@45.147
+Ah... So your fame is well deserved.{05}{05}{05}
+
+@45.148
+Zhang Fei, have no fear!{05}{05}{05}
+
+@45.149
+Seeing Zhang Fei hard pressed, Guan Yu joined the fight, but Lu Bu took on both without a trace of fear.{05}{05}{05}
+
+@45.150
+They really can fight. Two at once is a bit troublesome.{05}{05}{05}
+
+@45.151
+Lu Bu deftly dodged their attacks and galloped off like the wind on Red Hare.{05}{05}{05}
+
+@45.152
+Lu Bu! I am Wu Anguo, officer of Kong Rong. I challenge you!{05}{05}{05}
+
+@45.153
+...Another pest.{05}{05}{05}
+
+@45.154
+Lu Bu charged at Wu Anguo and knocked him from his horse in one stroke.{05}{05}{05}
+
+@45.155
+Ugh, ah... H-how could this be...{05}{05}{05}
+
+@45.156
+Badly wounded, Wu Anguo was forced to withdraw.{05}{05}{05}
+
+@45.157
+Lu Bu, I will fight you! Behold the spear of Mu Shun!{05}{05}{05}
+
+@45.158
+I have no time to play with the likes of you!{05}{05}{05}
+
+@45.159
+Before Mu Shun could even thrust his spear, Lu Bu's halberd pierced his chest.{05}{05}{05}
+
+@45.160
+Hmph, no match for me.{05}{05}{05}
+
+@45.161
+Ignoring his officers' objections, Dong Zhuo forced the move of the capital to Chang'an.{05}{05}{05}
+
+@45.162
+But Dong Zhuo's era was coming to an end too.{05}{05}{05}
+
+@45.163
+Dong Zhuo fell into a trap laid by Minister of Interior Wang Yun, and was slain by Lu Bu's own hand.{05}{05}{05}
+
+@45.164
+The armies of Li Jue and Guo Si, Dong Zhuo's old officers, are nearing Chang'an? Hmph, what is this? Wipe them out!{05}{05}{05}
+
+@45.165
+Incredible... We can't beat Lu Bu. Our lives come first. Men! From now on, our army follows Lu Bu!!{05}{05}{05}
+
+@45.166
+Niu Fu defected and surrendered to Lu Bu.{05}{05}{05}
+
+@45.167
+Cao Cao's father was killed by Tao Qian's men. Enraged, Cao Cao led his army against Xuzhou.{05}{05}{05}
+
+@45.168
+Meanwhile, Lu Bu took advantage of Cao Cao's absence and seized Puyang in a surprise attack.{05}{05}{05}
+
+@45.169
+Hearing this, Cao Cao hurried back with his army and faced Lu Bu.{05}{05}{05}
+
+@45.170
+My lord, I have a plan. We use Tian, a rich man of this area, to lure Cao Cao. If he thinks we have the upper hand, Tian will surely help. This way we can defeat Cao Cao.{05}{05}{05}
+
+@45.171
+Lu Bu adopted Chen Gong's plan and made secret preparations...{05}{05}{05}
+
+@45.172
+One day, a man brought a secret letter to Cao Cao's camp.{05}{05}{05}
+
+@45.173
+A secret letter from Tian. He will help us from within and open the camp gates. This time we will win a great victory. Attack the enemy's main camp at once.{05}{05}{05}
+
+@45.174
+Cao Cao advanced to near the main camp.{05}{05}{05}
+
+@45.175
+All troops, prepare to charge! Has Tian not given the signal yet?{05}{05}{05}
+
+@45.176
+Soon Cao Cao saw Tian waving a flag.{05}{05}{05}
+
+@45.177
+There! The signal! All troops, charge!!{05}{05}{05}
+
+@45.178
+But what awaited them there were countless traps.{05}{05}{05}
+
+@45.179
+Curses, it was an enemy trick! Retreat! Retreat!!{05}{05}{05}
+
+@45.180
+Cao Cao fell for Chen Gong's plan and suffered heavy losses.{05}{05}{05}
+
+@45.181
+Lu Bu had beaten Cao Cao for the moment, but Cao Cao soon came back, and Lu Bu was defeated.{05}{05}{05}
+
+@45.182
+Driven out of Puyang, Lu Bu fled to Dingtao.{05}{05}{05}
+
+@45.183
+But Cao Cao kept up the pursuit.{05}{05}{05}
+
+@45.184
+Cao Cao's army is short of food. However they ration it, it won't last long. Let us wait them out.{05}{05}{05}
+
+@45.185
+Very well. We hold fast and stay inside until the enemy's food runs out!!{05}{05}{05}
+
+@45.186
+A fast rider came with news for Cao Cao.{05}{05}{05}
+
+@45.187
+My lord, Tao Qian of Xuzhou has died.{05}{05}{05}
+
+@45.188
+Is that so, he's dead? Did his son succeed him?{05}{05}{05}
+
+@45.189
+Liu Bei has taken over Xuzhou.{05}{05}{05}
+
+@45.190
+What!! That upstart Liu Bei, getting it for nothing!{05}{05}{05}
+
+@45.191
+My lord, we must act at once.{05}{05}{05}
+
+@45.192
+I cannot leave here now... Xiahou Yuan, go to Xuzhou at once and hold Liu Bei in check.{05}{05}{05}
+
+@45.193
+Yes, my lord.{05}{05}{05}
+
+@45.194
+Xiahou Yuan's plan changed to retreat.{05}{05}{05}
+
+@45.195
+Lu Bu took Xuzhou from Liu Bei, but fell for the schemes of Chen Deng and others and was driven into Xiapi.{05}{05}{05}
+
+@45.196
+The allied armies of Cao Cao and Liu Bei cut Lu Bu off from Yuan Shu and surrounded Xiapi.{05}{05}{05}
+
+@45.197
+At this rate, Cao Cao's siege will only tighten and we will be helpless. We must do something now. I have an idea.{05}{05}{05}
+
+@45.198
+Tell me quickly, what is it?{05}{05}{05}
+
+@45.199
+A pincer plan: you go out and draw the enemy off, my lord, and I strike them from behind.{05}{05}{05}
+
+@45.200
+Very well. In this battle, we destroy Cao Cao!{05}{05}{05}
+
+@45.201
+Lu Bu's fate depended on whether this plan succeeded.{05}{05}{05}
+
+@45.202
+My lord, let us begin.{05}{05}{05}
+
+@45.203
+Good! Attack!!{05}{05}{05}
+
+@45.204
+Caught off guard by Lu Bu's attack, Cao Cao's army fell into utter confusion.{05}{05}{05}
+

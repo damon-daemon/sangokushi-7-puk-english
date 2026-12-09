@@ -1,0 +1,369 @@
+@38.0
+{05}{05}{04}{02}{02}k{04}=8{C11}, could you transport goods to {02}=e?{05}{05}{05}{01}S{02}{ca}%2{C11}, could you transport goods to {02}=e?{05}{05}{05}{C11}, a transport to {02}=e?{05}{05}{05}
+
+@38.1
+{C38002} asks to transport goods to {02}=e. Accept?{05}{05}{05}
+
+@38.2
+{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@38.3
+{05}{05}{04}{02}{01}k{04}=8Understood. I will do as you say.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J38004}{05}{05}{05}{01}S{02}{ca}%4Understood.{05}{05}{05}Understood. I will follow your orders.{05}{05}{05}Understood. I will see to it at once.{05}{05}{05}When you ask me directly, {C11}, how could I refuse!{05}{05}{05}
+
+@38.4
+{01}S{02}{ca}%3Understood.{05}{05}{05}That is easily done.{05}{05}{05}Rest assured! I will make ready for {02}>e at once.{05}{05}{05}
+
+@38.5
+{05}{05}{04}{02}{01}k{04}=8{J38007}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}<%20{J38006}{05}{05}{05}{01}S{02}{ca}%3I am truly sorry. Please forgive me.{05}{05}{05}I cannot accept. I do not think now is the time.{05}{05}{05}I am truly sorry. I have other matters and cannot manage it.{05}{05}{05}
+
+@38.6
+{01}S{02}{ca}%2Why put me in charge of a transport? Give me something I want to do.{05}{05}{05}This seems a waste of my talents!{05}{05}{05}
+
+@38.7
+I will not go. Send someone else!{05}{05}{05}
+
+@38.8
+{05}{05}{04}{02}{02}k{04}=8{J38009}{05}{05}{05}{01}S{02}{ca}%3That is a pity.{05}{05}{05}Then I will ask someone else!{05}{05}{05}I see. It can't be helped. I will ask someone else!{05}{05}{05}
+
+@38.9
+{01}S{02}{ca}%3Sorry to have troubled you.{05}{05}{05}I am sorry.{05}{05}{05}I took it too lightly.{05}{05}{05}
+
+@38.10
+Bad luck on the way: the transport ran into bandits!{05}{05}{05}
+
+@38.11
+Bandits attacked and seized part of it. %s{05}{05}{05}
+
+@38.12
+The rest reached {02}>e.{05}{05}{05}
+
+@38.13
+The bandits were driven off, and nothing was lost.{05}{05}{05}
+
+@38.14
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}<%21{J38015}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}<%51{J38016}{05}{05}{05}{01}S{02}{ca}%2{C11}, {02}>e is short of %s for now. Forgive me, but let me send it from {02}=e and then look into the situation!{05}{05}{05}{C11}, I will send %s to {02}>e. With your skill, you can run {02}=e on what remains!{05}{05}{05}
+
+@38.15
+{01}S{02}{ca}%2{C11}, {02}=e no longer needs %s, does it? Send it to {02}>e!{05}{05}{05}It would be a waste to send %s to {02}=e, where it is of no use. Send it to {02}>e!{05}{05}{05}
+
+@38.16
+{01}S{02}{ca}%2{C11}, {02}=e has plenty of %s. Send it to {02}>e!{05}{05}{05}{C11}, send the %s meant for {02}>e to {02}=e!{05}{05}{05}
+
+@38.17
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}<%21{J38018}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}<%51{06}&{02}{02}k{04}=6{J38020}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}<%51{J38019}{05}{05}{05}{01}S{02}{ca}%2{C11}, send %s to {02}>e! Make good use of it to meet the battles ahead.{05}{05}{05}{C11}, send %s to {02}>e! Make good use of it.{05}{05}{05}
+
+@38.18
+{01}S{02}{ca}%2{C11}, give {02}>e %s! From now on, I hope you will manage its affairs well yourself.{05}{05}{05}{C11}, give it %s! It will be needed. {02}>e should have raised it itself; work harder on domestic affairs too.{05}{05}{05}
+
+@38.19
+{01}S{02}{ca}%2{C11}, {02}>e must need supplies! So here is some %s. Make good use of it.{05}{05}{05}{C11}, I am sending %s to aid {02}>e. Use it well.{05}{05}{05}
+
+@38.20
+{C11}, {02}>e must need supplies! So I am sending some %s. Make good use of it.{05}{05}{05}
+
+@38.21
+{05}{05}{04}{02}>{86}{02}=e sent a transport to {02}>e. %s{05}{05}{05}{02}=e sent a transport to {02}>e. %s{05}{05}{05}
+
+@38.22
+...I have taken the Emperor under my wing, but it seems many are still sworn to serve him to the death.{05}{05}{05}
+
+@38.23
+If we leave them be, we may be raising a tiger that will turn on us.{05}{05}{05}
+
+@38.24
+Yes! We must root out the trouble early.{05}{05}{05}
+
+@38.25
+Shall we plant spies, then? But that will take time.{05}{05}{05}
+
+@38.26
+I have a better plan: invite the Emperor and all his officials on a hunt.{05}{05}{05}
+
+@38.27
+...Understood. I will make the preparations.{05}{05}{05}
+
+@38.28
+Hmm... (Not quite willing, but it must be done.){05}{05}{05}
+
+@38.29
+(What is my lord thinking...?){05}{05}{05}
+
+@38.30
+Lord Cao Cao, will you hold a royal hunt?{05}{05}{05}
+
+@38.31
+Cao Cao went to the palace.{05}{05}{05}
+
+@38.32
+Greetings, Your Majesty.{05}{05}{05}
+
+@38.33
+...Minister Cao? What brings you before Us today?{05}{05}{05}
+
+@38.34
+Your Majesty, I have come to invite you on a royal hunt.{05}{05}{05}
+
+@38.35
+A hunt? ...How dull. Let us speak of it later!{05}{05}{05}
+
+@38.36
+It is Your Majesty's duty. All the people must know that Your Majesty is well. Otherwise it will only cause unease across the land.{05}{05}{05}
+
+@38.37
+We cannot refuse...? ...Then what of Liu Bei? May Liu Bei come?{05}{05}{05}
+
+@38.38
+If Your Majesty wishes it, then Liu Bei shall be summoned too.{05}{05}{05}
+
+@38.39
+...Very well! We will do as you say...{05}{05}{05}
+
+@38.40
+Xutian...{05}{05}{05}
+
+@38.41
+Imperial Uncle Liu, shoot that deer!{05}{05}{05}
+
+@38.43
+Liu Bei loosed an arrow and felled the deer at once.{05}{05}{05}
+
+@38.44
+Well done, Imperial Uncle Liu. Minister Cao, you shoot that deer!{05}{05}{05}
+
+@38.46
+...Suddenly, Cao Cao snatched Emperor Xian's bow and arrows and sprang forward.{05}{05}{05}
+
+@38.47
+Ah...{05}{05}{05}
+
+@38.48
+With Emperor Xian's bow and arrows, Cao Cao felled the deer in one shot.{05}{05}{05}
+
+@38.49
+...Oh! That is His Majesty's arrow!! His Majesty has felled the deer!{05}{05}{05}
+
+@38.50
+Those who thought Emperor Xian had shot the deer cheered: "Long live the Emperor!"{05}{05}{05}
+
+@38.51
+Wait... I am the one who shot that deer.{05}{05}{05}
+
+@38.52
+Cao Cao stood in front of Emperor Xian... Not a few were angered by the sight...{05}{05}{05}
+
+@38.53
+(Curses... That traitor! He shall not be forgiven!!){05}{05}{05}
+
+@38.54
+(...Wait, Guan Yu! Do not be rash!){05}{05}{05}
+
+@38.55
+(Brother, why stop me! Can you stand this!!){05}{05}{05}
+
+@38.56
+And so the hunt at Xutian ended in this uneasy mood.{05}{05}{05}
+
+@38.57
+No... let us drop it! It may stir up needless trouble.{05}{05}{05}
+
+@38.58
+Yes, understood.{05}{05}{05}
+
+@38.59
+...Cao Cao sent a messenger to Liu Bei's residence.{05}{05}{05}
+
+@38.60
+(...An invitation to a hunt? So suddenly?){05}{05}{05}
+
+@38.61
+Lord Liu Bei, we hope you will be sure to attend...{05}{05}{05}
+
+@38.62
+Join the hunt?{05}{05}{05}
+
+@38.63
+I am truly sorry, but that day does not suit me. I will not go.{05}{05}{05}
+
+@38.64
+...I see. Then I will report so.{05}{05}{05}
+
+@38.65
+Thank you for coming. Tell Lord Cao Cao I accept.{05}{05}{05}
+
+@38.66
+Yes, my lord will be pleased too.{05}{05}{05}
+
+@38.67
+At the residence...{05}{05}{05}
+
+@38.68
+My lord, the people of Ye found a bronze sparrow and have come to present it.{05}{05}{05}
+
+@38.69
+A bronze sparrow? Let me see it.{05}{05}{05}
+
+@38.70
+Yes, here it is.{05}{05}{05}
+
+@38.71
+It truly is... How remarkable. Bring the man in!!{05}{05}{05}
+
+@38.73
+The commoner enters.{05}{05}{05}
+
+@38.74
+Long ago, the mother of the sage king Shun dreamed of a jade sparrow and conceived him. This is a lucky omen. Reward this man!{05}{05}{05}
+
+@38.75
+{02}{01}f, a few days ago I found a bronze sparrow in my field.{05}{05}{05}
+
+@38.76
+Oh... Why would such a thing be buried there?{05}{05}{05}
+
+@38.77
+I thought it a good omen, so I came to present it to {02}{01}f.{05}{05}{05}
+
+@38.78
+Is that so! How kind of you. I will treasure it.{05}{05}{05}
+
+@38.79
+The commoner presented the bronze sparrow to {02}{01}f.{05}{05}{05}
+
+@38.80
+I think this is no ordinary thing. It is no use to me; I will present it to my lord!{05}{05}{05}
+
+@38.81
+At the palace...{05}{05}{05}
+
+@38.82
+Oh... The mother of the sage king Shun dreamed of a jade sparrow and conceived Shun. This must be a lucky omen!{05}{05}{05}
+
+@38.83
+Yes, yes! Thank you so much!{05}{05}{05}
+
+@38.84
+In the city of {02}{01}f.{05}{05}{05}
+
+@38.85
+My lord, how are you?{05}{05}{05}
+
+@38.86
+Oh, it's you. What brings you here today?{05}{05}{05}
+
+@38.87
+Do you remember the bronze sparrow from the other day?{05}{05}{05}
+
+@38.88
+Of course. What of it?{05}{05}{05}
+
+@38.89
+It is a lucky omen. I think we should offer thanks to Heaven.{05}{05}{05}
+
+@38.90
+Yes... If it is Heaven's will, we must follow it.{05}{05}{05}
+
+@38.91
+How about building a terrace, named the Bronze Sparrow Terrace, to show your virtue to the land?{05}{05}{05}
+
+@38.92
+Build the Bronze Sparrow Terrace? It needs 5000 gold.{05}{05}{05}
+
+@38.93
+Good, let it be done. I thank Heaven for the bronze sparrow that raises my authority.{05}{05}{05}
+
+@38.94
+...No, let us drop it! There is no need.{05}{05}{05}
+
+@38.95
+(...A bronze sparrow... A gift from Heaven must be treated with care... Yes, why not build a Bronze Sparrow Terrace and enshrine it?){05}{05}{05}
+
+@38.96
+Build the Bronze Sparrow Terrace? It needs 5000 gold.{05}{05}{05}
+
+@38.97
+No, my lord does not need it... Let us drop it!{05}{05}{05}
+
+@38.98
+In the city of {02}{01}f.{05}{05}{05}
+
+@38.99
+Lord {02}{01}f, the Bronze Sparrow Terrace is finished! It is magnificent!{05}{05}{05}
+
+@38.100
+Is it!! Well done, everyone. Thank you so much!{05}{05}{05}
+
+@38.101
+Due to a sudden change in the situation, work on the Bronze Sparrow Terrace has stopped.{05}{05}{05}
+
+@38.102
+At the Bronze Sparrow Terrace...{05}{05}{05}
+
+@38.103
+Thanks to your efforts, the Bronze Sparrow Terrace is complete. Thank you. To celebrate, we hold a Tournament and a Poetry Contest. Show us your best.{05}{05}{05}
+
+@38.104
+Thanks to all your efforts, the Bronze Sparrow Terrace is complete. My deep thanks. To celebrate, we will hold an archery contest. Show us all you can do.{05}{05}{05}
+
+@38.105
+Thanks to all your efforts, the Bronze Sparrow Terrace is complete. My deep thanks. To celebrate, we now hold an archery contest, and the winner will be rewarded. The target is over there. The best archer receives a robe of Shu brocade.{05}{05}{05}
+
+@38.106
+Right, watch this! Hah!!{05}{05}{05}
+
+@38.107
+Oh!! That's my nephew! Fine shot!{05}{05}{05}
+
+@38.108
+Watch me next. I won't let Cao Xiu gloat for long.{05}{05}{05}
+
+@38.109
+Oh, Wen Pin hit the bull's-eye too!!{05}{05}{05}
+
+@38.110
+What, those little shots? Far worse than mine!{05}{05}{05}
+
+@38.111
+Well done, Cao Hong!{05}{05}{05}
+
+@38.112
+The robe is mine. My lord, behold.{05}{05}{05}
+
+@38.113
+Oh, Zhang He shoots well too. Does the prize go to Zhang He?{05}{05}{05}
+
+@38.114
+Then I will shoot right between their three arrows. Hey! How's that? Don't forget about me!{05}{05}{05}
+
+@38.115
+Oh! It's you, Xiahou Yuan! Your archery must be the best!{05}{05}{05}
+
+@38.116
+What are you talking about! Let me try a different shot!{05}{05}{05}
+
+@38.117
+What?! He shot through such a thin branch and took the brocade robe...{05}{05}{05}
+
+@38.118
+This robe is mine! Ha ha ha ha!{05}{05}{05}
+
+@38.119
+Hold on, Gongming. You didn't shoot at the target.{05}{05}{05}
+
+@38.120
+So what? My martial skill is the best.{05}{05}{05}
+
+@38.121
+Our lord said this was an archery contest. Hand over the robe!{05}{05}{05}
+
+@38.122
+Hah, enough talk. Take it if you can!!{05}{05}{05}
+
+@38.123
+Fine, watch this! Here I come!!{05}{05}{05}
+
+@38.124
+Ha ha ha ha, stop it, all of you! Everyone gets a robe of Shu brocade. You are all fine warriors. That is best!{05}{05}{05}
+
+@38.125
+And so the feast celebrating the Bronze Sparrow Terrace came to an end.{05}{05}{05}
+

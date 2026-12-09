@@ -1,0 +1,327 @@
+@3.0
+{05}{05}{04}{02}{02}k{04}=8{C11}, for the city's growth, will you help Cultivate the land?{05}{05}{05}{01}S{02}{ca}%3{C11}, for the city's growth, will you help Cultivate?{05}{05}{05}{C11}, so the people may eat their fill, will you help Cultivate?{05}{05}{05}I want a bigger harvest. {C11}, will you help Cultivate?{05}{05}{05}
+
+@3.1
+{C3002} asks you to Cultivate. Will you accept?{05}{05}{05}
+
+@3.3
+{05}{05}{04}{02}{01}k{04}=8A fine idea. Rest easy and leave it to me.{05}{05}{05}{05}{05}{04}{02}{01}v{04}>%85{J3004}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J3005}{05}{05}{05}{01}S{02}{ca}%4Leave it to me.{05}{05}{05}Very well. For the people of {02}=e, I will do my best.{05}{05}{05}For the people's sake, I will gladly do anything.{05}{05}{05}When you ask me yourself, {C11}, how could I refuse!{05}{05}{05}
+
+@3.4
+{01}S{02}{ca}%3Leave it to me.{05}{05}{05}Leave it to me. This is just what I do best.{05}{05}{05}Leave it to me. Let me show you what I can do.{05}{05}{05}
+
+@3.5
+{01}S{02}{ca}%3Leave it to me.{05}{05}{05}An easy task.{05}{05}{05}Leave it to me. For the people of {02}=e, we will work hard.{05}{05}{05}
+
+@3.6
+{05}{05}{04}{02}=o{04}{7d}%800{06}&{02}{c9}%60{02}=e is already well developed. There is no need for me to step in.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J3007}{05}{05}{05}{05}{05}{04}{02}{01}v{04}<%40{J3008}{05}{05}{05}{05}{05}{04}{02}{01}o{04}{7d}%60{06}&{02}{01}{96}{04}<%5{05}{05}{05}I am terribly sorry, but I am old now, and hard labor is too much for me.{05}{05}{05}{01}S{02}{ca}%5I am terribly sorry, but I must decline.{05}{05}{05}I cannot agree. I do not think it is needed now.{05}{05}{05}I am terribly sorry, but I have other duties and cannot spare the time.{05}{05}{05}I am terribly sorry, but I must disappoint you this time.{05}{05}{05}I must decline this time, but I will not disappoint you next time.{05}{05}{05}
+
+@3.7
+{01}S{02}{ca}%2Kind of you to ask, but I am busy. Please find someone else.{05}{05}{05}Not now.{05}{05}{05}
+
+@3.8
+{01}S{02}{ca}%4I am terribly sorry, but I am no good at work in the fields.{05}{05}{05}I am terribly sorry, but domestic affairs are not for me.{05}{05}{05}I am terribly sorry, but I have other duties and cannot spare the time.{05}{05}{05}I am terribly sorry, but I must disappoint you this time.{05}{05}{05}
+
+@3.9
+{05}{05}{04}{02}{02}k{04}=8{J3010}{05}{05}{05}{05}{05}{04}{02}=o{04}{7d}%800It cannot be helped. I really did want you to do it, {C11}...{05}{05}{05}{01}S{02}{ca}%3That is a pity.{05}{05}{05}Then I will trouble you another time.{05}{05}{05}I see. It cannot be helped. I will find someone else.{05}{05}{05}
+
+@3.10
+{01}S{02}{ca}%3I spoke out of turn. My apologies.{05}{05}{05}I am very sorry.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@3.11
+{05}{05}{04}{02}{e2}{02}{01}{02}={04}>%50{J3012}{05}{05}{05}{01}S{02}{ca}%3Good, let us work hard in the fields!{05}{05}{05}Everyone, let us clear the wasteland first.{05}{05}{05}To survive, we must clear new fields. Let us all work hard.{05}{05}{05}
+
+@3.12
+{01}S{02}{ca}%4For {02}{01}f, we will gladly clear the wasteland.{05}{05}{05}Rest easy, {02}{01}f. We will clear plenty of good fields.{05}{05}{05}To repay {02}{01}f for always caring for us, we will work our hardest.{05}{05}{05}If it is for {02}{01}f, we are glad to help.{05}{05}{05}
+
+@3.13
+{05}{05}{04}{02}=o{04}>%600{J3015}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{J3014}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=1{06}&{02}{c9}%40Clearing fields is good work. Let us do more.{05}{05}{05}{01}S{02}{ca}%2We have more fields than before.{05}{05}{05}Now the harvest will be bigger than before.{05}{05}{05}
+
+@3.14
+{05}{05}{04}{02}{01}{df}{04}=1{06}&{02}{c9}%40New fields are a fine thing. Now we wait for the harvest.{05}{05}{05}{01}S{02}{ca}%2Good work. We have more fields than before.{05}{05}{05}Good work, everyone. The harvest will be bigger than before.{05}{05}{05}
+
+@3.15
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J3016}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=1{06}&{02}{c9}%40Working in the fields is a joy. I hope for a bumper harvest this year.{05}{05}{05}{01}S{02}{ca}%2Now the harvest will be bigger than before.{05}{05}{05}Now the harvest will grow quite a bit.{05}{05}{05}
+
+@3.16
+{05}{05}{04}{02}{01}{df}{04}=1{06}&{02}{c9}%40Working in the fields is a joy. I hope for a bumper harvest this year.{05}{05}{05}{01}S{02}{ca}%2Good work, everyone. The harvest will be much bigger than before.{05}{05}{05}Thanks to you all, the harvest will grow greatly.{05}{05}{05}
+
+@3.17
+There is not a single officer with troops.{05}{05}{05}
+
+@3.18
+There is not a single city we can attack.{05}{05}{05}
+
+@3.19
+There is no Food in the city.{05}{05}{05}
+
+@3.20
+{05}{05}{04}{02}{db}{02}*{J3021}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6I propose attacking {02}=e without an Adviser. Is that all right?{05}{05}{05}Attack {02}=e without an Adviser. Is that all right?{05}{05}{05}
+
+@3.21
+{05}{05}{04}{02})d{04}={02}*d{06}&{02}=d{04}={02}>d{J3022}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6I propose attacking {02}=e, held by {02}*e, without an Adviser. Is that all right?{05}{05}{05}Attack {02}=e, held by {02}*e, without an Adviser. Is that all right?{05}{05}{05}
+
+@3.22
+Attack without an Adviser. Is that all right?{05}{05}{05}
+
+@3.23
+{05}{05}{04}{02}{db}{02}*{J3024}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6I propose attacking {02}=e. Is that all right?{05}{05}{05}Attack {02}=e. Is that all right?{05}{05}{05}
+
+@3.24
+{05}{05}{04}{02})d{04}={02}*d{06}&{02}=d{04}={02}>d{J3025}{05}{05}{05}{05}{05}{04}{02})d{04}={02}*d{06}&{02}=d{04}!{02}>d{J3026}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6I propose attacking {02}=e, held by {02}*e. Is that all right?{05}{05}{05}Attack {02}=e, held by {02}*e. Is that all right?{05}{05}{05}
+
+@3.25
+Finish forming the army. Is that all right?{05}{05}{05}
+
+@3.26
+Finish forming the army to send to {02}=e. Is that all right?{05}{05}{05}
+
+@3.27
+{02}{01}f is now Adviser. Make this officer Commander instead?{05}{05}{05}
+
+@3.28
+{02}{01}f is now Commander. Make this officer Adviser instead?{05}{05}{05}
+
+@3.29
+Request Reinforcements for the attacking side?{05}{05}{05}
+
+@3.30
+Cancel the request for Reinforcements for the attacking side?{05}{05}{05}
+
+@3.31
+{05}{05}{04}{02}{db}{02}){J3032}{05}{05}{05}{01}S{02}{ca}%2{C11}, we have decided to attack {02}?e. Send Reinforcements from {02}>e at once.{05}{05}{05}{C11}, we have decided to march on {02}?e. Form Reinforcements in {02}>e at once and join our attack.{05}{05}{05}
+
+@3.32
+{01}S{02}{ca}%2{C11}, I have decided to march on {02}?e in {02})e's lands. Send Reinforcements from {02}>e at once.{05}{05}{05}{C11}, I have decided to attack {02}?e in {02})e's lands. Form Reinforcements in {02}>e at once and join our attack.{05}{05}{05}
+
+@3.33
+{05}{05}{04}{02}{db}{02}*{J3034}{05}{05}{05}Send %s to {02}=e. Is that all right?{05}{05}{05}
+
+@3.34
+{05}{05}{04}{02})d{04}={02}*d{J3035}{05}{05}{05}Send %s to {02}=e in {02}*e's lands. Is that all right?{05}{05}{05}
+
+@3.35
+Send %s to {02}=e. Is that all right?{05}{05}{05}
+
+@3.36
+{05}{05}{04}{02}{01}k{04}=8{J3037}{05}{05}{05}{01}S{02}{ca}%4Understood. I will send Reinforcements from {02}>e at once.{05}{05}{05}Understood. Together we will take {02}?e.{05}{05}{05}Understood. With this, {02}?e is as good as ours.{05}{05}{05}Understood. I agree to send Reinforcements.{05}{05}{05}
+
+@3.37
+{01}S{02}{ca}%4Very well. Reinforcements will go to {02}?e.{05}{05}{05}Very well. I will prepare Reinforcements at once.{05}{05}{05}Very well. Now {02}?e is as good as ours.{05}{05}{05}Very well. I agree to send Reinforcements.{05}{05}{05}
+
+@3.38
+Cancel sending %s. Is that all right?{05}{05}{05}
+
+@3.39
+{05}{05}{04}{02}{01}k{04}=8{J3041}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J3043}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{01}{94}{04}{7d}%11{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%50{J3040}{05}{05}{05}{01}S{02}{ca}%3Regrettably, {02}>e cannot send Reinforcements. You must attack with your own strength.{05}{05}{05}Sorry, we cannot send Reinforcements. You are on your own.{05}{05}{05}I am terribly sorry, but {02}>e cannot send Reinforcements.{05}{05}{05}
+
+@3.40
+{01}S{02}{ca}%3{02}>e cannot send Reinforcements. Attack on your own.{05}{05}{05}We cannot send Reinforcements. Attack on your own.{05}{05}{05}{02}>e cannot send Reinforcements. Sorry.{05}{05}{05}
+
+@3.41
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{01}{94}{04}{7d}%11{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%50{J3042}{05}{05}{05}{01}S{02}{ca}%3Regrettably, {02}>e cannot send Reinforcements. Attack on your own.{05}{05}{05}Sorry, we cannot send Reinforcements. Attack on your own.{05}{05}{05}Sorry, but I have my own strategy to follow. I cannot send Reinforcements.{05}{05}{05}
+
+@3.42
+{01}S{02}{ca}%3We cannot send Reinforcements to {02}>e. Attack on your own.{05}{05}{05}We cannot send Reinforcements. Attack with your own strength.{05}{05}{05}I have my own strategy to follow. I cannot send Reinforcements.{05}{05}{05}
+
+@3.43
+{01}S{02}{ca}%2I am terribly sorry, but {02}>e cannot send Reinforcements.{05}{05}{05}I am terribly sorry, but {02}>e cannot send Reinforcements.{05}{05}{05}
+
+@3.44
+{05}{05}{04}{02}{02}k{04}=8{J3046}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{01}{94}{04}{7d}%11{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%50{J3045}{05}{05}{05}{01}S{02}{ca}%2It cannot be helped. Our army will march alone.{05}{05}{05}We have no choice. We will attack {02}?e on our own.{05}{05}{05}
+
+@3.45
+{05}{05}{04}{02}{01}k{04}=8{06}&{02}{01}{f5}{06}&{02}{c9}%30What is this? How unreliable.{05}{05}{05}{01}S{02}{ca}%2Hmph... Then our army will march alone.{05}{05}{05}I see. Then we will attack {02}?e on our own.{05}{05}{05}
+
+@3.46
+{01}S{02}{ca}%3No help for it. We attack alone.{05}{05}{05}We have no choice. We must attack {02}?e on our own.{05}{05}{05}Better to rely on ourselves. We will show them we can win without outside help.{05}{05}{05}
+
+@3.47
+{05}{05}{04}{02}{db}{02}*{J3048}{05}{05}{05}{05}{05}{04}{02}>{86}{02}>e is under attack by {02})e's army from {02}=e.{05}{05}{05}{05}{05}{04}{02}={85}{02}=e sends {02})e's army against {02}>e.{05}{05}{05}Word is that {02})e's army in {02}=e is attacking {02}>e.{05}{05}{05}
+
+@3.48
+{05}{05}{04}{02}>{85}{06}|{02}>{86}{02}*e's {02}>e is under attack by {02})e's army from {02}=e.{05}{05}{05}{05}{05}{04}{02}={85}{02}=e sends {02})e's army against {02}>e in {02}*e's lands.{05}{05}{05}Word is that {02})e's army in {02}=e is attacking {02}>e in {02}*e's lands.{05}{05}{05}
+
+@3.49
+%s marches out from {02}=e.{05}{05}{05}
+
+@3.50
+{05}{05}{04}{02}{db}{02}*{J3051}{05}{05}{05}{01}S{02}{ca}%3{C11}, will you take part in our plan to attack {02}=e?{05}{05}{05}{C11}, will you lead troops against {02}=e?{05}{05}{05}{C11}, will you join the expedition against {02}=e?{05}{05}{05}
+
+@3.51
+{05}{05}{04}{02}*t{04}<%20To take {02}=e from {02}*e, we must march on {02}=e at once. {C11}, will you join the expedition?{05}{05}{05}{01}S{02}{ca}%3To seize {02}=e, we must now fight {02}*e's army. {C11}, will you lead troops into battle?{05}{05}{05}To defeat {02}*e, who holds {02}=e, we must set out at once. {C11}, I want you on this expedition.{05}{05}{05}{C11}, I have decided to march on {02}=e, held by {02}*e's army. The expedition needs your strength. Will you join it?{05}{05}{05}
+
+@3.52
+{05}{05}{04}{02}{db}{02}*{J3053}{05}{05}{05}{01}S{02}{ca}%3{C11}, will you be Commander of the expedition against {02}=e?{05}{05}{05}{C11}, you will be Commander of the expedition to {02}=e.{05}{05}{05}{C11}, will you take the post of Commander and lead the attack on {02}=e?{05}{05}{05}
+
+@3.53
+{05}{05}{04}{02}*t{04}<%20To take {02}=e from {02}*e, we will soon march on {02}=e. I want you to be Commander of this expedition.{05}{05}{05}{01}S{02}{ca}%3To seize {02}=e, a key stronghold, we must now fight {02}*e's army. {C11}, will you be Commander in this vital battle?{05}{05}{05}{C11}, I have decided to march and take {02}=e from {02}*e. I want you as Commander.{05}{05}{05}{C11}, I have decided to march and take {02}=e, held by {02}*e's army. I want you as Commander, in full charge of the army.{05}{05}{05}
+
+@3.54
+{05}{05}{04}{02}{db}{02}*{J3055}{05}{05}{05}{01}S{02}{ca}%3{C11}, I want you to come on the expedition to {02}=e as Adviser.{05}{05}{05}{C11}, for the attack on {02}=e, I want you at my side as Adviser, in full charge of battle plans and ploys.{05}{05}{05}{C11}, for the expedition to {02}=e, I want you at my side as Adviser, in full charge of our battle plans.{05}{05}{05}
+
+@3.55
+{05}{05}{04}{02}*t{04}<%20To take {02}=e from {02}*e, we must attack {02}=e now. {C11}, I want you as Adviser, in full charge of battle plans and ploys.{05}{05}{05}{01}S{02}{ca}%3To seize {02}=e, a key stronghold, we must now fight {02}*e's army. {C11}, will you join me in this battle as Adviser?{05}{05}{05}{C11}, we march to defeat {02}*e, who holds {02}=e. I want you to serve as Adviser.{05}{05}{05}{C11}, we march on {02}=e, held by {02}*e's army. I want you to join the expedition as Adviser.{05}{05}{05}
+
+@3.56
+{05}{05}{04}{02}{db}{02}*{J3057}{05}{05}{05}{C3062} asks to march on {02}=e. Will you accept?{05}{05}{05}
+
+@3.57
+{05}{05}{04}{02})d{04}={02}*d{C3062} asks to march out in defense of {02}=e. Will you accept?{05}{05}{05}{C3062} asks to march on {02}=e, held by {02}*e. Will you accept?{05}{05}{05}
+
+@3.58
+{05}{05}{04}{02}{db}{02}*{J3059}{05}{05}{05}{C3062} asks you to march on {02}=e as Commander. Will you accept?{05}{05}{05}
+
+@3.59
+{05}{05}{04}{02})d{04}={02}*d{06}&{02}=d{04}={02}>dTo defend {02}>e, {C3062} of {02}>e asks you to lead as Commander. Will you accept?{05}{05}{05}{C3062} asks you to march as Commander on {02}=e, held by {02}*e. Will you accept?{05}{05}{05}
+
+@3.60
+{05}{05}{04}{02}{db}{02}*{J3061}{05}{05}{05}{C3062} asks you to march on {02}=e as Adviser. Will you accept?{05}{05}{05}
+
+@3.61
+{05}{05}{04}{02})d{04}={02}*d{06}&{02}=d{04}={02}>dTo defend {02}>e, {C3062} of {02}>e asks you to march as Adviser. Will you accept?{05}{05}{05}{C3062} asks you to march on {02}=e as Adviser. Will you accept?{05}{05}{05}
+
+@3.63
+{05}{05}{04}{02}{db}{02}*{J3064}{05}{05}{05}{01}S{02}{ca}%6My turn at last. This time I will make them all know the name {02}{01}f.{05}{05}{05}I will make them all know there is a {02}{01}f in {02})e's army.{05}{05}{05}As you command. Watch what I can do.{05}{05}{05}My time to shine at last. This time I will make them all know the might of {02}{01}f.{05}{05}{05}Let me go. I will not disappoint you.{05}{05}{05}Let me go. I will show them there is a {02}{01}f in {02})f's army.{05}{05}{05}
+
+@3.64
+{05}{05}{04}{02}{01}k{04}=8{J3065}{05}{05}{05}{01}S{02}{ca}%8Let me go. I will surely defeat the enemy generals.{05}{05}{05}Let {02}{01}f win first honors.{05}{05}{05}I will show them there is a {02}{01}f in {02})e's army.{05}{05}{05}The two sides are evenly matched.{05}{05}{05}As you command. Watch what I can do.{05}{05}{05}My time to shine at last. I will use this chance to make them all know the name {02}{01}f.{05}{05}{05}Let me go. I will not disappoint you.{05}{05}{05}Let me go. I will show them there is a {02}{01}f in {02})f's army.{05}{05}{05}
+
+@3.65
+Once I take the field, {02}*e will tremble with fear.{05}{05}{05}
+
+@3.66
+{05}{05}{04}{02}{db}{02}*{J3068}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J3067}{05}{05}{05}{01}S{02}{ca}%6Time for me to take the field. This time they will remember the name {02}{01}f.{05}{05}{05}I will show them there is a {02}{01}f in {02})e's army.{05}{05}{05}As you command. Watch what I can do.{05}{05}{05}Time for me to take the field. This time they will remember the great name of {02}{01}f.{05}{05}{05}Let me go. I will not disappoint you.{05}{05}{05}Let me go. I will show them there is a {02}{01}f in {02})f's army.{05}{05}{05}
+
+@3.67
+{05}{05}{04}{02}{01}{df}{04}=1{06}&{02}{c9}%30Since you say so, {C11}, I have no choice but to command in person.{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=2{06}&{02}{c9}%30Since you say so, {C11}, I can only command in person.{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=3{06}&{02}{c9}%30Understood. I will command the battle myself.{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=4{06}&{02}{c9}%30Understood. I will command the battle myself.{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=5{06}&{02}{c9}%30Indeed. Now may well be the time to strike. I will lead the army out too.{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{06}&{02}{c9}%30Just this once, I will command in person.{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=0{06}&{02}{c9}%30I am not in the mood, but since you say so, {C11}, I must march.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50If you say so, {C11}, it should be fine. I will take command.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%50Once I take the field, I promise {02}*e will run for their lives.{05}{05}{05}{01}S{02}{ca}%2Very well. I will command this battle myself.{05}{05}{05}Understood. I will lead this expedition.{05}{05}{05}
+
+@3.68
+{05}{05}{04}{02}{01}k{04}=8{J3069}{05}{05}{05}{01}S{02}{ca}%8Let me go. I will surely defeat the enemy generals.{05}{05}{05}To honor the post of Commander, I will return with the enemy general's head.{05}{05}{05}I will show them there is a {02}{01}f in {02})e's army.{05}{05}{05}The two sides are evenly matched.{05}{05}{05}As you command. Watch what I can do.{05}{05}{05}Time for me to take the field. This time they will know the great name of {02}{01}f.{05}{05}{05}Let me go. I will not disappoint you.{05}{05}{05}Let me go. I will show them there is a {02}{01}f in {02})f's army.{05}{05}{05}
+
+@3.69
+{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30Good. Crush {02}*e's army for me.{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=3{06}&{02}{c9}%30{J3070}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=4{06}&{02}{c9}%30{J3070}{05}{05}{05}{J3067}{05}{05}{05}
+
+@3.70
+{05}{05}{04}{02}{c9}%60{J3067}{05}{05}{05}{01}S{02}{ca}%2Once I take the field, {02}*e's army will flee at the very rumor.{05}{05}{05}Make ready for battle at once!{05}{05}{05}
+
+@3.71
+{05}{05}{04}{02}{db}{02}*{J3072}{05}{05}{05}{01}S{02}{ca}%3I will show them there is a {02}{01}f in {02})e's army.{05}{05}{05}As you command. Watch what I can do.{05}{05}{05}Time for me to take the field. This time they will know the great name of {02}{01}f.{05}{05}{05}
+
+@3.72
+{05}{05}{04}{02}{01}k{04}=8{J3073}{05}{05}{05}{01}S{02}{ca}%4Let me go. I will destroy the enemy with cunning.{05}{05}{05}As Adviser, I will lead our army home in triumph.{05}{05}{05}I will show them there is a {02}{01}f in {02})e's army.{05}{05}{05}As you command. Watch what I can do.{05}{05}{05}
+
+@3.73
+Once I take the field, {02}*e will tremble with fear.{05}{05}{05}
+
+@3.74
+{05}{05}{04}{02}{db}{02}){J3075}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J3076}{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30Now we should build up our forces. I must decline.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30There is no need for me to go. I refuse.{05}{05}{05}{01}S{02}{ca}%2I do not agree with this expedition. I take my leave.{05}{05}{05}The time is not yet ripe. I take my leave.{05}{05}{05}
+
+@3.75
+{05}{05}{04}{02}{01}k{04}=8{J3076}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7b}%1{06}&{02}{c9}%30Fighting {02})e's army... I doubt I would come back alive.{05}{05}{05}{05}{05}{04}{02}{01}{84}{04}{7b}%60{06}&{02}{c9}%30The troops lack Drill. They are in no shape to fight.{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30Now we should build up our forces. Allow me to decline.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%81{06}&{02}{c9}%30It would only waste men and officers. I refuse. I take my leave.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30We have no chance of winning this. I must decline.{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}{7d}1{06}&{02}{c9}%30Constant wars bring misery to the people. I am against it.{05}{05}{05}{01}S{02}{ca}%3I do not think victory is assured. I am against it.{05}{05}{05}I do not agree with a rash expedition. I take my leave.{05}{05}{05}The time is not yet ripe. I do not agree.{05}{05}{05}
+
+@3.76
+{05}{05}{04}{02}{01}{df}{04}{7d}0{06}&{02}{c9}%50I do not wish to march. Call off the expedition.{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}{7d}1{06}&{02}{c9}%50Constant wars bring misery to the people. I must decline.{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30Now we should prepare our forces. I must decline.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30Surely there is no need for me to go.{05}{05}{05}{01}S{02}{ca}%3I do not think victory is assured. I must decline.{05}{05}{05}I do not agree with a rash expedition.{05}{05}{05}The time is not yet ripe.{05}{05}{05}
+
+@3.77
+{05}{05}{04}{02}{01}k{04}=8{J3078}{05}{05}{05}{05}{05}{04}{02}{c9}%10I do not wish to be Commander. I take my leave.{05}{05}{05}{05}{05}{04}{02}{c9}%10The post of Commander is too heavy for me. I do not agree with a rash expedition.{05}{05}{05}{J3074}{05}{05}{05}
+
+@3.78
+{05}{05}{04}{02}{c9}%10I do not wish to be Commander.{05}{05}{05}{05}{05}{04}{02}{c9}%10The post of Commander is too heavy for me.{05}{05}{05}{J3076}{05}{05}{05}
+
+@3.79
+{05}{05}{04}{02}{01}k{04}=8{J3080}{05}{05}{05}{05}{05}{04}{02}{c9}%10I do not wish to be Adviser. I take my leave.{05}{05}{05}{05}{05}{04}{02}{c9}%10The post of Adviser is too heavy for me. I take my leave.{05}{05}{05}{J3074}{05}{05}{05}
+
+@3.80
+{05}{05}{04}{02}{c9}%10I do not wish to be Adviser.{05}{05}{05}{05}{05}{04}{02}{c9}%10The post of Adviser is too heavy for me.{05}{05}{05}{J3076}{05}{05}{05}
+
+@3.81
+{05}{05}{04}{02}{02}k{04}=8{J3082}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{01}{93}{04}{7b}%10{06}&{02}{c9}%30{C11}, I was sure you would help me...{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30Understood. In that case, I leave the defense of the city to you.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%30I will not force you, {C11}. I will ask you another time.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50Hmm... Is that so?{05}{05}{05}{01}S{02}{ca}%3It cannot be helped. You will stay and defend this place.{05}{05}{05}Hmm, is that so? Then it cannot be helped.{05}{05}{05}That is a pity.{05}{05}{05}
+
+@3.82
+{01}S{02}{ca}%4Understood. Next battle, then.{05}{05}{05}It cannot be helped. Another time, then.{05}{05}{05}That is a pity.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@3.83
+{05}{05}{04}{02}{02}k{04}=8{J3084}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30With you as Commander, {C11}, I thought victory was certain...{05}{05}{05}{05}{05}{04}{02}{c9}%30It cannot be helped. Call off the expedition.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%30If you, our Commander, say so, {C11}, then we call off the expedition.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%30Without a Commander we cannot fight. The expedition is off.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%51{06}&{02}{c9}%30I see... I was a poor judge to pick you as Commander!{05}{05}{05}{J3081}{05}{05}{05}
+
+@3.85
+{05}{05}{04}{02}{02}k{04}=8{J3086}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30With you as Adviser, {C11}, I thought victory was certain...{05}{05}{05}{J3081}{05}{05}{05}
+
+@3.87
+{05}{05}{04}{02}{db}{02}*{J3088}{05}{05}{05}The Commander, {02}{01}f, refused to march. The attack on {02}=e has been called off.{05}{05}{05}
+
+@3.88
+The Commander, {02}{01}f, refused to march. The attack on {02}=e, held by {02}*e, has been called off.{05}{05}{05}
+
+@3.89
+{05}{05}{04}{02}{02}k{04}=8{J3090}{05}{05}{05}{C11}, I would like you to Drill the troops for battle.{05}{05}{05}
+
+@3.90
+{C11}, will you help me Drill the troops for battle?{05}{05}{05}
+
+@3.91
+{C3092} asks to Drill the troops. Will you accept?{05}{05}{05}
+
+@3.93
+{05}{05}{04}{02}{01}k{04}=8{J3094}{05}{05}{05}{01}S{02}{ca}%2As you command. I will begin Drilling the troops at once.{05}{05}{05}Leave it to me.{05}{05}{05}
+
+@3.94
+Very well.{05}{05}{05}
+
+@3.95
+{05}{05}{04}{02}{01}k{04}=8{J3096}{05}{05}{05}{01}S{02}{ca}%2Forgive me. I have urgent business.{05}{05}{05}I must decline.{05}{05}{05}
+
+@3.96
+Not at all... Hmm, is that so? Then it cannot be helped.{05}{05}{05}
+
+@3.97
+{05}{05}{04}{02}{02}k{04}=8{J3098}{05}{05}{05}{01}S{02}{ca}%3Hmm, that is a great pity.{05}{05}{05}Troops who neglect their Drill win no glory in battle.{05}{05}{05}What a pity.{05}{05}{05}
+
+@3.98
+{01}S{02}{ca}%2My apologies.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@3.99
+{05}{05}{04}{02}{01}{84}{04}=%100Drilling the troops. With training like this, we will be invincible.{05}{05}{05}{05}{05}{04}{02}{01}{84}{04}{7d}%80Drilling the troops. With a little more training, they will grow stronger still.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7b}%4{J3100}{05}{05}{05}Drilling the troops.{05}{05}{05}
+
+@3.100
+{05}{05}{04}{02}{01}{84}{04}{7d}%65Drilling the troops. But this is still not enough.{05}{05}{05}Drilling the troops. But at this level, the enemy's spirit may well overwhelm us in battle.{05}{05}{05}
+
+@3.101
+{05}{05}{04}{02}{01}k{04}=8{J3102}{05}{05}{05}{C11}, I would like you to Conscript troops for battle.{05}{05}{05}
+
+@3.102
+Will you help me Conscript troops for battle?{05}{05}{05}
+
+@3.103
+{C3104} asks you to Conscript troops. Will you accept?{05}{05}{05}
+
+@3.105
+{05}{05}{04}{02}{01}k{04}=8{J3106}{05}{05}{05}{01}S{02}{ca}%2As you command. I will begin Conscripting troops at once.{05}{05}{05}Leave it to me.{05}{05}{05}
+
+@3.107
+{05}{05}{04}{02}{01}k{04}=8{J3108}{05}{05}{05}{01}S{02}{ca}%2Forgive me. I have urgent business.{05}{05}{05}Forgive me.{05}{05}{05}
+
+@3.108
+Not at all.{05}{05}{05}
+
+@3.109
+{05}{05}{04}{02}{02}k{04}=8{J3110}{05}{05}{05}{01}S{02}{ca}%3Hmm, is that so? Then it cannot be helped.{05}{05}{05}Is that so? What a pity. Very well, I will send someone else.{05}{05}{05}That is a pity.{05}{05}{05}
+
+@3.110
+{01}S{02}{ca}%2My apologies.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@3.111
+%d troops conscripted. Organizing the soldiers.{05}{05}{05}
+
+@3.112
+Organizing the soldiers.{05}{05}{05}
+
+@3.113
+Troops reorganized in {02}=e. {02}{01}f has no troops left. Troops: %d -> %d.{05}{05}{05}
+
+@3.114
+Troops reorganized in {02}=e. {02}{01}f's troops increased. Troops: %d -> %d.{05}{05}{05}
+
+@3.115
+Troops reorganized in {02}=e. {02}{01}f's troops decreased. Troops: %d -> %d.{05}{05}{05}
+

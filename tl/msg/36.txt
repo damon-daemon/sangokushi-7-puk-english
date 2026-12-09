@@ -1,0 +1,471 @@
+@36.0
+Some years passed... and a plot was brewing within the palace. A faction unhappy with {02}{01}f's rule was secretly planning a revolt. They sought to impeach {02}{01}f and put the crown prince on the throne in his place.{05}{05}{05}
+
+@36.1
+Well? Do you support my proposal?{05}{05}{05}
+
+@36.2
+Of course. {02}{01}f is not fit to rule.{05}{05}{05}
+
+@36.3
+Exactly. The throne belongs to none but the crown prince.{05}{05}{05}
+
+@36.4
+Good. The next question is when to act.{05}{05}{05}
+
+@36.5
+Then leave that to me. I will tell you when the time is right.{05}{05}{05}
+
+@36.6
+Some years after uniting all of China, {02}{01}f ruled with benevolence at home and held off foreign invaders abroad, laying the foundation of a prosperous realm. In time, people came to call {02}{01}f "the Sage Son of Heaven."{05}{05}{05}
+
+@36.7
+I have ruled this realm for more than ten years now. Do the people live in plenty?{05}{05}{05}
+
+@36.8
+Certainly, certainly.{05}{05}{05}
+
+@36.9
+I see. Then there is nothing amiss in how I govern?{05}{05}{05}
+
+@36.10
+The realm is at peace now. The wars of the past seem like a bad dream.{05}{05}{05}
+
+@36.11
+Still, we must not forget the past. The chaos of the late Han must never come again. War only brings suffering to the people. Keeping the peace is my duty.{05}{05}{05}
+
+@36.12
+Once seated on the supreme throne, people lose their true selves, and {02}{01}f was no exception. Some years after China was united... {02}{01}f overhauled the court and reshuffled its officials. All who dared to admonish the ruler were stripped of office, and the rest kept silent to save themselves.{05}{05}{05}
+
+@36.13
+Listen well, all of you. The late emperor is dead, the wars are over, and a new era has begun. And none but I shall lead it. Mark my words: I am the law. I am order. I am truth. Only I can make this yellow land a paradise. You will revere me and obey me! That is the law all who live in this paradise must keep!{05}{05}{05}
+
+@36.14
+Long live His Majesty {02}{01}f! Long live His Majesty {02}{01}f!{05}{05}{05}
+
+@36.15
+His Majesty {02}{01}f has changed so much...{05}{05}{05}
+
+@36.16
+{05}{05}{04}{02}{01}{f6}No, perhaps this is for the best. Without absolute authority, the world would fall into chaos again. A king's will is sure to lead us! I hope so, at least.{05}{05}{05}No, perhaps this is for the best. Without absolute authority, the world would fall into chaos again. A king's will is sure to lead us! I hope so, at least.{05}{05}{05}
+
+@36.17
+Long live His Majesty {02}{01}f!{05}{05}{05}
+
+@36.18
+After parting from {02}{02}f, {02}{01}f set off west alone. Across plains and over high mountains, {02}{01}f came at last to the end of the world, a place no one knew, untouched by any human foot, a land of immortals. Only the passing years kept him company...{05}{05}{05}
+
+@36.19
+Master, Master! Oh? Are you asleep? Really, Master! Please tell me a fun story.{05}{05}{05}
+
+@36.20
+Hm? Ah, it's you, little one... I seem to have been dreaming...{05}{05}{05}
+
+@36.21
+A dream? What kind of dream?{05}{05}{05}
+
+@36.22
+A dream of the human world... People fighting each other, hurting each other. Winners and losers alike, before their wounds heal, they hurry to make new enemies. There is no end to suffering and calamity.{05}{05}{05}
+
+@36.23
+Oh, how frightening...{05}{05}{05}
+
+@36.24
+Oh, did I scare you? Sorry, sorry. But remember: that is not just a dream. In the human world, it is the truth.{05}{05}{05}
+
+@36.25
+The human world is a frightening place.{05}{05}{05}
+
+@36.26
+Yes, it is...{0a}{0a}{0a}Well, enough about dreams. Now let me tell you a happy story...{05}{05}{05}
+
+@36.27
+After parting from {02}{02}f, {02}{01}f set off east alone, and came to a simple farming village. It still bore the scars of war; food had been short for years, and it was falling into ruin. Looking at the despairing village, {02}{01}f resolved to help bring the land back to life.{05}{05}{05}
+
+@36.28
+Master {02}{01}f, forgive us for making you do such rough work.{05}{05}{05}
+
+@36.29
+Not at all. What matters most is that people can live happily on this land. I am quite content with my life now.{05}{05}{05}
+
+@36.30
+You never tell us anything, but I am sure you are someone of great standing. Otherwise, why would you come to this poor backwater to help us?{05}{05}{05}
+
+@36.31
+Oh, I don't know why. I find it strange myself. Ah... It must be because this scenery is so like my home.{05}{05}{05}
+
+@36.32
+Ha ha, what an odd one you are... In any case, thanks to you, this village is itself again. Thank you so much.{05}{05}{05}
+
+@36.33
+I found joy in living here. It is I who should thank you.{05}{05}{05}
+
+@36.34
+Power breeds greed and envy. So naturally, though {02}{01}f now enjoyed success and fame, many resented it. At last some turned to evil. A year after unification... late one night, assassins came to {02}{01}f's house.{05}{05}{05}
+
+@36.35
+Who goes there!{05}{05}{05}
+
+@36.37
+Tell me your name! I will not let this go! I will not let this go!{05}{05}{05}
+
+@36.38
+Silence, {02}{02}f! You shameless wretch!{05}{05}{05}
+
+@36.39
+{02}{02}f! You... Why!{05}{05}{05}
+
+@36.40
+You owe your position entirely to us. And now you think you can be rid of me with an idle post? As long as you live, I have no future.{05}{05}{05}
+
+@36.41
+So you would kill me!{05}{05}{05}
+
+@36.42
+That's right. Sorry, but you must die!{05}{05}{05}
+
+@36.43
+Curses!{0a}{0a}{0a}Argh...!{05}{05}{05}
+
+@36.44
+Some years later, {02}{01}f passed away. As the eldest son had already died, a young grandson took the throne. Chancellor {02}{02}f served him with all his strength and kept the realm in good order.{05}{05}{05}
+
+@36.45
+Chancellor, it has been a long time.{05}{05}{05}
+
+@36.46
+Oh, it's you. It has been a long time. Are you well?{05}{05}{05}
+
+@36.47
+Thanks to you, I am doing well.{05}{05}{05}
+
+@36.48
+I am glad. It seems we have both grown old.{05}{05}{05}
+
+@36.49
+Yes... It has been more than ten years since {02}{01}f died... The days of war are long gone too.{05}{05}{05}
+
+@36.50
+Indeed... I would like to retire soon myself.{05}{05}{05}
+
+@36.51
+No, no. You are in your prime, Chancellor. Don't speak of retiring. You are the chief minister. If you leave, who will handle all the affairs of state?{05}{05}{05}
+
+@36.52
+True, I cannot retire. The realm is at peace now, but the Emperor is still young... I must protect this country until he comes of age.{05}{05}{05}
+
+@36.53
+...You are right. Hearing that puts my mind at ease.{05}{05}{05}
+
+@36.54
+Some years later, {02}{01}f passed away. For {02}{02}f, it was like losing a mighty pillar of support. The Three Excellencies, who now held real power, seemed to raise Chancellor {02}{02}f to the higher post of Grand Tutor. In truth it was a demotion dressed as a promotion: the only duty left was teaching the boy emperor.{05}{05}{05}
+
+@36.55
+{02}{01}f, how do you read this phrase?{05}{05}{05}
+
+@36.56
+It reads: The fox borrows the tiger's terror.{05}{05}{05}
+
+@36.57
+What does it mean?{05}{05}{05}
+
+@36.58
+It means someone weak using the strong to put on a bold front.{05}{05}{05}
+
+@36.59
+Oh, like the Three Ministers these days?{05}{05}{05}
+
+@36.60
+Don't talk nonsense! If anyone heard that, I would be in danger.{05}{05}{05}
+
+@36.61
+Oh? I don't quite understand, but I can't do without {02}{01}f. I'll be more careful from now on.{05}{05}{05}
+
+@36.62
+Thank you for heeding me.{0a}{0a}{0a}Well then, let us go on with your studies.{05}{05}{05}
+
+@36.63
+Some years later, {02}{01}f died. The death of {02}{01}f, who had held all real power, threw the court into turmoil.{05}{05}{05}
+
+@36.64
+With {02}{02}f dead, all is in chaos. What shall we do?{05}{05}{05}
+
+@36.65
+To support the Emperor and restore the realm's prestige, we need a new Chancellor.{05}{05}{05}
+
+@36.66
+Exactly. Who do you think should be Chancellor?{05}{05}{05}
+
+@36.67
+No one but Lord {02}{01}f.{05}{05}{05}
+
+@36.68
+Indeed. {02}{02}f has great merit and noble character. No one would object.{05}{05}{05}
+
+@36.69
+Lord {02}{02}f, what do you say? Everyone hopes for it. Will you accept the post of Chancellor?{05}{05}{05}
+
+@36.70
+I fear one of my talents is not equal to the post of Chancellor. But for His Majesty, I will give my all to any task.{05}{05}{05}
+
+@36.71
+It is settled. His Majesty formally appoints you.{05}{05}{05}
+
+@36.72
+Very well. I will give my all to this great task.{05}{05}{05}
+
+@36.73
+A year after unification, {02}{01}f, holding supreme power, grew suspicious of everyone, always imagining rebels and fearing assassins day and night. Ministers were demoted by {02}{01}f at the slightest pretext, or worse, thrown into prison. Then {02}{02}f too was imprisoned for no reason at all.{05}{05}{05}
+
+@36.74
+What crime have I committed to suffer such disgrace?{05}{05}{05}
+
+@36.75
+Silence! You plotted rebellion against {02}{01}f! We received a report of your treason, and the evidence is right here.{05}{05}{05}
+
+@36.76
+Nonsense! What reason would I have to rebel? Let me see {C32}. If we meet face to face, the misunderstanding will be cleared up.{05}{05}{05}
+
+@36.77
+Forget it. {02}{01}f will not see you again. The order is to take you to the execution ground and behead you.{05}{05}{05}
+
+@36.78
+B-beheaded!{0a}{0a}{0a}Ah, what has become of {C32}? This cannot be...{05}{05}{05}
+
+@36.79
+Hmph! Give it up.{05}{05}{05}
+
+@36.80
+{02}{02}f's whole clan was taken to the execution ground and put to death. {02}{01}f's tyranny filled the land with grievances, but they never reached the ears of {02}{01}f, and that reign of terror lasted until the death of {02}{01}f.{05}{05}{05}
+
+@36.81
+Under Prefect {02}{02}f, {02}=e worked to enrich the state and strengthen its army, and became a military city with ample funds and the mightiest army. Ruler {02}{01}f, recognizing this talent, made {02}{02}f Grand Marshal.{05}{05}{05}
+
+@36.82
+I have recently taken up the post of Grand Marshal. My predecessor was a capable man.{0a}{0a}{0a}But for that very reason, I do not wish to copy him in everything. I mean to do this work my own way, and I ask you all to share that resolve. Follow me, and I will bring you wealth, honor and a peaceful life.{05}{05}{05}
+
+@36.83
+Yes, sir! Long live {02}{01}f!{05}{05}{05}
+
+@36.84
+Under Prefect {02}{02}f, {02}=e improved its civil affairs and at last grew into one of the greatest cities in the land. {02}{01}f valued this talent and called {02}{02}f back to the capital to join the Three Excellencies.{05}{05}{05}
+
+@36.85
+Congratulations on your high office.{05}{05}{05}
+
+@36.86
+Yes, I am surprised myself to have risen so high.{05}{05}{05}
+
+@36.87
+You are too modest. With talent like yours, {02}{01}f, high office is no surprise.{05}{05}{05}
+
+@36.88
+I hear the court is still torn by strife. Is that true?{05}{05}{05}
+
+@36.89
+It is. Some will stop at nothing in their struggle for power. That is why {02}{02}f called back Lord {02}{01}f, an outstanding prefect, in hopes of purging these petty men from the court.{05}{05}{05}
+
+@36.90
+That is a daunting task.{0a}{0a}{0a}But since I have been entrusted with it, I must achieve something.{05}{05}{05}
+
+@36.91
+Under Prefect {02}{02}f, {02}=e was governed with benevolence and at last grew into one of the greatest cities in the land. To honor the deeds of {02}{02}f, {02}{01}f granted the post of Viceroy.{05}{05}{05}
+
+@36.92
+Quick, pass on this order.{05}{05}{05}
+
+@36.93
+Yes, sir.{05}{05}{05}
+
+@36.94
+In half a year as Viceroy, {02}{01}f has made this place prosper for all to see. Truly a capable one.{05}{05}{05}
+
+@36.95
+I did not create this prosperity. The people here longed for a peaceful, happy life, and I merely helped them achieve it. This prosperity is the fruit of the people's tireless work.{05}{05}{05}
+
+@36.96
+Only one who cares for the realm and its people as {02}{01}f does would say so. The people will surely be grateful.{05}{05}{05}
+
+@36.97
+Years later, {02}{02}f came with one attendant to a remote northern county, stripped of office and exiled for angering {02}{01}f.{05}{05}{05}
+
+@36.98
+My lord, why are we so unlucky?{05}{05}{05}
+
+@36.99
+It is only that my lord and I were not meant to be.{05}{05}{05}
+
+@36.100
+Even so, it is so unfair to you, my lord, after all your devoted service...{05}{05}{05}
+
+@36.101
+There is no use saying more. I had grown tired of all that official work anyway.{05}{05}{05}
+
+@36.102
+Now that we have come to this remote place, what do you plan to do?{05}{05}{05}
+
+@36.103
+A man without desires can live anywhere. Working the fields, reading books... a carefree life.{05}{05}{05}
+
+@36.104
+How leisurely... Let me stay with you.{05}{05}{05}
+
+@36.105
+Thank you. Just watch: someday I will rise again.{05}{05}{05}
+
+@36.106
+Once at the northern frontier, {02}{02}f, just as promised, routed the Xiongnu cavalry and within half a year pacified the lands they held. When news of the victories reached the capital, everyone hailed {02}{02}f as a hero. But {02}{01}f, jealous of {02}{02}f's renown and seeing a threat, ordered {02}{02}f kept in that wild land as a mere frontier garrison captain. Faced with this, {02}{02}f made a decision.{05}{05}{05}
+
+@36.107
+The Han and the Xiongnu fought for many years, though that is now the past. Yet today you so warmly welcome one who was once your enemy. From this day on, I will be your ruler! I will live here until I die of old age, and never return home! Friends, let us rewrite the history of the Xiongnu together.{05}{05}{05}
+
+@36.108
+Ohh...!{05}{05}{05}
+
+@36.109
+Some years later, {02}{02}f's talents won the notice of {02}{01}f, and a Prefect's post followed. Knowing the people's hardships, {02}{02}f stayed diligent even as Prefect and did good works, winning the people's esteem.{05}{05}{05}
+
+@36.110
+Our current Prefect is truly remarkable.{05}{05}{05}
+
+@36.111
+Land for those without land, tools for those without tools. A prefect like this is rare indeed.{05}{05}{05}
+
+@36.112
+My family has been helped a great deal too. We cannot thank him enough.{05}{05}{05}
+
+@36.113
+Ah, thank you so much, thank you so much.{05}{05}{05}
+
+@36.114
+What is more, the Prefect hoards no wealth, takes no bribes, acts openly and treats rich and poor alike.{05}{05}{05}
+
+@36.115
+Lord {02}{01}f is a true friend to us common folk.{05}{05}{05}
+
+@36.116
+Ah, thank you so much, thank you so much.{05}{05}{05}
+
+@36.117
+Years later, {02}{01}f passed away and a new emperor took the throne. For long, fine service, Gentleman {02}{02}f was made Palace Attendant, a post at the Emperor's side with real authority.{05}{05}{05}
+
+@36.118
+Greetings, Your Majesty.{05}{05}{05}
+
+@36.119
+Ah, {02}{01}f, you come at a good time. I have approved the draft you submitted.{05}{05}{05}
+
+@36.120
+I thank Your Majesty. Now the new appointments policy can take effect.{05}{05}{05}
+
+@36.121
+Many names of those who have served the court since the late emperor's day are missing from it, are they not!{05}{05}{05}
+
+@36.122
+Your Majesty is wise. You have only just taken the throne; there is no need to cling to old ways. Once this new policy is announced, Your Majesty's authority will grow all the more.{05}{05}{05}
+
+@36.123
+{02}{01}f, you are truly capable.{05}{05}{05}
+
+@36.124
+You flatter me. It is all for Your Majesty and the realm.{05}{05}{05}
+
+@36.125
+Mm. Carry on with it.{05}{05}{05}
+
+@36.126
+Some years later, {02}{01}f held no office at all. One day, {02}{01}f sat drinking with an old friend not seen for a long time.{05}{05}{05}
+
+@36.127
+Ah, how I've missed you, {C11}! It must be years since we last met!{05}{05}{05}
+
+@36.128
+More than ten years.{05}{05}{05}
+
+@36.129
+Is that so? Yet looking back, it all seems like yesterday.{05}{05}{05}
+
+@36.130
+Those were happy days, full and meaningful. Now all I can do is remember them.{0a}{0a}{0a}Compared to back then, you have done even better, {C11}.{05}{05}{05}
+
+@36.131
+What are you saying? It is not too late for you to begin now. With your talent, {C11}, you can surely change your life.{05}{05}{05}
+
+@36.132
+Enough of that. Such talk at a feast spoils the wine. Come, tonight we drink until we drop.{05}{05}{05}
+
+@36.133
+Some years later, {02}{01}f stood on a tower ship at sea. The ship sailed on east, bound for the unknown island country of Wa.{05}{05}{05}
+
+@36.134
+Quick, raise the sails! The northeast wind is with us now. At this rate we will reach Wa within a month. They say the people of Wa are wild and uncivilized, but have no fear: we shall bring them learning. Oh, and they say there is a beautiful queen there. You all want a look at her too, don't you! And that's not all: they say gold, silver and treasure are piled up like mountains. Right, whatever it takes, we will reach Wa.{05}{05}{05}
+
+@36.136
+Rise and fall is the way of the world: after the height of glory comes the road to ruin, and from ruin comes new life and new glory... For the {02}{01}{ec} regime founded by {02}{01}f, this too was an unavoidable fate. The new government {02}{01}f built declined swiftly after the founder's death. Kin killed kin over the succession, vassals rebelled again and again, and the Xiongnu kept raiding the borders. Everyone knew the {02}{01}{ec} clan no longer had the strength to rule all of China. What people wondered now was who would take power from the {02}{01}{ec} clan.{05}{05}{05}
+
+@36.137
+Your Majesty, surely you have sensed it too. Our country faces trouble within and without, and the people feel no safety at all. If this goes on, the realm will fall as the Han did, and the people will again be plunged into misery. Is it not sad? You have no power to stop any of this. Better to yield the throne to me and let me save the country.{05}{05}{05}
+
+@36.138
+You, a mere subject, would force Us to abdicate? What insolence! This is open rebellion!! Guards, seize this traitor!{05}{05}{05}
+
+@36.140
+It is no use. Everyone fears for the country's future, and all their hopes rest on me. Your Majesty, best make up your mind soon.{05}{05}{05}
+
+@36.141
+Ah, Heaven! O founder of our house, {02}{01}f, forgive me! I could not preserve the legacy you left us...{05}{05}{05}
+
+@36.142
+The rule of the {02}{01}{ec} regime came to an end at last. It was the inevitable course of history.{05}{05}{05}
+
+@36.143
+More than ten years passed after the death of {02}{01}f. The old retainers of {02}{01}f served the new ruler with all their might and governed the realm well. The capital flourished and was full of life,{0a}{0a}and so were all the provinces.{0a}{0a}{0a}Everyone praised the {02}{01}{ec} clan's wise rule.{05}{05}{05}
+
+@36.144
+Fresh vegetables! Come and buy! Cheap, cheap!{05}{05}{05}
+
+@36.145
+Oh, these are fresh.{05}{05}{05}
+
+@36.146
+Of course! We owe vegetables this fresh to the blessings of His Majesty.{05}{05}{05}
+
+@36.147
+Oh? Why is that?{05}{05}{05}
+
+@36.148
+Need you ask? Thanks to His Majesty's good rule, the land is at peace, and goods can be carried safely to faraway places. Delicacies from Sichuan and seafood from the southern seas can all be bought here.{05}{05}{05}
+
+@36.149
+Ah, how wonderful.{05}{05}{05}
+
+@36.150
+Ah, we must never forget His Majesty's kindness.{05}{05}{05}
+
+@36.151
+In all my long years, I have never seen the capital so lively. Peace is so precious. May it last forever.{05}{05}{05}
+
+@36.152
+The rule of the {02}{01}{ec} regime lasted 300 years and brought China prosperity. {02}{01}f was honored as the Grand Founder and revered for ages.{05}{05}{05}
+
+@36.153
+Decades passed with the {02}{01}{ec} clan in power. There was no strife in the land, and friendly ties were kept with the Xiongnu and other northern peoples. Used to peaceful days, people slowly forgot about war. Then, suddenly, the Xianbei, a northern people, rose up. They came south, destroyed the Xiongnu and attacked the Great Wall. Against enemies who poured in like a tide, heedless of death, the garrison fought a desperate defense.{05}{05}{05}
+
+@36.154
+Hey, there's no end to them! Where are these fellows coming from?{05}{05}{05}
+
+@36.155
+General, we can't hold out much longer here! Run... Ugh, argh...!{05}{05}{05}
+
+@36.156
+Curses! Xianbei dogs!{0a}{0a}{0a}I will not run. If this place falls, they will be free to ravage the Central Plains. We must never retreat. We fight to the end!{05}{05}{05}
+
+@36.157
+Aaah... H-help!{05}{05}{05}
+
+@36.158
+C-curses! Don't run! Stop! Anyone who runs must answer to my blade first! Ugh, ah! Wh-what's a wound like this! Ugh, ahh...{05}{05}{05}
+
+@36.159
+The Xianbei broke through the Great Wall, drove deep and plundered the Central Plains. A people used to peace could not withstand them. The Xianbei took the capital and put the entire {02}{01}{ec} clan to the sword, leaving none alive. Thus the {02}{01}{ec} family, rich and glorious for decades, perished.{05}{05}{05}
+

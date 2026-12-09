@@ -1,0 +1,669 @@
+@39.0
+...One day, Zhu Zhi and Lu Fan were worrying about Sun Ce's future.{05}{05}{05}
+
+@39.1
+Our lord cannot go on like this!{05}{05}{05}
+
+@39.2
+Indeed... As things stand, he will never be more than a mere officer. If only he had troops...{05}{05}{05}
+
+@39.3
+What if he offered the Imperial Seal to Yuan Shu as a pledge for troops? Surely he would not refuse!{05}{05}{05}
+
+@39.4
+But... it is the symbol of the throne. Does our lord understand that?{05}{05}{05}
+
+@39.5
+Still, there is no other way. For our lord's sake...{05}{05}{05}
+
+@39.6
+The next day, the two came to Sun Ce's residence.{05}{05}{05}
+
+@39.7
+...Pledge the Imperial Seal to Yuan Shu in exchange for troops...?{05}{05}{05}
+
+@39.8
+Yes.{05}{05}{05}
+
+@39.9
+You must both know what kind of thing this is.{05}{05}{05}
+
+@39.10
+We know it well. But which matters more now, the Seal or an army?{05}{05}{05}
+
+@39.11
+...True. If I achieve nothing like this, later generations will laugh at me...{05}{05}{05}
+
+@39.12
+Borrow troops from Yuan Shu?{05}{05}{05}
+
+@39.13
+Good, then let us go at once! The sooner the better.{05}{05}{05}
+
+@39.14
+Sun Ce goes to see Yuan Shu.{05}{05}{05}
+
+@39.15
+What!? You want to borrow troops from me, with the Imperial Seal as a pledge?{05}{05}{05}
+
+@39.16
+Yes.{05}{05}{05}
+
+@39.17
+It isn't a fake, is it? Let me see it.{05}{05}{05}
+
+@39.18
+Yes, here it is.{05}{05}{05}
+
+@39.19
+...Hmm, hmm... It is genuine indeed... (So the rumor that he had the Seal was true.) Very well, I will lend you troops!{05}{05}{05}
+
+@39.20
+I am most grateful.{05}{05}{05}
+
+@39.21
+...With this, we could surely borrow troops... But this is no mere stone. It is the symbol of the throne!{05}{05}{05}
+
+@39.22
+Yes...{05}{05}{05}
+
+@39.23
+It must not go to the likes of Yuan Shu. Please understand... Even without this, we will find a way. Let us make it on our own strength!{05}{05}{05}
+
+@39.24
+Understood... Since you have decided, we can only do our very best.{05}{05}{05}
+
+@39.25
+Sun Ce comes to visit Yuan Shu.{05}{05}{05}
+
+@39.26
+What!? Borrow my troops with the Imperial Seal as a pledge?{05}{05}{05}
+
+@39.27
+Yes.{05}{05}{05}
+
+@39.28
+Show me this Seal!{05}{05}{05}
+
+@39.29
+Yes, here it is!{05}{05}{05}
+
+@39.30
+...Hmm, hmm... This is genuine indeed... (So the rumor that the boy held the Seal was true.){05}{05}{05}
+
+@39.31
+Lend troops to Sun Ce?{05}{05}{05}
+
+@39.32
+(Heh heh heh... With this, the throne will be mine!) Very well, I will lend you 5000 soldiers!{05}{05}{05}
+
+@39.33
+Yes, I am most grateful.{05}{05}{05}
+
+@39.34
+It is none of my business, but such a thing should not be given up lightly. Besides, borrowing troops is naive. Raise them by your own strength!{05}{05}{05}
+
+@39.35
+You are right... Well then, I take my leave.{05}{05}{05}
+
+@39.36
+Yuan Shu's 5000 soldiers have joined Sun Ce's Reserves.{05}{05}{05}
+
+@39.37
+...Liu Bei has not come yet?{05}{05}{05}
+
+@39.38
+No, sir! He should be here soon!{05}{05}{05}
+
+@39.39
+Then let us wait a little longer...{05}{05}{05}
+
+@39.40
+Liu Bei arrives.{05}{05}{05}
+
+@39.41
+Ah, Liu Bei, you have come at last.{05}{05}{05}
+
+@39.42
+Forgive me for being late... May I ask why you invited me today?{05}{05}{05}
+
+@39.43
+Nothing in particular. I only wished to drink with you and talk freely.{05}{05}{05}
+
+@39.44
+You are too kind. I am a country man who knows little of manners. Please forgive me...{05}{05}{05}
+
+@39.45
+Cao Cao and Liu Bei talk over wine... After a while, Cao Cao asks about the heroes of the age.{05}{05}{05}
+
+@39.46
+I hear you know many of the realm's famous men, Xuande. So I would like to ask you something.{05}{05}{05}
+
+@39.47
+What is it?{05}{05}{05}
+
+@39.48
+In the realm today, who can truly be called a hero?{05}{05}{05}
+
+@39.49
+I have no right to judge the heroes of the realm. It would be presumptuous.{05}{05}{05}
+
+@39.50
+No need for modesty. Over wine, just say whatever comes to mind.{05}{05}{05}
+
+@39.51
+...What of Yuan Shu? He holds good land and has many followers...{05}{05}{05}
+
+@39.52
+Dry bones in a grave. Nothing to fear.{05}{05}{05}
+
+@39.53
+...Then Yuan Shao? Of noble birth, with fierce generals flocking to him.{05}{05}{05}
+
+@39.54
+He dithers and hesitates over everything. How could he be called a hero?{05}{05}{05}
+
+@39.55
+...What of Sun Ce, son of Sun Jian? They call him the Little Conqueror, and he has real strength.{05}{05}{05}
+
+@39.56
+Without his father's name, no one would pay him any heed. He is a mere boy.{05}{05}{05}
+
+@39.57
+Liu Zhang of Ba and Shu is of the Han imperial clan, an honest and kind man.{05}{05}{05}
+
+@39.58
+A dog guarding the door. He dares not stray a step from home.{05}{05}{05}
+
+@39.59
+And Liu Biao? He has won the hearts of the people in Jing and Xiang.{05}{05}{05}
+
+@39.60
+He is only a coward. The word "hero" does not fit him at all.{05}{05}{05}
+
+@39.61
+Then... I can think of no one else.{05}{05}{05}
+
+@39.62
+...No, there are heroes. The only heroes in the realm are you, my lord, and I.{05}{05}{05}
+
+@39.63
+At that moment, thunder roared across the sky!{05}{05}{05}
+
+@39.64
+!! Ah !!{05}{05}{05}
+
+@39.65
+What is it? A grown man, afraid of thunder?!{05}{05}{05}
+
+@39.66
+Ah, how shameful... I am a little afraid of thunder...{05}{05}{05}
+
+@39.67
+(Afraid of thunder... So Liu Bei is nothing to fear...?){05}{05}{05}
+
+@39.68
+...A while later.{05}{05}{05}
+
+@39.69
+Brother, where are you?!{05}{05}{05}
+
+@39.70
+Brother! Ah, over there!{05}{05}{05}
+
+@39.71
+Oh, are those your sworn brothers?{05}{05}{05}
+
+@39.72
+What is this? Such a racket, with no regard for the occasion?{05}{05}{05}
+
+@39.73
+Forgive us. We heard you were invited to drink, so we came to perform a sword dance.{05}{05}{05}
+
+@39.74
+Ha ha ha, this is no Feast at Hongmen. Come, drink with us!{05}{05}{05}
+
+@39.75
+...The four drank together for a while...{05}{05}{05}
+
+@39.76
+General Guan Yu, General Zhang Fei! Our lord has been summoned by Cao Cao.{05}{05}{05}
+
+@39.77
+What!? Brother, what is this...{05}{05}{05}
+
+@39.78
+Hmm... Why such haste...{05}{05}{05}
+
+@39.79
+Go after Liu Bei?{05}{05}{05}
+
+@39.80
+Brother, where are you?{05}{05}{05}
+
+@39.81
+Brother... Ah, over there.{05}{05}{05}
+
+@39.82
+Oh, those must be your sworn brothers!{05}{05}{05}
+
+@39.83
+What is this? Such a racket, with no regard for the occasion.{05}{05}{05}
+
+@39.84
+Forgive us. We heard you were invited to drink, so we came to perform a sword dance.{05}{05}{05}
+
+@39.85
+Ha ha ha, this is no Feast at Hongmen. Come, drink with us.{05}{05}{05}
+
+@39.86
+...The four drank together for a while...{05}{05}{05}
+
+@39.87
+One must stay calm whatever happens.{05}{05}{05}
+
+@39.88
+Is that so... Blast it, I cannot wait.{05}{05}{05}
+
+@39.89
+Sigh...{05}{05}{05}
+
+@39.90
+Oh, oh! My two good brothers. Sorry for leaving without a word to you.{05}{05}{05}
+
+@39.91
+Brother... It seems nothing happened.{05}{05}{05}
+
+@39.92
+Whew, that took years off my life. We should have gone after you...{05}{05}{05}
+
+@39.93
+Sorry to have worried you. We only had a drink. It was nothing serious.{05}{05}{05}
+
+@39.94
+Lord Liu Bei, Chancellor Cao wishes to see you at once.{05}{05}{05}
+
+@39.95
+(So suddenly...) Understood. Let us go, then!{05}{05}{05}
+
+@39.96
+Summoned in such haste, Liu Bei went to see Cao Cao, uneasy and bracing himself...{05}{05}{05}
+
+@39.97
+At Su Fei's residence.{05}{05}{05}
+
+@39.98
+Curse it! Once a bandit, must I be scorned for the rest of my life?{05}{05}{05}
+
+@39.99
+A warrior like you is rare in the realm, yet our lord will not give you a fitting post. The realm is wide. There must be a wise lord you can serve.{05}{05}{05}
+
+@39.100
+Well...{05}{05}{05}
+
+@39.101
+It would be a great waste for your talents to lie buried here.{05}{05}{05}
+
+@39.102
+But... even if I go elsewhere, will I not be treated the same?{05}{05}{05}
+
+@39.103
+Do not worry. Tonight I will show you the way. Cross the river and go.{05}{05}{05}
+
+@39.104
+Leave this place?{05}{05}{05}
+
+@39.105
+You truly understand me, sir. You have my deepest gratitude.{05}{05}{05}
+
+@39.106
+Yes. I will talk our lord out of sending men after you. Go without worry!{05}{05}{05}
+
+@39.107
+Then... until we meet again!{05}{05}{05}
+
+@39.108
+Gan Ning set out to find a wise lord.{05}{05}{05}
+
+@39.109
+...No, forget it! It is too soon to decide. If I serve with all my might, our lord will surely change his mind!{05}{05}{05}
+
+@39.110
+I see... It is a hard road. Take care of yourself!{05}{05}{05}
+
+@39.111
+Curse it! Because I was once a bandit, must the world scorn me all my life?{05}{05}{05}
+
+@39.112
+Truly, a warrior like you is rare in the realm, yet our lord will not give you a fitting post. The realm is wide. There must be a wise lord who will value you.{05}{05}{05}
+
+@39.113
+Well...{05}{05}{05}
+
+@39.114
+Such talent, buried here for nothing. What a waste that would be.{05}{05}{05}
+
+@39.115
+But... even if I go elsewhere, will it not be the same?{05}{05}{05}
+
+@39.116
+Do not worry. Tonight I will show you the way. Cross the river and go.{05}{05}{05}
+
+@39.117
+General Su Fei, you are a true friend for life. You have my deepest gratitude.{05}{05}{05}
+
+@39.118
+Yes. I will talk our lord out of sending men after you. Go without worry!{05}{05}{05}
+
+@39.119
+Very well. Until we meet again!{05}{05}{05}
+
+@39.120
+Gan Ning set out to find a wise lord.{05}{05}{05}
+
+@39.121
+At Kongming's residence.{05}{05}{05}
+
+@39.122
+Master Kongming, what do you think of Ma Su?{05}{05}{05}
+
+@39.123
+He is my right hand. I could not do without him.{05}{05}{05}
+
+@39.124
+Hmm...{05}{05}{05}
+
+@39.125
+Is something wrong?{05}{05}{05}
+
+@39.126
+As I see it, his words exceed his ability. Do not entrust him with great tasks. Be careful how you use him.{05}{05}{05}
+
+@39.127
+I see... I will remember that...{05}{05}{05}
+
+@39.128
+At Liu Bei's residence.{05}{05}{05}
+
+@39.129
+Master Kongming, what do you make of Ma Su?{05}{05}{05}
+
+@39.130
+He is my right hand. I could not do without him.{05}{05}{05}
+
+@39.131
+Hmm...{05}{05}{05}
+
+@39.132
+Is something wrong?{05}{05}{05}
+
+@39.133
+As I see it, his words exceed his ability. Do not give him great tasks. Take care how you use him.{05}{05}{05}
+
+@39.134
+Oh, is that so... I will be sure to remember...{05}{05}{05}
+
+@39.135
+Oh, Han Hao? What is it?{05}{05}{05}
+
+@39.136
+My lord, the wars never end, and every day it is hard just to eat. Our land is no exception. To keep the people from starving, storing food is our most urgent task.{05}{05}{05}
+
+@39.137
+Yes, food is the foundation of the state. Do you have a good plan?{05}{05}{05}
+
+@39.138
+There is one way: have soldiers guard our land and also clear and farm it. It is called the tuntian system.{05}{05}{05}
+
+@39.139
+Hmm! A fine idea. Han Hao, you shall direct it!{05}{05}{05}
+
+@39.140
+Yes, my lord!{05}{05}{05}
+
+@39.141
+Ah, my lord. What is it?{05}{05}{05}
+
+@39.142
+Han Hao, I was looking for you! The realm is in chaos, and there is not enough food for the army or the people. At this rate, everyone will starve. Do you have a good plan?{05}{05}{05}
+
+@39.143
+I have an idea: have soldiers guard our land while they also clear and farm it. It is called the tuntian system.{05}{05}{05}
+
+@39.144
+Hmm...{05}{05}{05}
+
+@39.145
+Adopt Han Hao's proposal?{05}{05}{05}
+
+@39.146
+Good, I will adopt it. Han Hao, you shall direct it.{05}{05}{05}
+
+@39.147
+Yes! Understood!{05}{05}{05}
+
+@39.148
+That would weaken our Defense. Think of another way!{05}{05}{05}
+
+@39.149
+...Is that so...?{05}{05}{05}
+
+@39.150
+My lord, Lord Han Hao requests an audience.{05}{05}{05}
+
+@39.151
+Ah, Han Hao. How goes the tuntian?{05}{05}{05}
+
+@39.152
+Congratulations, my lord. It is a great success!{05}{05}{05}
+
+@39.153
+Thanks to the tuntian system, Xuchang has developed greatly.{05}{05}{05}
+
+@39.154
+As circumstances have changed, the tuntian system has been halted.{05}{05}{05}
+
+@39.155
+{02}{01}f's castle.{05}{05}{05}
+
+@39.156
+Lord {02}{01}f, this is a new system I have drafted: the Nine-Rank System.{05}{05}{05}
+
+@39.157
+Let me see... It assesses ability and hires talent accordingly. Good!{05}{05}{05}
+
+@39.158
+Yes. Giving able men higher posts plays a vital part in the growth of the state.{05}{05}{05}
+
+@39.159
+Hmm, a truly fine proposal. We will adopt it at once.{05}{05}{05}
+
+@39.160
+{02}{01}f pays a visit to Yi Ji's home.{05}{05}{05}
+
+@39.161
+I suddenly remembered that your residence was nearby, so I came to see you.{05}{05}{05}
+
+@39.162
+I see, my lord. ...Is something troubling you?{05}{05}{05}
+
+@39.163
+Well, yes. How can I make the state strong? I would like to hear your wise opinion.{05}{05}{05}
+
+@39.164
+First, you must gather talented men!{05}{05}{05}
+
+@39.165
+But talented men are so hard to find.{05}{05}{05}
+
+@39.166
+No, that is not so.{05}{05}{05}
+
+@39.167
+Oh, do you know of such men? Tell me, quickly.{05}{05}{05}
+
+@39.168
+Yes: Ma Liang and Ma Su, two of the five Ma brothers. They are well known for their talent.{05}{05}{05}
+
+@39.169
+Oh, I did not know of these two.{05}{05}{05}
+
+@39.170
+Summon Ma Liang and Ma Su?{05}{05}{05}
+
+@39.171
+Yi Ji, bring them into our service!{05}{05}{05}
+
+@39.172
+Yes. To serve at your side, my lord, is surely all they could wish for!{05}{05}{05}
+
+@39.173
+Several days later...{05}{05}{05}
+
+@39.174
+I am Ma Liang. At Master Yi Ji's invitation, I have come to see you.{05}{05}{05}
+
+@39.175
+I am his younger brother, Ma Su. Our talents are humble, but we wish to serve you faithfully, my lord.{05}{05}{05}
+
+@39.176
+You have come at last. I hope you will serve with distinction.{05}{05}{05}
+
+@39.177
+Thus {02}{01}f gained two talented men, Ma Liang and Ma Su.{05}{05}{05}
+
+@39.178
+No. I know nothing of these two. I cannot take them on at once. We will speak of it later!{05}{05}{05}
+
+@39.179
+I see... I understand.{05}{05}{05}
+
+@39.180
+In {02}{01}f's castle.{05}{05}{05}
+
+@39.181
+Ah, Yi Ji. What brings you here today?{05}{05}{05}
+
+@39.182
+I have come to recommend some talented men to you, my lord.{05}{05}{05}
+
+@39.183
+Excellent! Are there still hidden talents in these times?{05}{05}{05}
+
+@39.184
+There are. They have simply not met a wise lord.{05}{05}{05}
+
+@39.185
+Oh...{05}{05}{05}
+
+@39.186
+They are Ma Liang and Ma Su, two of the five Ma brothers. They are well known for their talent.{05}{05}{05}
+
+@39.187
+Oh, such talent, and I never knew.{05}{05}{05}
+
+@39.188
+In the hills near Chenliu... Xiahou Dun was on patrol when he suddenly sensed something odd in the air.{05}{05}{05}
+
+@39.189
+Hm? Someone seems to be here... But no one lives in these parts!{05}{05}{05}
+
+@39.190
+Xiahou Dun went on into the hills, and what met his eyes was...{05}{05}{05}
+
+@39.191
+Ah, a tiger!{05}{05}{05}
+
+@39.192
+The tiger was being chased, and its pursuer was a giant of a man...{05}{05}{05}
+
+@39.193
+He is chasing a tiger... Who is that?{05}{05}{05}
+
+@39.194
+Hey! What is your name!{05}{05}{05}
+
+@39.195
+My name is Dian Wei. What do you want?{05}{05}{05}
+
+@39.196
+Will you serve {02}{01}f?{05}{05}{05}
+
+@39.197
+What... You want me to take office?{05}{05}{05}
+
+@39.198
+Serve {02}{01}f?{05}{05}{05}
+
+@39.199
+{02}{01}f's castle.{05}{05}{05}
+
+@39.200
+My lord, I have found a man of great ability. Please take him into your service.{05}{05}{05}
+
+@39.201
+So you are the man who chased a tiger? I hope you will serve with distinction.{05}{05}{05}
+
+@39.202
+I am truly sorry, but I do not intend to take office for now. If fate wills it, we shall meet again.{05}{05}{05}
+
+@39.203
+I see. What a pity. But whenever you are willing, come to me at any time.{05}{05}{05}
+
+@39.204
+Below the castle...{05}{05}{05}
+
+@39.205
+Hm? That man...?{05}{05}{05}
+
+@39.206
+"Heaven and earth in chaos... the fiery Han fades..."{05}{05}{05}
+
+@39.207
+He seems to be singing something...?{05}{05}{05}
+
+@39.208
+"The sage in the wilds seeks a wise lord..."{05}{05}{05}
+
+@39.209
+"The wise lord now seeks sages, yet why does he not know me..."{05}{05}{05}
+
+@39.210
+This is no ordinary man! Sir!{05}{05}{05}
+
+@39.211
+Are you calling me? What is it?{05}{05}{05}
+
+@39.212
+I am Liu Bei. Why do you sing such a song?{05}{05}{05}
+
+@39.213
+Forgive me, I was only singing idly. You must find it laughable.{05}{05}{05}
+
+@39.214
+Are you seeking a wise lord?{05}{05}{05}
+
+@39.215
+Yes. I heard that Lord Liu Bei was seeking wise men, so I have been waiting here for you!{05}{05}{05}
+
+@39.216
+(He calls himself a wise man. Quite confident... Does he truly have the ability...?){05}{05}{05}
+
+@39.217
+Take this man into your service?{05}{05}{05}
+
+@39.218
+Forgive my rudeness. I am Xu Shu. I have some learning, and I think I could be of some help to Lord Liu Bei.{05}{05}{05}
+
+@39.219
+I have little virtue or ability, but for the peace of the realm, please lend me your aid, sir.{05}{05}{05}
+
+@39.220
+Splendid. For my lord's sake, I will serve faithfully.{05}{05}{05}
+
+@39.221
+I see! I am very sorry, but I have urgent business now. We will talk when I return.{05}{05}{05}
+
+@39.222
+Yes, sorry to trouble you. (He is not as the rumors say. A waste of time...){05}{05}{05}
+

@@ -1,0 +1,102 @@
+@12.0
+{05}{05}{04}{02}{02}k{04}=8{C11}, will you lend me a hand in raising the city's tech?{05}{05}{05}{01}S{02}{ca}%3{C11}, will you lend me a hand in raising the city's tech?{05}{05}{05}{C11}, please help improve the skill of our weaponsmiths!{05}{05}{05}Our tech is too low. {C11}, please help me raise it.{05}{05}{05}
+
+@12.1
+{C12002} asks to carry out Tech. Approve?{05}{05}{05}
+
+@12.2
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@12.3
+{05}{05}{04}{02}{01}k{04}=8A fine idea. Leave the rest to me.{05}{05}{05}{05}{05}{04}{02}{01}s{04}>%85{J12004}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J12005}{05}{05}{05}{01}S{02}{ca}%3Leave it to me.{05}{05}{05}Very well. I will do all I can.{05}{05}{05}Since you ask it, {C11}, I have no reason to refuse!{05}{05}{05}
+
+@12.4
+{01}S{02}{ca}%3Leave it to me.{05}{05}{05}Leave it to me. This is what I do best.{05}{05}{05}Leave it to me. You will see what I am capable of.{05}{05}{05}
+
+@12.5
+{01}S{02}{ca}%3Leave it to me.{05}{05}{05}That is easily done.{05}{05}{05}I too think {02}=e's tech is still lacking.{05}{05}{05}
+
+@12.6
+{05}{05}{04}{02}{01}k{04}=8{J12007}{05}{05}{05}{05}{05}{04}{02}{01}s{04}<%40{06}&{02}{c9}%60{J12008}{05}{05}{05}{01}S{02}{ca}%5I'm truly sorry, but I must decline this time.{05}{05}{05}I can't agree. I see no need for it now.{05}{05}{05}I'm truly sorry, but I have other duties and no time to spare.{05}{05}{05}I'm truly sorry to disappoint you this time.{05}{05}{05}Allow me to decline this time, but I won't disappoint you next time.{05}{05}{05}
+
+@12.7
+{01}S{02}{ca}%2Kind of you to ask, but I have work on hand. Please find someone else.{05}{05}{05}Not now.{05}{05}{05}
+
+@12.8
+{01}S{02}{ca}%4Sorry, but I'm no good at brain work.{05}{05}{05}I'm truly sorry, but I don't care for this kind of work.{05}{05}{05}I'm truly sorry, but I have other duties and no time to spare.{05}{05}{05}I'm truly sorry to disappoint you this time.{05}{05}{05}
+
+@12.9
+{05}{05}{04}{02}{02}k{04}=8{J12010}{05}{05}{05}{01}S{02}{ca}%3What a pity.{05}{05}{05}Then I'll ask you another time.{05}{05}{05}I see. It can't be helped. I'll find someone else.{05}{05}{05}
+
+@12.10
+{01}S{02}{ca}%3Forgive me for meddling.{05}{05}{05}Sorry to bother you.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@12.11
+{05}{05}{04}{02}{e2}{02}{01}{02}={04}>%50{J12012}{05}{05}{05}{01}S{02}{ca}%3Let all of us weaponsmiths work hard together.{05}{05}{05}A craftsman must hone his craft, of course.{05}{05}{05}Sigh... let's do some research first.{05}{05}{05}
+
+@12.12
+{01}S{02}{ca}%4Rest assured, {02}{01}f. We'll all work hard to learn new techniques.{05}{05}{05}For {02}{01}f, let us weaponsmiths study our craft together.{05}{05}{05}Let's work hard to repay {02}{01}f's constant kindness.{05}{05}{05}For {02}{01}f, we're glad to help.{05}{05}{05}
+
+@12.13
+{05}{05}{04}{02}=u{04}>%500{J12015}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{J12014}{05}{05}{05}{01}S{02}{ca}%2The weaponsmiths are more skilled than before.{05}{05}{05}The weaponsmiths' skill seems to have improved.{05}{05}{05}
+
+@12.14
+{01}S{02}{ca}%2The weaponsmiths are more skilled than before.{05}{05}{05}Well done, all. The weaponsmiths' skill seems to have improved.{05}{05}{05}
+
+@12.15
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J12016}{05}{05}{05}{01}S{02}{ca}%2The weaponsmiths have improved a great deal.{05}{05}{05}The weaponsmiths' skill has risen considerably.{05}{05}{05}
+
+@12.16
+{01}S{02}{ca}%2Well done, all. The weaponsmiths' skill has risen considerably.{05}{05}{05}The weaponsmiths have improved a great deal.{05}{05}{05}
+
+@12.17
+{05}{05}{04}{02}{02}k{04}=8{C11}, please help strengthen the city's defenses!{05}{05}{05}{01}S{02}{ca}%3{C11}, please help me strengthen the city's defenses.{05}{05}{05}{C11}, will you help repair the city walls?{05}{05}{05}We must repair the walls against enemy attack. Lend me a hand!{05}{05}{05}
+
+@12.18
+{C12019} asks to carry out Fortify. Approve?{05}{05}{05}
+
+@12.19
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@12.20
+{05}{05}{04}{02}{01}k{04}=8A fine idea. Leave the rest to me.{05}{05}{05}{05}{05}{04}{02}{01}p{04}>%85{J12021}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J12022}{05}{05}{05}{01}S{02}{ca}%4Leave it to me.{05}{05}{05}Very well. For the defense of {02}=e, I will do all I can.{05}{05}{05}The walls are the key to defense. I'm glad to take on this task.{05}{05}{05}Since you ask it, {C11}, I have no reason to refuse.{05}{05}{05}
+
+@12.21
+{01}S{02}{ca}%3Leave it to me.{05}{05}{05}Leave it to me. This is my field.{05}{05}{05}Leave it to me. Watch what I can do.{05}{05}{05}
+
+@12.22
+{01}S{02}{ca}%3Leave it to me.{05}{05}{05}That task is easy.{05}{05}{05}Rest assured. For the people of {02}=e, I will work hard.{05}{05}{05}
+
+@12.23
+{05}{05}{04}{02}{01}k{04}=8{J12024}{05}{05}{05}{05}{05}{04}{02}{01}p{04}<%40{06}&{02}{c9}%60{J12025}{05}{05}{05}{01}S{02}{ca}%5I must decline. I can't agree this time.{05}{05}{05}I can't agree. I see no need for it now.{05}{05}{05}I'm truly sorry, but I have other duties and can't spare the time.{05}{05}{05}I'm truly sorry to disappoint you this time.{05}{05}{05}I must decline this time, but I won't disappoint you next time.{05}{05}{05}
+
+@12.24
+{01}S{02}{ca}%2Kind of you to ask, but I'm busy. Please find someone else.{05}{05}{05}Not now.{05}{05}{05}
+
+@12.25
+{01}S{02}{ca}%4I'm truly sorry, but I can't do rough labor.{05}{05}{05}I'm truly sorry, but I'm not suited to rough labor.{05}{05}{05}I'm truly sorry, but I have other duties and no time.{05}{05}{05}I'm truly sorry to disappoint you this time.{05}{05}{05}
+
+@12.26
+{05}{05}{04}{02}{02}k{04}=8{J12027}{05}{05}{05}{01}S{02}{ca}%3What a pity.{05}{05}{05}Then I'll ask you another time.{05}{05}{05}I see. It can't be helped. I'll find someone else.{05}{05}{05}
+
+@12.27
+{01}S{02}{ca}%3My fault for meddling. Forgive me.{05}{05}{05}My apologies.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@12.28
+{05}{05}{04}{02}{e2}{02}{01}{02}={04}>%50{J12029}{05}{05}{05}{05}{05}{04}{02}=t{04}<%600{06}&{02}{c9}%30We don't like crumbling walls either. Live behind them long enough and you lose all spirit.{05}{05}{05}{01}S{02}{ca}%2Sigh... repair the walls, is it? Let's get started, then.{05}{05}{05}All right, let's start repairing the walls.{05}{05}{05}
+
+@12.29
+{01}S{02}{ca}%4For {02}{01}f, let's all work hard to repair the walls.{05}{05}{05}For {02}{01}f, we'll make the walls stronger than ever.{05}{05}{05}Let's work hard to repay {02}{01}f's constant kindness.{05}{05}{05}If it's for {02}{01}f, I'm glad to help.{05}{05}{05}
+
+@12.30
+{05}{05}{04}{02}=t{04}>%600{J12032}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{J12031}{05}{05}{05}{01}S{02}{ca}%2The walls are much sturdier than before.{05}{05}{05}They seem much sturdier than before.{05}{05}{05}
+
+@12.31
+{01}S{02}{ca}%2Well done, all. The walls are much sturdier than before.{05}{05}{05}Hmm, well done. Thanks to you, the walls are much sturdier than before.{05}{05}{05}
+
+@12.32
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J12033}{05}{05}{05}{01}S{02}{ca}%2The walls are much sturdier than before.{05}{05}{05}The walls are quite sturdy now.{05}{05}{05}
+
+@12.33
+{01}S{02}{ca}%2Well done, all. Thanks to you, the walls are much sturdier than before.{05}{05}{05}Hmm, well done, all. The walls are much sturdier than before.{05}{05}{05}
+

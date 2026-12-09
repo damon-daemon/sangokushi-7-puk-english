@@ -1,0 +1,48 @@
+@2.0
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J2002}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{06}|{02}{01}k{04}=4{J2001}{05}{05}{05}A letter has arrived from {C0}, a vassal of {02}{03}f.{05}{05}{05}
+
+@2.1
+A letter has arrived from {C0}.{05}{05}{05}
+
+@2.2
+A letter has arrived from {C0}.{05}{05}{05}
+
+@2.3
+{05}{05}{04}{02}{01}k{04}=8{06}&{02}{02}k{04}=7{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%80{06}&{02}{c9}%30The land you govern is a key stronghold for our camp. It is because it is you that I can entrust it to you with an easy mind.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{06}&{02}{02}k{04}=7{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30The land you govern is a key stronghold for our camp. Never let your guard down.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!4{06}&{02}{01}|{04}{7d}%91{06}&{02}{02}k{04}=7{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30The land you govern is a key stronghold for our camp. Never let your guard down.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=493{06}&{02}{02}k{04}=7{06}&{02}{02}d{04}=339{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30Your land is a key stronghold for us. Do not drink too much. Lead your men with care, heed good advice, and stay on your guard.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=80{06}&{02}{02}k{04}=7{06}&{02}{02}d{04}=339{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30Your land is a key stronghold for us. Do not drink too much. Lead your men with care, heed good advice, and stay on your guard.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{06}&{02}{02}k{04}=6{06}&{02}{02}s{04}{7d}%90{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30You are truly my {C2010}. I will rely on your brilliance even more from now on.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!4{06}&{02}{01}k{04}!8{06}&{02}{01}|{04}{7d}%91{06}&{02}{02}k{04}=6{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%80{06}&{02}{c9}%30My lord greatly looks forward to your counsel. I hope you will show your brilliance on the battlefield.{05}{05}{05}{05}{05}{04}{02}{02}k{04}=4{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%30The realm is torn by war and needs heroes to save the people. Yet talent like yours lies hidden in the countryside. That alone is close to a crime.{05}{05}{05}{05}{05}{04}{02}{02}k{04}=4{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%30The realm is torn by war and needs heroes to save the people. Yet a {C2011} like you lies hidden in the country. That alone is near a crime.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{J2004}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%50{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%36{J2005}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%35{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J2005}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%20{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%1{J2005}{05}{05}{05}{J2009}{05}{05}{05}
+
+@2.4
+{05}{05}{04}{02}{01}k{04}!4{06}&{02}{01}k{04}!8{06}&{02}{01}|{04}{7b}%69{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30This stays between us. Tell no one. In truth, I am not content with my present position...{05}{05}{05}{05}{05}{04}{02}{01}k{04}!4{06}&{02}{01}k{04}!8{06}&{02}{01}|{04}{7b}%69{06}&{02}{d8}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30This stays between us. Tell no one. I simply cannot agree with my lord's thinking.{05}{05}{05}{J2005}{05}{05}{05}
+
+@2.5
+{05}{05}{04}{02}{01}y{04}{7b}%30{06}&{02}{c9}%30The wine just now was so very good. Drinking cup after cup, I quite forgot myself.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=339{06}&{02}{c9}%30The wine just now was so very good. Drinking cup after cup, I quite forgot myself.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%61{06}&{02}{01}{b3}{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30It is so good to have you in our camp. With you there, I need not fear for my back on the battlefield.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%91{06}&{02}{02}{b3}{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30It is so good to have you in our camp. Your fame resounds across the realm. You are truly a hero who could hold a pass against ten thousand.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30It is so good to have you in our camp. I look forward to your feats in the next battle.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{06}&{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30Your fame resounds across the realm. With you at the front, our soldiers' morale soars.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!4{06}&{02}{01}p{04}{7d}%61{06}&{02}{01}{b3}{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30Our camp is ever thirsty for talent. If possible, I would like to fight beside you under one banner and win glory together.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!4{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30Our camp is ever thirsty for talent. If possible, I would like your valor to lend our camp a hand.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%91{06}&{02}{01}y{04}{7d}%71{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30Fair reward and punishment are the root of good rule: help the poor and punish the wicked without mercy. So wherever our army goes, the people bow in welcome and the wicked flee.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%81{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30When our lands grow, we must first keep order and win the people's hearts. Only when the state is orderly and stable can we earn the trust of the realm.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%81{06}&{02}{02}s{04}{7d}%61{06}&{02}{c9}%30Before laying a plan, one must consider what may happen after. A plan not well thought through cannot be called a good one.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%61{06}&{02}{01}k{04}!8{06}&{02}{02}y{04}{7d}%61{06}&{02}{c9}%30Given the chance, I would like to talk with you at length about the future of the state.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%61{06}&{02}{01}k{04}=8{06}&{02}{02}y{04}{7d}%61{06}&{02}{c9}%30Given the chance, I would like to hear your counsel on governing the state.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J2006}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{02}k{04}=8{J2007}{05}{05}{05}{J2008}{05}{05}{05}
+
+@2.6
+{05}{05}{04}{02}{02}p{04}{7d}%61{06}&{02}{02}{b3}{06}&{02}{c9}%30I look forward to your feats on the battlefield.{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%61{06}&{02}{c9}%30I look forward to your skill in devising plots.{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%61{06}&{02}{c9}%30I look forward to your skill in matters of government.{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%61{06}&{02}{c9}%30When we seek new talent, I ask for your help.{05}{05}{05}{01}S{02}{ca}%2I look forward to your skill. If your deeds are great, you will be richly rewarded.{05}{05}{05}If I have time, I would like to visit you. Please tell me what news you have then.{05}{05}{05}
+
+@2.7
+{05}{05}{04}{02}{01}p{04}{7d}%61{06}&{02}{01}{b3}{06}&{02}{c9}%30When war breaks out, please be sure to let me help.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%71{06}&{02}{c9}%30When you devise plots, please be sure to tell me.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%61{06}&{02}{c9}%30When you set affairs of state in order, please leave the work to me.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%61{06}&{02}{c9}%30In matters of personnel, please leave the work to me.{05}{05}{05}If possible, I would like to call on you. I will then report all the news I know.{05}{05}{05}
+
+@2.8
+{05}{05}{04}{02}{02}k{04}!8{06}&{02}{c9}%50If you have time, please come and see me. I will then report all the news I know.{05}{05}{05}{01}S{02}{ca}%2Given the chance, I would like to call on you. I will then report all the news I know.{05}{05}{05}Given the chance, I would like to come and meet you. I hope you will receive me kindly.{05}{05}{05}
+
+@2.9
+{05}{05}{04}{02}{01}v{04}{7b}%30{06}|{02}{01}s{04}{7b}%30This is my first letter to you. Forgive my boldness. My name is {02}{01}f. I have long admired your name, and so I take up my brush unbidden...{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%81{06}|{02}{01}v{04}{7d}%81{06}|{02}{01}s{04}{7d}%81Forgive my boldness. My name is {02}{01}f. I have long admired your name, and so I take up my brush unbidden. I hope for your kind regard.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%71{06}&{02}{01}{b3}{06}&{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}My name is {02}{01}f. Having long heard of your valor, I write unbidden. I too trust my valor, and hope we may test our skills together.{05}{05}{05}My name is {02}{01}f. I have long admired your name, and so I take up my brush unbidden. I hope for your guidance...{05}{05}{05}
+
+@2.10
+{01}S{02}{ca}%3Zhang Liang{05}{05}{05}Taigong Wang{05}{05}{05}Chen Ping{05}{05}{05}
+
+@2.11
+{05}{05}{04}{02}{02}s{04}{7d}%71strategist{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%71man of insight{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%71man of virtue{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71warrior{05}{05}{05}
+
+@2.12
+{01}S{02}{ca}%2marching to battle{05}{05}{05}training troops{05}{05}{05}
+
+@2.13
+{01}S{02}{ca}%2devising plots{05}{05}{05}devising plots{05}{05}{05}
+
+@2.14
+{01}S{02}{ca}%2cultivating land{05}{05}{05}developing commerce{05}{05}{05}
+
+@2.15
+{01}S{02}{ca}%2searching{05}{05}{05}hiring{05}{05}{05}
+

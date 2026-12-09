@@ -1,0 +1,309 @@
+@1.0
+This requires 30 AP.{05}{05}{05}
+
+@1.1
+{01}S{02}{ca}%2They say bandits roam the mountain roads between the neighboring cities.{05}{05}{05}Lately, robbers have often been seen on the roads.{05}{05}{05}
+
+@1.2
+Go and wipe out the bandits yourself?{05}{05}{05}
+
+@1.3
+{01}S{02}{ca}%2I am busy right now. Ask someone else.{05}{05}{05}Forgive me. Please ask someone else.{05}{05}{05}
+
+@1.4
+{01}S{02}{ca}%2You must have suffered greatly. I will deal with them now. Wait for good news.{05}{05}{05}Understood. I will go and wipe them out at once.{05}{05}{05}
+
+@1.5
+{02}{01}f wiped out the bandits.{05}{05}{05}
+
+@1.6
+{02}{01}f drove off the bandits, but was wounded by them.{05}{05}{05}
+
+@1.7
+{01}S{02}{ca}%2They say some officials in this city abuse their posts for private gain...{05}{05}{05}Lord {02}{01}f, they say some corrupt officials are stealing grain to line their own pockets...{05}{05}{05}
+
+@1.8
+Investigate the officials' misconduct?{05}{05}{05}
+
+@1.9
+{01}S{02}{ca}%2I have heard nothing of this. Are you sure you are not mistaken?{05}{05}{05}I think you worry too much about this.{05}{05}{05}
+
+@1.10
+{05}{05}{04}{02}{01}{f6}Surely not...{05}{05}{05}Surely not!{05}{05}{05}
+
+@1.11
+{01}S{02}{ca}%2You did well to report this to me. I will look into it at once.{05}{05}{05}If this is true, it is a grave matter. I will investigate at once.{05}{05}{05}
+
+@1.12
+{02}{01}f exposed the corrupt officials.{05}{05}{05}
+
+@1.13
+{02}{01}f investigated, but found no wrongdoing.{05}{05}{05}
+
+@1.14
+{01}S{02}{ca}%2We all admire you, Lord {02}{01}f. Please, let us serve you!{05}{05}{05}Lord {02}{01}f, we have gathered like-minded men into a volunteer band. Please take us under your command.{05}{05}{05}
+
+@1.15
+Accept the volunteers under your command?{05}{05}{05}
+
+@1.16
+{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{c9}%30I accept your goodwill. When war comes and we need soldiers, I will call on you.{05}{05}{05}{01}S{02}{ca}%2Your spirit gladdens me, but your fields still need tilling.{05}{05}{05}We need no more soldiers now, but I thank you for the thought.{05}{05}{05}
+
+@1.17
+{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%30Your resolve is precious. But our discipline is strict, so be ready for it.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{c9}%30Just what I was hoping for. The road ahead is hard. I am counting on you.{05}{05}{05}{01}S{02}{ca}%2I cannot refuse such goodwill. Join my army, then.{05}{05}{05}Very well. Let us fight side by side.{05}{05}{05}
+
+@1.18
+{02}{01}f took the volunteers under command.{05}{05}{05}
+
+@1.19
+{01}S{02}{ca}%2My husband went off to war and no one is left to work. I have nothing and live in misery. Lord {02}{01}f, could you spare me %d gold?{05}{05}{05}My children are starving and crying, and I have no money for rice. Lord {02}{01}f, I beg you, spare me %d gold.{05}{05}{05}
+
+@1.20
+Give %d gold?{0a}(Money: %d){05}{05}{05}
+
+@1.21
+{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%30Everyone is poor. Do not hope to get something for nothing. Work for it.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{c9}%30If I help only you, it would be unfair to the others. I cannot.{05}{05}{05}{01}S{02}{ca}%2Unluckily, I carry no money. Ask someone else.{05}{05}{05}Forgive me, but I am short of money myself.{05}{05}{05}
+
+@1.22
+{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%30Hmm, it cannot be helped. Just this once, and never again.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{01}k{04}!4{06}&{02}{c9}%30I am sorry you have suffered. Please bear it a little longer.{05}{05}{05}{01}S{02}{ca}%2I cannot ignore this. Take it and use it.{05}{05}{05}Very well. Take it and use it.{05}{05}{05}
+
+@1.23
+{05}{05}{04}{02}{01}{f6}Please.{05}{05}{05}Very well.{05}{05}{05}
+
+@1.24
+{02}{01}f gave gold to the villagers.{05}{05}{05}
+
+@1.25
+Lord {02}{01}f, the village feast is about to begin. Won't you join us?{05}{05}{05}
+
+@1.26
+Attend the feast?{05}{05}{05}
+
+@1.27
+{05}{05}{04}{02}{01}d{04}=339{06}&{02}{01}k{04}!4{06}&{02}{c9}%20...I would love to make merry with you, but I have learned the hard way, more than once, not to drink on duty. Sadly, leave me be and drink your fill.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%30Thank you for the invitation, but I have no time now. Invite me another time.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{01}k{04}!4{06}&{02}{c9}%30Thank you for inviting me, but I am on patrol and cannot join your feast. Drink your fill.{05}{05}{05}{01}S{02}{ca}%2Thank you for the invitation, but I have no time now. Invite me another time.{05}{05}{05}If I came, you would all be busy looking after me, and no one could enjoy such a rare feast. I will not go this time.{05}{05}{05}
+
+@1.28
+{05}{05}{04}{02}{01}d{04}=339{06}&{02}{c9}%20Oh, thank you for the invitation! A rare chance like this? Of course I will come.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%30Where is it being held? Please let me join you.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{01}k{04}!4{06}&{02}{c9}%30You invited me specially; I cannot refuse such kindness. I must finish my patrol and tidy up first, so start without me.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!4{06}&{02}{c9}%50My patrol has just ended. Please lead the way.{05}{05}{05}Oh, then I will join you.{05}{05}{05}
+
+@1.29
+{02}{01}f drank merrily with the villagers at the feast.{05}{05}{05}
+
+@1.30
+{01}S{02}{ca}%2Many of us cannot read the notices posted. Please teach us to read and write!{05}{05}{05}Lord {02}{01}f, please teach us to read and write!{05}{05}{05}
+
+@1.31
+Hold lessons?{05}{05}{05}
+
+@1.32
+{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%30It is enough that you work hard in your fields.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7b}%50{06}&{02}{c9}%30Teaching does not suit my nature. Please find someone else.{05}{05}{05}{01}S{02}{ca}%2Hmm, forgive me. I am busy with official duties. If a chance comes later, I will teach you.{05}{05}{05}A fine idea, but I have no time right now. Forgive me.{05}{05}{05}
+
+@1.33
+{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%30Then I will teach you a little.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7b}%50{06}&{02}{c9}%30I do not mind, but am I really fit to be a teacher?{05}{05}{05}{01}S{02}{ca}%2A fine idea. Let us start at once. Gather everyone who wishes to learn.{05}{05}{05}Good. I will teach you right away.{05}{05}{05}
+
+@1.34
+The lessons were well received. The villagers went home satisfied.{05}{05}{05}
+
+@1.35
+The lessons were poorly received and achieved nothing.{05}{05}{05}
+
+@1.36
+{01}S{02}{ca}%2Lord {02}{01}f, have you heard about this?{05}{05}{05}Lord {02}{01}f, rumor has it...{05}{05}{05}
+
+@1.37
+{01}S{02}{ca}%2What is it?{05}{05}{05}What? Tell me, quickly.{05}{05}{05}
+
+@1.38
+{01}S{02}{ca}%2They say a wise man lives in seclusion in {02}=e.{05}{05}{05}In {02}=e there is a famous scholar hidden in the countryside.{05}{05}{05}
+
+@1.39
+Lord {02}{01}f has a fine son.{05}{05}{05}
+
+@1.40
+Even here, Lord {02}{01}f's fame shines brightly.{05}{05}{05}
+
+@1.41
+I was in {02}=e just recently. Let me tell you how things are there.{05}{05}{05}
+
+@1.42
+{01}S{02}{ca}%2A scholar is combining various products, hoping to make stronger weapons.{05}{05}{05}They say that by training in one's own way, one can learn the skill special to that city.{05}{05}{05}
+
+@1.43
+{01}S{02}{ca}%2My son is gravely ill. Lord {02}{01}f, please save him.{05}{05}{05}This man is in terrible pain and we can do nothing. Lord {02}{01}f, please save him.{05}{05}{05}
+
+@1.44
+{01}S{02}{ca}%2An epidemic.{05}{05}{05}A fever that will not break.{05}{05}{05}
+
+@1.45
+{05}{05}{04}{02}{01}{c5}Treat the patient?{05}{05}{05}Give medicine to the patient?{0a}It costs %d gold. (Money: %d){05}{05}{05}
+
+@1.46
+{05}{05}{04}{02}{01}{c5}{06}&{02}{c9}%50Forgive me. My medical skill is limited. I cannot cure this illness.{05}{05}{05}{05}{05}{04}{02}{01}{c5}{04}=0{06}&{02}{01}y{04}{7b}%50{06}&{02}{c9}%50I am no doctor. Sadly, even if I came, I could do nothing.{05}{05}{05}{05}{05}{04}{02}{01}{c5}{04}=0{06}&{02}{01}y{04}{7d}%51{06}&{02}{c9}%50I would like to help, but you lack the money for medicine. I am very sorry.{05}{05}{05}Forgive me. There is nothing I can do.{05}{05}{05}
+
+@1.47
+{05}{05}{04}{02}{01}{c5}Understood. I will treat him at once.{05}{05}{05}{01}S{02}{ca}%2A doctor I know lives nearby. Use this money to buy medicine for everyone.{05}{05}{05}Take this medicine. Drink it, then rest quietly.{05}{05}{05}
+
+@1.48
+{05}{05}{04}{02}{01}{f6}Please{05}{05}{05}Very well.{05}{05}{05}
+
+@1.49
+The patient recovered at once.{05}{05}{05}
+
+@1.50
+{01}S{02}{ca}%2Lord {02}{01}f, if this scorching sun goes on, there will be no harvest. Please pray for rain for us.{05}{05}{05}The heat goes on and on and we cannot water the crops. We are at a loss. Lord {02}{01}f, please help us, whatever it takes.{05}{05}{05}
+
+@1.51
+Pray for rain?{05}{05}{05}
+
+@1.52
+{05}{05}{04}{02}{01}{c6}{06}&{02}{c9}%50Mortals must not tamper with the weather; Heaven would punish it. I think rain will come soon. Until then, be patient.{05}{05}{05}{05}{05}{04}{02}{01}{c6}Abusing divine power is what plunges the realm into chaos. Wait patiently for Heaven's grace.{05}{05}{05}{05}{05}{04}{02}{01}{c6}{04}=0{06}&{02}{01}y{04}{7b}%50That would be useless. Wait quietly for the rain.{05}{05}{05}{05}{05}{04}{02}{01}{c6}{04}=0{06}&{02}{01}y{04}{7d}%51The weather is beyond human power. There is nothing to do but wait quietly for rain.{05}{05}{05}
+
+@1.53
+{05}{05}{04}{02}{01}{c6}{06}&{02}{c9}%50Well, it cannot be helped. I shall use my special art and try to pray to Heaven for rain.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%50I think it is a waste of effort, but I will try.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{c9}%50I cannot promise it will work, but since you beg so earnestly, I will pray for rain.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%81{06}&{02}{c9}%50Maybe it really will rain. Whatever happens, let us put on a show.{05}{05}{05}Very well. I will begin the prayer for rain.{05}{05}{05}
+
+@1.54
+Soon, rain began to fall.{05}{05}{05}
+
+@1.55
+Sadly, the prayer failed. No rain fell.{05}{05}{05}
+
+@1.56
+There are many temples here, and we have long worshipped the gods. But lately the local officials force us to offer costly sacrifices. At this rate we will all starve. Lord {02}{01}f, please save us.{05}{05}{05}
+
+@1.57
+The rites are plunging the people into hardship. What will you do?{05}{05}{05}
+
+@1.58
+Tear down the temples, ban the rites{05}{05}{05}
+
+@1.59
+Give %d gold (Money: %d){05}{05}{05}
+
+@1.60
+Ignore it{05}{05}{05}
+
+@1.61
+{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%50You may take your complaints to the county magistrate.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{c9}%50The rites are a hard matter. I will speak to the officials. Bear with it for now.{05}{05}{05}Even so, the rites must not be neglected. You must endure it.{05}{05}{05}
+
+@1.62
+{05}{05}{04}{02}{01}y{04}{7b}%50Abolish the temples! From now on, all worship of the gods is banned.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51Temples should protect the people, yet they make them suffer. Tear them down at once!{05}{05}{05}
+
+@1.63
+With the rites banned, the people grew more prosperous.{05}{05}{05}
+
+@1.64
+Blind worship of the gods is wrong, but...{05}{05}{05}
+
+@1.65
+{01}S{02}{ca}%2...the rites cannot simply be abolished. Use this money to buy the offerings.{05}{05}{05}...very well. Let this tide you over for now.{05}{05}{05}
+
+@1.66
+{01}S{02}{ca}%2Lord {02}{01}f, today we hold a festival to pray for this year's crops and a good harvest next year. Will you join us?{05}{05}{05}We are holding a festival to celebrate the harvest. Lord {02}{01}f, will you join us?{05}{05}{05}
+
+@1.67
+Attend the festival?{05}{05}{05}
+
+@1.68
+Attend the festival{05}{05}{05}
+
+@1.69
+Cancel the festival{05}{05}{05}
+
+@1.70
+{05}{05}{04}{02}{01}y{04}{7b}%50No festivals without permission. If you have crops to spare, hand them over for army food.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51We are short of army food now. Forgive me, but hand over your surplus grain.{05}{05}{05}
+
+@1.71
+{05}{05}{04}{02}{01}d{04}=339Oh, thank you for the invitation! Of course I will come. Where is it held?{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%30Thank you for inviting me. I think I will come!{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{c9}%30You came all this way to invite me; I cannot refuse such kindness. I will come after my patrol. Start without me.{05}{05}{05}{01}S{02}{ca}%2My patrol has just ended. Let me join the festival too.{05}{05}{05}Such a rare harvest festival! I must take part.{05}{05}{05}
+
+@1.72
+{02}{01}f joyfully held a festival with the villagers.{05}{05}{05}
+
+@1.73
+{05}{05}{04}{02}{dc}{02}{1f}{J1074}{05}{05}{05}We villagers gathered this gold to thank Lord {02}{01}f for all your care. Please, you must accept it.{05}{05}{05}
+
+@1.74
+{05}{05}{04}{02}{1f}f{04}=0{02}{01}f, my lord! My son recently found a splendid horse, but it is hard to tame. I am sure you could master it.{05}{05}{05}{05}{05}{04}{02}{1f}f{04}=9{06}|{02}{1f}f{04}=10{J1075}{05}{05}{05}Lord {02}{01}f, this treasure has passed down my family for generations. I wish to give it to you in thanks for your care.{05}{05}{05}
+
+@1.75
+Lord {02}{01}f, I found this while working in the fields. It is of no use to me. I wish to offer it to you.{05}{05}{05}
+
+@1.76
+Accept the villagers' gift?{05}{05}{05}
+
+@1.77
+{01}S{02}{ca}%2This belongs to you. I cannot accept it, but I thank you for the kindness.{05}{05}{05}I am grateful for the thought, but I cannot accept this gift.{05}{05}{05}
+
+@1.78
+{05}{05}{04}{02}{dc}{02}{1f}{J1079}{05}{05}{05}Then I will gladly accept. I shall treasure it.{05}{05}{05}
+
+@1.79
+{05}{05}{04}{02}{1f}f{04}=9Th-This is the Imperial Seal... Thank you for giving it to me!{05}{05}{05}{05}{05}{04}{02}{1f}f{04}=0Oh! Is this not {02}{1f}e? Thank you.{05}{05}{05}{05}{05}{04}{02}{1f}f{04}=1Oh! A rare weapon! Thank you, I will accept it.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7b}%50{06}&{02}{c9}%50Is that so? Then I will gladly accept.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{c9}%50Oh, just what I wanted. Then I will not hold back.{05}{05}{05}Then I will gladly accept. I will put it to good use.{05}{05}{05}
+
+@1.80
+{02}{01}f received {02}{1f}e.{05}{05}{05}
+
+@1.82
+No more training is possible.{05}{05}{05}
+
+@1.83
+There is no officer who can teach.{05}{05}{05}
+
+@1.84
+{05}{05}{04}{02}{01}k{04}=4{J1086}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J1087}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=5{J1085}{05}{05}{05}{01}S{02}{ca}%3To survive in this age of chaos, I must train hard every day and keep improving.{05}{05}{05}To live up to everyone's hopes and fulfill my duty as {C1088}, I must train even harder.{05}{05}{05}Daily training is all-important.{05}{05}{05}
+
+@1.85
+{01}S{02}{ca}%3To survive in this age of chaos, I must train hard every day and keep improving.{05}{05}{05}If I keep training and grow stronger, surely I will be given a great task.{05}{05}{05}Daily training is all-important.{05}{05}{05}
+
+@1.86
+{01}S{02}{ca}%3To survive in this age of chaos, I must train hard every day and keep improving.{05}{05}{05}If I keep honing my skills, sooner or later a wise lord will notice me.{05}{05}{05}Daily training is all-important.{05}{05}{05}
+
+@1.87
+{01}S{02}{ca}%3To survive in this age of chaos, I must train hard every day and keep improving.{05}{05}{05}I cannot just drive my men to train. I must set an example and train myself.{05}{05}{05}Daily training is all-important.{05}{05}{05}
+
+@1.88
+{05}{05}{04}{02}{01}k{04}=6Tactician{05}{05}{05}{05}{05}{04}{02}{01}k{04}=7Prefect{05}{05}{05}an officer{05}{05}{05}
+
+@1.89
+{02}{01}f learned "%s".{05}{05}{05}
+
+@1.90
+{05}{05}{04}{02}{01}k{04}=8{C0} asked to become a pupil.{05}{05}{05}{C0} asked to become a pupil.{05}{05}{05}
+
+@1.91
+{05}{05}{04}{02}{01}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J1092}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}o{J1092}{05}{05}{05}{01}S{02}{ca}%2Please teach me the essence of %s.{05}{05}{05}Please teach me the secrets of %s.{05}{05}{05}
+
+@1.92
+{01}S{02}{ca}%2Please teach me the essence of %s.{05}{05}{05}{C11}, please teach me the essence of %s.{05}{05}{05}
+
+@1.93
+Teach?{05}{05}{05}
+
+@1.94
+{05}{05}{04}{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J1095}{05}{05}{05}{01}S{02}{ca}%3I have some free time now. Let us begin at once.{05}{05}{05}If you do not scorn my help, I will gladly serve you.{05}{05}{05}A love of learning is a fine thing. Let us begin at once.{05}{05}{05}
+
+@1.95
+{01}S{02}{ca}%3I understand. Then let us begin at once.{05}{05}{05}If you think me worthy, I will gladly help you.{05}{05}{05}How could I refuse you, {C11}? Let us begin at once.{05}{05}{05}
+
+@1.96
+{05}{05}{04}{02}{01}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J1097}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J1098}{05}{05}{05}{01}S{02}{ca}%2I will pass on to you the secret arts I know.{05}{05}{05}{C11}, we are such close friends. I will teach you my secret arts.{05}{05}{05}
+
+@1.97
+I will pass on to you the secret arts I know.{05}{05}{05}
+
+@1.98
+I shall pass on to you the secret arts I know.{05}{05}{05}
+
+@1.99
+{05}{05}{04}{02}{01}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J1100}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J1101}{05}{05}{05}{01}S{02}{ca}%2Forgive me, I am very busy now. Let us talk another day.{05}{05}{05}I feel uneasy today. Could we talk another day?{05}{05}{05}
+
+@1.100
+{01}S{02}{ca}%2I am sorry you came all this way. I am very busy with official duties. Let us talk another day.{05}{05}{05}I feel uneasy today. Could we talk another day?{05}{05}{05}
+
+@1.101
+{01}S{02}{ca}%2If you truly wish to learn from a master, please find someone else. I fear I am not up to it.{05}{05}{05}Your zeal is admirable, but sadly I am not fit for this. Allow me to decline.{05}{05}{05}
+
+@1.102
+{05}{05}{04}{02}{01}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J1103}{05}{05}{05}{01}S{02}{ca}%2Is that so? It cannot be helped. Another time, then.{05}{05}{05}I see. Another time, perhaps...{05}{05}{05}
+
+@1.103
+{01}S{02}{ca}%2If you say so, {C11}, I will try someone else.{05}{05}{05}You are being modest. Oh well, let us leave it for now.{05}{05}{05}
+

@@ -1,0 +1,486 @@
+@23.0
+The defenders' relief army has fallen back to {02}=e.{05}{05}{05}
+
+@23.1
+The defenders' support army has fallen back to {02}=e.{05}{05}{05}
+
+@23.2
+To which city shall the officers of {02}=e retreat?{05}{05}{05}
+
+@23.3
+The officers of {02}=e are trying to retreat to {02}>e.{05}{05}{05}
+
+@23.4
+Pursue the fleeing enemy?{05}{05}{05}
+
+@23.5
+{01}S{02}{ca}%4The enemy is fleeing! Press our advantage and pursue!{05}{05}{05}Good! After the fleeing enemy!{05}{05}{05}Now is our chance to crush them! Begin the pursuit at once!{05}{05}{05}The enemy is retreating! Pursue them now!{05}{05}{05}
+
+@23.6
+{02})e's army pursues the enemy.{05}{05}{05}
+
+@23.7
+Our army is pursuing the enemy. Will {02}{01}f's unit join the pursuit?{05}{05}{05}
+
+@23.8
+{05}{05}{04}{02}{01}s{04}{7d}%71{06}&{02}{c9}%30We should use this chance to weaken the enemy. My unit joins the pursuit!{05}{05}{05}{01}S{02}{ca}%3My unit has joined the pursuit. A fine chance to win glory!{05}{05}{05}The enemy scatters and runs. After them, after them!{05}{05}{05}My unit fights on. Pursue the enemy!{05}{05}{05}
+
+@23.9
+{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%40A reckless pursuit is too dangerous. Let other units handle it.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%81{06}&{02}{01}{b3}{04}=0{06}&{02}{c9}%40Too many pursuers only breeds chaos. My unit halts the pursuit.{05}{05}{05}{01}S{02}{ca}%2My unit will not join the pursuit. We must save our strength.{05}{05}{05}What matters most is to preserve my unit's strength. Let the other units pursue.{05}{05}{05}
+
+@23.10
+{02})e's army has stopped its pursuit.{05}{05}{05}
+
+@23.11
+{02})e's army is reported to be pursuing. Shall our army join in?{05}{05}{05}
+
+@23.12
+{05}{05}{04}{02}{c9}%30Word is that {02})e's army has begun the pursuit. Our army joins in!{05}{05}{05}{J23008}{05}{05}{05}
+
+@23.14
+{02})e's army pursues the enemy.{05}{05}{05}
+
+@23.15
+{02})e's army stops its pursuit.{05}{05}{05}
+
+@23.16
+The enemy is reported to be pursuing us. Ask the rear units for support?{05}{05}{05}
+
+@23.18
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50I will guard the rear. {C11}, please flee to safety at once.{05}{05}{05}{01}S{02}{ca}%2I beg you, let me guard the rear.{05}{05}{05}Let me guard the rear.{05}{05}{05}
+
+@23.19
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50Let me guard the rear. {C11}, flee to safety at once.{05}{05}{05}{01}S{02}{ca}%2I beg you, order me to guard the rear.{05}{05}{05}Let me guard the rear.{05}{05}{05}
+
+@23.21
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50Then I leave it to you, {C11}. Take good care of yourself.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50Then it is yours, {C11}. Find a way to stop the pursuers.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%10{06}&{02}{c9}%50I leave it to you, {C11}. Take good care of yourself.{05}{05}{05}{01}S{02}{ca}%2Forgive me, {C11}. I am counting on you.{05}{05}{05}It is in your hands, {C11}.{05}{05}{05}
+
+@23.22
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50I leave it to you, {C11}. Take good care of yourself.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50It is yours, {C11}. Find a way to stop the pursuers.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%10{06}&{02}{c9}%50Then I leave it to you, {C11}. Take good care of yourself.{05}{05}{05}{01}S{02}{ca}%2Forgive me, {C11}. I am counting on you.{05}{05}{05}Leave everything here to me, {C11}.{05}{05}{05}
+
+@23.24
+{05}{05}{04}{02}{01}{93}{04}{7d}%10{06}&{02}{c9}%50Do not worry. Go, quickly.{05}{05}{05}{01}S{02}{ca}%2Leave this to me. Not a single soldier will get past me.{05}{05}{05}I will be a shield and stop the enemy's pursuit.{05}{05}{05}
+
+@23.25
+{05}{05}{04}{02}{01}{93}{04}{7d}%10{06}&{02}{c9}%50Do not worry. Go, quickly.{05}{05}{05}{01}S{02}{ca}%2Leave it to me. Not one soldier will get through here.{05}{05}{05}I will be a shield and stop the enemy's pursuit.{05}{05}{05}
+
+@23.26
+I beg you, order me to guard the rear.{05}{05}{05}
+
+@23.27
+Have {02}{01}f guard the rear?{05}{05}{05}
+
+@23.28
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50I cannot abandon you and flee alone, {C11}. Make ready to retreat as well!{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{01}{93}{04}{7d}%6...No. Thank you for the offer, but let someone else guard the rear this time.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50{C11}, you could not hold the enemy back. I will appoint someone else.{05}{05}{05}{01}S{02}{ca}%2No, I will appoint someone else.{05}{05}{05}No, never mind.{05}{05}{05}
+
+@23.29
+{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50An order from the commander must be obeyed.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51If you put it so, I cannot insist.{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7b}%5{06}&{02}{01}{93}{04}{7b}%10Do you think I am not capable enough...?{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7b}%5{06}&{02}{01}{93}{04}{7d}%11If you put it so, I cannot insist.{05}{05}{05}{01}S{02}{ca}%2As you command.{05}{05}{05}...Is that so?{05}{05}{05}
+
+@23.30
+Lord {02}{01}f, shall we leave a rear guard?{05}{05}{05}
+
+@23.31
+{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%50I will guard the rear. All other units, withdraw at once.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50I cannot leave this to another unit. I will guard the rear myself.{05}{05}{05}{01}S{02}{ca}%2I will guard the rear and cover our retreat.{05}{05}{05}I take the rear guard upon myself. Other units, withdraw at once.{05}{05}{05}
+
+@23.32
+{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%50A disorderly flight will cost us dearly if we are pursued. {C11}, can you guard the rear?{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50Only you can guard the rear, {C11}. Will you take it on?{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50Forgive me, {C11}, but I must ask you to guard the rear.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50{C11}, you are surely equal to the rear guard. May I entrust it to you?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{c9}%50With you, {C11}, I can leave the rear guard in good hands. I am counting on you.{05}{05}{05}{01}S{02}{ca}%2{C11}, you will guard the rear.{05}{05}{05}{C11}, can you guard the rear?{05}{05}{05}
+
+@23.33
+Accept the rear guard duty?{05}{05}{05}
+
+@23.34
+{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%50Leave it to me. Not one soldier will get through here.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50As you command. I will not fail you.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50It cannot be helped. I will take the rear guard.{05}{05}{05}{01}S{02}{ca}%2I accept. I will be a shield and stop the enemy's pursuit.{05}{05}{05}I will do my utmost to guard the rear.{05}{05}{05}
+
+@23.35
+{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%50My troops alone cannot stop the enemy for good.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50Forgive me. I fear I would only disappoint you.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50I cannot accept so dangerous a task.{05}{05}{05}{01}S{02}{ca}%2Forgive me. I lack the confidence.{05}{05}{05}I fear I am not equal to the rear guard.{05}{05}{05}
+
+@23.36
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50Hmm, it cannot be helped. No rear guard, then. Everyone retreat!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50I will not force it. No rear guard, then. All units, retreat!{05}{05}{05}{01}S{02}{ca}%2Is that so? Then the whole army retreats at once!{05}{05}{05}Hmm, it cannot be helped. No rear guard. Everyone retreat!{05}{05}{05}
+
+@23.37
+{05}{05}{04}{02}{01}{b3}{06}&{02}{02}{b3}{06}&{02}{c9}%20Do not run, {C29}! You disgrace your good name!{05}{05}{05}{05}{05}{04}{02}{01}{b3}{06}&{02}{02}{b3}{06}&{02}{c9}%20{C29}, where are you? Come out, come out!!{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%20Halt, {C29}! Your life is mine!{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%20Give up, {C29}! There is nowhere left to run!{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%20After {02}{02}f's unit! Capture them all!!{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%20Halt, {C29}! Stand where you are!{05}{05}{05}{01}S{02}{ca}%4That must be {C29}'s unit. Good, capture {C29}!{05}{05}{05}{C29} is mine! Men, charge!!{05}{05}{05}Do not let {C29} escape! After them!!{05}{05}{05}{C29}, where do you think you can run? Surrender now!!{05}{05}{05}
+
+@23.38
+{02}{01}f's unit pursues {02}{02}f's unit.{05}{05}{05}
+
+@23.39
+{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30Bad! The enemy seems ready for us. Stop the pursuit!{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30A counterattack!? Do not get above yourselves!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%30What! How can {02}{02}f's unit still strike back!{05}{05}{05}{01}S{02}{ca}%2D-do not underestimate them. {02}{02}f's unit is nearly finished!{05}{05}{05}Bad! I never expected an ambush in a place like this!{05}{05}{05}
+
+@23.40
+{02}{01}f's unit is hit by a counterattack from {02}{02}f's unit and suffers heavy losses.{05}{05}{05}
+
+@23.41
+{01}S{02}{ca}%3Wounded by {02}{02}f, of all people... {02}{02}f is no mean fighter.{05}{05}{05}I never thought I would be wounded...!{05}{05}{05}Hmm, to think {02}{02}f could wound me...{05}{05}{05}
+
+@23.42
+{02}{01}f of {02})e's army has been wounded.{05}{05}{05}
+
+@23.43
+{01}S{02}{ca}%3To think that I, {02}{01}f, would be wounded by {02}{02}f...{05}{05}{05}I never thought I would be wounded...!{05}{05}{05}Hmm, to think {02}{02}f could wound me...{05}{05}{05}
+
+@23.44
+{02}{01}f of {02})e's army has been wounded.{05}{05}{05}
+
+@23.45
+{02}{01}f shakes off the pursuit and withdraws into {02}=e Castle.{05}{05}{05}
+
+@23.46
+{02}{01}f shakes off the pursuit and withdraws into {02}=e.{05}{05}{05}
+
+@23.47
+{01}S{02}{ca}%3The enemy officer {02}{02}f has been taken alive!{05}{05}{05}{02}{02}f has been taken alive by {02}{01}f!{05}{05}{05}Good! We have captured {02}{02}f!{05}{05}{05}
+
+@23.48
+{02}{01}f has captured {02}{02}f.{05}{05}{05}
+
+@23.49
+There are no officers left in {02}=e who can fight.{05}{05}{05}
+
+@23.50
+Not a single soldier is left in {02}=e.{05}{05}{05}
+
+@23.51
+{02}{01}f has been captured by {02})e's army!{05}{05}{05}
+
+@23.52
+{02})e's army has captured {02}{01}f!{05}{05}{05}
+
+@23.53
+{02}{01}f has withdrawn safely to {02}=e!{05}{05}{05}
+
+@23.54
+{02}{01}f has fled.{05}{05}{05}
+
+@23.55
+The field battle is won. Go on to the siege?{05}{05}{05}
+
+@23.56
+{01}S{02}{ca}%3No more supplies!? It cannot be helped. Retreat!{05}{05}{05}If our supplies are cut, we cannot fight on. Retreat!{05}{05}{05}We can no longer bring up food...!{05}{05}{05}
+
+@23.57
+{01}S{02}{ca}%3Hmm, we won in the field, but many enemy troops remain. It cannot be helped. Retreat!{05}{05}{05}There are more enemies than we expected. It cannot be helped. Retreat.{05}{05}{05}They far outnumber us. {02}=e will be hard to take. ...Let us retreat.{05}{05}{05}
+
+@23.58
+{02})e's army withdrew without attacking {02}=e.{05}{05}{05}
+
+@23.59
+On to attack {02}=e!{05}{05}{05}
+
+@23.60
+{02})e's army attacks {02}=e.{05}{05}{05}
+
+@23.61
+{02})e's army is attacking {02}=e. Enemy troops: %s. Will you fight?{05}{05}{05}
+
+@23.62
+{02})e's army has taken {02}=e from {02}*e.{05}{05}{05}
+
+@23.63
+{02}*e's army has taken {02}=e from {02})e.{05}{05}{05}
+
+@23.64
+{02})e's army has taken {02}=e.{05}{05}{05}
+
+@23.65
+{02})e's army failed to take {02}=e.{05}{05}{05}
+
+@23.66
+{02})e's army has defeated {02}*e's army and taken {02}=e.{05}{05}{05}
+
+@23.67
+{02})e's army was defeated by {02}*e's army, which held {02}=e.{05}{05}{05}
+
+@23.68
+{02})e's army defeated {02}*e's army as it sallied from {02}=e, but withdrew without attacking the city.{05}{05}{05}
+
+@23.69
+{02})e's army defeated {02}*e's army as it sallied from {02}=e.{05}{05}{05}
+
+@23.70
+{02})e's army lost to {02}*e's army, which sallied from {02}=e.{05}{05}{05}
+
+@23.71
+{02})e's army has abandoned {02}=e and fallen back to {02}>e.{05}{05}{05}
+
+@23.72
+{05}{05}{04}{02}{15}h{J23073}{05}{05}{05}Oh, {02})e, is it? I look forward to working with you.{05}{05}{05}
+
+@23.73
+Oh, Lord {02})e. I look forward to working with you.{05}{05}{05}
+
+@23.74
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%70{J23075}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%70{J23075}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50{J23075}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{c9}%50{J23076}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%10{06}&{02}{01}|{04}{7d}%71{06}&{02}{01}k{04}!8{06}&{02}{c9}%50{J23077}{05}{05}{05}{05}{05}{04}{02}{01}|{04}{7d}%96{06}&{02}{01}k{04}!8{06}&{02}{c9}%50{J23077}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50{J23078}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%10{06}&{02}{01}|{04}{7b}%70{06}&{02}{c9}%50{J23078}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%50{J23079}{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%50{J23080}{05}{05}{05}{01}S{02}{ca}%3To think that I, {02}{01}f, would become {C29}'s prisoner...{05}{05}{05}Even I, {02}{01}f...{05}{05}{05}The shame of a lifetime...{05}{05}{05}
+
+@23.75
+{01}S{02}{ca}%4{C11}...{05}{05}{05}I never thought we would meet like this, {C11}...{05}{05}{05}If I had to lose, I am content it was to you, {C11}.{05}{05}{05}{C11}, this time you have finally beaten me.{05}{05}{05}
+
+@23.76
+{01}S{02}{ca}%3Even I, {02}{01}f...{05}{05}{05}And my ambitions still unfulfilled...{05}{05}{05}Captured here... What a disgrace.{05}{05}{05}
+
+@23.77
+{05}{05}{04}{02}{01}o{04}{7d}%61{06}&{02}{c9}%50I have lived to a ripe age. I have no regrets.{05}{05}{05}{01}S{02}{ca}%3My loyalty belongs to my own lord alone.{05}{05}{05}A loyal vassal serves no second master. Do it quickly.{05}{05}{05}{C32}, forgive me...{05}{05}{05}
+
+@23.78
+{01}S{02}{ca}%3Hmm, is there truly nothing to be done...{05}{05}{05}How...? Is there truly no way out...?{05}{05}{05}It cannot end like this...{05}{05}{05}
+
+@23.79
+{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{01}|{04}{7d}%95{06}&{02}{c9}%50I have no wish to serve you, {C29}. Just kill me!{05}{05}{05}{01}S{02}{ca}%3I would still like to give you a good beating... Hmph!{05}{05}{05}{C29}, will you not kill {02}{01}f?{05}{05}{05}It is too late for fear now. Do it quickly.{05}{05}{05}
+
+@23.80
+{01}S{02}{ca}%4It is too late for fear now...{05}{05}{05}Now I can only accept my fate...{05}{05}{05}The victor becomes king, the loser a bandit... Do with me as you will.{05}{05}{05}...{05}{05}{05}
+
+@23.81
+{02}{01}f, decide what to do with {02}{02}f.{05}{05}{05}
+
+@23.82
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%70{J23084}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%70{J23084}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50{J23084}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{J23085}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%10{J23085}{05}{05}{05}{05}{05}{04}{02}{c9}%50{C11}, will you swear loyalty to me?{05}{05}{05}{05}{05}{04}{02}{02}p{04}>{02}{01}p{03}+%10{06}&{02}{01}p{04}{7d}%71{06}&{02}{01}{b3}{06}&{02}{02}{b3}{06}&{02}{c9}%30I greatly admire your valor. Will you serve under me and put that valor to use?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}s{04}{7d}%71{06}&{02}{c9}%30It is a pity your gifts as a general go to waste. Will you swear loyalty to me?{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%81{06}&{02}{c9}%30I deeply admire your virtue, {C11}. Will you lend me your service?{05}{05}{05}{01}S{02}{ca}%3Will you put your {C23083} to use under me?{05}{05}{05}{C11}, will you lend me your {C23083}?{05}{05}{05}Put your {C23083} to work for me, {C11}.{05}{05}{05}
+
+@23.83
+{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{c9}%50valor{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}s{04}{7d}%71{06}&{02}{c9}%50generalship{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%81{06}&{02}{c9}%50wisdom{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%81{06}&{02}{c9}%50insight{05}{05}{05}talents{05}{05}{05}
+
+@23.84
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%50If you would join my banner, {C11}, my mind would be at ease. Will you lend me your strength?{05}{05}{05}{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}I cannot bring myself to kill you, {C11}. Will you help me?{05}{05}{05}{01}S{02}{ca}%3I cannot bring myself to kill you, {C11}. Will you serve under me?{05}{05}{05}If you would join my banner, {C11}, my mind would be at ease. Will you lend me your strength?{05}{05}{05}I have long hoped you would serve under me, {C11}. Will you help me?{05}{05}{05}
+
+@23.85
+{01}S{02}{ca}%2{C11}, swear loyalty to me and I will spare your life.{05}{05}{05}{C11}, will you swear loyalty to me?{05}{05}{05}
+
+@23.86
+Accept {02}{01}f's offer of service?{05}{05}{05}
+
+@23.87
+{05}{05}{04}{02}{01}k{04}=8{J23088}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=22{06}&{02}{c9}%50{J23089}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}<%3{06}&{02}{01}{df}{04}=1{06}&{02}{c9}%50{J23093}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=1{06}&{02}{c9}%50{J23090}{05}{05}{05}{05}{05}{04}{02}{01}{e0}{04}=0{06}&{02}{c9}%50{J23091}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=2{06}&{02}{c9}%50{J23092}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{06}&{02}{01}{96}{04}<%3{06}&{02}{c9}%50{J23094}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}>%4{06}&{02}{01}{df}{04}=3{06}&{02}{c9}%50{J23095}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}>%4{06}&{02}{01}{df}{04}=4{06}&{02}{c9}%50{J23096}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{06}&{02}{c9}%50{J23097}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}>%4{06}&{02}{01}{94}{04}<%3{06}&{02}{c9}%50{J23098}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=0{06}&{02}{c9}%50{J23099}{05}{05}{05}{05}{05}{04}{02}{01}|{04}<%40{J23100}{05}{05}{05}{05}{05}{04}{02}{01}|{04}>%59{J23101}{05}{05}{05}{01}S{02}{ca}%4This too must be fate. Then let me offer my humble strength to Lord {02}{02}f.{05}{05}{05}If this is fate's design, I cannot resist it... I will serve Lord {02}{02}f.{05}{05}{05}I cast off old debts of gratitude and swear to serve Lord {02}{02}f unto death.{05}{05}{05}It must be fate... I swear to serve you unto death, {02}{01}f.{05}{05}{05}
+
+@23.88
+{01}S{02}{ca}%6I can join your banner, but can you truly keep me in hand?{05}{05}{05}It has come to this. Very well! I will help Lord {02}{02}f.{05}{05}{05}I lack the gifts to win the realm... From now on I will help Lord {02}{02}f.{05}{05}{05}Very well... While the mountain stands, there will be firewood...{05}{05}{05}Is my dream shattered...? This is Heaven's will. I will bow to it.{05}{05}{05}Only Lord {02}{02}f can win Heaven's favor... I entrust my dream to you.{05}{05}{05}
+
+@23.89
+{01}S{02}{ca}%3I cannot die in peace until the Han is restored... I will follow him!{05}{05}{05}For the restoration of the Han, I gladly lend Lord {02}{02}f my strength.{05}{05}{05}My dream is to restore the Han... For that, I will do anything.{05}{05}{05}
+
+@23.90
+{01}S{02}{ca}%3I long for the people to live in peace and plenty... For that, I am glad to help you.{05}{05}{05}Perhaps Lord {02}{02}f can bring an age of peace. I entrust my dream to you.{05}{05}{05}If you promise to build a land where the people live in peace, I will gladly help you.{05}{05}{05}
+
+@23.91
+{01}S{02}{ca}%3If you ask me because you believe in my talent, then I, {02}{01}f, will surely help Lord {02}{02}f.{05}{05}{05}If you give me a chance to use my talents, I will gladly help you.{05}{05}{05}I have always wished to serve someone who truly values my abilities.{05}{05}{05}
+
+@23.92
+{01}S{02}{ca}%3Now is the time to lay the foundations of a thriving state. Let me use my talents.{05}{05}{05}A state that would long prosper needs talent like mine.{05}{05}{05}To master this chaotic age, strong cities matter most. I will do my utmost.{05}{05}{05}
+
+@23.93
+{01}S{02}{ca}%3If I serve Lord {02}{02}f, the state need fear no ruin.{05}{05}{05}To keep order in your lands, you need someone like me.{05}{05}{05}I too can keep your lands safe. Let me serve you.{05}{05}{05}
+
+@23.94
+{01}S{02}{ca}%4If you spare my life, I will accept anything.{05}{05}{05}Spare my life and I will do anything for you.{05}{05}{05}While the mountain stands, there will be firewood... I will bow to him for now...{05}{05}{05}Spare my life and I will... serve Lord {02}{02}f faithfully.{05}{05}{05}
+
+@23.95
+{01}S{02}{ca}%3...Very well. With Lord {02}{02}f and me joined, winning the realm is no longer a dream.{05}{05}{05}Together with Lord {02}{02}f, we may yet win the realm... Let us strive together.{05}{05}{05}I believe Lord {02}{02}f has what it takes to win the realm... I entrust my dream to him.{05}{05}{05}
+
+@23.96
+{01}S{02}{ca}%3To expand your lands you need talent like mine... I, {02}{01}f, will serve Lord {02}{02}f.{05}{05}{05}Victory and conquest are an officer's glory. Lord {02}{02}f, let me, {02}{01}f, join your campaign.{05}{05}{05}I, {02}{01}f, resolve to do my utmost to expand Lord {02}{02}f's power.{05}{05}{05}
+
+@23.97
+{01}S{02}{ca}%3You said that if I won merit, you would make me Grand General. Surely that was no jest.{05}{05}{05}Under Lord {02}{02}f I will win great deeds and bring honor to my ancestors.{05}{05}{05}If serving Lord {02}{02}f secures my standing... then I will gladly serve you.{05}{05}{05}
+
+@23.98
+{01}S{02}{ca}%3Whether Lord {02}{02}f is worth serving, I will judge once I am in service.{05}{05}{05}Only Lord {02}{02}f is worth laying down my life for. I will gladly serve him.{05}{05}{05}Lord {02}{02}f is the very master I have been seeking.{05}{05}{05}
+
+@23.99
+{01}S{02}{ca}%3I care little who would win the realm, but since you ask so earnestly, I have no reason to refuse.{05}{05}{05}I owe service to no one. But since Lord {02}{02}f wishes it so much, I will serve you.{05}{05}{05}I am little more than a hermit... Hmm... Still, let me lend Lord {02}{02}f a hand.{05}{05}{05}
+
+@23.100
+{01}S{02}{ca}%4Now that it has come to this, there is no use dwelling on it... I will follow Lord {02}{02}f.{05}{05}{05}...If saying yes saves my life... that is easy enough.{05}{05}{05}You never know when I might betray you. Ha ha...{05}{05}{05}Take care not to be bitten by the dog you feed...{05}{05}{05}
+
+@23.101
+{01}S{02}{ca}%4You would pardon me? I am most grateful. I swear to serve Lord {02}{02}f unto death.{05}{05}{05}You would pardon me, {02}{01}f...? To repay this kindness, I will serve unto death.{05}{05}{05}I never thought you would pardon an enemy like me...{05}{05}{05}To repay Lord {02}{02}f's kindness, I swear to serve Lord {02}{02}f unto death.{05}{05}{05}
+
+@23.102
+{05}{05}{04}{02}{01}k{04}=8{J23103}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}>%10{J23104}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}<%6{J23105}{05}{05}{05}{01}S{02}{ca}%10Words are useless. Just kill me.{05}{05}{05}It is no use. My family is still back home.{05}{05}{05}Ha ha... What a joke.{05}{05}{05}Captured, and then bow to the enemy? Never! Hmph! A warrior may be killed, but not shamed.{05}{05}{05}Enough! I have no wish to submit to you.{05}{05}{05}Bring me your own head and I will submit. Ha ha...{05}{05}{05}Enough talk. Just kill me.{05}{05}{05}You want me to submit...? Hmph, I will not listen to such insults.{05}{05}{05}To submit to you would shame my name forever... Just kill me.{05}{05}{05}The likes of you could never keep me in hand.{05}{05}{05}
+
+@23.103
+{01}S{02}{ca}%6You would take pride in subduing me? Utter nonsense!{05}{05}{05}If I bowed to you, I could never face my fallen comrades.{05}{05}{05}Hold your tongue... However dire things are, I will keep my pride.{05}{05}{05}I will never serve under you!{05}{05}{05}You want me to submit? ...Hmph, who do you think I am?{05}{05}{05}And if you were in my place, what would you do?{05}{05}{05}
+
+@23.104
+{01}S{02}{ca}%6A loyal vassal serves no second master. Surely Lord {02}{02}f understands...{05}{05}{05}Thank you for your concern, but I cannot betray my lord...{05}{05}{05}I would rather die than be branded a traitor.{05}{05}{05}I would rather die than leave a name stained forever.{05}{05}{05}Whatever happens, loyal service is a vassal's duty.{05}{05}{05}I will not live on in this world as a man without loyalty or honor.{05}{05}{05}
+
+@23.105
+{01}S{02}{ca}%6Even if you gave me all your wealth, I would have to think it over. Ha ha ha...{05}{05}{05}Why would I serve you? Just kill me!{05}{05}{05}Serving you would gain me nothing.{05}{05}{05}I have no wish to work for you.{05}{05}{05}I care nothing for duty to my lord, but I will not toil for you either.{05}{05}{05}Whatever you think of me, I will serve no one.{05}{05}{05}
+
+@23.106
+{05}{05}{04}{02}{01}{f6}{05}{05}{05}{05}{05}{05}
+
+@23.107
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J23108}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%70{J23108}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50{J23108}{05}{05}{05}{01}S{02}{ca}%3{C29}, I will be lenient this time. Go.{05}{05}{05}I will spare you this time. Learn from it, and never invade my lands again.{05}{05}{05}{C29}, I will spare you this time. Go.{05}{05}{05}
+
+@23.108
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J23109}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30For the sake of our friendship, {C11}, I will let it pass this time.{05}{05}{05}{01}S{02}{ca}%2{C11}, I will spare you this time.{05}{05}{05}I will spare you this time. Should we meet again, let it be under better terms.{05}{05}{05}
+
+@23.109
+{01}S{02}{ca}%2{C11}, I will spare you this time.{05}{05}{05}I will spare you this time. Should we meet again, let it be under better terms.{05}{05}{05}
+
+@23.110
+{05}{05}{04}{02}{01}{ea}{04}={02}{02}d{J23114}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J23111}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}>%10{J23112}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}<%6{J23113}{05}{05}{05}{01}S{02}{ca}%10Do not expect me to thank you for sparing my life.{05}{05}{05}I pity you, but the battlefield knows no mercy.{05}{05}{05}How rash... Such rashness will cost you your life one day...{05}{05}{05}You let me go...? Then I will not hold back.{05}{05}{05}Mercy to an enemy is cruelty to oneself... Why not kill me!?{05}{05}{05}I was ready to die. Do it... Eh? You are letting me go?{05}{05}{05}Next time I will have my revenge. Get your neck ready.{05}{05}{05}You were kind to free me today... But if you fall into my hands, I will show no mercy.{05}{05}{05}You beat me this time, but do not think you will win next time.{05}{05}{05}Naive thinking like yours will not let you live long.{05}{05}{05}
+
+@23.111
+{01}S{02}{ca}%6So calm... But joy often turns to sorrow. That day will be your end.{05}{05}{05}To be so insulted by you... This is too much. I will have my revenge.{05}{05}{05}I lost this time, but it will not happen again.{05}{05}{05}I lost this battle completely... But one day I will surpass you.{05}{05}{05}You are not as the rumors say, but a kind lord. I will not forget this.{05}{05}{05}You think too little of {02}{01}f...{05}{05}{05}
+
+@23.112
+{01}S{02}{ca}%6I will have my revenge. Hmph! Until we meet on the battlefield.{05}{05}{05}You are not as the rumors say, but a kind lord. I will not forget this.{05}{05}{05}I have long wished to meet Lord {02}{02}f, but not as an enemy... Well, then...{05}{05}{05}I do not know if I can ever repay this... But I will never forget today.{05}{05}{05}To think there is still a man like Lord {02}{02}f in such chaotic times...{05}{05}{05}Thank you... But I owe you nothing. Next time I will beat you.{05}{05}{05}
+
+@23.113
+{01}S{02}{ca}%6I will not let such treatment pass.{05}{05}{05}Ha ha ha... You will rue the day you let me live.{05}{05}{05}I will repay your mercy in blood. Ha ha ha...{05}{05}{05}You will pay dearly for treating me so.{05}{05}{05}You think I will thank you for letting me go? Ha ha ha...{05}{05}{05}A soft-hearted fool like you will die by my hand one day.{05}{05}{05}
+
+@23.114
+{01}S{02}{ca}%4I will come for your head. Wait for me.{05}{05}{05}Next time I will take your life. Enjoy what life you have left until then.{05}{05}{05}Do not fool yourself. You think this makes me forgive you?{05}{05}{05}Hmph... I want no pity from you... There is no greater shame!{05}{05}{05}
+
+@23.115
+{05}{05}{04}{02}{01}{f6}{05}{05}{05}{05}{05}{05}
+
+@23.116
+{05}{05}{04}{02}{01}d{04}=404{06}&{02}{02}d{04}=271{06}&{02}{d4}{04}=4{J23117}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=401{06}&{02}{02}d{04}=271{06}&{02}{d4}{04}=4{J23117}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=493{06}&{02}{02}d{04}=80Guan Yu... I sentence you... to death...{05}{05}{05}{05}{05}{04}{02}{01}d{04}=493{06}&{02}{02}d{04}=339Zhang Fei... I sentence you... to death...{05}{05}{05}{05}{05}{04}{02}{01}d{04}=80{06}&{02}{02}d{04}=493{J23118}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=80{06}&{02}{02}d{04}=339Zhang Fei... At least let me, at the end...{05}{05}{05}{05}{05}{04}{02}{01}d{04}=339{06}&{02}{02}d{04}=493{J23118}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=339{06}&{02}{02}d{04}=80{J23118}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=292{06}&{02}{02}d{04}=201{J23118}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=201{06}&{02}{02}d{04}=292{J23118}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=493{06}&{02}{02}d{04}=497Liu Feng... You... I sentence you to death!{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%70{J23119}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%70{J23119}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50{J23119}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{J23121}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%10{J23121}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%21{06}&{02}{02}{93}{04}{7b}%5{06}&{02}{c9}%50I will show you no mercy. Accept your punishment quietly.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%21{06}&{02}{02}{94}{04}{7d}%11{06}&{02}{c9}%50One like you must not be set loose like a tiger in the hills. Off with his head.{05}{05}{05}{01}S{02}{ca}%3{02}{02}f, behead that man.{05}{05}{05}He cannot be let go. Off with his head.{05}{05}{05}Off with {02}{02}f's head.{05}{05}{05}
+
+@23.117
+The moment has come at last. Cao Cao, prepare to die!{05}{05}{05}
+
+@23.118
+You... At least let me do it with my own hands...{05}{05}{05}
+
+@23.119
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{J23120}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%20{C11}, today I put duty above kin. Off with his head.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%20{C11}... I sentence you to death.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30{C11}, you are my friend. At least let me do it myself.{05}{05}{05}{01}S{02}{ca}%3Even you, {C11}, cannot be let go. Prepare yourself.{05}{05}{05}Even you, {C11}, cannot be let go. Prepare yourself.{05}{05}{05}It is the custom of war. Forgive me.{05}{05}{05}
+
+@23.120
+{01}S{02}{ca}%2Even you, {C11}, cannot be let go. Prepare yourself.{05}{05}{05}Even you, {C11}, cannot be let go. Prepare yourself.{05}{05}{05}
+
+@23.121
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%20{06}&{02}{c9}%50Off with your head. It will hang outside the walls for all to see.{05}{05}{05}{01}S{02}{ca}%2{C29}, I will show you the price of defying me.{05}{05}{05}{C29}, I will teach you what it costs to defy me.{05}{05}{05}
+
+@23.122
+{05}{05}{04}{02}{01}k{04}=8{J23123}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{06}&{02}{01}o{04}<%30{J23124}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%5{J23125}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}<%6{J23126}{05}{05}{05}{01}S{02}{ca}%10To think I would die here... Alas...{05}{05}{05}Hmph! To die so pitifully... Alas...{05}{05}{05}I am ready. Do it quickly.{05}{05}{05}Sooner or later someone will kill you for me.{05}{05}{05}Better this, perhaps, than to live on in shame.{05}{05}{05}Looking back, my life was a stormy one... I regret nothing. Do it quickly.{05}{05}{05}So my life is at its end... How short a man's life is!{05}{05}{05}Perhaps this is payment for the innocents I killed...{05}{05}{05}Now I end your wicked life. Go on ahead of me.{05}{05}{05}Has even Heaven forsaken me...{05}{05}{05}
+
+@23.123
+{01}S{02}{ca}%6Even if I die, others will carry on my will and strike you down.{05}{05}{05}To think one such as I would die here... Heaven is cruel indeed.{05}{05}{05}To die with my ambitions unfulfilled...{05}{05}{05}Go and apologize to the dead for me.{05}{05}{05}This is the fate of the defeated. Your day will come too...{05}{05}{05}I underestimated your strength...{05}{05}{05}
+
+@23.124
+{01}S{02}{ca}%2Glory fades in an instant... Was this my destiny all along...{05}{05}{05}Who since ancient times has not died... Even a flower is lovely as it falls.{05}{05}{05}
+
+@23.125
+{01}S{02}{ca}%6You should be proud that {02}{01}f dies by your hand.{05}{05}{05}I fought and lost. I have no regrets in this life.{05}{05}{05}I had hoped to die on the battlefield... I never thought...{05}{05}{05}I, {02}{01}f, will end it myself.{05}{05}{05}Behold how {02}{01}f faces death!{05}{05}{05}To lose to you, of all people... How fate mocks us.{05}{05}{05}
+
+@23.126
+{01}S{02}{ca}%6Out of my way! I do not want to die yet.{05}{05}{05}Do not kill me... I can surely be of use to you.{05}{05}{05}I will do anything. Please spare my life.{05}{05}{05}You would kill me? Heartless brute!{05}{05}{05}What could you gain by taking my life... Please reconsider.{05}{05}{05}I beg you, spare my life.{05}{05}{05}
+
+@23.127
+{02}{01}f has become a vassal of {02})e.{05}{05}{05}
+
+@23.128
+{02}{01}f has been released by {02})e.{05}{05}{05}
+
+@23.129
+{02}{01}f has been killed by {02})e.{05}{05}{05}
+
+@23.130
+The force of {02})e has been destroyed. {02})e vanishes from history.{05}{05}{05}
+
+@23.131
+The famed {02})e has vanished like smoke...{05}{05}{05}
+
+@23.132
+{01}S{02}{ca}%2Victory is ours! Raise a cheer!{05}{05}{05}We have beaten {02})e's army and taken {02}=e!{05}{05}{05}
+
+@23.133
+{01}S{02}{ca}%2Victory is ours! Raise a cheer!{05}{05}{05}We have driven off {02})e's army and held {02}=e! Well fought, all of you!{05}{05}{05}
+
+@23.134
+1st in Merit  %8s  Merit: %5d{05}{05}{05}
+
+@23.135
+2nd in Merit  %8s  Merit: %5d{05}{05}{05}
+
+@23.136
+3rd in Merit  %8s  Merit: %5d{05}{05}{05}
+
+@23.137
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J23138}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J23139}{05}{05}{05}First in merit is Lord {02}{02}f. Thank you for helping us take {02}=e.{05}{05}{05}
+
+@23.138
+First in merit, I hear, is {02}{01}f.{05}{05}{05}
+
+@23.139
+{05}{05}{04}{02}{02}{96}{04}{7d}%5{06}&{02}{02}{b3}{06}&{02}{c9}%30First in merit is {C11}. You were fierce beyond compare, like a god of war.{05}{05}{05}{05}{05}{04}{02}{02}{96}{04}{7d}%5{06}&{02}{c9}%30First in merit is {C11}. None can match your valor in driving off the enemy.{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7d}%8{06}&{02}{02}s{04}{7d}%91{06}&{02}{c9}%30First in merit is {C11}. Your foresight rivals that of Zhang Liang of old.{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7b}%7{06}&{02}{02}s{04}{7d}%91{06}&{02}{c9}%30First in merit is {C11}. Your foresight rivals that of Chen Ping of old.{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%81{06}&{02}{01}p{04}{7d}%81{06}&{02}{c9}%30First in merit is {C11}. Your keen wit decided the battle; your command was near divine.{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%95{06}&{02}{c9}%30Highest in merit is {C11}. Strategy worthy of Sun Wu won us the day.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{06}&{02}{c9}%30First in merit is {C11}. Your fierce fighting is on everyone's lips.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{06}&{02}{c9}%30First in merit is {C11}. The enemy scattered before your bravery.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}s{04}{7d}%81{06}&{02}{01}{94}{04}{7d}%11{06}&{02}{c9}%30First in merit is {C11}. Your generalship is no less than the great Han Xin's.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}s{04}{7d}%81{06}&{02}{c9}%30First in merit is {C11}. Your clever ploys and bold sweep across the field were splendid.{05}{05}{05}{01}S{02}{ca}%2First in merit is {C11}. We drove off {02})e's army thanks to your hard fighting.{05}{05}{05}First in merit is {C11}. Without your efforts, there would be no victory.{05}{05}{05}
+
+@23.140
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J23141}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J23142}{05}{05}{05}First in merit is Lord {02}{02}f. We drove off {02})e's army thanks to Lord {02}{02}f's hard fighting.{05}{05}{05}
+
+@23.141
+First in merit, I hear, is {02}{01}f.{05}{05}{05}
+
+@23.142
+{05}{05}{04}{02}{02}{96}{04}{7d}%5{06}&{02}{02}{b3}{06}&{02}{c9}%30First in merit is {C11}. You were fierce beyond compare, like a god of war.{05}{05}{05}{05}{05}{04}{02}{02}{96}{04}{7d}%5{06}&{02}{c9}%30First in merit is {C11}. None can match your valor in driving off the enemy.{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7d}%8{06}&{02}{02}s{04}{7d}%91{06}&{02}{c9}%30First in merit is {C11}. Your foresight rivals that of Zhang Liang of old.{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7b}%7{06}&{02}{02}s{04}{7d}%91{06}&{02}{c9}%30First in merit is {C11}. Your foresight rivals that of Chen Ping of old.{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%81{06}&{02}{01}p{04}{7d}%81{06}&{02}{c9}%30First in merit is {C11}. Your keen wit decided the battle; your command was beyond divine.{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%95{06}&{02}{c9}%30First in merit is {C11}. We owe this victory to strategy worthy of Sun Wu.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{06}&{02}{c9}%30First in merit is {C11}. The whole world praises your fierce fighting.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{06}&{02}{c9}%30First in merit is {C11}. The enemy scattered before your bravery.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}s{04}{7d}%81{06}&{02}{01}{94}{04}{7d}%11{06}&{02}{c9}%30First in merit is {C11}. Your generalship is no less than the great Han Xin's.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}s{04}{7d}%81{06}&{02}{c9}%30First in merit is {C11}. Your clever ploys and bold sweep across the field were splendid.{05}{05}{05}{01}S{02}{ca}%2First in merit is {C11}. We drove off {02})e's army thanks to your hard fighting.{05}{05}{05}First in merit is {C11}. Without your efforts, there would be no victory.{05}{05}{05}
+
+@23.143
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J23144}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J23145}{05}{05}{05}Fighting with all we had was worth it in the end.{05}{05}{05}
+
+@23.144
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50In war, one must put life and death out of mind.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{01}{b3}{06}&{02}{c9}%50With my valor, what other result could there be?{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{01}{93}{04}{7b}%9{06}&{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50I am truly glad we took the city.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{01}{93}{04}>%9{06}&{02}{c9}%50I am glad we achieved our strategic goal.{05}{05}{05}{01}S{02}{ca}%2Taking {02}=e is a blessing for our state.{05}{05}{05}Only fighting with all we have brings results.{05}{05}{05}
+
+@23.145
+{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%30Your praise is my honor. Only fighting to the death has meaning.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50In war, one must put life and death out of mind.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{01}{b3}{06}&{02}{c9}%50With my valor, it was bound to end this way.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{01}{93}{04}{7b}%9{06}&{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50It is an honor to meet your expectations.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{01}{93}{04}>%9{06}&{02}{c9}%50To meet my lord's hopes is the greatest honor.{05}{05}{05}{01}S{02}{ca}%2Having helped you take {02}=e, I could die content.{05}{05}{05}Only fighting with all we have brings results.{05}{05}{05}
+
+@23.146
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J23147}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=339{06}&{02}{c9}%50{J23149}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J23148}{05}{05}{05}Not at all, not at all. {02})e's army was nothing.{05}{05}{05}
+
+@23.147
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50In war, one must put life and death out of mind.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{01}{b3}{06}&{02}{c9}%50With my valor, it was bound to end this way.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{01}{93}{04}{7b}%9{06}&{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50I am truly glad we held the city.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{01}{93}{04}>%9{06}&{02}{c9}%50I am honored to have held the city.{05}{05}{05}{01}S{02}{ca}%2Only fighting with all we have brings results.{05}{05}{05}Having kept {02}=e from the enemy, I could die content.{05}{05}{05}
+
+@23.148
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50Only by fighting with no thought for one's life is victory won.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{01}{b3}{06}&{02}{c9}%50With my valor, it was bound to end this way.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{01}{93}{04}{7b}%9{06}&{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50It is a great honor to fulfill your wishes.{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{01}{93}{04}>%9{06}&{02}{c9}%50To meet my lord's hopes is the greatest joy.{05}{05}{05}{01}S{02}{ca}%2Only fighting with all we have brings results.{05}{05}{05}Having helped you defend {02}=e, I could die content.{05}{05}{05}
+
+@23.149
+Let an army like {02})e's come whenever it likes! Ha ha ha!{05}{05}{05}
+
+@23.150
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J23151}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J23152}{05}{05}{05}Second in merit is Lord {02}{02}f. Thank you for your help.{05}{05}{05}
+
+@23.151
+I hear I am second in merit.{05}{05}{05}
+
+@23.152
+Second in merit is {C11}. Well fought.{05}{05}{05}
+
+@23.153
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J23154}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J23155}{05}{05}{05}Second in merit is Lord {02}{02}f. Thank you for your help.{05}{05}{05}
+
+@23.154
+It seems I am second in merit.{05}{05}{05}
+
+@23.155
+Second in merit is {C11}. Well fought.{05}{05}{05}
+
+@23.156
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J23157}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J23158}{05}{05}{05}I am glad to have been of service.{05}{05}{05}
+
+@23.157
+If there is another battle, I will try twice as hard.{05}{05}{05}
+
+@23.158
+Ha ha!{05}{05}{05}
+
+@23.159
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J23160}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J23161}{05}{05}{05}I am glad to have been of service.{05}{05}{05}
+
+@23.160
+I am truly glad we held {02}=e.{05}{05}{05}
+
+@23.162
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J23163}{05}{05}{05}This time I can go home with my head held high.{05}{05}{05}
+
+@23.163
+{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{c9}%50Next battle, I will surely...{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50I nearly took first honors...{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%30{C11}, you fought so well. I am no match for you.{05}{05}{05}{01}S{02}{ca}%2As expected of you, {C11}. I will not lose to you either.{05}{05}{05}Well done, {C11}.{05}{05}{05}
+
+@23.164
+Now, let us leave the field and enter {02}=e.{05}{05}{05}
+
+@23.165
+{05}{05}{04}{02}{01}k{04}=8{J23166}{05}{05}{05}The battle to defend {02}=e is over. Let me report each officer's merits.{05}{05}{05}
+
+@23.166
+I have kept careful note of everyone's merits in the defense of {02}=e.{05}{05}{05}
+

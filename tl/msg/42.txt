@@ -1,0 +1,201 @@
+@42.0
+{0a}Change the face.{05}{05}{05}
+
+@42.1
+{0a}Change the growth type.{05}{05}{05}
+
+@42.2
+{0a}Change the strategic tendency.{05}{05}{05}
+
+@42.3
+{0a}Change the personnel tendency.{05}{05}{05}
+
+@42.4
+{0a}Enter the WAR value.{05}{05}{05}
+
+@42.5
+{0a}Enter the INT value.{05}{05}{05}
+
+@42.6
+{0a}Enter the POL value.{05}{05}{05}
+
+@42.7
+{0a}Enter the CHA value.{05}{05}{05}
+
+@42.8
+{0a}Enter the Compatibility value.{05}{05}{05}
+
+@42.9
+{0a}Enter the Duty value.{05}{05}{05}
+
+@42.10
+{0a}Enter the Ambition value.{05}{05}{05}
+
+@42.11
+{0a}Enter the Composure value.{05}{05}{05}
+
+@42.12
+{0a}Enter the Brave value.{05}{05}{05}
+
+@42.13
+{0a}Enter the Life Span value.{05}{05}{05}
+
+@42.14
+{0a}Enter the Deeds value.{05}{05}{05}
+
+@42.15
+{0a}Enter the Fame value.{05}{05}{05}
+
+@42.16
+{0a}Enter the Wages value.{05}{05}{05}
+
+@42.17
+{0a}Enter the number of troops.{05}{05}{05}
+
+@42.18
+{0a}Enter the Drill value.{05}{05}{05}
+
+@42.19
+{0a}Enter the Loyalty value.{05}{05}{05}
+
+@42.20
+{0a}Enter the years of service.{05}{05}{05}
+
+@42.21
+{0a}Enter the money held.{05}{05}{05}
+
+@42.22
+{0a}Enter the Influence value.{05}{05}{05}
+
+@42.23
+{0a}Set the skills.{05}{05}{05}
+
+@42.24
+{0a}Set the equipment.{05}{05}{05}
+
+@42.25
+Select an officer to edit.{05}{05}{05}
+
+@42.26
+{0a}Change the face.{05}{05}{05}
+
+@42.27
+{0a}Show the previous page.{05}{05}{05}
+
+@42.28
+{0a}Show the next page.{05}{05}{05}
+
+@42.29
+{0a}Enter the Land value.{05}{05}{05}
+
+@42.30
+{0a}Enter the Land maximum.{05}{05}{05}
+
+@42.31
+{0a}Enter the Commerce value.{05}{05}{05}
+
+@42.32
+{0a}Enter the Commerce maximum.{05}{05}{05}
+
+@42.33
+{0a}Enter the Safety value.{05}{05}{05}
+
+@42.34
+{0a}Enter the Tech value.{05}{05}{05}
+
+@42.35
+{0a}Enter the Defense value.{05}{05}{05}
+
+@42.36
+{0a}Enter the gold.{05}{05}{05}
+
+@42.37
+{0a}Enter the Food.{05}{05}{05}
+
+@42.38
+{0a}Enter the Population.{05}{05}{05}
+
+@42.39
+{0a}Enter the Reserves.{05}{05}{05}
+
+@42.40
+{0a}Change the product.{05}{05}{05}
+
+@42.41
+{0a}Change the feature.{05}{05}{05}
+
+@42.42
+{0a}Set whether a merchant is present.{05}{05}{05}
+
+@42.43
+Select a city to edit.{05}{05}{05}
+
+@42.44
+Select the officer holding the item. (Stats are those of Scenario 1.){05}{05}{05}
+
+@42.45
+{0a}Write the chronology to a text file.{05}{05}{05}
+
+@42.46
+Yuan Shao crushed his rival Gongsun Zan and marched south. Facing him was Cao Cao, grown strong as keeper of the Emperor. They met at Baima.{05}{05}{05}
+
+@42.47
+Cao Cao won at Baima, but Yuan Shao still held the upper hand. Cao Cao drew up his army at Guandu to meet him. The decisive battle between the two great powers had come.{05}{05}{05}
+
+@42.48
+Master of the north, Cao Cao turned south. Liu Biao died and his heir Liu Cong surrendered. Liu Bei fled to Jiangling, and Cao Cao gave chase before he could take it.{05}{05}{05}
+
+@42.49
+Recovered from Chibi, Cao Cao marched again. His first goal was Hanzhong, a base for taking Shu. Its prefect Zhang Lu met him at Yangping Pass.{05}{05}{05}
+
+@42.50
+Liu Bei took Hanzhong from Cao Cao, and Guan Yu marched from Jingzhou on Xuchang. Cao Cao allied with Sun Quan and sent Yu Jin and Pang De against him.{05}{05}{05}
+
+@42.51
+After Sun Jian's death, Sun Ce languished under Yuan Shu. Needing his own army, he pawned the Imperial Seal for troops and attacked Liu Yao's Niuzhu.{05}{05}{05}
+
+@42.52
+With Yuan Shao beaten, Cao Cao marched south. Liu Cong surrendered and Cao Cao turned on Wu. Wu was split between surrender and war, but Sun Quan resolved to fight.{05}{05}{05}
+
+@42.53
+Sun Quan won at Chibi, but lost Jingzhou to guile. As he moved to retake it, Cao Cao struck with 400,000 men, and Wu met him at Ruxu.{05}{05}{05}
+
+@42.54
+Liu Bei took Shu but kept Jingzhou. His patience gone, Sun Quan sent Lu Meng against Guan Yu. On Lu Xun's advice, Lu Meng feigned illness to lull Guan Yu.{05}{05}{05}
+
+@42.55
+Enraged by Guan Yu's death, Liu Bei marched on Wu. Then Zhang Fei was killed too. With Wu in peril, Sun Quan entrusted all to the little-known Lu Xun.{05}{05}{05}
+
+@42.56
+Furious at his father's murder, Cao Cao marched on Xuzhou, killing the innocent. Tao Qian was helpless, and Liu Bei came to his aid.{05}{05}{05}
+
+@42.57
+Liu Bei won Zhuge Liang with three visits, but Cao Cao's mighty army was closing in. Guan Yu and Zhang Fei resented the untried Kongming given command.{05}{05}{05}
+
+@42.58
+After Chibi, Liu Bei took Nanjun and, on Ma Liang's advice, marched on four southern commanderies. Han Xuan of Changsha sent the old Huang Zhong against him.{05}{05}{05}
+
+@42.59
+After Chibi, Liu Bei followed Kongming's plan to divide the realm in three and marched on Shu with Pang Tong. Liu Zhang's general Zhang Ren swore to hold it.{05}{05}{05}
+
+@42.60
+Cao Cao left Xiahou Yuan in Hanzhong. Liu Bei, master of Shu, attacked with Zhang Fei, Zhao Yun and the old Huang Zhong and Yan Yan. A fierce battle began.{05}{05}{05}
+
+@42.61
+As Liu Bei took Hanzhong, Guan Yu built beacons against Wu and attacked Cao Ren at Fancheng. Alarmed, Cao Cao sent Yu Jin and Pang De to his aid.{05}{05}{05}
+
+@42.62
+Angered by Dong Zhuo's tyranny, Cao Cao, Yuan Shao and Sun Jian allied against him. When Hua Xiong fell to Guan Yu, Lu Bu took the field.{05}{05}{05}
+
+@42.63
+Wang Yun's chain plan led Lu Bu to kill Dong Zhuo. But Wang Yun punished Dong Zhuo's men so harshly that Li Jue and Guo Si attacked Chang'an. Lu Bu rode out.{05}{05}{05}
+
+@42.64
+Cao Cao led his whole army on Xuzhou to avenge his father. Meanwhile Lu Bu, beaten by Li Jue and Guo Si, took Puyang. Cao Cao rushed back to face him.{05}{05}{05}
+
+@42.65
+Cao Cao struck again, retook Puyang and drove Lu Bu to Dingtao. But Cao Cao would not let him off so easily and gave chase. A final clash loomed.{05}{05}{05}
+
+@42.66
+Beaten and homeless, Lu Bu joined Liu Bei, then took Xuzhou in his absence. Cao Cao and Liu Bei attacked together, and Lu Bu, trapped in Xiapi, faced his end.{05}{05}{05}
+

@@ -1,0 +1,480 @@
+@37.0
+{0a}Confirm the input{05}{05}{05}
+
+@37.1
+{0a}Close the dialog{05}{05}{05}
+
+@37.2
+{0a}Cancel{05}{05}{05}
+
+@37.3
+Stop selecting.{0a}Stop selecting.{05}{05}{05}
+
+@37.4
+View the officer's deeds in history.{0a}View biography{05}{05}{05}
+
+@37.5
+View the skills the officer has learned.{0a}View skills{05}{05}{05}
+
+@37.6
+View the arms the officer has.{0a}View arms{05}{05}{05}
+
+@37.7
+View the items the officer holds.{0a}View items{05}{05}{05}
+
+@37.8
+{0a}Strategy command done{05}{05}{05}
+
+@37.9
+{0a}Strategy command not done{05}{05}{05}
+
+@37.10
+{0a}List the officers of this city{05}{05}{05}
+
+@37.11
+{0a}List the cities of the force{05}{05}{05}
+
+@37.12
+{0a}List the officers of the force{05}{05}{05}
+
+@37.13
+{0a}List the arms that can be produced{05}{05}{05}
+
+@37.14
+{0a}The force supporting Emperor Xian{05}{05}{05}
+
+@37.15
+{0a}View city information{05}{05}{05}
+
+@37.16
+{0a}View force information{05}{05}{05}
+
+@37.17
+{0a}Show the city where {02}{01}f is{05}{05}{05}
+
+@37.18
+{0a}Show city products{05}{05}{05}
+
+@37.19
+{0a}Display city products{05}{05}{05}
+
+@37.20
+{0a}Show cities with merchants{05}{05}{05}
+
+@37.21
+{0a}Show cities celebrating a bounty{05}{05}{05}
+
+@37.22
+{0a}Show cities struck by plague{05}{05}{05}
+
+@37.23
+{0a}Show cities struck by locusts{05}{05}{05}
+
+@37.24
+{0a}Show cities struck by typhoons{05}{05}{05}
+
+@37.25
+{0a}Show cities struck by floods{05}{05}{05}
+
+@37.26
+{0a}Show cities struck by blizzards{05}{05}{05}
+
+@37.27
+{0a}Show or hide roads{05}{05}{05}
+
+@37.28
+{0a}Unit has acted{05}{05}{05}
+
+@37.29
+{0a}Unit has not acted{05}{05}{05}
+
+@37.30
+Choose the plots to use in field and siege battles.{05}{05}{05}
+
+@37.31
+Store a plot chosen from the plot list.{0a}Store the chosen plot{05}{05}{05}
+
+@37.32
+Remove the chosen plot from storage.{0a}Remove the chosen plot from storage.{05}{05}{05}
+
+@37.33
+List of plots that can be chosen.{0a}List of plots that can be chosen.{05}{05}{05}
+
+@37.34
+Chosen plots are stored here and can be used in field and siege battles.{0a}Stored plots{05}{05}{05}
+
+@37.35
+Confirm the plot selection.{0a}Confirm the plot selection.{05}{05}{05}
+
+@37.36
+For each unit, choose direct orders or delegation.{05}{05}{05}
+
+@37.37
+Let the unit act on its own.{0a}Let the unit act on its own.{05}{05}{05}
+
+@37.38
+Give the unit's orders directly.{0a}Give the unit's orders directly.{05}{05}{05}
+
+@37.39
+Delegate all units.{0a}Delegate all units.{05}{05}{05}
+
+@37.40
+Give all units' orders directly.{0a}Give all units' orders directly.{05}{05}{05}
+
+@37.41
+Carry out individual actions.{0a}Carry out individual actions.{05}{05}{05}
+
+@37.42
+Choose how to deal with captured officers.{0a}{05}{05}{05}
+
+@37.43
+Hire the captive as an officer. The captive may refuse.{0a}Hire captive{05}{05}{05}
+
+@37.44
+Release the captive, who returns to the old force or becomes a Ronin.{0a}Release captive{05}{05}{05}
+
+@37.45
+Behead the captive. The captive dies.{0a}Behead captive{05}{05}{05}
+
+@37.46
+Decide how to treat the officer who came to serve.{05}{05}{05}
+
+@37.47
+Accept the request to serve and add the officer to the force.{0a}Accept service{05}{05}{05}
+
+@37.48
+Refuse the request to serve; the officer stays a Ronin.{0a}Refuse service{05}{05}{05}
+
+@37.49
+Offer no opinion and leave it to the ruler.{0a}No advice{05}{05}{05}
+
+@37.50
+{0a}Choose a force on the map{05}{05}{05}
+
+@37.51
+{0a}Choose a force from the list{05}{05}{05}
+
+@37.52
+{0a}Choose a city on the map{05}{05}{05}
+
+@37.53
+{0a}Choose a city from the list{05}{05}{05}
+
+@37.54
+{0a}Short display time{05}{05}{05}
+
+@37.55
+{0a}Normal display time{05}{05}{05}
+
+@37.56
+{0a}No display time limit{05}{05}{05}
+
+@37.57
+{0a}Play background music{05}{05}{05}
+
+@37.58
+{0a}Turn off background music{05}{05}{05}
+
+@37.59
+{0a}Play sound effects{05}{05}{05}
+
+@37.60
+{0a}Turn off sound effects{05}{05}{05}
+
+@37.61
+{0a}Show battle animations{05}{05}{05}
+
+@37.62
+{0a}Hide battle animations{05}{05}{05}
+
+@37.64
+{01}S{02}{ca}%2{C11}, my death draws near. Whatever it takes, please extend my life.{05}{05}{05}I hear you know a secret way to lengthen a life. I still have much left undone. Please extend my life.{05}{05}{05}
+
+@37.65
+{01}S{02}{ca}%2{C11}, my death draws near. Whatever it takes, please extend my life.{05}{05}{05}I hear you know a secret way to lengthen a life. I still have much left undone. Please extend my life.{05}{05}{05}
+
+@37.67
+{01}S{02}{ca}%2Even if you ask it, it is no use. When the King of Hell calls you at the third watch, who dares keep you until the fifth?{05}{05}{05}Even your words are of no use. This is Heaven's will. There is one way, but it is beyond mortal power.{05}{05}{05}
+
+@37.68
+{01}S{02}{ca}%2Even for you, it cannot be done. How could a mortal alter a fate already fixed?{05}{05}{05}Even for you, it cannot be done. This is Heaven's will. There is one way, but it is beyond mortal power.{05}{05}{05}
+
+@37.70
+{01}S{02}{ca}%3Even the law yields to mercy, and Heaven loves to spare life! Please help me.{05}{05}{05}You are the only one I can ask for this. I beg you!{05}{05}{05}Only you can do this! I beg you!{05}{05}{05}
+
+@37.71
+{01}S{02}{ca}%3Even the law yields to mercy, and Heaven loves to spare life! I beg you!{05}{05}{05}You are the only one I can ask for this. Please, I beg you!{05}{05}{05}Please do not cling to the rules. You must help me!{05}{05}{05}
+
+@37.73
+{01}S{02}{ca}%3Very well. I cannot simply stand by and let you die. But this will cost a good deal of money.{05}{05}{05}You have persuaded me. I have no reason left to refuse. But this will cost a good deal of money.{05}{05}{05}Hmm... You leave me no choice. But you must tell no one of this. And it will cost a good deal of money...{05}{05}{05}
+
+@37.74
+{01}S{02}{ca}%3...Very well. I cannot simply stand by and let you die. But this will cost a good deal of money.{05}{05}{05}You have persuaded me. I have no reason left to refuse. But this will cost a good deal of money.{05}{05}{05}Hmm... You really leave me no choice. Tell no one of this, whatever happens. And it will cost a good deal of money...{05}{05}{05}
+
+@37.75
+It needs %d gold (Money: %d).{0a}Hold the life-extending ritual?{05}{05}{05}
+
+@37.77
+{01}S{02}{ca}%2Let us begin. Please lie down there.{0a}{0a}......{0a}......{0a}{0a}...Good. Now we will hold the ritual to extend your life.{05}{05}{05}Then let us prepare at once.{0a}{0a}......{0a}......{0a}{0a}...Good. The ritual begins now.{05}{05}{05}
+
+@37.78
+{01}S{02}{ca}%2Well then, please lie down there.{0a}{0a}......{0a}......{0a}{0a}...Good. Now the ritual to extend your life begins.{05}{05}{05}Then let us prepare at once.{0a}{0a}......{0a}......{0a}{0a}...Good. The ritual begins now.{05}{05}{05}
+
+@37.79
+The life-extending ritual went well. {02}{01}f's life has been lengthened.{05}{05}{05}
+
+@37.81
+{05}{05}{04}{02}{02}{ed}{04}<%10000{J37082}{05}{05}{05}{01}S{02}{ca}%2I see. That is fine too.{05}{05}{05}I see. That is fine too. If that is your decision, I have no objection.{05}{05}{05}
+
+@37.82
+{01}S{02}{ca}%2I am sorry, but you do not have enough gold. Forgive me. Come back when you have enough.{05}{05}{05}You do not have enough gold. Then there is nothing I can do. Come back when you have it.{05}{05}{05}
+
+@37.83
+{05}{05}{04}{02}{02}{ed}{04}<%10000{J37084}{05}{05}{05}{01}S{02}{ca}%2I see. That is fine too.{05}{05}{05}I see. That is fine too. If that is your decision, I have no objection.{05}{05}{05}
+
+@37.84
+{01}S{02}{ca}%2You do not have enough gold. There is nothing I can do. Come back when you have it.{05}{05}{05}I am sorry, but you do not have enough gold. Forgive me. Come back once you have enough.{05}{05}{05}
+
+@37.86
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}|{02}{ce}{02}{01}{02}{02}{J37087}{05}{05}{05}{01}S{02}{ca}%2I hear you can foresee when a person's time will come. Would you tell me who is nearest to death?{05}{05}{05}I hear you can foresee when a person's time will come. Can you tell me whose death is near?{05}{05}{05}
+
+@37.87
+{01}S{02}{ca}%2I hear you can foresee when a person's time will come. Can you tell me whose death is near?{05}{05}{05}I hear you can foresee when a person's time will come. Can you tell me whose death draws near?{05}{05}{05}
+
+@37.88
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}|{02}{ce}{02}{01}{02}{02}{J37089}{05}{05}{05}{01}S{02}{ca}%2I hear you can foresee when a person's time will come. Can you tell me whose death is near?{05}{05}{05}I hear you can foresee when a person's time will come. Could you tell me whose death draws near?{05}{05}{05}
+
+@37.89
+{01}S{02}{ca}%2I hear you can foresee when a person's time will come. Could you tell me whose death draws near?{05}{05}{05}I hear you can foresee when a person's time will come. Could you tell me who will die soon?{05}{05}{05}
+
+@37.91
+{01}S{02}{ca}%2It can be done, but even if you knew, nothing could be changed. We can only live our limited lives well.{05}{05}{05}And what if you knew? Our fate is set by Heaven. We can only obey it.{05}{05}{05}
+
+@37.92
+{01}S{02}{ca}%2It can be done, but what good is knowing? We can only live our limited lives well.{05}{05}{05}And what if you knew? Our fate is set by Heaven. We can only obey it.{05}{05}{05}
+
+@37.94
+{01}S{02}{ca}%2Yet nothing is harder to bear than losing those dear to us. Is it not enough to serve them loyally while they still live?{05}{05}{05}I understand what you mean, and that is why I want to know all the more. If death cannot be escaped, I would like to know how long I have left, so I can plan more while I still live.{05}{05}{05}
+
+@37.95
+{01}S{02}{ca}%2Yet nothing is harder to bear than losing those dear to us. Is it not enough to serve them loyally while they still live?{05}{05}{05}I understand what you mean, and that is why I want to know all the more. If death cannot be escaped, I would like to know how long I have left, so I can plan more while I still live.{05}{05}{05}
+
+@37.97
+{05}{05}{04}{02}{d9}{02}{03}{J37098}{05}{05}{05}{01}S{02}{ca}%2Very well. Since you insist, let me cast a reading.{0a}......{0a}......{0a}It seems no one's death is near.{05}{05}{05}Since you insist, I cannot refuse. Let me work it out.{0a}......{0a}......{0a}Hmm, it seems no officer's days are running out.{05}{05}{05}
+
+@37.98
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J37100}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J37099}{05}{05}{05}{01}S{02}{ca}%2Very well. Since it has come to this, I will cast a reading.{0a}......{0a}......{0a}Th-this is... {02}{03}f of {02}=e will die soon!{05}{05}{05}Since you insist, I cannot refuse. Let me work it out.{0a}......{0a}......{0a}What! The end of {02}{03}f of {02}=e is near.{05}{05}{05}
+
+@37.99
+{01}S{02}{ca}%2All right. Since you insist, let me cast a reading.{0a}......{0a}......{0a}Th-this is... Your own death is near!{05}{05}{05}Since you insist, I cannot refuse. Let me work it out.{0a}......{0a}......{0a}What! Your own end is near.{05}{05}{05}
+
+@37.100
+{01}S{02}{ca}%2V-very well. Since you insist, let me cast a reading.{0a}......{0a}......{0a}Just as I feared... My own death is near...{05}{05}{05}Since you insist, I cannot refuse. Let me work it out.{0a}......{0a}......{0a}Just as I feared... My own death is near...{05}{05}{05}
+
+@37.101
+{05}{05}{04}{02}{d9}{02}{03}{J37102}{05}{05}{05}{01}S{02}{ca}%2Very well. Since you insist, I will try a divination...{0a}......{0a}......{0a}It seems no one's death is near.{05}{05}{05}Since you say so, I cannot refuse. I will try a divination...{0a}......{0a}......{0a}Hmm, no officer's days seem to be running out yet.{05}{05}{05}
+
+@37.102
+{05}{05}{04}{02}{02}d{04}={02}{03}d{J37103}{05}{05}{05}{01}S{02}{ca}%2Very well. Since you insist, I will try a divination...{0a}......{0a}......{0a}Oh, oh no... {02}{03}f of {02}=e will die soon!{05}{05}{05}Since you say so, I cannot refuse. I will try a divination...{0a}......{0a}......{0a}I never imagined... The days of {02}{03}f of {02}=e are running out!{05}{05}{05}
+
+@37.103
+{01}S{02}{ca}%2Very well. Since you insist, I will try a divination...{0a}......{0a}......{0a}Oh, oh no... Your own death is near!{05}{05}{05}Since you say so, I cannot refuse. I will try a divination...{0a}......{0a}......{0a}I never imagined! Your own days are running out!{05}{05}{05}
+
+@37.104
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J37105}{05}{05}{05}{01}S{02}{ca}%2{C11}, I have lately heard some troubling news.{05}{05}{05}{C11}, you are just in time. I have something to ask you.{05}{05}{05}
+
+@37.105
+{01}S{02}{ca}%2{C11}, I have lately heard some troubling news.{05}{05}{05}{C11}, you are just in time. I have something to ask you.{05}{05}{05}
+
+@37.106
+{01}S{02}{ca}%2What is it?{05}{05}{05}What is the matter?{05}{05}{05}
+
+@37.107
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J37109}{05}{05}{05}{01}S{02}{ca}%2{C37108} {C32} is openly airing grievances against me. Have you heard anything?{05}{05}{05}They say {C32} is showing discontent with me. Do you know anything about it?{05}{05}{05}
+
+@37.108
+{05}{05}{04}{02}{01}{93}{04}{7d}%8{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%81{06}&{02}{c9}%30I hate to believe it, but{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{ce}{02}{01}{02}{03}{06}&{02}{c9}%30I do not wish to be suspicious, but{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30I do not wish to be suspicious, but{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6I have heard that{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%81{06}&{02}{c9}%30What an ungrateful wretch.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30I wonder if it is true, but{05}{05}{05}This is unforgivable.{05}{05}{05}
+
+@37.109
+{01}S{02}{ca}%2{C37110} {C32} is openly airing grievances against me. Have you heard anything?{05}{05}{05}They say {C32} is showing discontent with me. Do you know anything about it?{05}{05}{05}
+
+@37.110
+{05}{05}{04}{02}{01}{93}{04}{7d}%8{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%81{06}&{02}{c9}%30I hate to believe it, but{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{ce}{02}{01}{02}{03}{06}&{02}{c9}%30I do not wish to be suspicious, but{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30I do not wish to be suspicious, but{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6I have heard that{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%81{06}&{02}{c9}%30What an ungrateful wretch.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30I wonder if it is true, but{05}{05}{05}This is unforgivable.{05}{05}{05}
+
+@37.111
+How will you answer {02}{01}f?{05}{05}{05}
+
+@37.112
+Slander{05}{05}{05}
+
+@37.113
+Deny{05}{05}{05}
+
+@37.114
+Evade{05}{05}{05}
+
+@37.115
+{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30Sadly, it is true. He has voiced his discontent with you to me as well.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%30Most regrettably, I have heard of this too.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30So you know too. It is true. He has voiced his discontent with you to me as well.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%30So you know too. I have heard of it as well.{05}{05}{05}It is true. I once saw {C32} blurt out the truth while drunk.{05}{05}{05}
+
+@37.116
+{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%81{06}&{02}{c9}%30Forgive my bluntness, but I do not believe {C32} would say such things. Please do not punish {C32} on the strength of idle rumors.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30Forgive my bluntness, but I do not believe {C32} would say such things. This must be a scheme by vermin who wish to divide you and {C32}.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{ce}{02}{01}{02}{03}{06}&{02}{c9}%30Forgive my bluntness, but I do not believe {C32} would say such things. Please do not punish {C32} on the strength of idle rumors.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%30{C32} is not that sort of person. This is a rumor spread by vermin who wish to divide you and {C32}.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%30I cannot believe {C32} would say such a thing.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{ce}{02}{01}{02}{03}{06}&{02}{c9}%30{C32} would never say such a thing.{05}{05}{05}This is gossip spread by those who envy {C32}. Do not be misled by rumors.{05}{05}{05}
+
+@37.117
+{01}S{02}{ca}%3Is that true? This is the first I have heard of it...{05}{05}{05}I have heard nothing of the sort...{05}{05}{05}I know nothing about it...{05}{05}{05}
+
+@37.118
+{05}{05}{04}{02}{d7}{04}=%1{06}&{02}{c9}%80I brought wine to celebrate the new year arriving in peace.{05}{05}{05}{05}{05}{04}{02}{d7}{04}=%9{06}&{02}{c9}%50The moon is bright tonight, a rare and lovely night. Let us drink and admire it together.{05}{05}{05}{05}{05}{04}{02}{d7}{04}=%11{06}&{02}{c9}%50It is getting colder lately. Since I am here, let us share a cup or two.{05}{05}{05}{05}{05}{04}{02}{d7}{04}=%12{06}&{02}{c9}%50The cold cuts to the bone tonight. Wine is just the thing.{05}{05}{05}{01}S{02}{ca}%3I have much to tell you. Why not drink fine wine today and open our hearts to each other?{05}{05}{05}{C11}, I have a bottle of excellent wine. How about a cup?{05}{05}{05}{C11}, it has been long since we drank all night, so I brought fine wine.{05}{05}{05}
+
+@37.119
+{01}S{02}{ca}%2Oh, splendid! Let us drink our fill tonight.{05}{05}{05}Oh, splendid! Let us get ready at once.{05}{05}{05}
+
+@37.120
+{C0} seems to have had quite a lot to drink.{05}{05}{05}
+
+@37.121
+{05}{05}{04}{02}{d8}{02}{02}{02}{04}{06}&{02}{02}d{04}={02}{04}d{C11}, I no longer wish to serve under {C32}. So I have promised to come over to your army in the next battle.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{02}{02}{04}{C11}, I no longer wish to serve under {C32}. So I have promised to go over to {C36} in the next battle.{05}{05}{05}{C11}, I no longer wish to serve under {C32}. In fact, {C36} seems to be preparing for war. If so, I will surely lend {02}{04}f's army a hand.{05}{05}{05}
+
+@37.122
+{05}{05}{04}{02}{d8}{02}{01}{02}{04}The next battle rests on you, then.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%30Hmm... I do understand how you feel...{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%30What!? Such a reckless thing...{05}{05}{05}{01}S{02}{ca}%3I see... I never thought you felt this way...{05}{05}{05}I see... You worry too much.{05}{05}{05}What!?... You are set on this, then...{05}{05}{05}
+
+@37.123
+Tell {C0} about this?{05}{05}{05}
+
+@37.124
+{01}S{02}{ca}%2{C11}, I have important news. It is very urgent.{05}{05}{05}{C11}, forgive me for disturbing your rest, but I have urgent news.{05}{05}{05}
+
+@37.125
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J37126}{05}{05}{05}{01}S{02}{ca}%2Oh, {C11}. What brings you here so early?{05}{05}{05}{C11}, why such a hurry? What has happened?{05}{05}{05}
+
+@37.126
+{01}S{02}{ca}%2Oh, {C11}. What brings you here so early?{05}{05}{05}{C11}, why such a hurry? What has happened?{05}{05}{05}
+
+@37.127
+{01}S{02}{ca}%2...Yesterday I visited {C32}'s home, and in drink {C32} let slip a pact to go over to {02}{04}f.{05}{05}{05}In truth, {C32} means to go over to {02}{04}f in the next battle. {C32} told me so last night while drunk.{05}{05}{05}
+
+@37.128
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J37129}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50What! That wretch {C32} shall not be forgiven. Bring {C32} to me at once!{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{c9}%20What! That wretch {C32} shall not be forgiven. Bring {C32} to me at once!{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30What! Is this true? It is so sudden I can hardly believe it... But I know you are not one to invent things. I will look into it at once. You did well to tell me.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%30What! Is this true? It is so sudden I can hardly believe it... But I know you are not one to invent things. I will look into it at once. You did well to tell me.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30What! Is this true? It is hard to believe {C32} would turn traitor so suddenly. This cannot be allowed. Bring {C32} here at once. I will learn the truth.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30What! Is this true? I can hardly believe {C32} would turn traitor. This cannot be allowed. Bring {C32} here at once. I will learn the truth.{05}{05}{05}What! {C32}, of all people... If this is true, it is serious. It must be looked into at once. Bring {C32} here now!{05}{05}{05}
+
+@37.129
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50What! That wretch {C32} shall not be forgiven. Bring {C32} to me at once!{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{c9}%20What! That wretch {C32} shall not be forgiven. Go and bring {C32} to me at once!{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30What! Is this true? It is so sudden I can hardly believe it... But I trust you would not invent such a thing. I will look into it at once. You did well to tell me.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%30What! Is this true? It is so sudden I can hardly believe it... But I trust you would not invent such a thing. I will look into it at once. You did well to tell me.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30What! Is this true? It is hard to believe {C32} would turn traitor so suddenly. This cannot be allowed. Bring {C32} here at once. I will learn the truth.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{03}{04}{7d}%51{06}&{02}{c9}%30What! Is this true? I can hardly believe {C32} would turn traitor. This cannot be allowed. Bring {C32} here at once. I will learn the truth.{05}{05}{05}What! {C32}, of all people... If this is true, it is serious. It must be looked into at once. Bring {C32} here now!{05}{05}{05}
+
+@37.130
+The plot was exposed. {02}{01}f was arrested and publicly beheaded at once.{05}{05}{05}
+
+@37.131
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J37132}{05}{05}{05}{05}{05}{04}{02}{01}n{04}<%2I always feel that {C32} looks down on me a little...{05}{05}{05}Lately {C32} seems cold toward me.{05}{05}{05}
+
+@37.132
+{05}{05}{04}{02}{01}n{04}<%2{C11}, how do you think {C32} regards me? I feel {C32} looks down on me somewhat...{05}{05}{05}{C11}, what do you make of {C32} lately? Don't you think {C32} has grown distant from me?{05}{05}{05}
+
+@37.133
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J37134}{05}{05}{05}{01}S{02}{ca}%2I see. I never thought you felt that way...{05}{05}{05}I see... You worry too much.{05}{05}{05}
+
+@37.134
+{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30{C11}, even if it is just the wine talking, that is not something to say lightly.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%30{C11}, even if it is just the wine talking, that is not something to say lightly.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%10{06}&{02}{c9}%70{C11}, I will pretend I did not hear that. There is no smoke without fire. Do not talk carelessly and stir up trouble.{05}{05}{05}{05}{05}{04}{02}{01}|{04}{7d}%95{06}&{02}{c9}%50You will soon be given an important post. Please be patient.{05}{05}{05}{01}S{02}{ca}%3I see... I never thought you felt this way...{05}{05}{05}I see... You worry too much.{05}{05}{05}I do understand how you feel...{05}{05}{05}
+
+@37.135
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J37136}{05}{05}{05}{01}S{02}{ca}%2Welcome, {C11}. What brings you to me?{05}{05}{05}{C11}, what can I do for you?{05}{05}{05}
+
+@37.136
+{01}S{02}{ca}%2Welcome, {C11}. What brings you to me?{05}{05}{05}{C11}, what can I do for you?{05}{05}{05}
+
+@37.137
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50I heard something troubles you, so I hurried here. If you do not mind, tell me what it is, and let us solve it together.{05}{05}{05}{01}S{02}{ca}%2No, nothing in particular... But you seem to have something on your mind?{05}{05}{05}I heard something troubles you, so I came at once. What has happened?{05}{05}{05}
+
+@37.138
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J37139}{05}{05}{05}In truth, I have been thinking about my heir. Of {02}{03}f, {02}{04}f and {02}{05}f, who do you think is fit for it?{05}{05}{05}
+
+@37.139
+In truth, I have been thinking about my heir. Of {02}{03}f, {02}{04}f and {02}{05}f, who do you think is fit for it?{05}{05}{05}
+
+@37.140
+Name a suitable heir?{05}{05}{05}
+
+@37.141
+None of the three is suitable.{05}{05}{05}
+
+@37.142
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J37143}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}dI see. If you think so, I am relieved. From now on I will spur them to win merit and vie to become a worthy heir.{05}{05}{05}I see... So {C32} is indeed the heir everyone would accept.{05}{05}{05}
+
+@37.143
+{05}{05}{04}{02}{02}d{04}={02}{03}dI see. If you think so, I am relieved. From now on I will urge him on, so he becomes an heir all can trust.{05}{05}{05}I see... So {C32} is indeed the heir everyone would accept.{05}{05}{05}
+
+@37.144
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J37145}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}dEven if you wish it, it means nothing if the others do not accept it. Please think again!{05}{05}{05}I see... I never expected so many to think that way.{05}{05}{05}
+
+@37.145
+{05}{05}{04}{02}{02}d{04}={02}{03}dEven if you wish it, it means nothing if the others do not accept it. Please think again!{05}{05}{05}I see... I never expected so many to think that way.{05}{05}{05}
+
+@37.146
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J37147}{05}{05}{05}What! ...This makes it even harder to decide.{05}{05}{05}
+
+@37.147
+I see... This makes it even harder to decide.{05}{05}{05}
+
+@37.149
+{01}S{02}{ca}%2{C11}, I have come today to ask a favor.{05}{05}{05}{C11}, I have come today with a request.{05}{05}{05}
+
+@37.150
+{01}S{02}{ca}%2I have come to you today to ask a favor.{05}{05}{05}I have come to you today with a request.{05}{05}{05}
+
+@37.152
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}|{02}{ce}{02}{01}{02}{02}Do not stand on ceremony. If it is within my power, I will gladly help.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%80If it is within my power, I will gladly help.{05}{05}{05}{C11}, why so formal? What is it?{05}{05}{05}
+
+@37.153
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}|{02}{ce}{02}{01}{02}{02}Do not stand on ceremony. If it is within my power, I will gladly help.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%80If it is within my power, I will gladly help.{05}{05}{05}{C11}, why so formal? What is it?{05}{05}{05}
+
+@37.155
+A blacksmith happens to have come. Will you see him?{05}{05}{05}
+
+@37.156
+A blacksmith happens to have come. Will you see him?{05}{05}{05}
+
+@37.157
+With arms like these, you must be outmatched everywhere on the battlefield. If you can pay the price, I will forge you a special weapon. What do you say?{05}{05}{05}
+
+@37.158
+Well, well! You want better arms too, sir? If you can pay the price, I will forge you a special weapon.{05}{05}{05}
+
+@37.159
+You already have such fine arms and still want more? How greedy! Still want a weapon? I will forge one for you, but it will cost a little more.{05}{05}{05}
+
+@37.160
+Pay %d gold? (Money: %d){05}{05}{05}
+
+@37.161
+Then please wait a moment.{05}{05}{05}
+
+@37.162
+{01}S{02}{ca}%2Clang, clang! Clink, clang!{05}{05}{05}Ting, clang, clang!{05}{05}{05}
+
+@37.163
+{01}S{02}{ca}%2Hmm, a fine piece. Even I am pleased with it.{05}{05}{05}Not bad. So this is the weapon.{05}{05}{05}
+
+@37.164
+Received %s.{05}{05}{05}
+
+@37.165
+That is all I can do. Do your best to win glory on the battlefield.{05}{05}{05}
+
+@37.166
+Now put this weapon to good use and win glory on the battlefield.{05}{05}{05}
+
+@37.167
+Farewell!{05}{05}{05}
+
+@37.168
+You don't have enough gold. Please save up enough before we meet again.{05}{05}{05}
+
+@37.170
+Hm? You seem a little short of money. I am one of your supporters. Let me help you.{05}{05}{05}
+
+@37.171
+Hm? You seem a little short of money. I am one of your supporters. Let me help you.{05}{05}{05}
+
+@37.173
+In truth, I recently caught a rare animal. Have a look.{05}{05}{05}
+
+@37.174
+In truth, I recently caught a rare animal.{05}{05}{05}
+

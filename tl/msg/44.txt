@@ -1,0 +1,612 @@
+@44.0
+Lord {02}{01}f, war aside, natural disasters can strike at any time. Shall we stock up on food in case we run short?{05}{05}{05}
+
+@44.1
+{01}S{02}{ca}%2{C11}, if we are to rule the land, what should we do first?{05}{05}{05}{C11}, what must we do now to prepare for a possible war?{05}{05}{05}
+
+@44.2
+{01}S{02}{ca}%2I believe the best plan is to stock food in advance, against both disasters and war.{05}{05}{05}Preparation prevents disaster. Whatever else we do, stocking food must come first.{05}{05}{05}
+
+@44.3
+{01}S{02}{ca}%2{C11}, food is the foundation of the state. Stock plenty of it.{05}{05}{05}{C11}, stock food in case war breaks out.{05}{05}{05}
+
+@44.4
+The goal will be Stock Food, with a deadline of %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@44.5
+{05}{05}{04}{02}{d7}{04}{7b}%6Instead of Stock Food, set no goal until Month 7. Agreed?{05}{05}{05}Instead of Stock Food, set no goal until Month 1 next year. Agreed?{05}{05}{05}
+
+@44.6
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J44007}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J44008}{05}{05}{05}{01}S{02}{ca}%2Perhaps we already have enough food.{05}{05}{05}There are more important matters now than stocking food.{05}{05}{05}
+
+@44.7
+{01}S{02}{ca}%2{C11}, we need no more food. Surely there are more important matters!{05}{05}{05}We already have enough food.{05}{05}{05}
+
+@44.8
+{01}S{02}{ca}%2{C11}, we can buy food from merchants whenever we need it. I think there are more important matters.{05}{05}{05}I believe we already have enough food.{05}{05}{05}
+
+@44.9
+{05}{05}{04}{02}{02}k{04}=8{J44010}{05}{05}{05}{01}S{02}{ca}%2Do you not see the value of food, {C11}? What a pity.{05}{05}{05}I see. Do as you wish, then.{05}{05}{05}
+
+@44.10
+{01}S{02}{ca}%2I shall take my leave. Forgive me.{05}{05}{05}What a pity.{05}{05}{05}
+
+@44.11
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J44012}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J44013}{05}{05}{05}Our goal for now: Stock Food.{05}{05}{05}
+
+@44.12
+{01}S{02}{ca}%2Understood. We will stock food before trouble comes.{05}{05}{05}The more food we stock, the better. Just in case.{05}{05}{05}
+
+@44.13
+{01}S{02}{ca}%2Understood. I will stock as much food as I can.{05}{05}{05}Leave it to me! I will start stocking food at once.{05}{05}{05}
+
+@44.14
+%d, Month %d: The Stock Food goal has been achieved.{05}{05}{05}
+
+@44.15
+Good. With this much food, we should have no trouble for some time.{05}{05}{05}
+
+@44.16
+{01}S{02}{ca}%2{C11}, I have gathered all the food we need.{05}{05}{05}{C11}, I have stocked enough food.{05}{05}{05}
+
+@44.17
+{01}S{02}{ca}%3Good. With this much food, we should have no trouble for some time.{05}{05}{05}Thank you for your efforts, {C11}. Our army is safe now.{05}{05}{05}Now we can march to war without worry.{05}{05}{05}
+
+@44.18
+{01}S{02}{ca}%2{C11}, I have stocked enough food to feed the troops.{05}{05}{05}{C11}, I have stocked food as you ordered.{05}{05}{05}
+
+@44.19
+{01}S{02}{ca}%2Now our army need not worry about food. Well done, {C11}.{05}{05}{05}{C11}, thank you for all your efforts.{05}{05}{05}
+
+@44.20
+%d, Month %d: The deadline has passed. We failed to stock the food.{05}{05}{05}
+
+@44.21
+This is the result of my lack of ability. It cannot be helped.{05}{05}{05}
+
+@44.22
+{01}S{02}{ca}%2{C11}, we do not have enough food.{05}{05}{05}{C11}, we still have not reached the amount we need.{05}{05}{05}
+
+@44.23
+{01}S{02}{ca}%2Still not enough? I never thought stocking food would be so hard...{05}{05}{05}It cannot be helped. I lacked the ability.{05}{05}{05}
+
+@44.24
+{01}S{02}{ca}%2{C11}, I failed to stock enough food. I am very sorry.{05}{05}{05}{C11}, we are still short of food. I am ashamed.{05}{05}{05}
+
+@44.25
+{01}S{02}{ca}%2I see. A pity, but it cannot be helped.{05}{05}{05}It cannot be helped. I will give you another task, {C11}.{05}{05}{05}
+
+@44.26
+%d, Month %d: Another officer has stocked the food.{05}{05}{05}
+
+@44.27
+{01}S{02}{ca}%2At last I can focus on governing. But it seems this was not your doing, {C11}!{05}{05}{05}I am glad the food has been stocked. But tell me, {C11}, what did you do?{05}{05}{05}
+
+@44.28
+{01}S{02}{ca}%2I was of no help at all. I am ashamed.{05}{05}{05}I am sorry. The fault is mine.{05}{05}{05}
+
+@44.29
+{01}S{02}{ca}%2I hope you will keep working hard.{05}{05}{05}You should use your head more!{05}{05}{05}
+
+@44.30
+%d, Month %d: The goal is void, as you are now under another force.{05}{05}{05}
+
+@44.31
+%d, Month %d: The goal is void, as your force has changed.{05}{05}{05}
+
+@44.32
+%d, Month %d: The goal is void, as {02}=e has been taken by another force.{05}{05}{05}
+
+@44.33
+{01}S{02}{ca}%2I never imagined we would lose {02}=e. The food we stocked is of no use now.{05}{05}{05}Who would have thought we would lose {02}=e! We must abandon the food. What a pity!{05}{05}{05}
+
+@44.34
+{01}S{02}{ca}%2{C11}, can this be? {02}=e has fallen into the hands of another force!{05}{05}{05}{C11}, {02}=e has been taken by another force!{05}{05}{05}
+
+@44.35
+{01}S{02}{ca}%2It cannot be helped. I do not blame you. One day I will lead a great army and take {02}=e back.{05}{05}{05}I see. A pity, but it cannot be helped. Let us plan our next move.{05}{05}{05}
+
+@44.36
+{01}S{02}{ca}%2{C11}, this is shameful. {02}=e has fallen into the hands of another force!{05}{05}{05}{C11}, {02}=e has been taken by another force! I am truly sorry.{05}{05}{05}
+
+@44.37
+{01}S{02}{ca}%2It cannot be helped. I do not blame you. One day I will lead a great army and take {02}=e back.{05}{05}{05}A pity, but it cannot be helped. {C11}, I do not blame you for the food. You worked hard.{05}{05}{05}
+
+@44.38
+Lord {02}{01}f, only with enough troops can we go to war swiftly. Shall we build up our army to be ready for war?{05}{05}{05}
+
+@44.39
+{01}S{02}{ca}%2{C11}, if we are to rule the land, what should we do first?{05}{05}{05}{C11}, what must we do now to prepare for a possible war?{05}{05}{05}
+
+@44.40
+{01}S{02}{ca}%2Whatever else we do, building up our army comes first. Without soldiers, we cannot fight.{05}{05}{05}We should gather troops in advance, so war does not catch us unprepared. A strong army can also prevent needless wars.{05}{05}{05}
+
+@44.41
+{01}S{02}{ca}%2{C11}, gather soldiers now to prepare for war.{05}{05}{05}{C11}, we cannot fight without soldiers. Gather troops to prepare for war.{05}{05}{05}
+
+@44.42
+The goal will be Build Army, with a deadline of %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@44.43
+{05}{05}{04}{02}{d7}{04}{7b}%6Instead of Build Army, set no goal until Month 7. Agreed?{05}{05}{05}Instead of Build Army, set no goal until Month 1 next year. Agreed?{05}{05}{05}
+
+@44.44
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J44045}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J44046}{05}{05}{05}{01}S{02}{ca}%2Perhaps we already have enough soldiers.{05}{05}{05}There are more important matters now than gathering troops.{05}{05}{05}
+
+@44.45
+{01}S{02}{ca}%2{C11}, I believe we have enough soldiers. Surely there are more important matters!{05}{05}{05}Perhaps there are things more important than gathering troops.{05}{05}{05}
+
+@44.46
+{01}S{02}{ca}%2{C11}, we can draft troops at any time. I do not think it is so urgent.{05}{05}{05}I think increasing our army calls for proper preparation first.{05}{05}{05}
+
+@44.47
+{05}{05}{04}{02}{02}k{04}=8{J44048}{05}{05}{05}{01}S{02}{ca}%2You think a war needs no soldiers? Then there is nothing I can do.{05}{05}{05}I see. Do as you wish, then.{05}{05}{05}
+
+@44.48
+{01}S{02}{ca}%3I shall take my leave. Forgive me.{05}{05}{05}What a pity.{05}{05}{05}Preparation prevents disaster, as they say. But things must be done in order.{05}{05}{05}
+
+@44.49
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J44050}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J44051}{05}{05}{05}Our goal for now: Build Army.{05}{05}{05}
+
+@44.50
+{01}S{02}{ca}%2Understood. I will draft troops in the cities to prepare for war.{05}{05}{05}We will gather more soldiers. Just in case.{05}{05}{05}
+
+@44.51
+{01}S{02}{ca}%2Understood. I will gather as many soldiers as I can.{05}{05}{05}Leave it to me! I will build up our army at once.{05}{05}{05}
+
+@44.52
+%d, Month %d: The Build Army goal has been achieved.{05}{05}{05}
+
+@44.53
+Good. With this many troops, we can rest easy.{05}{05}{05}
+
+@44.54
+{01}S{02}{ca}%2{C11}, I have gathered the soldiers we need.{05}{05}{05}{C11}, I have gathered many soldiers.{05}{05}{05}
+
+@44.55
+{01}S{02}{ca}%3Good. With an army this size, I can rest easy.{05}{05}{05}Thank you for your help, {C11}. Our army is safe now.{05}{05}{05}Good. I long to lead these troops and expand our realm.{05}{05}{05}
+
+@44.56
+{01}S{02}{ca}%2{C11}, I called for volunteers and drafted many soldiers.{05}{05}{05}{C11}, I have gathered fine soldiers.{05}{05}{05}
+
+@44.57
+{01}S{02}{ca}%2Now our army need not worry about a lack of troops. {C11}, you recruited well.{05}{05}{05}{C11}, thank you for all your efforts.{05}{05}{05}
+
+@44.58
+%d, Month %d: The deadline has passed. We failed to build up the army.{05}{05}{05}
+
+@44.59
+Again, it is due to my lack of ability. It cannot be helped.{05}{05}{05}
+
+@44.60
+{01}S{02}{ca}%2{C11}, I could not gather the soldiers as planned.{05}{05}{05}{C11}, we still have not reached the number of troops we need.{05}{05}{05}
+
+@44.61
+{01}S{02}{ca}%2Still not enough? I never thought recruiting would be so hard...{05}{05}{05}It cannot be helped. I lacked the ability.{05}{05}{05}
+
+@44.62
+{01}S{02}{ca}%2{C11}, I failed to build up enough troops. I am sorry.{05}{05}{05}{C11}, I am ashamed. We are still short of soldiers.{05}{05}{05}
+
+@44.63
+{01}S{02}{ca}%2I see! A pity, but it cannot be helped.{05}{05}{05}It cannot be helped. I will give you another task, {C11}.{05}{05}{05}
+
+@44.64
+%d, Month %d: Another officer has built up the army.{05}{05}{05}
+
+@44.65
+{01}S{02}{ca}%2We are fully prepared. All that remains is to drill the troops. But it seems you were of no use, {C11}.{05}{05}{05}I am glad our army has been built up. But tell me, {C11}, what exactly did you do?{05}{05}{05}
+
+@44.66
+{01}S{02}{ca}%2I did nothing at all. I am ashamed.{05}{05}{05}I am sorry. The fault is mine.{05}{05}{05}
+
+@44.67
+{01}S{02}{ca}%3I hope you will try even harder!{05}{05}{05}You should use your head more!{05}{05}{05}Can I really not rely on you, {C11}?{05}{05}{05}
+
+@44.68
+%d, Month %d: The goal is void, as you are now under another force.{05}{05}{05}
+
+@44.69
+%d, Month %d: The goal is void, as your force has changed.{05}{05}{05}
+
+@44.70
+Lord {02}{01}f, to expand our force we need rare talent. Shall we seek an officer of the "%s" type?{05}{05}{05}
+
+@44.71
+Lord {02}{01}f, to expand our force we need rare talent. Shall we seek an officer with the "%s" skill?{05}{05}{05}
+
+@44.72
+{01}S{02}{ca}%2{C11}, if we are to unify the land, what should we do now?{05}{05}{05}{C11}, what do we need now to expand our force?{05}{05}{05}
+
+@44.73
+{01}S{02}{ca}%2I would like to recruit an officer of the %s type. Would that be wise?{05}{05}{05}{C11}, bring an officer of the %s type into your service.{05}{05}{05}
+
+@44.74
+{01}S{02}{ca}%2{C11}, if we are to unify the land, what should we do now?{05}{05}{05}{C11}, what must we do now to expand our force?{05}{05}{05}
+
+@44.75
+{01}S{02}{ca}%2I would like to recruit an officer skilled in %s. Would that be wise?{05}{05}{05}{C11}, do we not need a talent with the %s skill?{05}{05}{05}
+
+@44.76
+{01}S{02}{ca}%2{C11}, find a rare talent of the %s type and bring him here.{05}{05}{05}{C11}, we badly need %s talent. So I want you to find such an officer.{05}{05}{05}
+
+@44.77
+{01}S{02}{ca}%2{C11}, find a rare talent with the %s skill and bring him here.{05}{05}{05}{C11}, we badly need the help of %s. So I want you to find such an officer.{05}{05}{05}
+
+@44.78
+The goal will be to hire a %s-type officer, with a deadline of %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@44.79
+The goal will be to hire an officer with the %s skill, with a deadline of %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@44.80
+{05}{05}{04}{02}{d7}{04}{7b}%6Instead of hiring a %s-type officer, set no goal until Month 7. Agreed?{05}{05}{05}Instead of hiring a %s-type officer, set no goal until Month 1 next year. Agreed?{05}{05}{05}
+
+@44.81
+{05}{05}{04}{02}{d7}{04}{7b}%6Instead of hiring an officer with the %s skill, set no goal until Month 7. Agreed?{05}{05}{05}Instead of hiring an officer with the %s skill, set no goal until Month 1 next year. Agreed?{05}{05}{05}
+
+@44.82
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J44083}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J44084}{05}{05}{05}{01}S{02}{ca}%2It may be hard to find the kind of talent I hope for.{05}{05}{05}As things stand, a %s-type officer may be of little use to me.{05}{05}{05}
+
+@44.83
+{01}S{02}{ca}%2{C11}, our army has no need of %s ability now.{05}{05}{05}It may be too early to seek new talent.{05}{05}{05}
+
+@44.84
+{01}S{02}{ca}%2{C11}, I do not think finding talent is urgent. Besides, I lack the ability.{05}{05}{05}I think it would be very hard to find talent now.{05}{05}{05}
+
+@44.85
+{05}{05}{04}{02}{02}k{04}=8{J44086}{05}{05}{05}{01}S{02}{ca}%2You say we need no talent? Really!{05}{05}{05}I see. Do as you wish, then.{05}{05}{05}
+
+@44.86
+{01}S{02}{ca}%2I shall take my leave. Forgive me.{05}{05}{05}What a pity.{05}{05}{05}
+
+@44.87
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J44088}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J44089}{05}{05}{05}{01}S{02}{ca}%2It may be hard to find the kind of talent I hope for.{05}{05}{05}As things stand, an officer with the %s skill may be of no use to me.{05}{05}{05}
+
+@44.88
+{01}S{02}{ca}%2{C11}, our army has no need of the %s skill now.{05}{05}{05}It may be too early to seek new talent.{05}{05}{05}
+
+@44.89
+{01}S{02}{ca}%2{C11}, I do not think finding talent is urgent. Besides, I lack the ability.{05}{05}{05}I think it is too early to look for talent now.{05}{05}{05}
+
+@44.90
+{05}{05}{04}{02}{02}k{04}=8{J44091}{05}{05}{05}{01}S{02}{ca}%2You say we need no talent. Really!{05}{05}{05}I see. Do as you wish, then.{05}{05}{05}
+
+@44.91
+{01}S{02}{ca}%2I shall take my leave. Forgive me.{05}{05}{05}What a pity.{05}{05}{05}
+
+@44.92
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J44093}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J44094}{05}{05}{05}Our goal for now: find an officer of the %s type.{05}{05}{05}
+
+@44.93
+{01}S{02}{ca}%2Understood. I will find an officer of the %s type without fail.{05}{05}{05}%s talent is important to our force.{05}{05}{05}
+
+@44.94
+{01}S{02}{ca}%2Leave it to me! I will find someone to your liking.{05}{05}{05}Understood. I will win over a %s-type officer without fail.{05}{05}{05}
+
+@44.95
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J44096}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J44097}{05}{05}{05}Our goal for now: find an officer with the %s skill.{05}{05}{05}
+
+@44.96
+{01}S{02}{ca}%2Understood. I will look for someone with the %s skill.{05}{05}{05}The %s skill is important to our force.{05}{05}{05}
+
+@44.97
+{01}S{02}{ca}%2Leave it to me. I will find someone to your liking.{05}{05}{05}Understood. I will win over an officer with the %s skill without fail.{05}{05}{05}
+
+@44.98
+%d, Month %d: A %s-type officer has been hired.{05}{05}{05}
+
+@44.99
+%d, Month %d: An officer with the %s skill has been hired.{05}{05}{05}
+
+@44.100
+Good! Thanks to this fine new talent, our army is safe.{05}{05}{05}
+
+@44.101
+Good! Thanks to this fine new talent, our army is safe.{05}{05}{05}
+
+@44.102
+{01}S{02}{ca}%2{C11}, congratulations on gaining new talent.{05}{05}{05}{C11}, with a %s-type officer on our side, the realm will grow ever stronger.{05}{05}{05}
+
+@44.103
+{01}S{02}{ca}%2Good! Now is my chance to rule the whole land. Lend me your strength from now on, too.{05}{05}{05}With such rare talent gathered here, our future is bright.{05}{05}{05}
+
+@44.104
+{01}S{02}{ca}%2{C11}, congratulations on gaining new talent.{05}{05}{05}{C11}, with %s talent on our side, the realm will grow ever stronger.{05}{05}{05}
+
+@44.105
+{01}S{02}{ca}%2Good. Now is my chance to rule the whole land. Lend me your strength from now on.{05}{05}{05}%s talent is rare indeed. I too feel our future is full of hope.{05}{05}{05}
+
+@44.106
+{01}S{02}{ca}%2{C11}, I have recruited an officer of the %s type.{05}{05}{05}{C11}, I have found a rare talent of the %s type.{05}{05}{05}
+
+@44.107
+{01}S{02}{ca}%2Good! Now is my chance to rule the whole land. Lend me your strength from now on, too.{05}{05}{05}Thank you for all your efforts, {C11}. I too feel our future is full of hope.{05}{05}{05}
+
+@44.108
+{01}S{02}{ca}%2{C11}, I have recruited a rare talent with the %s skill.{05}{05}{05}{C11}, I have found a rare talent who has mastered %s.{05}{05}{05}
+
+@44.109
+{01}S{02}{ca}%2Good! Now is my chance to put the realm in order. Lend me your strength from now on, too.{05}{05}{05}Thank you for what you have done, {C11}. I too feel our future is full of hope.{05}{05}{05}
+
+@44.110
+%d, Month %d: The deadline has passed. We failed to hire a %s-type officer.{05}{05}{05}
+
+@44.111
+%d, Month %d: The deadline has passed. We failed to hire an officer with the %s skill.{05}{05}{05}
+
+@44.112
+{01}S{02}{ca}%2Is my virtue lacking?{05}{05}{05}Does talent stay away because I lack charisma?{05}{05}{05}
+
+@44.113
+{01}S{02}{ca}%2Is my virtue lacking?{05}{05}{05}Does talent stay away because I lack charisma?{05}{05}{05}
+
+@44.114
+{01}S{02}{ca}%2Rare talent is hard to find indeed!{05}{05}{05}{C11}, this result is a pity.{05}{05}{05}
+
+@44.115
+{01}S{02}{ca}%2The fault is all mine. A pity, but it cannot be helped.{05}{05}{05}{C11}, is %s talent truly of use to our force?{05}{05}{05}
+
+@44.116
+{01}S{02}{ca}%2Rare talent is truly hard to find!{05}{05}{05}{C11}, this result is a pity.{05}{05}{05}
+
+@44.117
+{01}S{02}{ca}%2The fault is all mine. A pity, but it cannot be helped.{05}{05}{05}{C11}, is %s talent truly of use to our force?{05}{05}{05}
+
+@44.118
+{01}S{02}{ca}%2{C11}, forgive me. I lacked the ability and found no one.{05}{05}{05}I did my best, but none of them would agree. I could not persuade them.{05}{05}{05}
+
+@44.119
+{01}S{02}{ca}%2A pity, but it cannot be helped. I hope you will prove yourself in future tasks.{05}{05}{05}Whatever the reason, no rare talent came to me. What a pity.{05}{05}{05}
+
+@44.120
+{01}S{02}{ca}%2{C11}, forgive me. I lacked the ability and found no one.{05}{05}{05}I tried, but none of them would agree. I could not persuade them.{05}{05}{05}
+
+@44.121
+{01}S{02}{ca}%2A pity, but it cannot be helped. I hope you will try even harder.{05}{05}{05}Whatever the reason, no rare talent came to me. What a pity.{05}{05}{05}
+
+@44.122
+%d, Month %d: The goal is void, as you are now under another force.{05}{05}{05}
+
+@44.123
+%d, Month %d: The goal is void, as you are now under another force.{05}{05}{05}
+
+@44.124
+%d, Month %d: The goal is void, as your force has changed.{05}{05}{05}
+
+@44.125
+%d, Month %d: The goal is void, as your force has changed.{05}{05}{05}
+
+@44.126
+Seeking to avenge his father's murder, Cao Cao led his whole army against Xuzhou.{05}{05}{05}
+
+@44.127
+Cao Cao's army attacked with terrible fury. Tao Qian was powerless to stop it.{05}{05}{05}
+
+@44.128
+An envoy has come from Lord Tao Qian. Let us go to the aid of Xuzhou! The foe is Cao Cao's army, but we have Guan Yu, Zhang Fei and Zhao Yun! Everyone, give it your all!{05}{05}{05}
+
+@44.129
+My lord! My lord! Terrible news! Word has come that Lu Bu's army has taken Puyang!!{05}{05}{05}
+
+@44.130
+What! Puyang has fallen!? That oaf Lu Bu... Retreat! We retake Puyang!{05}{05}{05}
+
+@44.131
+Cao Cao's army quickly made ready to withdraw.{05}{05}{05}
+
+@44.132
+Having pacified the north, Cao Cao set his sights on Jingzhou and marched his army south.{05}{05}{05}
+
+@44.133
+Meanwhile, Liu Bei had made Zhuge Liang his Tactician and was hastily preparing to meet the attack.{05}{05}{05}
+
+@44.134
+But Guan Yu and Zhang Fei were deeply unhappy that Liu Bei placed such trust in the newcomer Zhuge Liang.{05}{05}{05}
+
+@44.135
+In this battle, the main problem lies within our own ranks. Generals Guan Yu and Zhang Fei will hardly follow my orders...{05}{05}{05}
+
+@44.136
+I see... Shall I speak to them? Would that do?{05}{05}{05}
+
+@44.137
+No, I have a better idea. My lord, please lend me your sword and your seal first.{05}{05}{05}
+
+@44.138
+Zhuge Liang gathered the generals and gave them their orders in Liu Bei's name.{05}{05}{05}
+
+@44.139
+With Liu Bei's sword and seal before them, not even Guan Yu and Zhang Fei dared defy Zhuge Liang.{05}{05}{05}
+
+@44.140
+Concentrate on luring the enemy. Meet them at the stockade near the river, then turn back at once toward our main camp. When they give chase, we set fire and destroy them.{05}{05}{05}
+
+@44.141
+The generals rode out to the battlefield, half in doubt.{05}{05}{05}
+
+@44.142
+Good, I will head back to the main camp.{05}{05}{05}
+
+@44.143
+That should do it. Please return to the main camp.{05}{05}{05}
+
+@44.144
+The lure worked... Now, set the fire!{05}{05}{05}
+
+@44.145
+Kongming gave the signal, and the flames rose up.{05}{05}{05}
+
+@44.146
+The enemy's position became a sea of fire, and their army suffered a crushing blow.{05}{05}{05}
+
+@44.147
+After driving off Cao Cao at Chibi, Liu Bei sought to make Jingzhou his base.{05}{05}{05}
+
+@44.148
+With no threat from Wei for now, this is our chance to take the four southern commanderies. I want you all to fight bravely. And Huang Zhong here is a famous warrior. Do not let your guard down...{05}{05}{05}
+
+@44.149
+I have long urged our lord to surrender to Liu Bei's army. Now is the time to do it. Does anyone object!{05}{05}{05}
+
+@44.150
+Gong Zhi's unit turned its coats and joined Liu Bei's army.{05}{05}{05}
+
+@44.151
+I am Huang Zhong of Changsha. Come at me if you dare.{05}{05}{05}
+
+@44.152
+I am Guan Yunchang. Huang Zhong, let us fight!{05}{05}{05}
+
+@44.153
+Guan Yu and Huang Zhong clashed fiercely.{05}{05}{05}
+
+@44.154
+I, Huang Zhong, refuse to grow old. I will never lose to a youngster.{05}{05}{05}
+
+@44.155
+...He is strong indeed. I cannot hold back. I must take him seriously.{05}{05}{05}
+
+@44.156
+The two fought over a hundred bouts...{05}{05}{05}
+
+@44.157
+...I withdraw. We will settle this another day. Farewell!{05}{05}{05}
+
+@44.158
+Neither could best the other, and the fight ended.{05}{05}{05}
+
+@44.159
+Today we settle this. On guard!{05}{05}{05}
+
+@44.160
+Well met. Come at me!{05}{05}{05}
+
+@44.161
+Forgetting the fatigue of the day before, the two clashed fiercely once more.{05}{05}{05}
+
+@44.162
+As the battle raged, Huang Zhong's horse suddenly stumbled.{05}{05}{05}
+
+@44.163
+Argh! No!!{05}{05}{05}
+
+@44.164
+... Huang Zhong, go back and change horses. We will settle this another day. Farewell!{05}{05}{05}
+
+@44.165
+And so, once again, there was no victor.{05}{05}{05}
+
+@44.166
+Huang Zhong, come at me! Today we decide who is the better!{05}{05}{05}
+
+@44.167
+I have been waiting for you!!{05}{05}{05}
+
+@44.168
+Without warning, Huang Zhong drew his bow and loosed an arrow at the charging Guan Yu.{05}{05}{05}
+
+@44.169
+The arrow struck the plume of Guan Yu's helmet, dead center.{05}{05}{05}
+
+@44.170
+What...!? He held back, to repay me for sparing him yesterday. Though he is an enemy, he is a man of honor.{05}{05}{05}
+
+@44.171
+Though they were enemies, each man held the other in great respect.{05}{05}{05}
+
+@44.172
+Today I repay yesterday's kindness. We will settle this another day.{05}{05}{05}
+
+@44.173
+Having watched the duel the day before, Han Xuan suspected Huang Zhong of plotting with Liu Bei.{05}{05}{05}
+
+@44.174
+Bring Huang Zhong here! The traitor plans to rebel. Take him out and behead him!{05}{05}{05}
+
+@44.175
+Huang Zhong had served Changsha well, and the generals pleaded with Han Xuan, but he would not listen.{05}{05}{05}
+
+@44.176
+Just then, an officer charged in with his blade, scattered the executioners and rescued Huang Zhong.{05}{05}{05}
+
+@44.177
+Hansheng is Changsha's shield! Kill him and you kill its people! Han Xuan is a cruel lecher who scorns the wise. I serve him no more! Who is with me?{05}{05}{05}
+
+@44.178
+Wei Yan and his troops joined Liu Bei's army.{05}{05}{05}
+
+@44.179
+Leaving Kongming and others to hold Jingzhou, Liu Bei led his army to attack Xichuan.{05}{05}{05}
+
+@44.180
+Liu Zhang, ruler of Shu, is said to be a fool, but he has many fine officers such as Zhang Ren. Knowing we are coming, they mean to fight to the death.{05}{05}{05}
+
+@44.181
+Hm? The other units have already engaged the enemy!{05}{05}{05}
+
+@44.182
+Hurry, all of you! Do not fall behind the other units.{05}{05}{05}
+
+@44.183
+Fearing the other officers would steal his glory, Wei Yan drove his unit on at a reckless pace.{05}{05}{05}
+
+@44.184
+As a result, Wei Yan's unit fell into disorder.{05}{05}{05}
+
+@44.185
+Liu Bei's army grows stronger with every battle... Is this the end for us...?{05}{05}{05}
+
+@44.186
+Report! An envoy has come from Liu Bei's army!{05}{05}{05}
+
+@44.187
+!! ...Bring him here. Let us hear what he has to say!{05}{05}{05}
+
+@44.188
+There is no sense in more needless deaths. Surrender, and let us build a new Shu together.{05}{05}{05}
+
+@44.189
+Wu Yi read Liu Bei's letter.{05}{05}{05}
+
+@44.190
+He is a man who can carry the future of Shu.{05}{05}{05}
+
+@44.191
+Liu Bei is the hope of Shu... Very well. I will serve Liu Bei.{05}{05}{05}
+
+@44.192
+Wu Yi told the envoy he would surrender. Liu Bei's virtue had at last won over the enemy's heart.{05}{05}{05}
+
+@44.193
+Having taken the land of Shu, Liu Bei marched on to take Hanzhong.{05}{05}{05}
+
+@44.194
+But Hanzhong was held by Wei's famous general Xiahou Yuan.{05}{05}{05}
+
+@44.195
+The enemy commander is Xiahou Yuan. Destroy him and this battle is won. They say he is hot-tempered. Let us find a way to provoke him...{05}{05}{05}
+
+@44.196
+Curse that old man Huang Zhong, he drives me mad... Everyone, kill Huang Zhong! Take back that mountain! Quickly! Follow me!!{05}{05}{05}
+
+@44.197
+Ha ha, he took the bait. Xiahou Yuan will not rest until he has taken this mountain back.{05}{05}{05}
+
+@44.198
+With the mountain before him taken, Xiahou Yuan could not contain his rage.{05}{05}{05}
+
+@44.199
+Xiahou Yuan has been provoked.{05}{05}{05}
+
+@44.200
+Xiahou Yuan still cannot contain his rage.{05}{05}{05}
+
+@44.201
+The enemy has lost its edge. Xiahou Yuan, I, Huang Zhong, will fight you!{05}{05}{05}
+
+@44.202
+Well met. I will not lose to an old man!{05}{05}{05}
+
+@44.203
+Xiahou Yuan is defeated at last! Victory in this battle is ours!!{05}{05}{05}
+

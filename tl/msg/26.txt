@@ -1,0 +1,258 @@
+@26.0
+Built against the northern nomads. The First Emperor of Qin joined the walls of the Warring States into one.{05}{05}{05}
+
+@26.1
+In Liu Bei's hometown. Here Liu Bei, Guan Yu and Zhang Fei swore to Heaven and Earth to be brothers.{05}{05}{05}
+
+@26.2
+A sacred peak where dynasties held the Feng and Shan rites. The First Emperor and Emperor Wu came here.{05}{05}{05}
+
+@26.3
+Confucius spent his last years in his home state of Lu. Duke Ai of Lu built this temple a year after his death.{05}{05}{05}
+
+@26.4
+China's first Buddhist temple, named for the white horse that carried home the scriptures monks went to seek.{05}{05}{05}
+
+@26.5
+Begun when the First Emperor took the throne. Dug into a mountain, with rivers of mercury and many traps.{05}{05}{05}
+
+@26.6
+A key point on the road from Shu to Hanzhong, a gap in the Jianmen hills between sheer cliffs.{05}{05}{05}
+
+@26.7
+A great, famously lovely lake on the middle Yangtze, with Yueyang Tower on its shore and legendary Junshan Isle.{05}{05}{05}
+
+@26.8
+Linked terraces King Wuling of Zhao built at his capital Handan in the Warring States era, for dance and drill.{05}{05}{05}
+
+@26.9
+A hill at Langya facing the sea. The First Emperor raised a stone here praising his deeds, and loved its view.{05}{05}{05}
+
+@26.10
+Where Xiang Yu, Hegemon-King of Western Chu, reviewed the troops he raised south of the Yangtze.{05}{05}{05}
+
+@26.11
+Famous peaks in a sea of clouds all year, full of strange pines and rocks. Thought to be a land of immortals.{05}{05}{05}
+
+@26.12
+A perilous gorge on the Yellow River, northeast of Hangu Pass. Yu of Xia is said to have cut three channels here.{05}{05}{05}
+
+@26.13
+A road between Guanzhong and Shu: planks laid on beams driven into the cliffs, so narrow it was hard to pass.{05}{05}{05}
+
+@26.14
+A famous mountain south of Chang'an, "end of the Southern Mountains". Its summit is a pass over the Qinling range.{05}{05}{05}
+
+@26.15
+Chengdu's irrigation works, built under Qin to tame the Min River. It made the fields of Shu rich and fertile.{05}{05}{05}
+
+@26.16
+Three linked gorges on the middle Yangtze. Their rapids make it the hardest stretch of the river to sail.{05}{05}{05}
+
+@26.17
+A hill castle on a rock peak above Qutang Gorge, built late in the Western Han. It guards the Yangtze.{05}{05}{05}
+
+@26.18
+A wonder of strange rocks, where great stone pillars of every shape rise from the ground.{05}{05}{05}
+
+@26.19
+As famed as Mount Tai. When Emperor Wu of Han climbed it, its god is said to have cheered him.{05}{05}{05}
+
+@26.20
+A stream west of Xiangyang. A torrent many yards wide winds between sheer cliffs and blocks the road.{05}{05}{05}
+
+@26.21
+A peaceful place outside Xiangyang, untouched by war. A ridge there looks like a sleeping dragon: Wolong Ridge.{05}{05}{05}
+
+@26.22
+On the middle Yangtze. "Chibi" means red cliffs on the bank; five places by the Yangtze and Han bear the name.{05}{05}{05}
+
+@26.23
+A Buddhist temple west of Dangyang, built late in the Eastern Han, in quiet hills ideal for Buddhist practice.{05}{05}{05}
+
+@26.24
+Famed for strange rocks. Along the Gui River, peak after peak rises straight from the plain, like a dream.{05}{05}{05}
+
+@26.25
+A famous mountain on the middle Yangtze, wrapped in mist. Its majesty inspired worship, poets and priests.{05}{05}{05}
+
+@26.26
+A temple atop Beigu, one of the three hills of Zhenjiang on the lower Yangtze (with Jin and Jiao).{05}{05}{05}
+
+@26.27
+Hills north of Hanzhong, key to the road north. Cliffs wall it on three sides; the road runs past its foot.{05}{05}{05}
+
+@26.28
+A river north of Kuaiji. Here young Xiang Yu is said to have seen the First Emperor and vowed to overthrow him.{05}{05}{05}%8
+
+@26.29
+The finest tower south of the Yangtze, looking over the river. Its site, Jiangxia, is key to the middle Yangtze.{05}{05}{05}
+
+@26.30
+Great Wall{0a}{0a}Built against the northern nomads. The First Emperor of Qin joined the walls of the Warring States into one.{05}{05}{05}
+
+@26.31
+Peach Garden{0a}{0a}In Liu Bei's hometown. Here Liu Bei, Guan Yu and Zhang Fei swore to Heaven and Earth to be brothers.{05}{05}{05}
+
+@26.32
+Mount Tai{0a}{0a}A sacred peak where dynasties held the Feng and Shan rites. The First Emperor and Emperor Wu came here.{05}{05}{05}
+
+@26.33
+Temple of Confucius{0a}{0a}Confucius spent his last years in his home state of Lu. Duke Ai of Lu built this temple a year after his death.{05}{05}{05}
+
+@26.34
+White Horse Temple{0a}{0a}China's first Buddhist temple, named for the white horse that carried home the scriptures monks went to seek.{05}{05}{05}
+
+@26.35
+Tomb of the First Emperor{0a}{0a}Begun when the First Emperor took the throne. Dug into a mountain, with rivers of mercury and many traps.{05}{05}{05}
+
+@26.36
+Jiange{0a}{0a}A key point on the road from Shu to Hanzhong, a gap in the Jianmen hills between sheer cliffs.{05}{05}{05}
+
+@26.37
+Lake Dongting{0a}{0a}A great, famously lovely lake on the middle Yangtze, with Yueyang Tower on its shore and legendary Junshan Isle.{05}{05}{05}
+
+@26.38
+Congtai of Handan{0a}{0a}Linked terraces King Wuling of Zhao built at his capital Handan in the Warring States era, for dance and drill.{05}{05}{05}
+
+@26.39
+Langya Terrace{0a}{0a}A hill at Langya facing the sea. The First Emperor raised a stone here praising his deeds, and loved its view.{05}{05}{05}
+
+@26.40
+Xima Terrace{0a}{0a}Where Xiang Yu, Hegemon-King of Western Chu, reviewed the troops he raised south of the Yangtze.{05}{05}{05}
+
+@26.41
+Mount Huang{0a}{0a}Famous peaks in a sea of clouds all year, full of strange pines and rocks. Thought to be a land of immortals.{05}{05}{05}
+
+@26.42
+Sanmen Gorge{0a}{0a}A perilous gorge on the Yellow River, northeast of Hangu Pass. Yu of Xia is said to have cut three channels here.{05}{05}{05}
+
+@26.43
+Shu Plank Road{0a}{0a}A road between Guanzhong and Shu: planks laid on beams driven into the cliffs, so narrow it was hard to pass.{05}{05}{05}
+
+@26.44
+Mount Zhongnan{0a}{0a}A famous mountain south of Chang'an, "end of the Southern Mountains". Its summit is a pass over the Qinling range.{05}{05}{05}
+
+@26.45
+Dujiangyan{0a}{0a}Chengdu's irrigation works, built under Qin to tame the Min River. It made the fields of Shu rich and fertile.{05}{05}{05}
+
+@26.46
+Three Gorges{0a}{0a}Three linked gorges on the middle Yangtze. Their rapids make it the hardest stretch of the river to sail.{05}{05}{05}
+
+@26.47
+Baidi Castle{0a}{0a}A hill castle on a rock peak above Qutang Gorge, built late in the Western Han. It guards the Yangtze.{05}{05}{05}
+
+@26.48
+Stone Forest{0a}{0a}A wonder of strange rocks, where great stone pillars of every shape rise from the ground.{05}{05}{05}
+
+@26.49
+Mount Song{0a}{0a}As famed as Mount Tai. When Emperor Wu of Han climbed it, its god is said to have cheered him.{05}{05}{05}
+
+@26.50
+Tan Stream{0a}{0a}A stream west of Xiangyang. A torrent many yards wide winds between sheer cliffs and blocks the road.{05}{05}{05}
+
+@26.51
+Longzhong{0a}{0a}A peaceful place outside Xiangyang, untouched by war. A ridge there looks like a sleeping dragon: Wolong Ridge.{05}{05}{05}
+
+@26.52
+Chibi{0a}{0a}On the middle Yangtze. "Chibi" means red cliffs on the bank; five places by the Yangtze and Han bear the name.{05}{05}{05}
+
+@26.53
+Yuquan Temple{0a}{0a}A Buddhist temple west of Dangyang, built late in the Eastern Han, in quiet hills ideal for Buddhist practice.{05}{05}{05}
+
+@26.54
+Guilin{0a}{0a}Famed for strange rocks. Along the Gui River, peak after peak rises straight from the plain, like a dream.{05}{05}{05}
+
+@26.55
+Mount Lu{0a}{0a}A famous mountain on the middle Yangtze, wrapped in mist. Its majesty inspired worship, poets and priests.{05}{05}{05}
+
+@26.56
+Ganlu Temple{0a}{0a}A temple atop Beigu, one of the three hills of Zhenjiang on the lower Yangtze (with Jin and Jiao).{05}{05}{05}
+
+@26.57
+Jieting{0a}{0a}Hills north of Hanzhong, key to the road north. Cliffs wall it on three sides; the road runs past its foot.{05}{05}{05}
+
+@26.58
+Qiantang River{0a}{0a}A river north of Kuaiji. Here young Xiang Yu is said to have seen the First Emperor and vowed to overthrow him.{05}{05}{05}
+
+@26.59
+Yellow Crane Tower{0a}{0a}The finest tower south of the Yangtze, looking over the river. Its site, Jiangxia, is key to the middle Yangtze.{05}{05}{05}
+
+@26.60
+When Guan Yu's letter arrived, Liu Bei was at Zhuge Liang's residence.{05}{05}{05}
+
+@26.61
+Master Kongming, is that a letter from Yunchang? What does he say?{05}{05}{05}
+
+@26.62
+It says: "I hear the newcomer Ma Chao is a warrior of peerless skill. I wish to test myself against him. Tactician, please tell my elder brother."{05}{05}{05}
+
+@26.63
+If Yunchang and Mengqi cross blades, when two tigers fight, one is sure to be hurt. Both are precious officers to me. Master Kongming, what shall we do?{05}{05}{05}
+
+@26.64
+Well... let me talk General Guan Yu out of it.{05}{05}{05}
+
+@26.65
+Has Master Kongming replied? Let me see...{0a}{0a}"Ma Mengqi is a mighty warrior, a fair match for General Yide. Yet he falls far short of the famed Lord of the Beautiful Beard. Think no more of a duel; attend to your duties as a general.{0a}-- Zhuge Liang"{0a}Master Kongming knows my heart indeed.{05}{05}{05}
+
+@26.66
+Brother Liu, shall we share a few cups?{05}{05}{05}
+
+@26.67
+Splendid. Let us drink together.{05}{05}{05}
+
+@26.68
+Liu Bei and Liu Biao drank freely. After a few rounds, Liu Bei rose from his seat.{05}{05}{05}
+
+@26.69
+...Excuse me. I must step out a moment.{05}{05}{05}
+
+@26.70
+A while later Liu Bei returned from the privy. His eyes looked as if he had been weeping.{05}{05}{05}
+
+@26.71
+Brother, what is wrong? Why do you weep?{05}{05}{05}
+
+@26.72
+{05}{05}{04}{02}{15}h...When I was young, I rode into battle every day. But lately I hardly ride, and I've grown fat; flesh has grown on my thighs...{0a}My great aim unfulfilled, yet I have grown old. The thought brought tears to my eyes.{05}{05}{05}...When I was young, I galloped across the battlefield every day. But lately I hardly ride, and flesh has grown on my thighs...{0a}The Han is not yet restored, yet I am already old. The thought brought tears to my eyes.{05}{05}{05}
+
+@26.73
+{05}{05}{04}{02}{15}hYour time will come sooner or later. Is it not just as important to gather strength and wait for Heaven's moment? When it comes, I will help you.{05}{05}{05}Restoring the Han... that is indeed the wish of all of us of the Liu clan. The day will come, and I will help you.{05}{05}{05}
+
+@26.74
+Brother Jingsheng... I am most grateful.{05}{05}{05}
+
+@26.75
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{02}k{04}=8Oh? Master Liu Bei, what about that horse?{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8Oh, Master Liu Bei, what about that horse?{05}{05}{05}Oh, Master Liu Bei, what about that horse?{05}{05}{05}
+
+@26.76
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8Master Yi Ji, what about this horse?{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{02}k{04}=8Master Yi Ji, what about this horse?{05}{05}{05}Master Yi Ji, do you know this kind of horse?{05}{05}{05}
+
+@26.77
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8This horse has tear tracks below its eyes and a white spot on its brow. It is a "Dilu", said to bring harm to its master. You must not ride it.{05}{05}{05}This horse has tear tracks below its eyes and a white spot on its brow. Such a horse is called a "Dilu" and is said to harm its master. I would not ride it.{05}{05}{05}
+
+@26.78
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8...Is that so? I never knew of such a saying. Yet a horse has no power over fate; to think so would be unfair to the horse. And a leader must not be superstitious, or how could he win people's trust?{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{02}k{04}=8...Is that so? There is such a saying? Yet a horse has no power over fate; to think so would be unfair to the horse. And as commander of an army, how could I win trust if I believed such things?{05}{05}{05}...Is that so? Thank you for the warning. Yet a horse has no power over fate, and to think so would be unfair to the horse. And a leader so superstitious could never win people's trust.{05}{05}{05}
+
+@26.79
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{02}k{04}=8True enough... Still, do take care of yourself.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8True enough... Still, do take care of yourself.{05}{05}{05}True enough... Still, please take good care of yourself.{05}{05}{05}
+
+@26.80
+{02}{02}f, are you keeping up your studies?{05}{05}{05}
+
+@26.81
+My lord, I rose through the martial arts. Military duties keep me so busy, I have no time for study.{05}{05}{05}
+
+@26.82
+That won't do. A general must know the histories and the war manuals.{05}{05}{05}
+
+@26.83
+...Must he?{05}{05}{05}
+
+@26.84
+Soldiers live or die by their general's command. Books teach how to command them. Even I find time to read. Are you busier than I am?{05}{05}{05}
+
+@26.85
+Yes, my lord. From now on I will mend my ways and study hard.{05}{05}{05}
+

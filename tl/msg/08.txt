@@ -1,0 +1,168 @@
+@8.2
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J8003}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J8004}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J8005}{05}{05}{05}{01}S{02}{ca}%3You can safely leave it to {C32}.{05}{05}{05}{C32} will slip in among {C36}'s men without trouble.{05}{05}{05}Planting an agent will be easy for {C32}.{05}{05}{05}
+
+@8.3
+{05}{05}{04}{02}{02}d{04}={02}{03}d{01}S{02}{ca}%2Sending a spy to lie in wait with {C36} is simple.{05}{05}{05}If the target is {C36}, I am confident I can plant an agent.{05}{05}{05}{01}S{02}{ca}%2Planting a spy with {C36} is not so hard.{05}{05}{05}If the target is {C36}, I am confident I can plant an agent. Await my good news.{05}{05}{05}
+
+@8.4
+{01}S{02}{ca}%2If it is {C32}, I am sure an agent can be placed close to {C36}, ready to strike.{05}{05}{05}{C32} will surely slip in close to {C36} and lie in wait.{05}{05}{05}
+
+@8.5
+{01}S{02}{ca}%2{C11}, I am sure you can plant an agent without {C36} noticing.{05}{05}{05}I believe you can plant an agent close to {C36}, {C11}.{05}{05}{05}
+
+@8.6
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J8007}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J8008}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J8009}{05}{05}{05}{01}S{02}{ca}%3If we are sending another spy, I believe {C32} is up to it.{05}{05}{05}{C32} should be able to slip a new agent in close to {C36}.{05}{05}{05}For {C32}, planting a new agent should not be hard.{05}{05}{05}
+
+@8.7
+{05}{05}{04}{02}{02}d{04}={02}{03}d{06}&{02}{c9}%50Planting a new agent is easy for me.{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}dIf I arrange it, I can place another agent close to {C36}.{05}{05}{05}{01}S{02}{ca}%2Planting a new agent is easy for me.{05}{05}{05}If I arrange it, I can place another agent close to {C36}.{05}{05}{05}
+
+@8.8
+{01}S{02}{ca}%2{C32} could place a new agent close to {C36}.{05}{05}{05}{C32} could succeed in planting another agent.{05}{05}{05}
+
+@8.9
+{01}S{02}{ca}%2You, {C11}, could place a new agent close to {C36}.{05}{05}{05}For you, {C11}, placing another agent close to {C36} should not be hard.{05}{05}{05}
+
+@8.12
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J8013}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J8014}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J8015}{05}{05}{05}{01}S{02}{ca}%3{C32} is not reliable. The spy may well be found out by {C36}.{05}{05}{05}If you want the agent to succeed, better not leave it to {C32}.{05}{05}{05}Planting an agent with {C36} is too heavy a task for {C32}.{05}{05}{05}
+
+@8.13
+{05}{05}{04}{02}{02}d{04}={02}{03}dI am not confident I can plant an agent close to {C36}.{05}{05}{05}I am not confident I can plant an agent close to {C36}.{05}{05}{05}
+
+@8.14
+If {C32} plants the agent, I fear {C36} will find out easily...{05}{05}{05}
+
+@8.15
+{05}{05}{04}{02}{02}k{04}=8Placing an agent close to {C36} may well be exposed. Please reconsider.{05}{05}{05}{05}{05}{04}{02}{02}k{04}=5Even for you, {C11}, slipping an agent close to {C36} will be very hard.{05}{05}{05}Placing an agent close to {C36} may well be exposed. Better give it up.{05}{05}{05}
+
+@8.16
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J8017}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J8018}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J8019}{05}{05}{05}{01}S{02}{ca}%2Slipping a spy in close to {C36} will be harder than hard.{05}{05}{05}Sending another agent to {C36} is too hard a task for {C32}.{05}{05}{05}
+
+@8.17
+{05}{05}{04}{02}{02}d{04}={02}{03}dPlanting an agent with {C36}? That is too dangerous...{05}{05}{05}{01}S{02}{ca}%2Sending more agents in close to {C36} will be hard...{05}{05}{05}Plant an agent with {C36}? I am not confident...{05}{05}{05}
+
+@8.18
+Another agent might arouse {C36}'s suspicion...{05}{05}{05}
+
+@8.19
+{05}{05}{04}{02}{02}k{04}=8Even for you, {C11}, slipping a new agent close to {C36} will not be easy.{05}{05}{05}{05}{05}{04}{02}{02}k{04}=5Even for you, {C11}, slipping a new agent close to {C36} will not be easy.{05}{05}{05}Sending another agent to {C36} will not be easy.{05}{05}{05}
+
+@8.20
+{01}S{02}{ca}%2{C11}, I want you to plant an agent close to {C32} without being found out.{05}{05}{05}{C11} has been asked to plant an agent close to {C32}.{05}{05}{05}
+
+@8.21
+{C8022} asks you to carry out an "Ambush" on {02}{02}f. Accept?{05}{05}{05}
+
+@8.22
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@8.23
+{01}S{02}{ca}%3Leave it to me.{05}{05}{05}Very well. I will show you my success.{05}{05}{05}That is easy.{05}{05}{05}
+
+@8.24
+{05}{05}{04}{02}{01}k{04}=8{J8025}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7b}%4{J8026}{05}{05}{05}{01}S{02}{ca}%3I have no interest. This time I must decline.{05}{05}{05}I am truly sorry, but I have other matters to attend to.{05}{05}{05}I am truly sorry, but this time I must disappoint you.{05}{05}{05}
+
+@8.25
+{01}S{02}{ca}%2Not now.{05}{05}{05}{C11}, I have other things to do.{05}{05}{05}
+
+@8.26
+{01}S{02}{ca}%2If it fails, my life is forfeit. I cannot agree to this.{05}{05}{05}Planting an agent close to {C32} is beyond me. Let it go.{05}{05}{05}
+
+@8.27
+{05}{05}{04}{02}{02}k{04}=8{J8028}{05}{05}{05}{01}S{02}{ca}%3Hmm, I see. It cannot be helped.{05}{05}{05}I will ask you another time.{05}{05}{05}What a pity.{05}{05}{05}
+
+@8.28
+{01}S{02}{ca}%2That was presumptuous.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@8.29
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J8030}{05}{05}{05}{01}S{02}{ca}%2An agent has been planted close to {C32}.{05}{05}{05}{C11}, {C32} has no idea a spy is present.{05}{05}{05}
+
+@8.30
+{01}S{02}{ca}%2The agent is in place.{05}{05}{05}It went smoothly. In the next war, our agent will prove useful.{05}{05}{05}
+
+@8.31
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J8032}{05}{05}{05}{01}S{02}{ca}%2I am truly sorry. The guard was too tight. I could not get near {C32}.{05}{05}{05}{C11}, the spy was discovered by {C32} and arrested.{05}{05}{05}
+
+@8.32
+{01}S{02}{ca}%2{C32} saw through it, and our agent was sent back. A great pity...{05}{05}{05}It seems {C32} was a step ahead of the agent I sent.{05}{05}{05}
+
+@8.33
+Spies from another force are secretly at work in {02}=e. They may already be among our troops.{05}{05}{05}
+
+@8.34
+{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}An agent has been placed close to {02}{03}f.{05}{05}{05}{02}{01}f of {02})e planted an agent close to {02}{03}f of {02}*e.{05}{05}{05}
+
+@8.35
+Failed to plant an agent close to {02}{01}f.{05}{05}{05}
+
+@8.36
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J8037}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J8038}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J8039}{05}{05}{05}The task of damaging {02}=e's walls can be left to {C32}.{05}{05}{05}
+
+@8.37
+{05}{05}{04}{02}{02}d{04}={02}{03}dSlipping past the enemy guards and digging a hole in {02}=e's walls is not hard.{05}{05}{05}Watch me slip past their guard and dig a hole in {02}=e's walls.{05}{05}{05}
+
+@8.38
+{C32} can slip past {02}=e's guard and loosen its walls.{05}{05}{05}
+
+@8.39
+{C32} can loosen {02}=e's walls and weaken its Defense.{05}{05}{05}
+
+@8.40
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J8041}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J8042}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J8043}{05}{05}{05}I think that task is too heavy for {C32}.{05}{05}{05}
+
+@8.41
+{05}{05}{04}{02}{02}d{04}={02}{03}dI am not confident I can weaken {02}=e's Defense.{05}{05}{05}I am not confident I can weaken {02}=e's Defense.{05}{05}{05}
+
+@8.42
+Leaving the walls of {02}=e to {C32} is risky.{05}{05}{05}
+
+@8.43
+The moment {C32} appears, {02}=e's soldiers will spot him.{05}{05}{05}
+
+@8.44
+{C11}, I want you to slip into {02}=e, damage its walls and weaken its Defense.{05}{05}{05}
+
+@8.45
+{C8046} asks you to carry out "Destroy" at {02}=e. Accept?{05}{05}{05}
+
+@8.46
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@8.47
+{01}S{02}{ca}%3Leave it to me. I will make {02}=e's walls crumble at a touch.{05}{05}{05}Understood. I will slip into the city unseen by the guards and complete the task.{05}{05}{05}This task is too easy.{05}{05}{05}
+
+@8.48
+{05}{05}{04}{02}{01}k{04}=8{J8049}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7b}%4{J8050}{05}{05}{05}{01}S{02}{ca}%3I have no interest. I must decline.{05}{05}{05}I am truly sorry, but I have other matters and cannot spare the time.{05}{05}{05}I am truly sorry, but this time I must disappoint you.{05}{05}{05}
+
+@8.49
+{01}S{02}{ca}%2Not now.{05}{05}{05}{C11}, I have other things to do.{05}{05}{05}
+
+@8.50
+{05}{05}{04}{02}=s{04}{7d}%90{02}=e is so well guarded that the soldiers would spot me before I got in. I must decline.{05}{05}{05}{05}{05}{04}{02}=t{04}{7d}%700{02}=e is famed for its strong walls. This plot cannot succeed.{05}{05}{05}{01}S{02}{ca}%2This task is too hard for me. I have no confidence of success. I am truly sorry.{05}{05}{05}Better to give this great task to someone else than to me.{05}{05}{05}
+
+@8.51
+{05}{05}{04}{02}{02}k{04}=8{J8052}{05}{05}{05}{01}S{02}{ca}%3Hmm, I see. It cannot be helped. I will find someone else.{05}{05}{05}I will ask you another time.{05}{05}{05}What a pity.{05}{05}{05}
+
+@8.52
+{01}S{02}{ca}%2Forgive me.{05}{05}{05}I did not think far enough ahead.{05}{05}{05}
+
+@8.53
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J8054}{05}{05}{05}{01}S{02}{ca}%2We slipped into {02}=e and loosened its walls.{05}{05}{05}We damaged the walls unseen by the guards and weakened the enemy's Defense.{05}{05}{05}
+
+@8.54
+{01}S{02}{ca}%2We slipped into {02}=e and loosened its walls.{05}{05}{05}The enemy's Defense has been weakened.{05}{05}{05}
+
+@8.55
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J8056}{05}{05}{05}{01}S{02}{ca}%2A complete failure. {02}=e's walls are as strong as steel.{05}{05}{05}We tried to slip into {02}=e, but the guard was too tight to get near.{05}{05}{05}
+
+@8.56
+{01}S{02}{ca}%2I never thought {02}=e's defenses would have no gaps at all. It is hard to get near.{05}{05}{05}{02}=e's walls are as strong as steel. I tried everything, but it was no use at all.{05}{05}{05}
+
+@8.57
+{05}{05}{04}{02}={85}{J8058}{05}{05}{05}{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}Damaged {02}=e, ruled by {02}*e.{05}{05}{05}{02}{01}f of {02})e damaged {02}=e, ruled by {02}*e.{05}{05}{05}
+
+@8.58
+It seems someone has damaged the walls of {02}=e.{05}{05}{05}
+
+@8.59
+The attempt to damage {02}=e failed.{05}{05}{05}
+

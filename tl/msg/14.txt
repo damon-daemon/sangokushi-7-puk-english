@@ -1,0 +1,162 @@
+@14.0
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to cultivate the wasteland of {02}=e.{05}{05}{05}{C11}, please allow me to cultivate the wasteland of {02}=e.{05}{05}{05}
+
+@14.1
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to develop the commerce of {02}=e.{05}{05}{05}{C11}, please allow me to develop the commerce of {02}=e.{05}{05}{05}
+
+@14.2
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to improve the Safety of {02}=e.{05}{05}{05}{C11}, please allow me to improve the Safety of {02}=e.{05}{05}{05}
+
+@14.3
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to produce %s.{05}{05}{05}{C11}, please allow me to produce %s.{05}{05}{05}
+
+@14.4
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to raise the Tech of {02}=e.{05}{05}{05}{C11}, please allow me to raise the Tech of {02}=e.{05}{05}{05}
+
+@14.5
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to repair the walls of {02}=e.{05}{05}{05}{C11}, please allow me to repair the walls of {02}=e.{05}{05}{05}
+
+@14.6
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to send troops to attack {02}=e.{05}{05}{05}{C11}, please allow me to send troops to attack {02}=e.{05}{05}{05}
+
+@14.7
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to conscript troops in {02}=e.{05}{05}{05}{C11}, please allow me to conscript troops in {02}=e.{05}{05}{05}
+
+@14.8
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to organize the army of {02}=e.{05}{05}{05}{C11}, please allow me to organize the army of {02}=e.{05}{05}{05}
+
+@14.9
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to drill the troops.{05}{05}{05}{C11}, please allow me to drill the troops.{05}{05}{05}
+
+@14.10
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to buy food in {02}=e.{05}{05}{05}{C11}, please allow me to buy food in {02}=e.{05}{05}{05}
+
+@14.11
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to sell food in {02}=e.{05}{05}{05}{C11}, please allow me to sell food in {02}=e.{05}{05}{05}
+
+@14.12
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to hire {C32}.{05}{05}{05}{C11}, please allow me to hire {C32}.{05}{05}{05}
+
+@14.13
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, let me seek out talent in {02}=e.{05}{05}{05}{C11}, let me seek out talent in {02}=e.{05}{05}{05}
+
+@14.14
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to send an envoy of friendship to {C32}.{05}{05}{05}{C11}, please allow me to send an envoy of friendship to {C32}.{05}{05}{05}
+
+@14.15
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to send an envoy to {C32} to form an alliance.{05}{05}{05}{C11}, please allow me to send an envoy to {C32} to form an alliance.{05}{05}{05}
+
+@14.16
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to send an envoy to {C32} to propose a joint campaign.{05}{05}{05}{C11}, please allow me to send an envoy to {C32} to propose a joint campaign.{05}{05}{05}
+
+@14.17
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to send an envoy to {C32} to urge surrender.{05}{05}{05}{C11}, please allow me to send an envoy to {C32} to urge surrender.{05}{05}{05}
+
+@14.18
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to send an envoy to {C32} to end our alliance.{05}{05}{05}{C11}, please allow me to send an envoy to {C32} to end our alliance.{05}{05}{05}
+
+@14.19
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to send an envoy to the Court.{05}{05}{05}{C11}, please allow me to send an envoy to the Court.{05}{05}{05}
+
+@14.20
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to send someone to win over {C32}.{05}{05}{05}{C11}, please allow me to send someone to win over {C32}.{05}{05}{05}
+
+@14.21
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to spread rumors in {02}=e.{05}{05}{05}{C11}, please allow me to spread rumors in {02}=e.{05}{05}{05}
+
+@14.22
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to plant a spy with {C32}.{05}{05}{05}{C11}, please allow me to plant a spy with {C32}.{05}{05}{05}
+
+@14.23
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to destroy the walls of {02}=e.{05}{05}{05}{C11}, please allow me to destroy the walls of {02}=e.{05}{05}{05}
+
+@14.24
+{05}{05}{04}{02}{01}k{04}=5{C11}, please allow me to move to {02}=e.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to move officers to {02}=e.{05}{05}{05}{C11}, please allow me to move officers to {02}=e.{05}{05}{05}
+
+@14.25
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to move officers to {02}=e.{05}{05}{05}{C11}, please allow me to move officers to {02}=e.{05}{05}{05}
+
+@14.26
+{05}{05}{04}{02}{01}k{04}=5{C11}, please let me make a transport to {02}=e.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=7{C11}, please allow me to transport {C14036} to {02}=e.{05}{05}{05}{C11}, please allow me to make a transport to {02}=e.{05}{05}{05}
+
+@14.27
+{05}{05}{04}{02}{02}k{04}=6{J14028}{05}{05}{05}{01}S{02}{ca}%2Hmm, good. Permission granted.{05}{05}{05}Hmm, yes... Very well, {C11}. Do as you think best.{05}{05}{05}
+
+@14.28
+{01}S{02}{ca}%2Good. Permission granted.{05}{05}{05}Hmm, {C11}, your proposal makes good sense. Carry it out at once.{05}{05}{05}
+
+@14.29
+{05}{05}{04}{02}{02}k{04}=6{J14030}{05}{05}{05}{01}S{02}{ca}%2There is an order to things. {C11}, your proposal can wait.{05}{05}{05}{C11}, I have my own ideas. I want you to act with caution.{05}{05}{05}
+
+@14.30
+{01}S{02}{ca}%2{C11}, your proposal makes sense, but now is not the time.{05}{05}{05}Hmm, {C11}, your thinking seems to differ from mine. I cannot accept this proposal.{05}{05}{05}
+
+@14.31
+{05}{05}{04}{02}{02}k{04}=6{J14032}{05}{05}{05}{01}S{02}{ca}%2{C11}, this proposal goes against our "{C14035}" policy. So I cannot adopt it.{05}{05}{05}I cannot accept this proposal. Take our policy into account first, then make a proposal.{05}{05}{05}
+
+@14.32
+{01}S{02}{ca}%2{C11}, have you forgotten our policy for {02}=e? I cannot adopt this proposal.{05}{05}{05}{C11}, make your proposals in line with our "{C14035}" policy.{05}{05}{05}
+
+@14.33
+{05}{05}{04}{02}{02}k{04}=6{J14034}{05}{05}{05}{01}S{02}{ca}%2There is an order to things. {C11}, your proposal can wait.{05}{05}{05}{C11}, I have my own ideas. Please act with caution.{05}{05}{05}
+
+@14.34
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51I understand what you mean, {C11}, but I do not think it is necessary.{05}{05}{05}Hmm, {C11}, your thinking differs from mine. I cannot adopt this proposal.{05}{05}{05}
+
+@14.35
+{05}{05}{04}{02}={82}{04}=1Civil{05}{05}{05}{05}{05}{04}{02}={82}{04}=2Tech{05}{05}{05}{05}{05}{04}{02}={82}{04}=3Defense{05}{05}{05}{05}{05}{04}{02}={82}{04}=4Military{05}{05}{05}{05}{05}{04}{02}={82}{04}=5Standby{05}{05}{05}Delegate{05}{05}{05}
+
+@14.36
+{05}{05}{04}{02}{01}{f6}Accept?{05}{05}{05}I would like to accept.{05}{05}{05}
+
+@14.37
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J14040}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J14038}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=4{J14039}{05}{05}{05}{C0}, a vassal of {02}{03}f, has come to visit. Receive them?{05}{05}{05}
+
+@14.38
+{C0} has come to visit. Receive them?{05}{05}{05}
+
+@14.39
+{C0} has come to visit. Receive them?{05}{05}{05}
+
+@14.40
+{05}{05}{04}{02}{01}k{04}=8{J14041}{05}{05}{05}{C0} has come to visit. Receive them?{05}{05}{05}
+
+@14.41
+{C0} has come to visit. Receive them?{05}{05}{05}
+
+@14.42
+{05}{05}{04}{02}{01}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J14043}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J14044}{05}{05}{05}{01}S{02}{ca}%4A small token, just icing on the cake. Please accept it.{05}{05}{05}It may be of some use. Please accept it.{05}{05}{05}A small token of my regard. Please accept it.{05}{05}{05}Just a little something. Please accept it.{05}{05}{05}
+
+@14.43
+{05}{05}{04}{02}{01}y{04}{7d}%81{06}&{02}{c9}%20It is not much money, but I hope you can use it to do more for the world, {C11}.{05}{05}{05}{01}S{02}{ca}%3A small token, just icing on the cake. Please accept it.{05}{05}{05}{C11}, you have been so good to me. Please accept this.{05}{05}{05}Just a small token of my regard. Please accept it.{05}{05}{05}
+
+@14.44
+{01}S{02}{ca}%3More money is never a bad thing. Please take it.{05}{05}{05}A little something from me. Please take it.{05}{05}{05}It is only a small sum. Please take it.{05}{05}{05}
+
+@14.45
+{05}{05}{04}{02}{01}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J14046}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J14047}{05}{05}{05}{01}S{02}{ca}%2Oh, wonderful. Thank you for your trouble.{05}{05}{05}And you brought it yourself! I am deeply grateful.{05}{05}{05}
+
+@14.46
+{01}S{02}{ca}%2Oh, wonderful, thank you. Then I will gladly accept it.{05}{05}{05}Wonderful. Then I accept your kindness, {C11}.{05}{05}{05}
+
+@14.47
+{01}S{02}{ca}%2Oh, you are too good to me... For your sake, {C11}, I will work twice as hard.{05}{05}{05}Oh, you are too good to me... Thank you so much for your concern, {C11}.{05}{05}{05}
+
+@14.48
+{05}{05}{04}{02}{02}k{04}=4Unfortunately, {02}{02}f is out.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}|{02}{cf}{02}{01}{02}{02}{J14050}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=4{J14049}{05}{05}{05}{01}S{02}{ca}%2I was not told to let you in. Please leave.{05}{05}{05}You dare come alone into the enemy camp? Quite the nerve. Get out!{05}{05}{05}
+
+@14.49
+{01}S{02}{ca}%2I was not told of any visit, and I have no reason to let you in. You shall not enter!{05}{05}{05}Lord {02}{02}f is busy and cannot receive you.{05}{05}{05}
+
+@14.50
+{01}S{02}{ca}%2Unfortunately, Lord {02}{02}f went out and has not come back yet!{05}{05}{05}Lord {02}{02}f is busy and cannot receive you.{05}{05}{05}
+
+@14.51
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}|{02}{cf}{02}{01}{02}{02}{J14052}{05}{05}{05}{01}S{02}{ca}%2Sigh, how hard it is to see {C11}!{05}{05}{05}It cannot be helped. Let it go this time.{05}{05}{05}
+
+@14.52
+{01}S{02}{ca}%2It cannot be helped. I will come again another day.{05}{05}{05}It cannot be helped. Then please give {C11} my regards.{05}{05}{05}
+
+@14.53
+Refused to receive {C0}.{05}{05}{05}
+

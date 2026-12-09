@@ -1,0 +1,7 @@
+pillow>=10
+pefile>=2023
+numpy>=1.24
+# development helpers only (analysis, test harness, name tables)
+capstone>=5
+python-xlib>=0.33
+pypinyin>=0.50

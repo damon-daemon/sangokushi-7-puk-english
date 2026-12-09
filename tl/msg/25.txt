@@ -1,0 +1,414 @@
+@25.0
+{05}{05}{04}{02}{01}{91}In %d, Month %d, {02}{01}f died.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8Ruler {02}{01}f has passed away.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6{02}{02}f's Tactician, {02}{01}f, died.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=7{02}{02}f's vassal {02}{01}f, Prefect of {02}=e, died.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=5{02}{02}f's vassal {02}{01}f died.{05}{05}{05}{02}{01}f of {02}=e died.{05}{05}{05}
+
+@25.1
+You may choose a new officer to succeed {02}{01}f and go on playing. Continue?{05}{05}{05}
+
+@25.2
+Continue the game playing as {02}{01}f?{05}{05}{05}
+
+@25.3
+Alas... To think you would go before me, {C11}... I, {02}{01}f, will {C25004} carry on your will. Rest in peace.{05}{05}{05}
+
+@25.4
+{05}{05}{04}{02}{01}{f6}resolutely{05}{05}{05}faithfully{05}{05}{05}
+
+@25.5
+The game continues with {02}{01}f as your officer.{05}{05}{05}
+
+@25.6
+{05}{05}{04}{02}{cc}{02}{01}{02}{02}{J25007}{05}{05}{05}{05}{05}{04}{02}{cd}{02}{01}{02}{02}{J25008}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=80{06}&{02}{02}d{04}=493Brother{05}{05}{05}{05}{05}{04}{02}{01}d{04}=339{06}&{02}{02}d{04}=493Brother{05}{05}{05}{05}{05}{04}{02}{01}d{04}=339{06}&{02}{02}d{04}=80Brother{05}{05}{05}{05}{05}{04}{02}{01}d{04}=204{06}&{02}{02}d{04}=448King Meng Huo{05}{05}{05}{05}{05}{04}{02}{02}d{04}=204Lady Zhurong{05}{05}{05}{05}{05}{04}{02}{02}{f7}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}!8Tactician{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}o{02}{02}f{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{d8}{02}{01}{02}{02}{02}{02}f{05}{05}{05}{05}{05}{04}{02}{01}k{04}=5{06}&{02}{02}k{04}=7{06}&{02}{d8}{02}{01}{02}{02}{02}{02}f{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{02}k{04}=6{06}&{02}{d8}{02}{01}{02}{02}{02}{02}f{05}{05}{05}{05}{05}{04}{02}{01}o{04}>{02}{02}o{06}&{02}{d1}{02}{01}{02}{02}{04}<%10{02}{02}f{05}{05}{05}{05}{05}{04}{02}{01}o{04}>{02}{02}o{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81{02}{02}f{05}{05}{05}{02}{02}f{05}{05}{05}
+
+@25.7
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{02}{f6}Mother{05}{05}{05}{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{02}{f5}Father{05}{05}{05}{05}{05}{04}{02}{02}{f6}{02}{02}f{05}{05}{05}{02}{02}f{05}{05}{05}
+
+@25.8
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{02}{f6}Sister{05}{05}{05}{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{02}{f5}Brother{05}{05}{05}{05}{05}{04}{02}{02}{f6}{02}{02}f{05}{05}{05}{02}{02}f{05}{05}{05}
+
+@25.9
+Now that {02}{02}f has died, a successor must be chosen.{05}{05}{05}
+
+@25.10
+Now that {02}{02}f is gone, a successor must be chosen.{05}{05}{05}
+
+@25.11
+We wish to put forward a fit person to be our ruler.{05}{05}{05}
+
+@25.12
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J25015}{05}{05}{05}We believe {C25006} should be the successor.{05}{05}{05}
+
+@25.13
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J25015}{05}{05}{05}Only {C25006} is fit to be our ruler.{05}{05}{05}
+
+@25.14
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J25015}{05}{05}{05}Only {C25006} is fit to be our ruler.{05}{05}{05}
+
+@25.15
+Then I shall take the throne and rule the realm.{05}{05}{05}
+
+@25.16
+Make {02}{01}f the heir?{05}{05}{05}
+
+@25.17
+Vote for {02}{01}f?{05}{05}{05}
+
+@25.18
+Name {02}{01}f as heir?{05}{05}{05}
+
+@25.19
+{02}{01}f %d votes, {02}{02}f %d votes{05}{05}{05}
+
+@25.20
+{02}{01}f %d votes, {02}{02}f %d votes{0a}{02}{03}f %d votes{05}{05}{05}
+
+@25.21
+{02}{01}f %d votes, {02}{02}f %d votes{0a}{02}{03}f %d votes, {02}{04}f %d votes{05}{05}{05}
+
+@25.22
+{02}{02}f and {02}{03}f have the same number of votes. We must vote again.{05}{05}{05}
+
+@25.23
+We hope {C25006} will succeed {02}{03}f.{05}{05}{05}
+
+@25.24
+Accept the request and become heir? If you refuse, {02}{02}f will become heir.{05}{05}{05}
+
+@25.25
+Accept the request and become heir? If you refuse, the candidate with the next most votes will become heir.{05}{05}{05}
+
+@25.26
+Accept the request and become heir? If you refuse, you must name an heir.{05}{05}{05}
+
+@25.27
+I fear I am not up to it. {C25006} is better suited to be the heir.{05}{05}{05}
+
+@25.28
+If it is {C25006}'s wish, no one will object.{05}{05}{05}
+
+@25.29
+Unworthy as I am, I humbly accept.{05}{05}{05}
+
+@25.30
+Carrying on Lord {02}{02}f's will, {02}{01}f succeeds as ruler from this day.{05}{05}{05}
+
+@25.31
+{05}{05}{04}{02}{cc}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}o{06}&{02}{02}{f5}my father{05}{05}{05}{05}{05}{04}{02}{cc}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}o{06}&{02}{02}{f6}my mother{05}{05}{05}{05}{05}{04}{02}{cd}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}o{06}&{02}{02}{f5}my elder brother{05}{05}{05}{05}{05}{04}{02}{cd}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}o{06}&{02}{02}{f6}my elder sister{05}{05}{05}{05}{05}{04}{02}{cd}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}o{06}&{02}{02}{f5}my younger brother{05}{05}{05}{05}{05}{04}{02}{cd}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}o{06}&{02}{02}{f6}my younger sister{05}{05}{05}our late lord{05}{05}{05}
+
+@25.32
+From this day, I, {02}{01}f, am ruler of the land.{05}{05}{05}
+
+@25.33
+I, {02}{01}f, carry on the will of our lord {02}{02}f and take the place of ruler.{05}{05}{05}
+
+@25.34
+From this day, I, {02}{01}f, become ruler in place of {C25031}, {02}{02}f.{05}{05}{05}
+
+@25.35
+From this day on, I, {02}{01}f, am ruler of the land.{05}{05}{05}
+
+@25.36
+I, {02}{01}f, carry on the will of our lord {02}{02}f and succeed as ruler.{05}{05}{05}
+
+@25.37
+{02}{01}f inherited the legacy of {02}{02}f.{05}{05}{05}
+
+@25.38
+{05}{05}{04}{02}){f1}{02}{01}f took the throne in place of {02})f's ruler {02}{02}f.{05}{05}{05}{02}{01}f took the throne in place of {02}{02}f.{05}{05}{05}
+
+@25.39
+{02}{01}f's force was destroyed and vanished from history.{05}{05}{05}
+
+@25.40
+{C11}, {02}=e has no Prefect now. Please appoint one to lead us.{05}{05}{05}
+
+@25.41
+{02}{01}f's turn.{05}{05}{05}
+
+@25.42
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J25043}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J25043}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J25044}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J25044}{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{01}n{04}<{02}{02}n{C11}, you were ordered to Cultivate too! You have always been good to me, so I will help you all I can in return.{05}{05}{05}{01}S{02}{ca}%3{C11}, I was ordered to Cultivate too. Let us work together and show what we can do.{05}{05}{05}{C11}, you were ordered to Cultivate too? Then I must not lose.{05}{05}{05}{C11}, we were both ordered to Cultivate. From now on we share success and failure. Let us do our best!{05}{05}{05}
+
+@25.43
+We get along well, so I will help too.{05}{05}{05}
+
+@25.44
+{C11}, you have always been good to me. Let me help a little.{05}{05}{05}
+
+@25.46
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J25043}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J25043}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J25044}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J25044}{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{01}n{04}<{02}{02}n{C11}, you were sent to boost commerce too! You have always been good to me, so I will help you all I can in return.{05}{05}{05}{01}S{02}{ca}%3{C11}, I was ordered to boost commerce too. Let us work together and show what we can do.{05}{05}{05}{C11}, you were ordered to boost commerce too? I will not lose to you.{05}{05}{05}{C11}, we were both ordered to boost commerce. From now on we share success and failure. Let us do our best!{05}{05}{05}
+
+@25.47
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J25043}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J25043}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J25044}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J25044}{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{01}n{04}<{02}{02}n{C11}, you were ordered to improve Safety too! You have always been good to me, so I will help you all I can in return.{05}{05}{05}{01}S{02}{ca}%3{C11}, I was ordered to improve Safety too. Let us work together and show what we can do.{05}{05}{05}{C11}, you were ordered to improve Safety too? Then I must not lose.{05}{05}{05}{C11}, we were both ordered to improve Safety. From now on we share success and failure. Let us do our best!{05}{05}{05}
+
+@25.48
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J25043}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J25043}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J25044}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J25044}{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{01}n{04}<{02}{02}n{C11}, you were ordered to develop Tech too! You have always been good to me, so I will help you all I can in return.{05}{05}{05}{01}S{02}{ca}%3{C11}, I was ordered to develop Tech too. Let us work together and show our strength.{05}{05}{05}{C11}, you were ordered to develop Tech too? Then I must not lose.{05}{05}{05}{C11}, we were both ordered to develop Tech. From now on we share success and failure. Let us do our best!{05}{05}{05}
+
+@25.49
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J25043}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J25043}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J25044}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J25044}{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{01}n{04}<{02}{02}n{C11}, you were ordered to repair the walls too! You have always been good to me, so I will help you all I can in return.{05}{05}{05}{01}S{02}{ca}%4{C11}, I was ordered to repair the walls too. Let us work together and show our strength.{05}{05}{05}{C11}, you were ordered to repair the walls too? I will not lose to you.{05}{05}{05}{C11}, we were both ordered to repair the walls. From now on we share success and failure. Let us do our best!{05}{05}{05}{C11}, I made a tool that makes repairs easier. Please try it.{05}{05}{05}
+
+@25.50
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J25043}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J25043}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J25044}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J25044}{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{01}n{04}<{02}{02}n{C11}, you were ordered to Drill too! You have always been good to me, so I will help you all I can in return.{05}{05}{05}{01}S{02}{ca}%4{C11}, I was ordered to drill the troops too. Let us work together and show our ability.{05}{05}{05}{C11}, you were ordered to drill the troops too? I will not lose to you.{05}{05}{05}{C11}, we were both ordered to drill the troops. From now on we share success and failure. Let us do our best!{05}{05}{05}{C11}, let us drill together with my unit.{05}{05}{05}
+
+@25.51
+Tactician, I have a question. I want to carry out %s in {02}=e. Whom should I send?{05}{05}{05}
+
+@25.52
+{05}{05}{04}{02}{03}k{04}=4{J25053}{05}{05}{05}Tactician, I have a question. I want to hire {02}{03}f, who serves {C36}. Whom should I send as envoy?{05}{05}{05}
+
+@25.53
+Tactician, I have a question. I want to hire {02}{03}f, a Ronin in {02}=e. Who would be the best envoy?{05}{05}{05}
+
+@25.54
+Tactician, a word of advice. I wish to send an envoy to seek good relations with {C32}. Who would be best?{05}{05}{05}
+
+@25.55
+Tactician, I have a question. I want to form an alliance with {C32}. Whom should I order to go as envoy?{05}{05}{05}
+
+@25.56
+Tactician, a word of advice. I wish to send an envoy to the Court. Whom should I choose?{05}{05}{05}
+
+@25.57
+Tactician, I have a question. I want to win over {C32}, who serves {C36}. Whom should I send to do it?{05}{05}{05}
+
+@25.58
+Tactician, I have a question. I want to carry out %s in {02}=e. Whom should I order to do it?{05}{05}{05}
+
+@25.59
+Who is fit to carry out %s?{05}{05}{05}
+
+@25.60
+{05}{05}{04}{02}{02}d{04}={02}{03}d{J25061}{05}{05}{05}I believe {C32} is up to the task.{05}{05}{05}
+
+@25.61
+I think it is best if you do it yourself, {C11}.{05}{05}{05}
+
+@25.62
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J25063}{05}{05}{05}I see. I thought so too. As the Tactician says, {C32} shall carry it out!{05}{05}{05}
+
+@25.63
+Is that so? Then, as the Tactician says, I shall do it myself.{05}{05}{05}
+
+@25.64
+{05}{05}{04}{02}{01}{e0}{04}=3{J25065}{05}{05}{05}{05}{05}{04}{02}{03}v{04}<{02}{04}v{J25066}{05}{05}{05}{05}{05}{04}{02}{01}{e0}{04}=1{J25067}{05}{05}{05}{05}{05}{04}{02}{01}{e0}{04}=2{J25068}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d...I have other matters to attend to first, so I want to leave this to {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{04}d...I want {C32} for other work. This time I will do it myself.{05}{05}{05}...I want {C32} for other work. This time, let {C36} do it.{05}{05}{05}
+
+@25.65
+{05}{05}{04}{02}{01}d{04}={02}{04}dI see... This time I will do it myself.{05}{05}{05}I see... But I want {C36} to handle it.{05}{05}{05}
+
+@25.66
+{05}{05}{04}{02}{01}d{04}={02}{04}d...%s calls for political talent, and politics is my strong point.{05}{05}{05}...%s calls for political talent, and in politics no one beats {C36}.{05}{05}{05}
+
+@25.67
+{05}{05}{04}{02}{01}d{04}={02}{04}d...{C32}'s reputation worries me. I had better handle this myself.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}dConsidering my own reputation, let {C36} give it a try.{05}{05}{05}Considering {C32}'s reputation, I would rather {C36} did it.{05}{05}{05}
+
+@25.68
+{05}{05}{04}{02}{01}d{04}={02}{03}d...Leave me out of it. Let {C36} do it.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{04}d...{C32} is not a good choice. I will do it myself.{05}{05}{05}...{C32} is not a good choice. I want {C36} to handle it.{05}{05}{05}
+
+@25.69
+{05}{05}{04}{02}{01}{e0}{04}=3{J25065}{05}{05}{05}{05}{05}{04}{02}{03}v{04}<{02}{04}v{J25070}{05}{05}{05}{05}{05}{04}{02}{01}{e0}{04}=1{J25067}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d...I have other urgent business. This time, let {C36} do it.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{04}d...If {C32} dislikes it, then I will do it myself.{05}{05}{05}...If {C32} is so unwilling, then I would like {C36} to handle it.{05}{05}{05}
+
+@25.70
+{05}{05}{04}{02}{01}d{04}={02}{04}d...%s takes intelligence, and I think mine is the higher.{05}{05}{05}...%s takes intelligence, and I think {C36} has more of it.{05}{05}{05}
+
+@25.71
+{05}{05}{04}{02}{01}{e0}{04}=3{J25065}{05}{05}{05}{05}{05}{04}{02}{03}p{04}<{02}{04}p{J25072}{05}{05}{05}{05}{05}{04}{02}{01}{e0}{04}=1{J25067}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d...I have other urgent business. This time, let {C36} do it.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{04}d...I want {C32} for other work. This time I will do it myself.{05}{05}{05}...I want {C32} for other work. This time, let {C36} do it.{05}{05}{05}
+
+@25.72
+{05}{05}{04}{02}{01}d{04}={02}{04}d...For %s%s, strength matters most, and I am the stronger.{05}{05}{05}...%s takes strength, and when it comes to strength, I think {C36} is quite good.{05}{05}{05}
+
+@25.73
+{05}{05}{04}{02}{01}{e0}{04}=3{J25065}{05}{05}{05}{05}{05}{04}{02}{03}y{04}<{02}{04}y{J25074}{05}{05}{05}{05}{05}{04}{02}{01}{e0}{04}=1{J25067}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d...I have more urgent matters to attend to. I leave this to {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{04}d...I want {C32} for other work. This time I will do it myself.{05}{05}{05}...I want {C32} for other work. This time, let {C36} do it.{05}{05}{05}
+
+@25.74
+{05}{05}{04}{02}{01}d{04}={02}{04}d...%s needs personal charm above all, and charm I have in plenty.{05}{05}{05}...%s needs personal charm above all, and the most charming now must be {C36}.{05}{05}{05}
+
+@25.75
+{05}{05}{04}{02}{01}{e0}{04}=3{J25065}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{03}{02}{05}{04}=0{06}&{02}{ce}{02}{04}{02}{05}{J25076}{05}{05}{05}{05}{05}{04}{02}{03}y{04}<{02}{04}y{J25077}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{03}{02}{05}{04}<{02}{e3}{02}{04}{02}{05}{J25078}{05}{05}{05}{05}{05}{04}{02}{01}{e0}{04}=1{J25067}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d...I have more urgent matters. Let {C36} do this.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{04}d...I want {C32} for other work. This time I will do it myself.{05}{05}{05}...I want {C32} for other work. This time, let {C36} do it.{05}{05}{05}
+
+@25.76
+{05}{05}{04}{02}{01}d{04}={02}{04}d...I can persuade {C39}.{05}{05}{05}...{C36} is related by blood to {C39}. Sending {C36} would be best.{05}{05}{05}
+
+@25.77
+{05}{05}{04}{02}{01}d{04}={02}{04}dWith my charm, I should be equal to the task of envoy. I will go and persuade them myself.{05}{05}{05}...{C36} has charm enough to serve as envoy.{05}{05}{05}
+
+@25.78
+{05}{05}{04}{02}{01}d{04}={02}{04}d...I get on rather well with {C39}. I will go and persuade them myself.{05}{05}{05}{01}S{02}{ca}%3...I hear {C36} and {C39} share the same tastes. I think {C36} is the better envoy.{05}{05}{05}I hear {C36} gets on well with {C39}, so {C36} should make a good envoy.{05}{05}{05}...I hear {C36} and {C39} are on good terms, so {C36} should be the envoy.{05}{05}{05}
+
+@25.79
+{05}{05}{04}{02}{01}{e0}{04}=3{J25065}{05}{05}{05}{05}{05}{04}{02}{03}v{04}<{02}{04}v{J25080}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{03}{02}{05}{04}<{02}{e3}{02}{04}{02}{05}{J25078}{05}{05}{05}{05}{05}{04}{02}{01}{e0}{04}=1{J25067}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d...I have other urgent business. This time, let {C36} do it.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{04}d...I want {C32} for other work. This time I will do it.{05}{05}{05}...I want {C32} for other work. This time I leave it to {C36}.{05}{05}{05}
+
+@25.80
+{05}{05}{04}{02}{01}d{04}={02}{04}d...I am skilled in politics and well suited to be envoy. This time I will go myself.{05}{05}{05}...{C36} has real political talent. It would be better to make them envoy.{05}{05}{05}
+
+@25.81
+{05}{05}{04}{02}{01}{e0}{04}=3{J25065}{05}{05}{05}{05}{05}{04}{02}{03}v{04}<{02}{04}v{J25082}{05}{05}{05}{05}{05}{04}{02}{01}{e0}{04}=1{J25067}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d...I have other urgent business. I leave this to {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{04}d...I want {C32} for other work. I will do this myself.{05}{05}{05}...I was just thinking of giving {C32} other work. Let {C36} do this.{05}{05}{05}
+
+@25.82
+{05}{05}{04}{02}{01}d{04}={02}{04}d...%s depends entirely on political talent, and I happen to have plenty of it.{05}{05}{05}...An envoy to the Court needs political talent first of all, and {C36}'s talent in politics is not to be overlooked.{05}{05}{05}
+
+@25.83
+{05}{05}{04}{02}{01}{e0}{04}=3{J25065}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{03}{02}{05}{04}=0{06}&{02}{ce}{02}{04}{02}{05}{J25076}{05}{05}{05}{05}{05}{04}{02}{03}s{04}<{02}{04}s{J25084}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{03}{02}{05}{04}<{02}{e3}{02}{04}{02}{05}{J25078}{05}{05}{05}{05}{05}{04}{02}{01}{e0}{04}=1{J25067}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d...I have other urgent business. Better let {C36} do this.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{04}d...I want {C32} for other work. Better I do this myself.{05}{05}{05}...I was just thinking of giving {C32} other work. Better let {C36} do this.{05}{05}{05}
+
+@25.84
+{05}{05}{04}{02}{01}d{04}={02}{04}d...My intelligence is high, so I am the better envoy. This time I will go myself.{05}{05}{05}...{02}{04}f is of outstanding intelligence and the best choice for envoy.{05}{05}{05}
+
+@25.85
+Tactician, I have a question. For our future survival, whom should we join hands with?{05}{05}{05}
+
+@25.86
+Which ruler should we join hands with?{05}{05}{05}
+
+@25.87
+If we are to join hands, I think {02})e is best.{05}{05}{05}
+
+@25.88
+Just as I thought. As the Tactician says, send an envoy to strengthen our friendship with {02})e.{05}{05}{05}
+
+@25.89
+Is that so? Given {02})e's nature, I think we would do better to join with {02}*e.{05}{05}{05}
+
+@25.90
+Tactician, I have a question. For our survival from now on, whom should we join hands with?{05}{05}{05}
+
+@25.91
+Which ruler should we join hands with?{05}{05}{05}
+
+@25.92
+If we are to join hands, I think {02})e is the most suitable.{05}{05}{05}
+
+@25.93
+Just as I thought. As the Tactician says, send an envoy to ally with {02})e.{05}{05}{05}
+
+@25.94
+Is that so? But given {02})e's character, I think we should join with {02}*e.{05}{05}{05}
+
+@25.95
+Tactician, I have a question. Our army is well prepared. It is time to show the world our might. Where do you think we should attack?{05}{05}{05}
+
+@25.96
+Where should we attack?{05}{05}{05}
+
+@25.97
+If we attack, I think {02}=e is the best target.{05}{05}{05}
+
+@25.98
+Just as I thought. As the Tactician says, order an attack on {02}=e.{05}{05}{05}
+
+@25.99
+{05}{05}{04}{02}{db}{02}){04}=0{J25100}{05}{05}{05}{05}{05}{04}{02}{db}{02}*{04}=0{J25100}{05}{05}{05}{05}{05}{04}{02})d{04}={02}*d{J25100}{05}{05}{05}...We cannot make an enemy of {02})e yet. Let us attack {02}>e instead.{05}{05}{05}
+
+@25.100
+...We should not attack {02}=e now. Let us attack {02}>e.{05}{05}{05}
+
+@25.101
+Tactician, I have a question. The post of Prefect of {02}=e is vacant. Whom should we give it to?{05}{05}{05}
+
+@25.102
+Who is best suited to be Prefect of {02}=e?{05}{05}{05}
+
+@25.103
+I believe {C32} is the right choice.{05}{05}{05}
+
+@25.104
+Just as I thought. As the Tactician says, {C32} shall take the post.{05}{05}{05}
+
+@25.105
+Oh? Compared with {C32}, surely {C36} is better suited.{05}{05}{05}
+
+@25.106
+Tactician, what policy should we adopt for {02}=e?{05}{05}{05}
+
+@25.107
+What policy should we adopt for {02}=e?{05}{05}{05}
+
+@25.108
+I think %s would be best.{05}{05}{05}
+
+@25.109
+Just as I thought. As the Tactician says, we will adopt %s.{05}{05}{05}
+
+@25.110
+No, for {02}=e, %s would be better.{05}{05}{05}
+
+@25.111
+Tactician, I have a question. Important tasks call for a cool head at all times. Of these officers, who do you think is best in that respect?{05}{05}{05}
+
+@25.112
+Tactician, I have a question. In courage, daring and calm in the face of danger, who do you think is best of these officers?{05}{05}{05}
+
+@25.113
+Tactician, I have a question. I want an upright officer of unwavering loyalty. Who of these officers fits that best?{05}{05}{05}
+
+@25.114
+Tactician, I have a question. In your view, which of these officers is the most rash and the easiest for the enemy to lure into a trap?{05}{05}{05}
+
+@25.115
+Tactician, I have a question. In your view, which of these officers is the most timid and the most likely to flee the field?{05}{05}{05}
+
+@25.116
+{05}{05}{04}{02}{03}{96}{04}<%5{J25117}{05}{05}{05}Tactician, I have a question. In your view, which of these officers is most likely to betray us at a crucial moment and is not to be trusted?{05}{05}{05}
+
+@25.117
+Tactician, in your view, which of these officers is the greatest flatterer and the most cunning?{05}{05}{05}
+
+@25.118
+Who is the calmest?{05}{05}{05}
+
+@25.119
+Who is the bravest?{05}{05}{05}
+
+@25.120
+Who is the most upright?{05}{05}{05}
+
+@25.121
+Who is the most hot-tempered?{05}{05}{05}
+
+@25.122
+Who is the most timid?{05}{05}{05}
+
+@25.123
+{05}{05}{04}{02}{01}{96}{04}<%5{J25124}{05}{05}{05}Who is most likely to betray us?{05}{05}{05}
+
+@25.124
+Who is the most cunning?{05}{05}{05}
+
+@25.125
+I believe {C32} is the best.{05}{05}{05}
+
+@25.126
+I believe it is {C32}.{05}{05}{05}
+
+@25.127
+Just as I thought. I am glad we see eye to eye, Tactician.{05}{05}{05}
+
+@25.128
+...I see it the same way. So the Tactician thinks so too.{05}{05}{05}
+
+@25.129
+Is that so? I see it differently. I trust that {C32} is calm enough to be given great tasks at crucial moments.{05}{05}{05}
+
+@25.130
+{05}{05}{04}{02}{03}d{04}=362Is that so? I see it differently. I think {C32} is truly bold yet careful, with courage to rival Meng Ben and Xia Yu.{05}{05}{05}{05}{05}{04}{02}{03}{b3}{04}=0{06}&{02}{03}{b1}{04}=0Is that so? I see it differently. I think {C32} is a person of rare courage.{05}{05}{05}Is that so? I see it differently. I think {C32} is an officer of rare courage and insight.{05}{05}{05}
+
+@25.131
+{05}{05}{04}{02}{03}{f6}woman{05}{05}{05}man{05}{05}{05}
+
+@25.132
+Is that so? I see it differently. I think {C32} is a person of lofty righteousness.{05}{05}{05}
+
+@25.133
+{05}{05}{04}{02}{03}p{04}>%60{J25134}{05}{05}{05}Is that so? I see it differently. I think {C32} is too impatient to be given great tasks...{05}{05}{05}
+
+@25.134
+Is that so? I see it differently. I think {C32} is too rash to be trusted with defense...{05}{05}{05}
+
+@25.135
+Is that so? I see it differently. I think {C32} is too weak and is lost the moment danger comes.{05}{05}{05}
+
+@25.136
+{05}{05}{04}{02}{03}{96}{04}<%5{J25137}{05}{05}{05}Is that so? I see it differently. I think {C32} would turn traitor at the first sign of trouble.{05}{05}{05}
+
+@25.137
+Is that so? I see it differently. I think {C32} thinks only of saving their own skin.{05}{05}{05}
+
+@25.138
+{C11}, I have long heard of your talent for governing. I leave the post of Prefect to you. Do your best.{05}{05}{05}
+

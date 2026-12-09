@@ -1,0 +1,21 @@
+@51.0
+{C11}, I hear you have been working day and night to fulfil your mission. To reward your tireless efforts, I am extending your deadline by 3 months. Keep up the good work.{05}{05}{05}
+
+@51.1
+I am deeply moved. I will do my utmost not to disappoint you.{05}{05}{05}
+
+@51.2
+The deadline has been extended by 3 months.{05}{05}{05}
+
+@51.3
+{05}{05}{04}{02}{01}k{04}=8{J51004}{05}{05}{05}{C1} has bestowed {02}{1f}e upon us.{05}{05}{05}
+
+@51.4
+The people of {02}=e have presented us with {02}{1f}e.{05}{05}{05}
+
+@51.5
+{05}{05}{04}{02}{01}k{04}=8{J51006}{05}{05}{05}{C1} has bestowed %d gold upon us.{05}{05}{05}
+
+@51.6
+The people of {02}=e have presented us with %d gold.{05}{05}{05}{00}
+

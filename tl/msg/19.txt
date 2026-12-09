@@ -1,0 +1,255 @@
+@19.0
+Lord {02}{01}f, the army of {02}{02}f, our partner in the joint attack, has marched! Send a joint army?{05}{05}{05}
+
+@19.1
+Cancel sending the joint army. Are you sure?{05}{05}{05}
+
+@19.2
+{02}{01}f cancelled sending the joint army.{05}{05}{05}
+
+@19.3
+Cancel sending the joint army?{05}{05}{05}
+
+@19.4
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J19005}{05}{05}{05}{05}{05}{04}{02}{01}{f6}The army of {02}{03}f, our partner in a joint attack, has attacked {02}=e. To keep our pact, we will send a joint army from {02}>e. {C11}, form the joint army at once and help {02}{03}f's army attack {02}=e.{05}{05}{05}The army of {02}{03}f, our partner in a joint attack, has attacked {02}=e. To keep our pact, we will send a joint army from {02}>e. {C11}, form the joint army at once and help {02}{03}f's army attack {02}=e.{05}{05}{05}
+
+@19.5
+{05}{05}{04}{02}{01}{f6}The army of {02}{03}f, our partner in a joint attack, has attacked {02}=e. To keep our pact, we will send a joint army from {02}>e. Form the joint army at once and help {02}{03}f's army attack {02}=e.{05}{05}{05}The army of {02}{03}f, our partner in a joint attack, has attacked {02}=e. To keep our pact, we will send a joint army from {02}>e. Form the joint army at once and help {02}{03}f's army attack {02}=e.{05}{05}{05}
+
+@19.6
+The army of {02}{01}f has set out from {02}=e as a joint army.{05}{05}{05}
+
+@19.7
+{01}S{02}{ca}%2At the request of {02}{03}f, we will send a joint army to {02}=e. I want you to march with it, {C11}.{05}{05}{05}{02}{03}f has asked us to send a joint army to {02}=e. {C11}, take your troops to {02}=e at once.{05}{05}{05}
+
+@19.8
+{01}S{02}{ca}%5Understood. Watch and see.{05}{05}{05}My turn at last! This is my chance to make the name of {02}{01}f known to the world.{05}{05}{05}Rest assured, I will not fail {C32}'s hopes.{05}{05}{05}Rest assured, I will show the world that our army has {02}{01}f.{05}{05}{05}A worthy opponent.{05}{05}{05}
+
+@19.9
+Lord {02}{01}f, the army of {02}{02}f is advancing on {02}=e. Its strength is about %s.{05}{05}{05}
+
+@19.10
+Lord {02}{01}f, the army of {02}{02}f is advancing on {02}=e.{05}{05}{05}
+
+@19.11
+{02}=e has no officers who can fight.{05}{05}{05}
+
+@19.12
+{01}S{02}{ca}%3{C11}, the army of {02}{03}f is attacking our {02}=e. March out at once and meet them.{05}{05}{05}{C11}, the army of {02}{03}f is coming to attack our {02}=e. March out at once.{05}{05}{05}{C11}, word has come that the army of {02}{03}f is attacking our {02}=e. Prepare to meet the enemy at once.{05}{05}{05}
+
+@19.13
+{01}S{02}{ca}%6As you command. I will hold {02}=e with my life.{05}{05}{05}As you command. I will defeat the army of {02}{03}f.{05}{05}{05}As you command. I will hold {02}=e without fail.{05}{05}{05}As you command. Watch and see.{05}{05}{05}My turn at last! This is my chance to make the name of {02}{01}f known to the world.{05}{05}{05}Rest assured, I will show the world that our army has {02}{01}f.{05}{05}{05}
+
+@19.14
+Request a relief army?{05}{05}{05}
+
+@19.15
+Cancel the request for a relief army. Are you sure?{05}{05}{05}
+
+@19.16
+Request a support army?{05}{05}{05}
+
+@19.17
+Cancel the request for a support army. Are you sure?{05}{05}{05}
+
+@19.18
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J19019}{05}{05}{05}{01}S{02}{ca}%2The army of {02}{03}f has attacked {02}=e, a city in our territory. {C11}, form a relief army in {02}>e at once and go to the aid of {02}=e.{05}{05}{05}{C11}, word is that the army of {02}{03}f is attacking {02}=e, a city in our territory. Form a relief army in {02}>e at once and go to the aid of {02}=e.{05}{05}{05}
+
+@19.19
+{02}{03}f has attacked {02}=e, a city in our territory. So we will form a relief army in {02}>e at once and send it to {02}=e.{05}{05}{05}
+
+@19.20
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J19021}{05}{05}{05}{01}S{02}{ca}%2At the request of {C32}, we will send a relief army from our {02}>e to {02}=e. I want you to march as well, {C11}.{05}{05}{05}At the request of {C32}, we will send a relief army from {02}>e to {02}=e. {C11}, prepare to set out at once.{05}{05}{05}
+
+@19.21
+The enemy is attacking {02}=e, so we will send a relief army from {02}>e. {C11}, prepare to set out at once.{05}{05}{05}
+
+@19.22
+{01}S{02}{ca}%6Understood. I will hold {02}=e with all my strength.{05}{05}{05}Understood. I will go to {02}=e at once.{05}{05}{05}Understood. I will hold {02}=e without fail.{05}{05}{05}Understood. I will show what I can do.{05}{05}{05}My turn at last! This is my chance to make the name of {02}{01}f known to the world.{05}{05}{05}Rest assured, I will show the world that our army has {02}{01}f.{05}{05}{05}
+
+@19.23
+The relief army has set out from {02}=e for {02}>e.{05}{05}{05}
+
+@19.24
+Cancel sending the relief army. Are you sure?{05}{05}{05}
+
+@19.25
+Sending of the relief army was cancelled.{05}{05}{05}
+
+@19.26
+{02}{01}f refused to send a relief army.{05}{05}{05}
+
+@19.27
+{02}{01}f refused to send a support army.{05}{05}{05}
+
+@19.28
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J19029}{05}{05}{05}{02}=e, a city of our ally {02}{03}f, is under attack by the army of {02}{04}f. They have asked for help, so we will send a support army from {02}>e. {C11}, form a support army at once to reinforce {02}{03}f's army and hold {02}=e.{05}{05}{05}
+
+@19.29
+{02}=e, a city of our ally {02}{03}f, is under attack by the army of {02}{04}f. They have asked for help, so we will send a support army from {02}>e. Form a support army at once to reinforce {02}{03}f's army and defend {02}=e.{05}{05}{05}
+
+@19.30
+{01}S{02}{ca}%2The army of {02}{03}f asks us to send a support army from {02}=e to {02}>e. I want you to march with it, {C11}.{05}{05}{05}At the request of {02}{03}f's army, we will send a support army from {02}=e to {02}>e. {C11}, go to {02}=e at once as part of it.{05}{05}{05}
+
+@19.31
+{01}S{02}{ca}%5Rest assured, I will do my utmost to defend {02}=e.{05}{05}{05}Understood. I will go to {02}=e at once.{05}{05}{05}Understood. I will strive not to fail {C32}'s hopes.{05}{05}{05}My turn at last! This is my chance to make the name of {02}{01}f known to the world.{05}{05}{05}Rest assured, I will show the world that our army has {02}{01}f.{05}{05}{05}
+
+@19.32
+The army of {02}{01}f has marched to relieve {02}=e.{05}{05}{05}
+
+@19.33
+Lord {02}{01}f, {02}{03}f is attacking our ally {02}{02}f, whose city {02}=e asks for help.{05}{05}{05}
+
+@19.34
+Cancel sending the support army. Are you sure?{05}{05}{05}
+
+@19.35
+{02}=e, the target of {02}{02}f's army, is a city of our ally {02}{03}f. Send a joint army to {02}=e?{05}{05}{05}
+
+@19.36
+Sending a joint army to {02}=e will break our alliance with {02}{02}f. Are you sure?{05}{05}{05}
+
+@19.37
+To keep the joint attack pact with {02}{02}f, {02}{01}f broke the alliance with {02}{03}f.{05}{05}{05}
+
+@19.38
+The army of {02}{02}f attacking {02}=e is our ally. Send a support army to {02}=e anyway?{05}{05}{05}
+
+@19.39
+{02}{02}f (attacking {02}=e) and {02}{04}f (joint army) are both allies. Still send a support army?{05}{05}{05}
+
+@19.40
+Our ally {02}{04}f seems to have joined {02}{02}f in attacking {02}=e. Send a support army to {02}=e?{05}{05}{05}
+
+@19.41
+Sending a support army to {02}=e will break our alliance with {02}{02}f. Are you sure?{05}{05}{05}
+
+@19.42
+Sending a support army to {02}=e will break our alliances with both {02}{02}f and {02}{04}f. Are you sure?{05}{05}{05}
+
+@19.43
+Sending a support army to {02}=e will break our alliance with {02}{04}f. Are you sure?{05}{05}{05}
+
+@19.44
+To save {02}{03}f, {02}{01}f broke the alliance with {02}{02}f.{05}{05}{05}
+
+@19.45
+To save {02}{03}f, {02}{01}f broke the alliances with both {02}{02}f and {02}{04}f.{05}{05}{05}
+
+@19.46
+To save {02}{03}f, {02}{01}f sent troops along with {02}{02}f and broke the alliance with {02}{04}f.{05}{05}{05}
+
+@19.47
+Command the battle yourself?{05}{05}{05}
+
+@19.48
+{01}S{02}{ca}%2This fight has dragged on too long. We must withdraw for now. All troops, retreat!{05}{05}{05}This fight has dragged on too long. {02}{02}f, next time I will take {02}=e for sure! All troops, retreat!{05}{05}{05}
+
+@19.49
+{01}S{02}{ca}%2The enemy is harrying our rear, and the troops' Morale is wavering...{05}{05}{05}Curses, the enemy holds our stronghold. This will hurt the troops' Morale...{05}{05}{05}
+
+@19.50
+The bridge is on fire.{05}{05}{05}
+
+@19.51
+The fire has made %s useless.{05}{05}{05}
+
+@19.52
+The fire set off other fire traps in a chain.{05}{05}{05}
+
+@19.53
+{02}{01}f of {02})e's army was wounded by the fire.{05}{05}{05}
+
+@19.54
+{02}{01}f of {02}*e's army was wounded by the fire.{05}{05}{05}
+
+@19.55
+With our arrival, our army's numbers have grown.{05}{05}{05}
+
+@19.56
+Reinforcements from {02})e have arrived!{05}{05}{05}
+
+@19.57
+The great army of {02})e has arrived as reinforcements for {02}*e.{05}{05}{05}
+
+@19.58
+Our reinforcements have arrived, and our Morale has risen.{05}{05}{05}
+
+@19.59
+{05}{05}{04}{02}{01}{f6}{05}{05}{05}{05}{05}{05}
+
+@19.60
+{05}{05}{04}{02}{01}{f6}{05}{05}{05}{05}{05}{05}
+
+@19.61
+Reinforcements have arrived! Our Morale is soaring!{05}{05}{05}
+
+@19.62
+Reinforcements from {02}{02}f have arrived. Excellent! This will greatly raise the troops' Morale.{05}{05}{05}
+
+@19.63
+Reinforcements from {02}{02}f have arrived! The troops' Morale has risen greatly.{05}{05}{05}
+
+@19.64
+We are a little late. But with our arrival, our army's numbers have grown.{05}{05}{05}
+
+@19.65
+The confusion among the troops has finally settled.{05}{05}{05}
+
+@19.66
+Ah... No, no! I lost my head for a moment.{05}{05}{05}
+
+@19.67
+The troops have calmed down. At last I can move my unit.{05}{05}{05}
+
+@19.68
+This battle cannot be won. From now on, my unit will act on its own judgment.{05}{05}{05}
+
+@19.69
+{01}S{02}{ca}%2Eh!? There is still some hope in this battle... My unit returns to the front!{05}{05}{05}Oh, it seems we can still win. Back to the front!{05}{05}{05}
+
+@19.70
+My scouts report there seem to be %d traps on the field. If anything looks odd, search for traps and advance with care.{05}{05}{05}
+
+@19.71
+Traps seem to have been set on the battlefield. Take great care.{05}{05}{05}
+
+@19.72
+The army of {02}{01}f has chosen to hold the castle.{05}{05}{05}
+
+@19.73
+The surprise attack of {02}{01}f's army succeeded.{05}{05}{05}
+
+@19.74
+The surprise attack of {02}{01}f's army failed.{05}{05}{05}
+
+@19.75
+The army of {02}{01}f has completed "%s".{05}{05}{05}
+
+@19.76
+{02}{01}f of {02}{02}f's army has defected to {02}{03}f's army.{05}{05}{05}
+
+@19.77
+{02}{01}f, ruler of the army, has retreated.{05}{05}{05}
+
+@19.78
+The Morale of {02}{01}f's army has fallen to 0.{05}{05}{05}
+
+@19.79
+All units of {02}{01}f's army have been destroyed.{05}{05}{05}
+
+@19.80
+30 turns have passed. Time is up.{05}{05}{05}
+
+@19.81
+{02}{01}f, ruler of the army, has been taken prisoner.{05}{05}{05}
+
+@19.82
+The Defense of {02}=e has fallen to 0.{05}{05}{05}
+
+@19.83
+Turn %2d.{05}{05}{05}
+
+@19.84
+Battle in progress.{05}{05}{05}
+

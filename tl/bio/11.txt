@@ -1,0 +1,63 @@
+@11.0
+A Taoist known as Master Black Horn. Training on Mount Emei, he obtained the "Book of Concealed Armies." He appeared at a banquet of Cao Cao, made sport of him with all manner of illusions, and calmly went his way.{05}{05}{05}
+
+@11.1
+A scholar known as Master Water Mirror, a noted figure of Xiangyang and teacher of Zhuge Liang, Pang Tong, Xu Shu and others. He sheltered Liu Bei, who had fled across the Tan Stream, and told him where to find the Sleeping Dragon and the Young Phoenix.{05}{05}{05}
+
+@11.2
+A Shu Han general. He joined Liu Bei in Yuzhou and fought at his side on many fronts. A loyal, brave man, second only to Zhao Yun in fame and rank. After Liu Chan's accession he became Viceroy of Yong'an and West-Conquering General.{05}{05}{05}
+
+@11.3
+A Shu Han minister who served as Prefect and Palace Attendant. Later, as Commandant of the Changshui, he let his discontent with his post show and was banished. In exile, he wept on hearing of Zhuge Liang's death.{05}{05}{05}
+
+@11.4
+A Shu Han general, son of Guan Xing and grandson of Guan Yu. He inherited the title Marquis of Hanshou from his father, married a princess, and became Tiger Guard Leader.{05}{05}{05}
+
+@11.5
+A Wu minister whose literary talent won him high office under Sun Hao. He was later put to death for showing defiance. The official history calls him Wei Yao.{05}{05}{05}
+
+@11.6
+A Wu officer who served Sun Ce and Sun Quan. He distinguished himself with Lu Xun against the Shanyue. He loved luxury, favoring fine, splendid weapons, armor and warships.{05}{05}{05}
+
+@11.7
+A senior general of Liu Yu, from Youbeiping. When Liu Yu wished to attack Gongsun Zan, he urged him to make small of great matters and overlook small ones.{05}{05}{05}
+
+@11.8
+A cousin of Gongsun Zan. To appease Gongsun Zan, who had marched to avenge his brother Gongsun Yue, he handed over to him the seal of Prefect of Bohai that Yuan Shao had given him.{05}{05}{05}
+
+@11.9
+Son of Gongsun Zan. He fought Yuan Shao alongside his father, and after the crushing defeat at Yijing he killed himself with his parents in a burning tower.{05}{05}{05}
+
+@11.10
+An officer of Gongsun Zan. Made Inspector of Bingzhou, he was charged with the defense against Yuan Shao. He was beaten by Cao Cao's army, which came to Yuan Shao's aid.{05}{05}{05}
+
+@11.11
+A Wei officer who won merit subduing the tribes. In Zhuge Liang's first northern campaign he was Inspector of Liangzhou. Fond of drink, he broke the ban on wine but talked his way out of it with his wits.{05}{05}{05}
+
+@11.12
+Appointed Inspector of Qingzhou by Gongsun Zan. He fought with distinction alongside Liu Bei against Yuan Shao. When Cao Cao's army attacked Tao Qian, he went with Liu Bei to his rescue.{05}{05}{05}
+
+@11.13
+A Wu officer. He married a daughter of Sun Quan and, as the hoped-for successor of Lu Meng, became Swift Cavalry General. Slandered by the faction of his rival Sun Ba, he was demoted and ordered to die by a forged edict.{05}{05}{05}
+
+@11.14
+A Wu officer, the Eastern Han's Frontier-Pacifying General and Prefect of Jiaozhi. In the 15th year of Jian'an (210) he submitted to Sun Quan and was made Left General, later rising to Guard General.{05}{05}{05}
+
+@11.15
+A Wu officer, younger brother of Shi Xie. He submitted along with his brother and became a Lieutenant General of Wu and Marquis of Duxiang. Implicated in Shi Hui's revolt, he was reduced to a commoner.{05}{05}{05}
+
+@11.16
+A Wu officer, son of Shi Xie and elder brother of Shi Hui. For joining his brother's revolt, he was killed by Lu Dai.{05}{05}{05}
+
+@11.17
+A Wu general, son of Shi Xie. He inherited his father's posts as Frontier-Pacifying General and Prefect of Jiuzhen. Fearing that the prefect sent by Sun Quan would take his place, he rebelled, but failed.{05}{05}{05}
+
+@11.18
+A Wu officer, son of Shi Yi. He long served Wu as a Leader of the Palace Gentlemen, but was implicated in the revolt of his cousin Shi Hui and reduced to a commoner.{05}{05}{05}
+
+@11.19
+Prefect of Henei under the Eastern Han. Answering the call of Yuan Shao, Cao Cao and others against Dong Zhuo, he joined with a great army. He sent his officer Fang Yue to fight Lu Bu, who killed him in fewer than five bouts.{05}{05}{05}
+
+@11.20
+No biography.{05}{05}{05}{00}
+

@@ -1,0 +1,1074 @@
+@46.0
+After a long, hard war, Cao Cao sat alone in his room.{05}{05}{05}
+
+@46.1
+My lord, where are you? Everyone is waiting for you!{05}{05}{05}
+
+@46.2
+Oh, Cheng Yu? I'm a little tired. I'll be right there.{05}{05}{05}
+
+@46.3
+At the Bronze Sparrow Terrace, the officers awaited Cao Cao.{05}{05}{05}
+
+@46.4
+My lord, this way.{05}{05}{05}
+
+@46.5
+Forgive me for keeping you all waiting. We won this war splendidly, thanks to all of you. I am proud to have such fine officers.{05}{05}{05}
+
+@46.6
+You honor us, my lord.{05}{05}{05}
+
+@46.7
+But we must not let our guard down; the realm is not yet at peace. You must strive even harder from now on!{05}{05}{05}
+
+@46.8
+Cao Cao and his officers strove on toward an even greater goal.{05}{05}{05}
+
+@46.9
+Unifying the land was still a distant goal, but Cao Cao firmly believed it would come to pass.{05}{05}{05}
+
+@46.10
+Cao Cao gazed into the distance, his eyes full of confidence.{05}{05}{05}
+
+@46.11
+After the victory, Sun Quan went alone to the graves of his father Sun Jian and his brother Sun Ce.{05}{05}{05}
+
+@46.12
+At Chibi and at Yiling, we were ready to see our state fall, yet we won both times. These victories we owe to the protection of my father and brother.{05}{05}{05}
+
+@46.13
+Before the graves, Sun Quan lost track of time for a while.{05}{05}{05}
+
+@46.14
+Lu Xun, our lord is missing. What has happened?{05}{05}{05}
+
+@46.15
+The officers searched everywhere for Sun Quan. Hours passed...{05}{05}{05}
+
+@46.16
+At last, he came back alone.{05}{05}{05}
+
+@46.17
+My lord, where have you been? We have all been looking for you!{05}{05}{05}
+
+@46.18
+Forgive me. I went to report our victory to my father and brother.{05}{05}{05}
+
+@46.19
+Then Sun Quan went before the army of Wu, waiting for him on the banks of the Chang Jiang.{05}{05}{05}
+
+@46.20
+Forgive me for keeping you waiting. I have just reported our victory to my father and brother. Thank you for fighting with your lives.{05}{05}{05}
+
+@46.21
+But the ambition of my father and brother is not yet fulfilled. I must rely on your strength to fight on to the end.{05}{05}{05}
+
+@46.22
+Resolved to unify the land, the officers set out on a new journey.{05}{05}{05}
+
+@46.23
+One day, the banners of Wu will fly over all of China...{05}{05}{05}
+
+@46.24
+After many hardships, Liu Bei had at last won the land of Shu.{05}{05}{05}
+
+@46.25
+At his officers' urging, he took the title of King of Hanzhong.{05}{05}{05}
+
+@46.26
+I never dreamed that one without virtue or ability like me would become King of Hanzhong, a title once held by Gaozu himself. The day we defeat Cao Cao is near...{05}{05}{05}
+
+@46.27
+My lord, there you are! Everyone is waiting for you!{05}{05}{05}
+
+@46.28
+Master Kongming, I'm coming.{05}{05}{05}
+
+@46.29
+Liu Bei went to the Three Gorges, where his officers awaited him.{05}{05}{05}
+
+@46.30
+Thanks to you, I have become King of Hanzhong. I thank you from my heart. But Cao Cao still lives, and to defeat him I still need your strength.{05}{05}{05}
+
+@46.31
+We will give our all to restore the House of Han.{05}{05}{05}
+
+@46.32
+My wisdom and ability fall short. I hope you will all keep helping me to restore the House of Han.{05}{05}{05}
+
+@46.33
+Resolved to restore the House of Han, the officers set out on a new journey.{05}{05}{05}
+
+@46.34
+Through many battles, Lu Bu remained Lu Bu: a warrior without equal under heaven.{05}{05}{05}
+
+@46.35
+But no one in the land would help him anymore.{05}{05}{05}
+
+@46.36
+Chen Gong, what should we do now? We are alone, without allies.{05}{05}{05}
+
+@46.37
+Your strength only makes others fear you, my lord. There is no place left for us here.{05}{05}{05}
+
+@46.38
+Yes! How can I put my strength to use...{05}{05}{05}
+
+@46.39
+Why not go north? The valor of the horse tribes suits your temper, my lord.{05}{05}{05}
+
+@46.40
+Oh... That could be interesting. Diao Chan, what will you do? Stay here, or come north with me?{05}{05}{05}
+
+@46.41
+I don't want to leave your side. I will follow you even unto death.{05}{05}{05}
+
+@46.42
+The road is long; we may never come back here. Are you still willing?{05}{05}{05}
+
+@46.43
+My mind is made up. Being with you is my happiness.{05}{05}{05}
+
+@46.44
+I see... Very well, we leave at once. Chen Gong, are you ready?{05}{05}{05}
+
+@46.45
+Yes. I wonder what the future holds.{05}{05}{05}
+
+@46.46
+And so Lu Bu and a few trusted followers set out on a journey into the unknown.{05}{05}{05}
+
+@46.47
+{02}{01}f could not win a decisive victory in this battle.{05}{05}{05}
+
+@46.48
+The fighting was deadlocked, and the days went by.{05}{05}{05}
+
+@46.49
+The enemy struck while {02}{01}f's army was off guard, and its whole line collapsed.{05}{05}{05}
+
+@46.50
+Guan Yu's great feats let Cao Cao drive back Yuan Shao. Having repaid Cao Cao in this battle, Guan Yu left him.{05}{05}{05}
+
+@46.51
+Cao Cao routed Yuan Shao and crushed his main force. The victorious Cao Cao became the true master of the central plains.{05}{05}{05}
+
+@46.52
+Cao Cao pursued Liu Bei's army and won a great victory, but Liu Bei and his men cleverly escaped to Jiangxia.{05}{05}{05}
+
+@46.53
+Cao Cao pacified Hanzhong and took Pang De into service. Zhang Lu, made General Who Guards the South, kept governing Hanzhong.{05}{05}{05}
+
+@46.54
+Sun Ce drove out Liu Yao's forces. Yangzhou became the base of Wu, from which a great power arose.{05}{05}{05}
+
+@46.55
+Using the lay of the land, Sun Quan's army defeated Cao Cao, dealing a heavy blow to the man about to unify the land and crushing his ambition.{05}{05}{05}
+
+@46.56
+Led by Zhou Tai and others, Sun Quan's army held Ruxu against Cao Cao. It became an impregnable fortress against Cao Cao in the south.{05}{05}{05}
+
+@46.57
+Thanks to Lu Meng and others, Sun Quan took Jingzhou, capturing and beheading the stubborn Guan Yu.{05}{05}{05}
+
+@46.58
+With the people's support, Liu Bei's army drove off Cao Cao's army. Liu Bei then became Governor of Xuzhou.{05}{05}{05}
+
+@46.59
+Under Zhuge Liang's brilliant command, Liu Bei's army routed Cao Cao's. In his very first battle, Zhuge Liang showed Cao Cao his true skill.{05}{05}{05}
+
+@46.60
+Thanks to his officers, Liu Bei took southern Jingzhou and won the great Huang Zhong to his side, growing ever stronger.{05}{05}{05}
+
+@46.61
+Liu Bei beat Zhang Ren and forced Liu Zhang to yield Chengdu. Zhuge Liang's plan of three kingdoms came true.{05}{05}{05}
+
+@46.62
+Thanks to Lu Bu, Dong Zhuo's army escaped the allied pursuit. The allies had never been united and, for all their numbers, could not use their advantage.{05}{05}{05}
+
+@46.63
+Lu Bu's army overpowered Li Jue and Guo Si. They sought to avenge Dong Zhuo, but were no match for Lu Bu.{05}{05}{05}
+
+@46.64
+Lu Bu repelled Cao Cao's fierce attack and held Puyang. Cao Cao, too sure of his own strength, was struck back and forced to retreat.{05}{05}{05}
+
+@46.65
+Lu Bu scattered Cao Cao's pursuers. Fighting with their backs to the wall, Lu Bu's few elite troops broke Cao Cao's great army.{05}{05}{05}
+
+@46.66
+Failed to assassinate {02}{02}f and was beheaded. Died at age {02}{01}o.{05}{05}{05}
+
+@46.67
+{02}{02}f was appointed {02}Ge.{05}{05}{05}
+
+@46.68
+Rebelled in {02}=e, but failed and was beheaded. Died at age {02}{01}o.{05}{05}{05}
+
+@46.69
+{02}{02}f rebelled. {02}{01}f failed to put it down and was beheaded. Died at age {02}{01}o.{05}{05}{05}
+
+@46.70
+Learned from Yi Ji that Dilu is an ill-omened horse that brings harm to its master.{05}{05}{05}
+
+@46.71
+Told Liu Bei that Dilu is an ill-omened horse that brings harm to its master.{05}{05}{05}
+
+@46.72
+Lured Dong Zhuo to the palace with a false abdication and killed him together with Lu Bu.{05}{05}{05}
+
+@46.73
+Lured to the palace with a false abdication, Dong Zhuo was killed by Wang Yun and Lu Bu.{05}{05}{05}
+
+@46.74
+Plotted with Wang Yun to kill Dong Zhuo. Her goal achieved, Diao Chan took her own life.{05}{05}{05}
+
+@46.75
+Coming to receive the abdication, Dong Zhuo was assassinated by Wang Yun and Lu Bu at the palace gate.{05}{05}{05}
+
+@46.76
+Coming to receive the abdication, Dong Zhuo was killed by Wang Yun and Lu Bu on entering Wei Yang Palace.{05}{05}{05}
+
+@46.77
+Drinking with Liu Biao, Liu Bei lamented that he had grown idle with his ambitions unfulfilled.{05}{05}{05}
+
+@46.78
+Cao Cao gathered Emperor Xian and the court for a great hunt, to test the Emperor's authority.{05}{05}{05}
+
+@46.79
+At the Xutian hunt, calmed Guan Yu, who was furious at Cao Cao's arrogance toward Emperor Xian.{05}{05}{05}
+
+@46.80
+At the Xutian hunt, was outraged by Cao Cao's arrogance, but was calmed by Liu Bei.{05}{05}{05}
+
+@46.81
+At the Xutian hunt, Cao Cao shot a deer with Emperor Xian's bow and treated the Emperor with great disrespect.{05}{05}{05}
+
+@46.82
+At the Xutian hunt, Cao Cao shot a deer with Emperor Xian's bow and treated the Emperor with great disrespect.{05}{05}{05}
+
+@46.83
+A bronze pheasant was found in a field outside Ye.{05}{05}{05}
+
+@46.84
+{02}{02}f was chasing a tiger in the mountains when Xiahou Dun spotted him and took him into service.{05}{05}{05}
+
+@46.85
+{02}{02}f was chasing a tiger in the mountains when Xiahou Dun spotted him, but he refused office.{05}{05}{05}
+
+@46.86
+In the mountains, Xiahou Dun saw the giant Dian Wei chasing a tiger, and recommended him to {02}{02}f.{05}{05}{05}
+
+@46.87
+In the mountains, Xiahou Dun saw the giant Dian Wei chasing a tiger. He recommended him to {02}{02}f, but was refused.{05}{05}{05}
+
+@46.88
+Urged by Su Fei, Gan Ning left {02}{02}f.{05}{05}{05}
+
+@46.89
+Though Su Fei urged him to leave, Gan Ning stayed at {02}{02}f's side.{05}{05}{05}
+
+@46.90
+Chen Qun established the Nine Rank System.{05}{05}{05}
+
+@46.91
+Liu Bei named Guan Yu, Zhang Fei, Zhao Yun, Huang Zhong and Ma Chao the Five Tiger Generals.{05}{05}{05}
+
+@46.92
+Guan Yu, Zhang Fei, Zhao Yun, Huang Zhong and Ma Chao were named the Five Tiger Generals by Liu Bei.{05}{05}{05}
+
+@46.93
+Lu Su greatly admired Lu Meng, who had grown through hard study.{05}{05}{05}
+
+@46.94
+Zuo Ci appeared and urged him to give up office and wander the world. He took the advice and resigned.{05}{05}{05}
+
+@46.95
+Zuo Ci appeared and urged him to give up office and wander the world, but he did not listen.{05}{05}{05}
+
+@46.96
+Urged {02}{02}f to give up office and wander the world, and he resigned.{05}{05}{05}
+
+@46.97
+Urged {02}{02}f to give up office and wander the world, but was driven away.{05}{05}{05}
+
+@46.98
+Taught {02}{02}f the importance of learning.{05}{05}{05}
+
+@46.99
+Learned the importance of learning from Sun Quan's teaching.{05}{05}{05}
+
+@46.100
+Cao Cao summoned Liu Bei to discuss heroes over warm wine, and scorned him for fearing thunder.{05}{05}{05}
+
+@46.101
+Summoned by Cao Cao to discuss heroes over warm wine. Feigned fear of thunder to hide his true intent.{05}{05}{05}
+
+@46.102
+Liu Bei and Cao Cao discussed heroes over warm wine in the plum garden.{05}{05}{05}
+
+@46.103
+Learned that elder brother Liu Bei had been summoned by Cao Cao, and was relieved when he came back safe.{05}{05}{05}
+
+@46.104
+Liu Bei met Xu Shu in {02}=e and, valuing his talent, hired him.{05}{05}{05}
+
+@46.105
+Liu Bei met Xu Shu in {02}=e, but failed to see his talent.{05}{05}{05}
+
+@46.106
+Sun Ce borrowed troops from Yuan Shu, pledging the Imperial Seal.{05}{05}{05}
+
+@46.107
+Sun Ce tried to borrow troops from Yuan Shu, pledging the Imperial Seal, but was refused.{05}{05}{05}
+
+@46.108
+Sun Ce rejected the advice to borrow troops from Yuan Shu by pledging the Imperial Seal.{05}{05}{05}
+
+@46.109
+Advised Sun Ce to borrow troops from Yuan Shu by pledging the Imperial Seal, to build up his army.{05}{05}{05}
+
+@46.110
+Advised Sun Ce to borrow troops from Yuan Shu by pledging the Imperial Seal, but Yuan Shu refused.{05}{05}{05}
+
+@46.111
+Advised Sun Ce to borrow troops from Yuan Shu by pledging the Imperial Seal, but Sun Ce rejected it.{05}{05}{05}
+
+@46.112
+Lent troops to Sun Ce, taking the Imperial Seal as a pledge.{05}{05}{05}
+
+@46.113
+A loan of troops to Sun Ce for the Imperial Seal was proposed, but refused.{05}{05}{05}
+
+@46.114
+Sun Ce borrowed troops from Yuan Shu, pledging the Imperial Seal.{05}{05}{05}
+
+@46.115
+Sun Ce wanted to borrow troops from Yuan Shu, pledging the Imperial Seal, but was refused.{05}{05}{05}
+
+@46.116
+An envoy came from the eastern land of Wa.{05}{05}{05}
+
+@46.117
+The bronze pheasant is a good omen from Heaven. A Bronze Sparrow Terrace should be built to honor it.{05}{05}{05}
+
+@46.118
+The Bronze Sparrow Terrace was completed.{05}{05}{05}
+
+@46.119
+An archery contest marked the Bronze Sparrow Terrace's completion. Cao Cao's mighty officers vied with each other.{05}{05}{05}
+
+@46.120
+At the archery contest for the Bronze Sparrow Terrace, the officers vied for a robe of Shu brocade.{05}{05}{05}
+
+@46.121
+An archery contest was held to celebrate the completion of the Bronze Sparrow Terrace.{05}{05}{05}
+
+@46.122
+Han Hao proposed the farming colony system.{05}{05}{05}
+
+@46.123
+Thanks to Han Hao's farming colonies, Xuchang grew greatly.{05}{05}{05}
+
+@46.124
+Recommended Ma Liang and Ma Su to {02}{02}f.{05}{05}{05}
+
+@46.125
+Ma Liang and Ma Su were recommended by Yi Ji.{05}{05}{05}
+
+@46.126
+Yi Ji recommended Ma Liang and Ma Su to {02}{02}f.{05}{05}{05}
+
+@46.127
+With Guan Yu and Zhang Fei, Liu Bei visited Zhuge Liang at his thatched cottage.{05}{05}{05}
+
+@46.128
+With Guan Yu and Zhang Fei, Liu Bei visited the Sleeping Dragon, Zhuge Liang, at his thatched cottage.{05}{05}{05}
+
+@46.129
+Told Pang Tong neglected his duties, Zhang Fei went to see for himself and found a man of great talent.{05}{05}{05}
+
+@46.130
+Zhang Fei came to inspect, saw a mountain of lawsuits settled in no time, and so came to know his talent.{05}{05}{05}
+
+@46.131
+Went to {02}=e to see whether Pang Tong neglected his duties, and discovered his great talent.{05}{05}{05}
+
+@46.132
+Held a hunt without crossing the border, to get a look at the enemy general Lu Kang.{05}{05}{05}
+
+@46.133
+Admired the enemy general Yang Hu's fine command at the hunt, and his honor in sending back Lu Kang's game.{05}{05}{05}
+
+@46.134
+Received wine from Lu Kang in return for the game. Ignoring his retainers' warnings, drank it with pleasure.{05}{05}{05}
+
+@46.135
+Sent wine in return for the game Yang Hu had sent.{05}{05}{05}
+
+@46.136
+Hearing that Lu Kang had a stomach ache, sent him medicine. Yang Hu and Lu Kang came to respect each other.{05}{05}{05}
+
+@46.137
+Received medicine for a stomach ache from Yang Hu. Yang Hu and Lu Kang came to respect each other.{05}{05}{05}
+
+@46.138
+Liu Bei told Zhuge Liang that Ma Su was not fit for great responsibility.{05}{05}{05}
+
+@46.139
+Xu Shu recommended the Sleeping Dragon to Liu Bei, but Liu Bei did not go to his cottage.{05}{05}{05}
+
+@46.140
+Zhuge Liang declined Liu Bei's invitation.{05}{05}{05}
+
+@46.141
+Cao Cao gave up the idea of a hunt at Xutian.{05}{05}{05}
+
+@46.142
+Liu Bei declined Cao Cao's invitation to the Xutian hunt, saying the time was not convenient.{05}{05}{05}
+
+@46.143
+{02}{02}f rejected the advice to build the Bronze Sparrow Terrace.{05}{05}{05}
+
+@46.144
+{02}{02}f did not adopt the farming colonies proposed by Han Hao.{05}{05}{05}
+
+@46.145
+{02}{02}f did not employ the Ma brothers recommended by Yi Ji.{05}{05}{05}
+
+@46.146
+Liu Bei paid no heed to bad rumors about Pang Tong.{05}{05}{05}
+
+@46.147
+Hearing that Pang Tong neglected his duties, Liu Bei wanted to send Zhang Fei, but he refused.{05}{05}{05}
+
+@46.148
+Learned that elder brother Liu Bei had been summoned by Cao Cao, and was relieved when he came back safe.{05}{05}{05}
+
+@46.149
+Zhang Fei refused Liu Bei's request to check on Pang Tong.{05}{05}{05}
+
+@46.150
+Liu Bei visited Zhuge Liang's cottage again, but missed him, and left a letter with his brother Zhuge Jun.{05}{05}{05}
+
+@46.151
+Liu Bei visited Zhuge Liang's cottage again, but missed him.{05}{05}{05}
+
+@46.152
+Moved by three visits, Zhuge Liang entered service.{05}{05}{05}
+
+@46.153
+On his third visit to Zhuge Liang's cottage, Liu Bei at last won the Sleeping Dragon.{05}{05}{05}
+
+@46.154
+Had long wished to test himself against the valiant Ma Chao, but was stopped by Zhuge Liang.{05}{05}{05}
+
+@46.155
+Guan Yu had long wished to test himself against Ma Chao, but was soothed by Zhuge Liang's clever reply.{05}{05}{05}
+
+@46.156
+Confided his troubles to his adopted daughter Diao Chan and devised the Chain Scheme.{05}{05}{05}
+
+@46.157
+Promised to marry Wang Yun's adopted daughter Diao Chan.{05}{05}{05}
+
+@46.158
+Lu Bu visited Wang Yun's house and saw Diao Chan for the first time.{05}{05}{05}
+
+@46.159
+Held a banquet for Dong Zhuo and gave him Diao Chan as a concubine.{05}{05}{05}
+
+@46.160
+Invited by Wang Yun, first saw Diao Chan at a banquet and took her home as a concubine.{05}{05}{05}
+
+@46.161
+Invited by Wang Yun, Dong Zhuo took Diao Chan as a concubine.{05}{05}{05}
+
+@46.162
+Met Diao Chan secretly at Fengyi Pavilion while Dong Zhuo was away, and was caught and rebuked by Dong Zhuo.{05}{05}{05}
+
+@46.163
+Was enraged by Lu Bu's secret meeting with Diao Chan at Fengyi Pavilion, but was calmed by Li Ru.{05}{05}{05}
+
+@46.164
+Worried by the rift between Dong Zhuo and Lu Bu, suggested giving Diao Chan to Lu Bu.{05}{05}{05}
+
+@46.165
+Dong Zhuo caught Lu Bu and Diao Chan meeting secretly at Fengyi Pavilion and flew into a rage.{05}{05}{05}
+
+@46.166
+Appointed {02}{01}{7f} for his deeds.{05}{05}{05}
+
+@46.167
+Made a duke: Duke of {02})f.{05}{05}{05}
+
+@46.168
+{02}{02}f was made a duke: Duke of {02})f.{05}{05}{05}
+
+@46.169
+Made a king: King of {02})f.{05}{05}{05}
+
+@46.170
+{02}{02}f was made a king: King of {02})f.{05}{05}{05}
+
+@46.171
+Proclaimed himself King of {02})f.{05}{05}{05}
+
+@46.172
+{02}{02}f proclaimed himself {02})f.{05}{05}{05}
+
+@46.173
+{02}{02}f named the state {02})f.{05}{05}{05}
+
+@46.174
+Died of illness in {02}=e at age {02}{01}o.{05}{05}{05}
+
+@46.175
+Holding the Imperial Seal, {02}{02}f proclaimed himself Emperor.{05}{05}{05}
+
+@46.176
+{02}{02}f received the abdication of Han and became Emperor.{05}{05}{05}
+
+@46.177
+{02}{02}f became Emperor.{05}{05}{05}
+
+@46.178
+{05}{05}{04}{02}{01}{f1}Emperor of {02})f, based in {02}=e.{05}{05}{05}{02}Ge of {02})f, based in {02}=e.{05}{05}{05}
+
+@46.179
+A liege based in {02}=e, with the title {02}Ge.{05}{05}{05}
+
+@46.180
+A liege based in {02}=e.{05}{05}{05}
+
+@46.181
+Tactician to {02}{02}f in {02}=e.{05}{05}{05}
+
+@46.182
+Officer of {02}{02}f and Prefect of {02}=e.{05}{05}{05}
+
+@46.183
+Officer of {02}{02}f in {02}=e.{05}{05}{05}
+
+@46.184
+A ronin in {02}=e.{05}{05}{05}
+
+@46.185
+{05}{05}{04}{02}{01}{f8}{02}{01}f (styled {02}{01}h) was born.{05}{05}{05}{02}{01}f was born.{05}{05}{05}
+
+@46.186
+{05}{05}{04}{02}{01}{f8}{02}{01}f (styled {02}{01}h) was born, son of {02}{02}f.{05}{05}{05}{02}{01}f was born, son of {02}{02}f.{05}{05}{05}
+
+@46.187
+Unified the land.{05}{05}{05}
+
+@46.188
+{02}{02}f unified the land.{05}{05}{05}
+
+@46.189
+Captured by {02}{02}f's army and beheaded. Died at age {02}{01}o.{05}{05}{05}
+
+@46.190
+Goal set: Unify Region ({02}{0b}e).{05}{05}{05}
+
+@46.191
+Goal achieved: Unify Region ({02}{0b}e).{05}{05}{05}
+
+@46.192
+Deadline passed. Goal failed: Unify Region ({02}{0b}e).{05}{05}{05}
+
+@46.193
+Became a ronin. Goal void: Unify Region ({02}{0b}e).{05}{05}{05}
+
+@46.194
+Changed forces. Goal under the former force void: Unify Region ({02}{0b}e).{05}{05}{05}
+
+@46.195
+Could not contribute to the goal: Unify Region ({02}{0b}e).{05}{05}{05}
+
+@46.196
+Goal set: Take City ({02}=e).{05}{05}{05}
+
+@46.197
+Goal achieved: Take City ({02}=e).{05}{05}{05}
+
+@46.198
+Deadline passed. Goal failed: Take City ({02}=e).{05}{05}{05}
+
+@46.199
+Became a ronin. Goal void: Take City ({02}=e).{05}{05}{05}
+
+@46.200
+Changed forces. Goal under the former force void: Take City ({02}=e).{05}{05}{05}
+
+@46.201
+Could not contribute to the goal: Take City ({02}=e).{05}{05}{05}
+
+@46.202
+Goal set: Secure Arms [%s].{05}{05}{05}
+
+@46.203
+Goal achieved: Secure Arms [%s].{05}{05}{05}
+
+@46.204
+Deadline passed. Goal failed: Secure Arms [%s].{05}{05}{05}
+
+@46.205
+Became a ronin. Goal void: Secure Arms [%s].{05}{05}{05}
+
+@46.206
+Changed forces. Goal under the former force void: Secure Arms [%s].{05}{05}{05}
+
+@46.207
+Could not contribute to the goal: Secure Arms [%s].{05}{05}{05}
+
+@46.208
+Goal set: Destroy Force ({02}{02}f).{05}{05}{05}
+
+@46.209
+Goal achieved: Destroy Force ({02}{02}f).{05}{05}{05}
+
+@46.210
+Deadline passed. Goal failed: Destroy Force ({02}{02}f).{05}{05}{05}
+
+@46.211
+Became a ronin. Goal void: Destroy Force ({02}{02}f).{05}{05}{05}
+
+@46.212
+Changed forces. Goal under the former force void: Destroy Force ({02}{02}f).{05}{05}{05}
+
+@46.213
+Could not contribute to the goal: Destroy Force ({02}{02}f).{05}{05}{05}
+
+@46.214
+Another force destroyed {02}{02}f first. Goal failed.{05}{05}{05}
+
+@46.215
+{02}{02}f fell on its own. Goal void: Destroy Force ({02}{02}f).{05}{05}{05}
+
+@46.216
+Goal set: Become Prefect.{05}{05}{05}
+
+@46.217
+Goal achieved: Become Prefect.{05}{05}{05}
+
+@46.218
+Deadline passed. Goal failed: Become Prefect.{05}{05}{05}
+
+@46.219
+Became a ronin. Goal void: Become Prefect.{05}{05}{05}
+
+@46.220
+Changed forces. Goal under the former force void: Become Prefect.{05}{05}{05}
+
+@46.221
+Became a liege. Goal void: Become Prefect.{05}{05}{05}
+
+@46.222
+Goal changed from Become Prefect to Become Tactician.{05}{05}{05}
+
+@46.223
+Goal set: Become Tactician.{05}{05}{05}
+
+@46.224
+Goal achieved: Become Tactician.{05}{05}{05}
+
+@46.225
+Deadline passed. Goal failed: Become Tactician.{05}{05}{05}
+
+@46.226
+Became a ronin. Goal void: Become Tactician.{05}{05}{05}
+
+@46.227
+Changed forces. Goal under the former force void: Become Tactician.{05}{05}{05}
+
+@46.228
+Became a liege. Goal void: Become Tactician.{05}{05}{05}
+
+@46.229
+Goal set: Promotion to %s.{05}{05}{05}
+
+@46.230
+Goal achieved: Promotion to %s.{05}{05}{05}
+
+@46.231
+Deadline passed. Goal failed: Promotion to %s.{05}{05}{05}
+
+@46.232
+Became a ronin. Goal void: Promotion to %s.{05}{05}{05}
+
+@46.233
+Changed forces. Goal under the former force void: Promotion to %s.{05}{05}{05}
+
+@46.234
+Became a liege. Goal void: Promotion to %s.{05}{05}{05}
+
+@46.235
+Goal set: Stock Food.{05}{05}{05}
+
+@46.236
+Goal achieved: Stock Food.{05}{05}{05}
+
+@46.237
+Deadline passed. Goal failed: Stock Food.{05}{05}{05}
+
+@46.238
+Became a ronin. Goal void: Stock Food.{05}{05}{05}
+
+@46.239
+Changed forces. Goal under the former force void: Stock Food.{05}{05}{05}
+
+@46.240
+Could not contribute to the goal: Stock Food.{05}{05}{05}
+
+@46.241
+{02}=e was taken by another force. Goal void: Stock Food.{05}{05}{05}
+
+@46.242
+Goal set: Build Army.{05}{05}{05}
+
+@46.243
+Goal achieved: Build Army.{05}{05}{05}
+
+@46.244
+Deadline passed. Goal failed: Build Army.{05}{05}{05}
+
+@46.245
+Became a ronin. Goal void: Build Army.{05}{05}{05}
+
+@46.246
+Changed forces. Goal under the former force void: Build Army.{05}{05}{05}
+
+@46.247
+Could not contribute to the goal: Build Army.{05}{05}{05}
+
+@46.248
+Goal set: Hire Talent [%s].{05}{05}{05}
+
+@46.249
+Goal set: Hire Talent [%s].{05}{05}{05}
+
+@46.250
+Goal achieved: Hire Talent [%s].{05}{05}{05}
+
+@46.251
+Goal achieved: Hire Talent [%s].{05}{05}{05}
+
+@46.252
+Deadline passed. Goal failed: Hire Talent [%s].{05}{05}{05}
+
+@46.253
+Deadline passed. Goal failed: Hire Talent [%s].{05}{05}{05}
+
+@46.254
+Became a ronin. Goal void: Hire Talent [%s].{05}{05}{05}
+
+@46.255
+Became a ronin. Goal void: Hire Talent [%s].{05}{05}{05}
+
+@46.256
+Changed forces. Goal under the former force void: Hire Talent [%s].{05}{05}{05}
+
+@46.257
+Changed forces. Goal under the former force void: Hire Talent [%s].{05}{05}{05}
+
+@46.258
+Goal set: Improve Domestic.{05}{05}{05}
+
+@46.259
+Goal set: Improve Domestic ({02}=e).{05}{05}{05}
+
+@46.260
+Goal achieved: Improve Domestic.{05}{05}{05}
+
+@46.261
+Goal achieved: Improve Domestic ({02}=e).{05}{05}{05}
+
+@46.262
+Deadline passed. Goal failed: Improve Domestic.{05}{05}{05}
+
+@46.263
+Deadline passed. Goal failed: Improve Domestic ({02}=e).{05}{05}{05}
+
+@46.264
+Became a ronin. Goal void: Improve Domestic.{05}{05}{05}
+
+@46.265
+Became a ronin. Goal void: Improve Domestic ({02}=e).{05}{05}{05}
+
+@46.266
+Changed forces. Goal under the former force void: Improve Domestic.{05}{05}{05}
+
+@46.267
+Changed forces. Goal under the former force void: Improve Domestic ({02}=e).{05}{05}{05}
+
+@46.268
+Could not contribute to the goal: Improve Domestic.{05}{05}{05}
+
+@46.269
+Could not contribute to the goal: Improve Domestic ({02}=e).{05}{05}{05}
+
+@46.270
+{02}=e was taken by another force. Goal void: Improve Domestic.{05}{05}{05}
+
+@46.271
+Goal set: Secure Units [%s].{05}{05}{05}
+
+@46.272
+Goal achieved: Secure Units [%s].{05}{05}{05}
+
+@46.273
+Deadline passed. Goal failed: Secure Units [%s].{05}{05}{05}
+
+@46.274
+Became a ronin. Goal void: Secure Units [%s].{05}{05}{05}
+
+@46.275
+Changed forces. Goal under the former force void: Secure Units [%s].{05}{05}{05}
+
+@46.276
+Could not contribute to the goal: Secure Units [%s].{05}{05}{05}
+
+@46.277
+Goal set: Gain Unit [%s].{05}{05}{05}
+
+@46.278
+Goal achieved: Gain Unit [%s].{05}{05}{05}
+
+@46.279
+Deadline passed. Goal failed: Gain Unit [%s].{05}{05}{05}
+
+@46.280
+Became a ronin. Goal void: Gain Unit [%s].{05}{05}{05}
+
+@46.281
+Changed forces. Goal under the former force void: Gain Unit [%s].{05}{05}{05}
+
+@46.282
+Goal set: Gain Title [{02}Ge].{05}{05}{05}
+
+@46.283
+Goal achieved: Gain Title [{02}Ge].{05}{05}{05}
+
+@46.284
+Deadline passed. Goal failed: Gain Title [{02}Ge].{05}{05}{05}
+
+@46.285
+Became a ronin. Goal void: Gain Title [{02}Ge].{05}{05}{05}
+
+@46.286
+Changed forces. Goal under the former force void: Gain Title [{02}Ge].{05}{05}{05}
+
+@46.287
+Goal set: Collect Items ({02}{1f}e).{05}{05}{05}
+
+@46.288
+Goal set: Collect Items (%s).{05}{05}{05}
+
+@46.289
+Goal achieved: Collect Items ({02}{1f}e).{05}{05}{05}
+
+@46.290
+Goal achieved: Collect Items (%s).{05}{05}{05}
+
+@46.291
+Deadline passed. Goal failed: Collect Items ({02}{1f}e).{05}{05}{05}
+
+@46.292
+Deadline passed. Goal failed: Collect Items (%s).{05}{05}{05}
+
+@46.293
+Became a ronin. Goal void: Collect Items ({02}{1f}e).{05}{05}{05}
+
+@46.294
+Became a ronin. Goal void: Collect Items (%s).{05}{05}{05}
+
+@46.295
+Changed forces. Goal under the former force void: Collect Items ({02}{1f}e).{05}{05}{05}
+
+@46.296
+Changed forces. Goal under the former force void: Collect Items (%s).{05}{05}{05}
+
+@46.297
+Goal set: Hold Tournament.{05}{05}{05}
+
+@46.298
+Goal achieved: Hold Tournament.{05}{05}{05}
+
+@46.299
+Deadline passed. Goal failed: Hold Tournament.{05}{05}{05}
+
+@46.300
+Became a ronin. Goal void: Hold Tournament.{05}{05}{05}
+
+@46.301
+Changed forces. Goal under the former force void: Hold Tournament.{05}{05}{05}
+
+@46.302
+The Tournament was rejected. Goal failed: Hold Tournament.{05}{05}{05}
+
+@46.303
+Could not contribute to the goal: Hold Tournament.{05}{05}{05}
+
+@46.304
+Goal set: Win Tournament.{05}{05}{05}
+
+@46.305
+Goal achieved: Win Tournament.{05}{05}{05}
+
+@46.306
+Became a ronin. Goal void: Win Tournament.{05}{05}{05}
+
+@46.307
+Changed forces. Goal under the former force void: Win Tournament.{05}{05}{05}
+
+@46.308
+No Tournament was held. Goal failed: Win Tournament.{05}{05}{05}
+
+@46.309
+Did not take part in the Tournament. Goal failed: Win Tournament.{05}{05}{05}
+
+@46.310
+Took part in the Tournament but did not win. Goal failed: Win Tournament.{05}{05}{05}
+
+@46.311
+Became a liege. Goal void: Win Tournament.{05}{05}{05}
+
+@46.312
+Goal set: Hold Poetry Contest.{05}{05}{05}
+
+@46.313
+Goal achieved: Hold Poetry Contest.{05}{05}{05}
+
+@46.314
+Deadline passed. Goal failed: Hold Poetry Contest.{05}{05}{05}
+
+@46.315
+Became a ronin. Goal void: Hold Poetry Contest.{05}{05}{05}
+
+@46.316
+Changed forces. Goal under the former force void: Hold Poetry Contest.{05}{05}{05}
+
+@46.317
+The Poetry Contest was rejected. Goal failed: Hold Poetry Contest.{05}{05}{05}
+
+@46.318
+Could not contribute to the goal: Hold Poetry Contest.{05}{05}{05}
+
+@46.319
+Goal set: Win Poetry Contest.{05}{05}{05}
+
+@46.320
+Goal achieved: Win Poetry Contest.{05}{05}{05}
+
+@46.321
+Became a ronin. Goal void: Win Poetry Contest.{05}{05}{05}
+
+@46.322
+Changed forces. Goal under the former force void: Win Poetry Contest.{05}{05}{05}
+
+@46.323
+No Poetry Contest was held. Goal failed: Win Poetry Contest.{05}{05}{05}
+
+@46.324
+Did not take part in the Poetry Contest. Goal failed: Win Poetry Contest.{05}{05}{05}
+
+@46.325
+Took part in the Poetry Contest but did not win. Goal failed: Win Poetry Contest.{05}{05}{05}
+
+@46.326
+Became a liege. Goal void: Win Poetry Contest.{05}{05}{05}
+
+@46.327
+Goal set: Learn Skill [%s].{05}{05}{05}
+
+@46.328
+Goal achieved: Learn Skill [%s].{05}{05}{05}
+
+@46.329
+Deadline passed. Goal failed: Learn Skill [%s].{05}{05}{05}
+
+@46.330
+Became a ronin. Goal void: Learn Skill [%s].{05}{05}{05}
+
+@46.331
+Changed forces. Goal under the former force void: Learn Skill [%s].{05}{05}{05}
+
+@46.332
+Goal set: Visit Sites [%s].{05}{05}{05}
+
+@46.333
+Goal achieved: Visit Sites [%s].{05}{05}{05}
+
+@46.334
+Deadline passed. Goal failed: Visit Sites [%s].{05}{05}{05}
+
+@46.335
+Became a ronin. Goal void: Visit Sites [%s].{05}{05}{05}
+
+@46.336
+Changed forces. Goal under the former force void: Visit Sites [%s].{05}{05}{05}
+
+@46.337
+Goal set: Win the People ({02}=e).{05}{05}{05}
+
+@46.338
+Goal achieved: Win the People ({02}=e).{05}{05}{05}
+
+@46.339
+Deadline passed. Goal failed: Win the People ({02}=e).{05}{05}{05}
+
+@46.340
+Became a ronin. Goal void: Win the People ({02}=e).{05}{05}{05}
+
+@46.341
+Changed forces. Goal under the former force void: Win the People ({02}=e).{05}{05}{05}
+
+@46.342
+{02}=e was taken by another force. Goal void: Win the People.{05}{05}{05}
+
+@46.343
+Goal set: Hunt Tigers.{05}{05}{05}
+
+@46.344
+Goal achieved: Hunt Tigers.{05}{05}{05}
+
+@46.345
+Deadline passed. Goal failed: Hunt Tigers.{05}{05}{05}
+
+@46.346
+Became a ronin. Goal void: Hunt Tigers.{05}{05}{05}
+
+@46.347
+Changed forces. Goal under the former force void: Hunt Tigers.{05}{05}{05}
+
+@46.348
+Goal set: Learn Skill [Stigma].{05}{05}{05}
+
+@46.349
+Goal achieved: Learn Skill [Stigma].{05}{05}{05}
+
+@46.350
+Deadline passed. Goal failed: Learn Skill [Stigma].{05}{05}{05}
+
+@46.351
+Became a ronin. Goal void: Learn Skill [Stigma].{05}{05}{05}
+
+@46.352
+Changed forces. Goal under the former force void: Learn Skill [Stigma].{05}{05}{05}
+
+@46.353
+Goal set: Gain Sacred Beast.{05}{05}{05}
+
+@46.354
+Goal achieved: Gain Sacred Beast.{05}{05}{05}
+
+@46.355
+Deadline passed. Goal failed: Gain Sacred Beast.{05}{05}{05}
+
+@46.356
+Became a ronin. Goal void: Gain Sacred Beast.{05}{05}{05}
+
+@46.357
+Changed forces. Goal under the former force void: Gain Sacred Beast.{05}{05}{05}
+

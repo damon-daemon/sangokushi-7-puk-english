@@ -1,0 +1,543 @@
+@49.0
+Unify Region{05}{05}{05}
+
+@49.1
+Bring every city of {02}{0b}e{0a}under our control.{0a}{0a}Cities of {02}{0b}e{0a}%s{05}{05}{05}
+
+@49.2
+Cities to take{0a}%s{05}{05}{05}
+
+@49.3
+Take City{05}{05}{05}
+
+@49.4
+Take {02}=e and bring it{0a}under our rule.{05}{05}{05}
+
+@49.5
+Secure Arms{05}{05}{05}
+
+@49.6
+To make producing %s possible,{0a}our force needs the following.{0a}{05}{05}{05}
+
+@49.7
+Product: %s{0a}{05}{05}{05}
+
+@49.8
+City: %s{0a}{05}{05}{05}
+
+@49.9
+Skill: %s{05}{05}{05}
+
+@49.10
+Our force still lacks:{0a}{05}{05}{05}
+
+@49.11
+Product: %s{0a}{05}{05}{05}
+
+@49.12
+City: %s{0a}{05}{05}{05}
+
+@49.13
+Skill: %s{05}{05}{05}
+
+@49.14
+Destroy Force{05}{05}{05}
+
+@49.15
+Reduce the cities of {02}{01}f to 0{0a}and wipe out the force of {02}{01}f.{05}{05}{05}
+
+@49.16
+Cities of {02}{01}f: %d{05}{05}{05}
+
+@49.17
+Stock Food{05}{05}{05}
+
+@49.18
+Food to stock in our force: %d{05}{05}{05}
+
+@49.19
+Food to stock in {02}=e: %d{05}{05}{05}
+
+@49.20
+Food of our force now: %d{05}{05}{05}
+
+@49.21
+Food in {02}=e now: %d{05}{05}{05}
+
+@49.22
+Build Army{05}{05}{05}
+
+@49.23
+Gather soldiers and Reserves{0a}totaling %d troops.{05}{05}{05}
+
+@49.24
+Troops now: %d{05}{05}{05}
+
+@49.25
+Hire Talent{05}{05}{05}
+
+@49.26
+Use Hire or Recommend to gain{0a}officers with %s of 75 or more.{0a}Number needed: %d{05}{05}{05}
+
+@49.27
+Use Hire or Recommend to gain{0a}officers with the "%s" Skill.{0a}Number needed: %d{05}{05}{05}
+
+@49.28
+Officers hired so far: %d{05}{05}{05}
+
+@49.29
+Improve Domestic{05}{05}{05}
+
+@49.30
+Bring %d of our cities{0a}to at least these levels.{0a}Land: %d%% of max{0a}Commerce: %d%% of max{0a}Safety: %d{05}{05}{05}
+
+@49.31
+Raise {02}=e to at least:{0a}Land: %4d{0a}Commerce: %4d{0a}Safety: %4d{05}{05}{05}
+
+@49.32
+Cities that meet them now: %d{05}{05}{05}
+
+@49.33
+{02}=e now{0a}Land: %4d{0a}Commerce: %4d{0a}Safety: %4d{05}{05}{05}
+
+@49.34
+Secure Units{05}{05}{05}
+
+@49.35
+Raise the number of our officers{0a}able to form %s{0a}to %d or more.{05}{05}{05}
+
+@49.36
+Officers able to form %s now: %d{05}{05}{05}
+
+@49.37
+Gain Unit{05}{05}{05}
+
+@49.38
+To be able to form %s,{0a}produce the equipment it needs.{0a}{0a}Needed to form %s:{0a}%s{05}{05}{05}
+
+@49.39
+Equipment needed{0a}%s{05}{05}{05}
+
+@49.40
+Become Prefect{05}{05}{05}
+
+@49.41
+Be appointed Prefect{0a}{0a}Your ability and rank must both{0a}exceed those of the city's Prefect.{05}{05}{05}
+
+@49.42
+Ability and rank now{0a}%s (%s):{0a}POL %d, others %d, %s{0a}%s (%s):{0a}POL %d, others %d, %s{05}{05}{05}
+
+@49.43
+Ability and rank now{0a}%s (%s):{0a}POL %d, others %d, %s{05}{05}{05}
+
+@49.44
+Become Tactician{05}{05}{05}
+
+@49.45
+Be appointed Tactician{0a}{0a}You need INT 80+, and INT{0a}and rank above the current{0a}Tactician's.{05}{05}{05}
+
+@49.46
+Now: %s (%s): INT %d, %s{0a}%s (%s): INT %d, %s{05}{05}{05}
+
+@49.47
+Ability and rank now{0a}%s (%s): INT %d, %s{05}{05}{05}
+
+@49.48
+Promotion{05}{05}{05}
+
+@49.49
+Be appointed %s{0a}{0a}To be appointed %s,{0a}you need %d Deeds.{05}{05}{05}
+
+@49.50
+Deeds now: %d{05}{05}{05}
+
+@49.51
+Gain Title{05}{05}{05}
+
+@49.52
+Gain the title of {02}Ge{05}{05}{05}
+
+@49.53
+Title now: {02}Ge{05}{05}{05}
+
+@49.54
+Collect Items{05}{05}{05}
+
+@49.55
+Obtain "{02}{1f}e".{05}{05}{05}
+
+@49.56
+Collect "%s" items.{0a}Number needed: %d{05}{05}{05}
+
+@49.57
+"%s" items held now: %d{05}{05}{05}
+
+@49.58
+Learn Skill{05}{05}{05}
+
+@49.59
+Visit other officers and learn{0a}the "%s" Skill from them.{05}{05}{05}
+
+@49.60
+Master the "%s" Skill through{0a}Study or by visiting officers.{05}{05}{05}
+
+@49.61
+Hold Tournament{05}{05}{05}
+
+@49.62
+Hold a Tournament{0a}{0a}You need 8 or more officers{0a}with the "Duel" Skill.{05}{05}{05}
+
+@49.63
+Officers who qualify now: %d{05}{05}{05}
+
+@49.64
+Win Tournament{05}{05}{05}
+
+@49.65
+Enter a Tournament and{0a}take 1st or 2nd place.{05}{05}{05}
+
+@49.66
+Your WAR rank in our force now:{0a}No. %d (WAR %d){05}{05}{05}
+
+@49.67
+Hold Poetry Contest{05}{05}{05}
+
+@49.68
+Hold a Poetry Contest{0a}{0a}You need 8 or more officers{0a}with INT or POL of 70 or more.{05}{05}{05}
+
+@49.69
+Officers who qualify now: %d{05}{05}{05}
+
+@49.70
+Win Poetry Contest{05}{05}{05}
+
+@49.71
+Enter a Poetry Contest and win.{05}{05}{05}
+
+@49.72
+Your rank in our force now{0a}(by the higher of INT or POL):{0a}No. %d (%s %d){05}{05}{05}
+
+@49.73
+Visit Sites{05}{05}{05}
+
+@49.74
+Visit "%s"{0a}in {02}{0b}e.{0a}{0a}Cities of {02}{0b}e{0a}%s{05}{05}{05}
+
+@49.75
+Win the People{05}{05}{05}
+
+@49.76
+Patrol {02}=e and raise{0a}its Trust to 100.{05}{05}{05}
+
+@49.77
+Trust in {02}=e now: %d{05}{05}{05}
+
+@49.78
+Hunt Tigers{05}{05}{05}
+
+@49.79
+Visit officers, go hunting,{0a}and slay a tiger in a duel.{05}{05}{05}
+
+@49.80
+Gain Stigma{05}{05}{05}
+
+@49.81
+Master the "Stigma" Skill{0a}{0a}You need 10 Skills, 5 kinds of{0a}equipment, and a top-10 Fame{0a}among all officers.{05}{05}{05}
+
+@49.82
+Gain Sacred Beast{05}{05}{05}
+
+@49.83
+Obtain any one of these creatures:{0a}"Dragon" "Kirin" "Phoenix" "Roc"{05}{05}{05}
+
+@49.84
+None{05}{05}{05}
+
+@49.85
+Goal achieved{05}{05}{05}
+
+@49.86
+Goal not achieved{05}{05}{05}
+
+@49.87
+Lord {02}{01}f, to raise our nation's strength we must improve domestic affairs. Shall we build up cities that yield more gold and food?{05}{05}{05}
+
+@49.88
+{01}S{02}{ca}%2{C11}, what do you think we should do first to rule the land?{05}{05}{05}{C11}, what do we need to do now to prepare for possible war?{05}{05}{05}
+
+@49.89
+{01}S{02}{ca}%2I believe the most important thing is to manage domestic affairs and stock gold and food against emergencies.{05}{05}{05}I believe domestic work that secures our income is the sound approach.{05}{05}{05}
+
+@49.90
+{01}S{02}{ca}%2{C11}, for now we should focus on domestic affairs and lay a base for our strength.{05}{05}{05}{C11}, put domestic affairs in order, stock gold and food, and build up our strength.{05}{05}{05}
+
+@49.91
+{01}S{02}{ca}%2{C11}, to build up our strength, improve the domestic affairs of {02}=e.{05}{05}{05}{C11}, running a city starts with domestic affairs. For {02}=e to prosper, we must stock gold and food.{05}{05}{05}
+
+@49.92
+Goal: improve domestic affairs. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@49.93
+Goal: improve domestic affairs in {02}=e. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@49.94
+{05}{05}{04}{02}{d7}{04}{7b}%6Reject the goal to improve domestic affairs? No goal will then be set until Month 7.{05}{05}{05}Reject the goal to improve domestic affairs? No goal will then be set until Month 1 next year.{05}{05}{05}
+
+@49.95
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J49096}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J49097}{05}{05}{05}{01}S{02}{ca}%2Our nation is already strong enough.{05}{05}{05}There is no need to focus on domestic affairs!{05}{05}{05}
+
+@49.96
+{01}S{02}{ca}%2{C11}, I see no need to improve domestic affairs. Surely there are more important matters!{05}{05}{05}Our nation is already strong enough.{05}{05}{05}
+
+@49.97
+{01}S{02}{ca}%2{C11}, I think things are fine as they are. There are other important matters now.{05}{05}{05}Domestic work takes time to bear fruit. I am not interested.{05}{05}{05}
+
+@49.98
+{05}{05}{04}{02}{02}k{04}=8{J49099}{05}{05}{05}{01}S{02}{ca}%2Does {C11} take domestic affairs so lightly? A great pity.{05}{05}{05}Is that so? Then do as you see fit.{05}{05}{05}
+
+@49.99
+{01}S{02}{ca}%2I shall take my leave. Forgive me.{05}{05}{05}A great pity.{05}{05}{05}
+
+@49.100
+{01}S{02}{ca}%2{C11}, the domestic affairs of {02}=e are already in good order.{05}{05}{05}{C11}, I believe {02}=e is already well enough managed.{05}{05}{05}
+
+@49.101
+{01}S{02}{ca}%3Does {C11} take domestic affairs so lightly? A great pity.{05}{05}{05}Is that so? Then do as you see fit.{05}{05}{05}{C11}, I wonder if you are truly so far-sighted.{05}{05}{05}
+
+@49.102
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J49103}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J49104}{05}{05}{05}Good! Our goal for now is to improve domestic affairs.{05}{05}{05}
+
+@49.103
+{01}S{02}{ca}%2Understood. I will devote myself to domestic affairs.{05}{05}{05}I will set our affairs in order and build a rich, strong nation.{05}{05}{05}
+
+@49.104
+{01}S{02}{ca}%2Understood. I will put domestic affairs in order and secure a steady income.{05}{05}{05}Leave it to me! I will work on domestic affairs and build a rich, strong nation.{05}{05}{05}
+
+@49.105
+{01}S{02}{ca}%2Understood. I will make {02}=e a great city.{05}{05}{05}Leave it to me! I will strive to draw plenty of gold and food from {02}=e.{05}{05}{05}
+
+@49.106
+%d, Month %d: Domestic affairs were improved.{05}{05}{05}
+
+@49.107
+%d, Month %d: Domestic affairs in {02}=e were improved.{05}{05}{05}
+
+@49.108
+Good! With such wealth, running our cities should not be too hard!{05}{05}{05}
+
+@49.109
+{01}S{02}{ca}%2{C11}, with thriving streets and broad fields, we have truly grown rich.{05}{05}{05}{C11}, a nation's growth truly depends on domestic affairs!{05}{05}{05}
+
+@49.110
+{01}S{02}{ca}%2I will use this chance to put the nation in order. Keep lending me your help.{05}{05}{05}This is the fruit of our work on domestic affairs.{05}{05}{05}
+
+@49.111
+{01}S{02}{ca}%2{C11}, our domestic work has strengthened the nation's foundations.{05}{05}{05}{C11}, our domestic work has developed the cities and villages.{05}{05}{05}
+
+@49.112
+{01}S{02}{ca}%2{C11}, I thank you for your efforts.{05}{05}{05}Good! I will use this chance to put the nation in order. Keep lending me your help.{05}{05}{05}
+
+@49.113
+%d, Month %d: Domestic affairs were not improved before the deadline.{05}{05}{05}
+
+@49.114
+A pity we did not reach the goal. But the effort so far will not be wasted.{05}{05}{05}
+
+@49.115
+{01}S{02}{ca}%2{C11}, we have still not reached the goal we set.{05}{05}{05}{C11}, this little growth is not enough to call our affairs in order.{05}{05}{05}
+
+@49.116
+{01}S{02}{ca}%2Not enough yet... We must try harder from now on!{05}{05}{05}These efforts will not be wasted. Let us keep improving domestic affairs.{05}{05}{05}
+
+@49.117
+{01}S{02}{ca}%2{C11}, I am sorry. As of last month, domestic affairs had not been improved.{05}{05}{05}{C11}, forgive me. I did all I could, but domestic affairs are still not in order.{05}{05}{05}
+
+@49.118
+{01}S{02}{ca}%2I see. A pity, but it cannot be helped.{05}{05}{05}What you achieved will not be wasted. Do not let it trouble you.{05}{05}{05}
+
+@49.119
+%d, Month %d: Another officer improved domestic affairs.{05}{05}{05}
+
+@49.120
+{01}S{02}{ca}%2I am pleased that domestic affairs are in good order. But it seems {C11} was not needed.{05}{05}{05}Rich harvests and thriving streets: I am pleased with these results. But {C11}, what were you doing instead of domestic work?{05}{05}{05}
+
+@49.121
+{01}S{02}{ca}%2I did nothing at all. I am ashamed.{05}{05}{05}Forgive me. The fault is mine.{05}{05}{05}
+
+@49.122
+{01}S{02}{ca}%2I cannot entrust other work to one who scorns domestic affairs. {C11}, you disappoint me.{05}{05}{05}Should I not have trusted {C11}?{05}{05}{05}
+
+@49.123
+%d, Month %d: You no longer serve the same force, so the goal is void.{05}{05}{05}
+
+@49.124
+%d, Month %d: Your force has changed, so the goal is void.{05}{05}{05}
+
+@49.125
+%d, Month %d: {02}=e was taken by another force, so the goal is void.{05}{05}{05}
+
+@49.126
+{01}S{02}{ca}%2I never thought we would lose {02}=e. There is no more talk of domestic affairs now.{05}{05}{05}To think we lost {02}=e! A pity; our domestic work had to stop.{05}{05}{05}
+
+@49.127
+{01}S{02}{ca}%2{C11}, can it be true? {02}=e has fallen into enemy hands!{05}{05}{05}{C11}, {02}=e has been taken by another force!{05}{05}{05}
+
+@49.128
+{01}S{02}{ca}%2It cannot be helped. I will not blame you now. One day I will lead a great army and take {02}=e back.{05}{05}{05}A pity, but it cannot be helped. Keep lending me your help.{05}{05}{05}
+
+@49.129
+{01}S{02}{ca}%2{C11}, can it be true? {02}=e has fallen into enemy hands! How shameful!{05}{05}{05}{C11}, {02}=e has been taken by another force! I am so sorry.{05}{05}{05}
+
+@49.130
+{01}S{02}{ca}%2It cannot be helped. I will not blame you now. One day I will lead a great army and take {02}=e back.{05}{05}{05}A pity, but nothing can be done. {C11}, I do not blame you for the domestic work. You have done well.{05}{05}{05}
+
+@49.131
+Lord {02}{01}f, can one man unite the land alone? Let us aim to form %s units, gather talent and build up our military. What do you think?{05}{05}{05}
+
+@49.132
+{01}S{02}{ca}%2{C11}, what should our army do now to rule the land?{05}{05}{05}{C11}, what do we need to do now to prepare for possible war?{05}{05}{05}
+
+@49.133
+{01}S{02}{ca}%2First we should add the %s units our army lacks!{05}{05}{05}I think we should quickly increase the officers able to lead %s units.{05}{05}{05}
+
+@49.134
+{01}S{02}{ca}%2{C11}, to strengthen the army, let us add officers who can lead %s units!{05}{05}{05}{C11}, our army too must strengthen its %s units. I leave it to you!{05}{05}{05}
+
+@49.135
+Goal: form %s units. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@49.136
+{05}{05}{04}{02}{d7}{04}{7b}%6Reject the goal to form %s units? No goal will then be set until Month 7.{05}{05}{05}Reject the goal to form %s units? No goal will then be set until Month 1 next year.{05}{05}{05}
+
+@49.137
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J49138}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J49139}{05}{05}{05}{01}S{02}{ca}%2Perhaps it is too early for that now.{05}{05}{05}We can fight even without %s units!{05}{05}{05}
+
+@49.138
+{01}S{02}{ca}%2{C11}, I see no need to strengthen our %s units. Surely there are more important matters!{05}{05}{05}Perhaps it is too early for that now.{05}{05}{05}
+
+@49.139
+{01}S{02}{ca}%2{C11}, I think our forces are strong enough as they are. I believe other matters come first.{05}{05}{05}Perhaps it is too early for that now.{05}{05}{05}
+
+@49.140
+{05}{05}{04}{02}{02}k{04}=8{J49141}{05}{05}{05}{01}S{02}{ca}%2{C11} does not seem to understand the importance of units. A great pity.{05}{05}{05}Is that so? Then do as you see fit!{05}{05}{05}
+
+@49.141
+{01}S{02}{ca}%3I shall take my leave. Forgive me.{05}{05}{05}A great pity.{05}{05}{05}Does {C11} not wish to win...?{05}{05}{05}
+
+@49.142
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J49143}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J49144}{05}{05}{05}Good! Our goal for now is to form %s units.{05}{05}{05}
+
+@49.143
+{01}S{02}{ca}%2Understood. Our goal will be to form %s units.{05}{05}{05}Our army needs %s units. I will form them at once.{05}{05}{05}
+
+@49.144
+{01}S{02}{ca}%2Understood. I will strengthen the army and work to form %s units.{05}{05}{05}Leave it to me! I will form the strongest army there is.{05}{05}{05}
+
+@49.145
+%d, Month %d: %s units were formed.{05}{05}{05}
+
+@49.146
+With %s units, we can subdue the powers around us.{05}{05}{05}
+
+@49.147
+{01}S{02}{ca}%2{C11}, with more officers for %s units, our army is now unshakable.{05}{05}{05}{C11}, we can now form more %s units.{05}{05}{05}
+
+@49.148
+{01}S{02}{ca}%2I will use this chance to rule the whole land.{05}{05}{05}With stronger %s units, the wars ahead grow more interesting.{05}{05}{05}
+
+@49.149
+{01}S{02}{ca}%2{C11}, I have gathered many who can serve in %s units.{05}{05}{05}{C11}, we can now form more %s units.{05}{05}{05}
+
+@49.150
+{01}S{02}{ca}%2Good! I will use this chance to rule the whole land. Keep lending me your help.{05}{05}{05}With stronger %s units, the wars ahead grow more interesting.{05}{05}{05}
+
+@49.151
+%d, Month %d: %s units were not formed before the deadline.{05}{05}{05}
+
+@49.152
+The %s units are still not formed. My ability fell short.{05}{05}{05}
+
+@49.153
+{01}S{02}{ca}%2{C11}, our army still lacks %s units.{05}{05}{05}{C11}, I think we still lack officers for %s units.{05}{05}{05}
+
+@49.154
+{01}S{02}{ca}%2A pity, but it cannot be helped. I did not try hard enough.{05}{05}{05}We missed the goal, but the effort is not wasted. Let us keep building up.{05}{05}{05}
+
+@49.155
+{01}S{02}{ca}%2{C11}, I could not add enough %s units.{05}{05}{05}{C11}, I did all I could, but I failed. Forgive me.{05}{05}{05}
+
+@49.156
+{01}S{02}{ca}%2A pity, but the effort is not wasted. I place my hopes in the future!{05}{05}{05}I see. A pity, but it cannot be helped.{05}{05}{05}
+
+@49.157
+%d, Month %d: Another officer added %s units.{05}{05}{05}
+
+@49.158
+{01}S{02}{ca}%2Thanks to our new %s units, the day we rule the land is near. I am pleased. But it seems {C11} was not needed.{05}{05}{05}We have added %s units; I look forward to the next battle. But {C11}, what have you been doing lately?{05}{05}{05}
+
+@49.159
+{01}S{02}{ca}%2I did nothing at all. I am ashamed.{05}{05}{05}Forgive me. The fault is mine.{05}{05}{05}
+
+@49.160
+{01}S{02}{ca}%2I did not think this would be hard work for {C11}.{05}{05}{05}Should I not have trusted {C11}?{05}{05}{05}
+
+@49.161
+%d, Month %d: You no longer serve the same force, so the goal is void.{05}{05}{05}
+
+@49.162
+%d, Month %d: Your force has changed, so the goal is void.{05}{05}{05}
+
+@49.163
+{C11}, to prepare for war, become able to form %s units!{05}{05}{05}
+
+@49.164
+Goal: form %s units. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@49.165
+{05}{05}{04}{02}{d7}{04}{7b}%6Reject the goal to form %s units? No goal will then be set until Month 7.{05}{05}{05}Reject the goal to form %s units? No goal will then be set until Month 1 next year.{05}{05}{05}
+
+@49.166
+{01}S{02}{ca}%2Even without %s units, I can fight well.{05}{05}{05}I have no need of %s units.{05}{05}{05}
+
+@49.167
+{01}S{02}{ca}%2I see. In the end it is you who will suffer for it!{05}{05}{05}I see. Then do as you see fit.{05}{05}{05}
+
+@49.168
+{01}S{02}{ca}%2Understood. I will prepare to form %s units.{05}{05}{05}Leave it to me! I will be able to form %s units.{05}{05}{05}
+
+@49.169
+%d, Month %d: %s units were formed.{05}{05}{05}
+
+@49.170
+{05}{05}{04}{02}{01}k{04}=8{J49171}{05}{05}{05}{C11}, I can now form %s units.{05}{05}{05}
+
+@49.171
+Good. Now %s units can be formed.{05}{05}{05}
+
+@49.172
+{05}{05}{04}{02}{02}k{04}=8{J49173}{05}{05}{05}{C11}, I look forward to seeing you shine on the battlefield.{05}{05}{05}
+
+@49.173
+If I can lead %s units, I have nothing to fear.{05}{05}{05}
+
+@49.174
+%d, Month %d: %s units could not be formed before the deadline.{05}{05}{05}
+
+@49.175
+{05}{05}{04}{02}{01}k{04}=8{J49176}{05}{05}{05}{C11}, I could not get ready to form %s units.{05}{05}{05}
+
+@49.176
+I never thought I would fail to reach the goal.{05}{05}{05}
+
+@49.177
+{05}{05}{04}{02}{02}k{04}=8{J49178}{05}{05}{05}A pity, but it cannot be helped.{05}{05}{05}
+
+@49.178
+For the future, you should still learn to form %s units.{05}{05}{05}
+
+@49.179
+%d, Month %d: You no longer serve the same force, so the goal is void.{05}{05}{05}
+
+@49.180
+%d, Month %d: Your force has changed, so the goal is void.{05}{05}{05}
+

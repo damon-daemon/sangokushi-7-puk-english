@@ -1,0 +1,273 @@
+@15.1
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50If {C32} goes, we can surely ally with {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50Rest assured, I will succeed in forming an alliance with {C36}.{05}{05}{05}{C36} must also want an alliance with us. I am sure it will succeed.{05}{05}{05}
+
+@15.2
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50{C32} could surely renew our alliance with {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50Rest assured, I will extend our alliance with {C36}.{05}{05}{05}{C36} must also want to extend the alliance with us.{05}{05}{05}
+
+@15.3
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50If I go, we should be able to ally with {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50If I go, we ought to be able to ally with {C36}.{05}{05}{05}{C36} must also want an alliance with us. There should be no problem.{05}{05}{05}
+
+@15.4
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50If {C32} goes, extending our alliance with {C36} should be no problem.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50If I go, I should be able to extend our alliance with {C36}.{05}{05}{05}{C36} must also wish to remain our ally. It should succeed.{05}{05}{05}It should succeed.{05}{05}{05}
+
+@15.5
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J15006}{05}{05}{05}{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50If {C32} goes, we can surely agree on a joint attack with {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50Rest assured, I will agree a joint attack with {C36}.{05}{05}{05}{C36} will surely agree to join us in attacking {02}{05}f!{05}{05}{05}
+
+@15.6
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50If {C32} goes, we should be able to agree a joint attack with {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50If I go, we can agree a joint attack with {C36}.{05}{05}{05}{C36} will agree to join us in attacking {02}{05}f. It should succeed.{05}{05}{05}It should succeed.{05}{05}{05}
+
+@15.8
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50If {C32} goes, {C36} will surely surrender.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50Rest assured, I will make {C36} surrender.{05}{05}{05}{01}S{02}{ca}%2The difference between our armies is clear. This way we can avoid needless bloodshed.{05}{05}{05}{02}{04}f's force exists in name only. If we call on them to surrender, they will surely agree.{05}{05}{05}
+
+@15.9
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50If {C32} goes, {C36} can surely be persuaded to surrender.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50If I go, I can surely persuade {C36} to surrender.{05}{05}{05}The difference between our armies is clear. This way we can reduce needless bloodshed.{05}{05}{05}It will succeed.{05}{05}{05}
+
+@15.11
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50Even if {C32} goes in person, an alliance with {C36} seems out of reach.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50I regret that I have no confidence in forming an alliance with {C36}.{05}{05}{05}I doubt {C36} wishes to ally with us.{05}{05}{05}
+
+@15.12
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50Even if {C32} goes, extending the alliance with {C36} will be difficult.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50I regret that I have no confidence in extending the alliance with {C36}.{05}{05}{05}{C36} will not want to extend the alliance with us.{05}{05}{05}
+
+@15.13
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50Even if {C32} goes, an alliance with {C36} is hardly possible.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50Even if I go, an alliance with {C36} seems difficult...{05}{05}{05}{C36} will not want to ally with us...{05}{05}{05}
+
+@15.14
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50Even if {C32} goes, an alliance with {C36} seems impossible...{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50Even if I go, an alliance with {C36} seems impossible...{05}{05}{05}I doubt {C36} wants to extend the alliance with us...{05}{05}{05}It will not succeed.{05}{05}{05}
+
+@15.16
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50Even if {C32} steps in, a joint attack with {C36} is surely impossible.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50I am very sorry, but I have no confidence I can persuade {C36} to agree a joint attack.{05}{05}{05}I doubt {C36} will agree to join us in attacking {02}{05}f.{05}{05}{05}
+
+@15.17
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50Even if {C32} goes, {C36} will never agree to fight alongside us.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50For me, agreeing a joint attack with {C36} may be impossible...{05}{05}{05}Will {C36} help us attack {02}{05}f? Hard to say...{05}{05}{05}It will fail.{05}{05}{05}
+
+@15.19
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50Even if Lord {C32} goes, {C36} will hardly surrender.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50I regret that I have no confidence I can make {C36} surrender.{05}{05}{05}{02}{04}f still has a sizable army. I do not think they will surrender.{05}{05}{05}
+
+@15.20
+{05}{05}{04}{02}{01}d{04}!{02}{03}d{06}&{02}{c9}%50Even if Lord {C32} goes, {C36} will hardly surrender...{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{06}&{02}{c9}%50Even if I go, making {C36} surrender seems impossible...{05}{05}{05}{02}{04}f still has troops. Making them surrender seems impossible...{05}{05}{05}It will fail.{05}{05}{05}
+
+@15.21
+{C11}, I want you to go to {02}=e now as our envoy of friendship and visit {C32}.{05}{05}{05}
+
+@15.22
+{05}{05}{04}{02}{cf}{02}{01}{02}{03}{C11}, I want you to see {C32} in {02}=e and negotiate an extension of our alliance.{05}{05}{05}{C11}, I want you to visit {C32} in {02}=e as our envoy for an alliance.{05}{05}{05}
+
+@15.23
+{C11}, I want you to visit {C32} in {02}=e and secure a pact for a joint attack on {02}>e.{05}{05}{05}
+
+@15.24
+{C11}, I want you to visit {C32} in {02}=e and persuade them to surrender.{05}{05}{05}
+
+@15.25
+{C11}, go now to {C32} in {02}=e and announce that we are breaking our alliance.{05}{05}{05}
+
+@15.26
+Agree with {02})e's army to attack {02}=e jointly. Is that all right?{05}{05}{05}
+
+@15.27
+{C11}, go to the Court and pay your respects to the Emperor.{05}{05}{05}
+
+@15.28
+{C0} wants you to visit {02}{02}f as an envoy of friendship. Accept?{05}{05}{05}
+
+@15.29
+{05}{05}{04}{02}{cf}{02}{01}{02}{02}{C0} has named you envoy to {02}{02}f to extend the alliance. Accept?{05}{05}{05}{C0} has ordered you to visit {02}{02}f as envoy to form an alliance. Accept?{05}{05}{05}
+
+@15.30
+{C0} has named you envoy to {02}{02}f to discuss a joint attack. Accept?{05}{05}{05}
+
+@15.31
+{C0} has named you envoy to persuade {02}{02}f to surrender. Accept?{05}{05}{05}
+
+@15.32
+{C0} has named you envoy to {02}{02}f to end the alliance. Accept?{05}{05}{05}
+
+@15.33
+{C0} wants you to go to the Court as envoy. Accept?{05}{05}{05}
+
+@15.34
+{01}S{02}{ca}%2Understood. I will go to {C32} as envoy at once.{05}{05}{05}Leave it to me.{05}{05}{05}
+
+@15.35
+{05}{05}{04}{02}{cf}{02}{01}{02}{03}{04}=0{06}&{02}{c9}%50Very well. I will visit {C32} now to discuss an alliance.{05}{05}{05}{05}{05}{04}{02}{cf}{02}{01}{02}{03}{06}&{02}{c9}%50Understood. I will visit {C32} now to discuss extending the alliance.{05}{05}{05}Rest assured, I will succeed in allying with {C32}.{05}{05}{05}
+
+@15.36
+{01}S{02}{ca}%2Understood. I will set out at once to ask {C32} for a joint attack.{05}{05}{05}Rest assured, I will succeed in agreeing a joint attack with {C32}.{05}{05}{05}
+
+@15.37
+{01}S{02}{ca}%2Very well. I will go now and persuade {C32} to surrender.{05}{05}{05}Rest assured. I will go now and persuade {C32} to stop this futile struggle.{05}{05}{05}
+
+@15.38
+{01}S{02}{ca}%2Very well. I will go now and inform {C32} that the alliance is over.{05}{05}{05}Leave it to me.{05}{05}{05}
+
+@15.39
+{01}S{02}{ca}%2Very well. I will set out for the Court at once.{05}{05}{05}Leave it to me.{05}{05}{05}
+
+@15.40
+{05}{05}{04}{02}{01}v{04}{7b}%50{06}&{02}{c9}%50{C11}, I see no need to send an envoy of friendship to {C32}.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%51{06}&{02}{c9}%50I see no need to make friends with {C32}.{05}{05}{05}I am afraid I am not up to it. Forgive me.{05}{05}{05}
+
+@15.41
+{05}{05}{04}{02}{cf}{02}{01}{02}{03}{04}=0{06}&{02}{c9}%30There is no need to ally with {C32}.{05}{05}{05}{05}{05}{04}{02}{cf}{02}{01}{02}{03}{06}&{02}{c9}%50I see no need to continue the alliance with {C32}.{05}{05}{05}{01}S{02}{ca}%2I do not think {C32} will agree. I am sorry, but I must decline.{05}{05}{05}I am afraid I am not up to the task. I am sorry, but I must decline.{05}{05}{05}
+
+@15.42
+{01}S{02}{ca}%3I see no need to ask {C32} for help.{05}{05}{05}I do not think {C32} will agree. I am sorry, but I must decline.{05}{05}{05}I am afraid I am not up to the task. I am sorry, but I must decline.{05}{05}{05}
+
+@15.43
+{01}S{02}{ca}%2I do not think {C32} will agree. I am sorry, but I must decline.{05}{05}{05}I am afraid I am not up to the task. I am sorry, but I must decline.{05}{05}{05}
+
+@15.44
+{01}S{02}{ca}%2I believe we must keep our alliance with {C32}, so I cannot agree.{05}{05}{05}I am afraid I am not up to the task. Forgive me, but I must decline.{05}{05}{05}
+
+@15.45
+{05}{05}{04}{02}{01}v{04}{7b}%50{06}&{02}{c9}%50{C11}, I see no need to send an envoy to the Court.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%51{06}&{02}{c9}%50I think sending an envoy of friendship to the Court now would be of no use.{05}{05}{05}I am afraid I am not up to the task. Forgive me, but I must decline.{05}{05}{05}
+
+@15.46
+{01}S{02}{ca}%2If you say so, {C11}, there is nothing I can do.{05}{05}{05}Hmm, is that so? Very well. You may go.{05}{05}{05}
+
+@15.47
+{01}S{02}{ca}%2If you say so, {C11}, there is nothing I can do.{05}{05}{05}Hmm, is that so? I understand. You may go.{05}{05}{05}
+
+@15.48
+{01}S{02}{ca}%2If you say so, {C11}, there is nothing I can do.{05}{05}{05}Hmm, is that so? Very well. You may go.{05}{05}{05}
+
+@15.49
+{01}S{02}{ca}%2If you say so, {C11}, there is nothing I can do.{05}{05}{05}Hmm, is that so? Very well. You may go.{05}{05}{05}
+
+@15.50
+{01}S{02}{ca}%2If you say so, {C11}, there is nothing I can do.{05}{05}{05}Hmm, is that so? I see. You may go.{05}{05}{05}
+
+@15.51
+{01}S{02}{ca}%2If you say so, {C11}, there is nothing I can do.{05}{05}{05}Hmm, is that so? Very well. You may go.{05}{05}{05}
+
+@15.52
+{05}{05}{04}{02}{01}k{04}=8{C11}, I have come today on an important matter.{05}{05}{05}{C25}, I come today on behalf of my lord {02}{03}f.{05}{05}{05}
+
+@15.53
+{05}{05}{04}{02}{01}k{04}=8{C11}, I have come today to discuss an important matter.{05}{05}{05}{01}S{02}{ca}%2{C25}, I have come today with a request.{05}{05}{05}{C25}, I have come today to ask a favor of you.{05}{05}{05}
+
+@15.54
+{01}S{02}{ca}%2To be received by His Majesty is a great honor.{05}{05}{05}Greetings, Your Majesty. I am humbled to be granted an audience.{05}{05}{05}
+
+@15.55
+{02}{01}f, His Majesty has long been pleased with your loyalty, and so he has sent me as his envoy.{05}{05}{05}
+
+@15.56
+{05}{05}{04}{02}{01}v{04}{7d}%81{06}&{02}{c9}%50That is no surprise. Please state your business.{05}{05}{05}What is it, {C11}?{05}{05}{05}
+
+@15.57
+{01}S{02}{ca}%2Thank you for coming, {02}{01}f. What brings you here today?{05}{05}{05}Hm, what brings you here?{05}{05}{05}
+
+@15.58
+{01}S{02}{ca}%2His Majesty has sent an envoy to me, {02}{01}f. What are your instructions?{05}{05}{05}His Majesty has sent an envoy to me, {02}{01}f. I am deeply honored.{05}{05}{05}
+
+@15.59
+{05}{05}{04}{02}{01}k{04}=8As a token of friendship, please accept this humble gift.{05}{05}{05}{01}S{02}{ca}%2As a token of friendship with {C25}, please accept this humble gift.{05}{05}{05}My lord hopes for good relations with {C25}. Please accept this small gift.{05}{05}{05}
+
+@15.60
+{05}{05}{04}{02}{cf}{02}{01}{02}{02}{J15061}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8An alliance between us and {C25} would benefit both sides. What do you say?{05}{05}{05}{01}S{02}{ca}%2My lord hopes to ally with {C25}. It would benefit both sides.{05}{05}{05}If my lord and {C25} were allies, the future would be bright indeed. What do you say?{05}{05}{05}
+
+@15.61
+{05}{05}{04}{02}{01}k{04}=8Our alliance with you, {C11}, benefits both sides. We wish to continue it. What do you say?{05}{05}{05}{01}S{02}{ca}%2My lord hopes to remain allied with {C25} and deepen our friendship.{05}{05}{05}The alliance between my lord and {C25} benefits both sides. We wish to continue it. What do you say?{05}{05}{05}
+
+@15.62
+{05}{05}{04}{02}{01}k{04}=8We are going to attack {02}=e and ask you, {C11}, to send troops with us.{05}{05}{05}{01}S{02}{ca}%2We are going to attack {02}=e and ask {C25} to send troops with us.{05}{05}{05}With the help of {C25}, we can take {02}=e. Will you lend us your strength?{05}{05}{05}
+
+@15.63
+{05}{05}{04}{02}{01}k{04}=8Fighting on is pointless, and the people suffer most. Surrender.{05}{05}{05}{01}S{02}{ca}%2I come on behalf of {02}{03}f to urge your surrender. Think of the people and consider it well.{05}{05}{05}I have come to urge your surrender. Think it over carefully before you answer.{05}{05}{05}
+
+@15.64
+{05}{05}{04}{02}{01}k{04}=8We wish to end our alliance with you, {C11}.{05}{05}{05}{01}S{02}{ca}%2My lord feels the alliance with {C25} no longer has any meaning. It is better to end it.{05}{05}{05}We wish to end our alliance with {C25}.{05}{05}{05}
+
+@15.65
+{01}S{02}{ca}%2I have long wished to do my small part for the House of Han. Please accept this gold, little though it is.{05}{05}{05}Please accept this gold as a sign of my loyalty to His Majesty.{05}{05}{05}
+
+@15.66
+In truth, a kinsman of His Majesty wants your post of {02}Ge, so the Court wishes to take back your rank.{05}{05}{05}
+
+@15.67
+The Court's finances are still in trouble. Can {02}=e provide %d food?{05}{05}{05}
+
+@15.68
+Long service has caused the people much hardship. Can {02}=e release %d Reserves from service?{05}{05}{05}
+
+@15.69
+His Majesty desires your {02}{1f}e. Will you present it to him?{05}{05}{05}
+
+@15.70
+His Majesty also thinks highly of {02}{01}f of {02}=e. Why not raise his Wages a little?{05}{05}{05}
+
+@15.71
+Make peace with {02}{01}f and form an alliance for %d months.{05}{05}{05}
+
+@15.72
+The Court's finances are still in trouble. Can {02}=e provide %d gold?{05}{05}{05}
+
+@15.73
+{05}{05}{04}{02}{cf}{02}{01}{02}{02}{02}{01}f asks to extend our alliance %d months. Speak?{0a}(Influence: %d){0a}(Alliance: %d months left){05}{05}{05}{02}{01}f asks for a %d-month alliance. Speak?{0a}(Influence: %d){05}{05}{05}
+
+@15.74
+Accept alliance (costs %d Influence){05}{05}{05}
+
+@15.75
+Refuse alliance (costs %d Influence){05}{05}{05}
+
+@15.76
+No advice.{05}{05}{05}
+
+@15.77
+We already have a pact with {02})e's army to attack {02}=e jointly. Cancel it and make a new request?{05}{05}{05}
+
+@15.78
+{05}{05}{04}{02}{cf}{02}{02}{02}{03}{02}{01}f asks for a joint attack on {02}{02}f's {02}=e. Speak?{0a}(Allied with {02}{02}f.){0a}(Influence: %d){05}{05}{05}{02}{01}f asks for a joint attack on {02}{02}f's {02}=e. Speak?{0a}(Allied with {02}{02}f.){0a}(Influence: %d){05}{05}{05}
+
+@15.79
+Accept joint attack (costs %d Influence){05}{05}{05}
+
+@15.80
+Refuse joint attack (costs %d Influence){05}{05}{05}
+
+@15.81
+No advice{05}{05}{05}
+
+@15.82
+{02}{01}f urges surrender. Speak?{0a}(Influence: %d){05}{05}{05}
+
+@15.83
+Accept surrender (costs %d Influence){05}{05}{05}
+
+@15.84
+Refuse surrender (costs %d Influence){05}{05}{05}
+
+@15.85
+No advice{05}{05}{05}
+
+@15.86
+The envoy asks {02}{01}f to return his court rank. Speak?{0a}(Influence: %d){05}{05}{05}
+
+@15.87
+Accept demand (costs %d Influence){05}{05}{05}
+
+@15.88
+Refuse demand (costs %d Influence){05}{05}{05}
+
+@15.89
+No advice{05}{05}{05}
+
+@15.90
+The envoy demands %d food from {02}=e. Speak?{0a}({02}=e Food: %d){0a}(Influence: %d){05}{05}{05}
+
+@15.91
+The envoy demands {02}=e disband %d Reserves. Speak?{0a}({02}=e Reserves: %d){0a}(Influence: %d){05}{05}{05}
+
+@15.92
+The envoy demands {02}{1f}e. Speak?{0a}(Influence: %d){05}{05}{05}
+
+@15.93
+The envoy asks a raise in {02}{01}f's Wages. Speak?{0a}(Influence: %d){05}{05}{05}
+
+@15.94
+The envoy asks us to ally with {02}{01}f for %d months. Speak?{0a}(Influence: %d){05}{05}{05}
+
+@15.95
+The envoy demands %d gold from {02}=e. Speak?{0a}({02}=e Gold: %d){0a}(Influence: %d){05}{05}{05}
+

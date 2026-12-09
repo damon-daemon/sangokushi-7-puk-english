@@ -1,0 +1,1041 @@
+@41.0
+Cao Cao is born.{05}{05}{05}
+
+@41.1
+Sun Jian is born.{05}{05}{05}
+
+@41.2
+Emperor Huan wipes out the consort clan of Liang Ji.{05}{05}{05}
+
+@41.3
+Liu Bei is born.{05}{05}{05}
+
+@41.4
+The first Partisan Prohibition.{05}{05}{05}
+
+@41.5
+Emperor Huan dies; Emperor Ling takes the throne.{05}{05}{05}
+
+@41.6
+The second Partisan Prohibition.{05}{05}{05}
+
+@41.7
+Sun Ce and Zhou Yu are born.{05}{05}{05}
+
+@41.8
+Strange omens appear, signs of the dynasty's fall.{05}{05}{05}
+
+@41.9
+Official posts are put up for sale.{05}{05}{05}
+
+@41.10
+Zhuge Liang is born.{05}{05}{05}
+
+@41.11
+Sun Quan is born.{05}{05}{05}
+
+@41.12
+Zhang Jiao rises up: the Yellow Turban Rebellion.{05}{05}{05}
+
+@41.13
+Liu Bei, Guan Yu and Zhang Fei swear brotherhood in the Peach Garden.{05}{05}{05}
+
+@41.14
+Zhang Jiao dies of illness.{05}{05}{05}
+
+@41.15
+Cao Pi is born.{05}{05}{05}
+
+@41.16
+Sun Jian is made Marquis of Wucheng for crushing rebels.{05}{05}{05}
+
+@41.17
+Cao Cao, Yuan Shao and others become the Eight Colonels of the Western Garden.{05}{05}{05}
+
+@41.18
+Emperor Ling dies; Emperor Shao takes the throne.{05}{05}{05}
+
+@41.19
+He Jin is assassinated by the Ten Attendants.{05}{05}{05}
+
+@41.20
+Yuan Shao, Cao Cao and others slaughter the palace eunuchs.{05}{05}{05}
+
+@41.21
+Dong Zhuo enters Luoyang and seizes control of the court.{05}{05}{05}
+
+@41.22
+Dong Zhuo deposes Emperor Shao and enthrones Emperor Xian.{05}{05}{05}
+
+@41.23
+Cao Cao fails to assassinate Dong Zhuo and flees.{05}{05}{05}
+
+@41.24
+Cao Cao raises an army at Chenliu.{05}{05}{05}
+
+@41.25
+A great alliance against Dong Zhuo is formed.{05}{05}{05}
+
+@41.26
+Dong Zhuo moves the capital to Chang'an and burns Luoyang.{05}{05}{05}
+
+@41.27
+Sun Jian finds the Imperial Seal in a well in Luoyang.{05}{05}{05}
+
+@41.28
+Yuan Shao takes Jizhou from Han Fu.{05}{05}{05}
+
+@41.29
+Sun Jian is killed fighting Liu Biao at Xiangyang.{05}{05}{05}
+
+@41.30
+The Battle of Jieqiao.{05}{05}{05}
+
+@41.31
+Dong Zhuo is assassinated by Lu Bu and Wang Yun.{05}{05}{05}
+
+@41.32
+Li Jue takes Chang'an and kills Wang Yun.{05}{05}{05}
+
+@41.33
+Cao Cao takes in the remaining Yellow Turbans of Qingzhou.{05}{05}{05}
+
+@41.34
+Cao Cao's father Cao Song is murdered by Zhang Kai.{05}{05}{05}
+
+@41.35
+Cao Cao attacks Tao Qian of Xuzhou to avenge his father.{05}{05}{05}
+
+@41.36
+Liu Bei and Kong Rong come to the aid of Xuzhou.{05}{05}{05}
+
+@41.37
+Lu Bu attacks Yanzhou while Cao Cao is away.{05}{05}{05}
+
+@41.38
+Cao Cao makes peace with Tao Qian to save Yanzhou.{05}{05}{05}
+
+@41.39
+Tao Qian dies of illness this year.{05}{05}{05}
+
+@41.40
+Liu Yan dies of illness this year.{05}{05}{05}
+
+@41.41
+Tao Qian's dying wish leaves Xuzhou to Liu Bei.{05}{05}{05}
+
+@41.42
+Lu Bu is defeated by Cao Cao at Dingtao.{05}{05}{05}
+
+@41.43
+Lu Bu takes refuge with Liu Bei in Xuzhou.{05}{05}{05}
+
+@41.44
+Emperor Xian escapes Chang'an and returns to Luoyang.{05}{05}{05}
+
+@41.45
+Cao Cao takes in Emperor Xian and moves the capital to Xuchang.{05}{05}{05}
+
+@41.46
+Lu Bu betrays Liu Bei and seizes Xuzhou.{05}{05}{05}
+
+@41.47
+Sun Ce pawns the Imperial Seal to Yuan Shu for troops.{05}{05}{05}
+
+@41.48
+Yuan Shu proclaims himself Emperor.{05}{05}{05}
+
+@41.49
+Cao Cao suffers a heavy defeat against Zhang Xiu at Wan.{05}{05}{05}
+
+@41.50
+Cao Cao, Sun Ce, Liu Bei and Lu Bu join to attack Yuan Shu.{05}{05}{05}
+
+@41.51
+Cao Cao is defeated by Zhang Xiu and Liu Biao at Nanyang.{05}{05}{05}
+
+@41.52
+Lu Bu, Chen Gong and Gao Shun are executed at Xiapi.{05}{05}{05}
+
+@41.53
+Liu Bei meets Emperor Xian and is made General of the Left.{05}{05}{05}
+
+@41.54
+The imperial hunt at Xutian.{05}{05}{05}
+
+@41.55
+Dong Cheng receives a secret edict to destroy Cao Cao.{05}{05}{05}
+
+@41.56
+Defeated by Yuan Shao at Yijing, Gongsun Zan kills himself.{05}{05}{05}
+
+@41.57
+Cao Cao and Liu Bei discuss heroes over warm wine.{05}{05}{05}
+
+@41.58
+Liu Bei returns to Xuzhou on the pretext of attacking Yuan Shu.{05}{05}{05}
+
+@41.59
+Yuan Shu is defeated by Liu Bei and dies.{05}{05}{05}
+
+@41.60
+Yuan Shao and Cao Cao face off at Guandu.{05}{05}{05}
+
+@41.61
+On Jia Xu's advice, Zhang Xiu submits to Cao Cao.{05}{05}{05}
+
+@41.62
+Mi Heng insults Cao Cao and his men.{05}{05}{05}
+
+@41.63
+The secret edict is exposed; Dong Cheng and others are executed.{05}{05}{05}
+
+@41.64
+Attacked by Cao Cao, Liu Bei flees to Yuan Shao.{05}{05}{05}
+
+@41.65
+To protect Liu Bei's family, Guan Yu surrenders to Cao Cao.{05}{05}{05}
+
+@41.66
+The Battle of Baima.{05}{05}{05}
+
+@41.67
+Guan Yu slays Yan Liang at Baima.{05}{05}{05}
+
+@41.68
+Guan Yu leaves Cao Cao.{05}{05}{05}
+
+@41.69
+Sun Ce dies of illness, leaving all to Sun Quan.{05}{05}{05}
+
+@41.70
+Liu Bei is reunited with Guan Yu and Zhang Fei.{05}{05}{05}
+
+@41.71
+The Battle of Guandu.{05}{05}{05}
+
+@41.72
+Cao Cao burns Yuan Shao's food at Wuchao.{05}{05}{05}
+
+@41.73
+Beaten at Runan, Liu Bei joins Liu Biao.{05}{05}{05}
+
+@41.74
+Yuan Shao dies of illness.{05}{05}{05}
+
+@41.75
+Cao Cao defeats Yuan Tan and Yuan Shang at Liyang.{05}{05}{05}
+
+@41.76
+Cao Cao advances on Jingzhou.{05}{05}{05}
+
+@41.77
+Sun Quan attacks Huang Zu. Ling Cao is killed by Gan Ning's arrow.{05}{05}{05}
+
+@41.78
+Cao Cao subdues Jizhou.{05}{05}{05}
+
+@41.79
+Cao Cao beheads Yuan Tan and subdues Qingzhou.{05}{05}{05}
+
+@41.80
+Yuan Xi and Yuan Shang flee to the Wuhuan.{05}{05}{05}
+
+@41.81
+Cao Cao defeats Gao Gan and subdues Bingzhou.{05}{05}{05}
+
+@41.82
+Liu Chan is born.{05}{05}{05}
+
+@41.83
+Cao Cao crushes the Wuhuan.{05}{05}{05}
+
+@41.84
+Gongsun Kang sends Cao Cao the heads of Yuan Xi and Yuan Shang.{05}{05}{05}
+
+@41.85
+After three visits, Zhuge Liang becomes Liu Bei's tactician.{05}{05}{05}
+
+@41.86
+Cao Cao digs Xuanwu Lake to train a navy.{05}{05}{05}
+
+@41.87
+Sun Quan beheads Huang Zu.{05}{05}{05}
+
+@41.88
+Liu Qi takes charge of the defense of Jiangxia.{05}{05}{05}
+
+@41.89
+Cao Cao becomes Prime Minister of Han.{05}{05}{05}
+
+@41.90
+Cao Cao begins his southern campaign.{05}{05}{05}
+
+@41.91
+Liu Biao dies; his heir Liu Cong surrenders to Cao Cao.{05}{05}{05}
+
+@41.92
+The Battle of Changban.{05}{05}{05}
+
+@41.93
+Liu Bei sends Zhuge Liang to Wu.{05}{05}{05}
+
+@41.94
+Persuaded by Zhuge Liang, Sun Quan chooses war.{05}{05}{05}
+
+@41.95
+The Battle of Chibi.{05}{05}{05}
+
+@41.96
+Cao Cao returns to Xuchang.{05}{05}{05}
+
+@41.97
+Liu Bei subdues the four southern commanderies of Jingzhou.{05}{05}{05}
+
+@41.98
+Sun Quan is routed at Hefei. Taishi Ci is killed.{05}{05}{05}
+
+@41.99
+Liu Bei goes to Wu to marry Sun Quan's sister.{05}{05}{05}
+
+@41.100
+Newly married, Liu Bei returns to Jingzhou.{05}{05}{05}
+
+@41.101
+The Bronze Sparrow Terrace is completed.{05}{05}{05}
+
+@41.102
+Zhou Yu dies of illness.{05}{05}{05}
+
+@41.103
+Ma Teng is executed in Xuchang.{05}{05}{05}
+
+@41.104
+Ma Chao and Han Sui rise up and take Chang'an and Tong Pass.{05}{05}{05}
+
+@41.105
+Pang Tong becomes Liu Bei's tactician.{05}{05}{05}
+
+@41.106
+Ma Chao is defeated and flees to Longxi.{05}{05}{05}
+
+@41.107
+Liu Bei enters Yizhou to fight Zhang Lu.{05}{05}{05}
+
+@41.108
+Lady Sun, Liu Bei's wife, returns to Wu.{05}{05}{05}
+
+@41.109
+Sun Quan moves his seat to Jianye and builds Shitou Fortress.{05}{05}{05}
+
+@41.110
+Xun Yu opposes Cao Cao becoming Duke of Wei and dies in anger.{05}{05}{05}
+
+@41.111
+Liu Bei turns against Liu Zhang.{05}{05}{05}
+
+@41.112
+Cao Cao becomes Duke of Wei.{05}{05}{05}
+
+@41.113
+Pang Tong is killed at Luofeng Po.{05}{05}{05}
+
+@41.114
+Beaten at Jicheng, Ma Chao joins Zhang Lu.{05}{05}{05}
+
+@41.115
+Liu Bei enters Chengdu and names himself Governor of Yizhou.{05}{05}{05}
+
+@41.116
+Lu Su demands Jingzhou back at the "Single Sword Meeting".{05}{05}{05}
+
+@41.117
+Cao Cao has Empress Fu put to death.{05}{05}{05}
+
+@41.118
+Cao Cao's daughter becomes Emperor Xian's empress.{05}{05}{05}
+
+@41.119
+Cao Cao defeats Zhang Lu and subdues Hanzhong.{05}{05}{05}
+
+@41.120
+Liu Bei makes peace with Sun Quan and returns three commanderies of Jingzhou.{05}{05}{05}
+
+@41.121
+At Liu Bei's request, Sun Quan sends troops to Hefei.{05}{05}{05}
+
+@41.122
+Cao Cao becomes King of Wei.{05}{05}{05}
+
+@41.123
+Zuo Ci appears in the palace of the King of Wei.{05}{05}{05}
+
+@41.124
+Cao Pi is named Crown Prince of Wei.{05}{05}{05}
+
+@41.125
+Lu Su dies of illness this year.{05}{05}{05}
+
+@41.126
+Geng Ji and others fail to assassinate Cao Cao.{05}{05}{05}
+
+@41.127
+Cao Zhang campaigns against the Wuhuan.{05}{05}{05}
+
+@41.128
+Huang Zhong attacks Dingjun Shan.{05}{05}{05}
+
+@41.129
+Xiahou Yuan faces Huang Zhong of Shu.{05}{05}{05}
+
+@41.130
+Huang Zhong slays Xiahou Yuan at Dingjun Shan.{05}{05}{05}
+
+@41.131
+Cao Cao withdraws from Hanzhong.{05}{05}{05}
+
+@41.132
+Liu Bei proclaims himself King of Hanzhong.{05}{05}{05}
+
+@41.133
+Guan Yu takes Xiangyang and besieges Fancheng.{05}{05}{05}
+
+@41.134
+Lu Meng joins with Wei and takes Jiangling.{05}{05}{05}
+
+@41.135
+Guan Yu flees to Maicheng in defeat.{05}{05}{05}
+
+@41.136
+Sun Quan beheads Guan Yu and Guan Ping.{05}{05}{05}
+
+@41.137
+The Nine Rank System is established.{05}{05}{05}
+
+@41.138
+Lu Meng dies of illness.{05}{05}{05}
+
+@41.139
+Cao Cao dies of illness; Cao Pi succeeds him.{05}{05}{05}
+
+@41.140
+Meng Da surrenders to Wei.{05}{05}{05}
+
+@41.141
+Emperor Xian abdicates to Cao Pi; the Eastern Han falls.{05}{05}{05}
+
+@41.142
+Liu Bei becomes Emperor of Han.{05}{05}{05}
+
+@41.143
+Liu Bei raises an army against Wu.{05}{05}{05}
+
+@41.144
+Zhang Fei is assassinated by Fan Jiang and Zhang Da.{05}{05}{05}
+
+@41.145
+Sun Quan submits to Wei and is made King of Wu.{05}{05}{05}
+
+@41.146
+Liu Bei besieges Yiling with a great army.{05}{05}{05}
+
+@41.147
+Lu Xun crushes the great Shu Han army at Yiling.{05}{05}{05}
+
+@41.148
+Liu Bei is routed at Yiling.{05}{05}{05}
+
+@41.149
+Liu Bei camps at Baidi Castle and renames it Yong'an.{05}{05}{05}
+
+@41.150
+Cao Pi seizes the moment to attack Wu on three fronts.{05}{05}{05}
+
+@41.151
+Lu Xun drives back the great Wei army.{05}{05}{05}
+
+@41.152
+Sun Quan adopts his own era name, defying Wei.{05}{05}{05}
+
+@41.153
+Liu Bei dies of illness; Liu Chan takes the throne.{05}{05}{05}
+
+@41.154
+Deng Zhi goes to Wu and an alliance is formed.{05}{05}{05}
+
+@41.155
+Cao Pi's great army attacks Wu but is driven back.{05}{05}{05}
+
+@41.156
+Yong Kai and Meng Huo rebel against Shu Han.{05}{05}{05}
+
+@41.157
+Zhuge Liang marches south with Zhao Yun, Wei Yan and others.{05}{05}{05}
+
+@41.158
+Zhuge Liang pacifies the south and returns to Chengdu.{05}{05}{05}
+
+@41.159
+Cao Pi dies of illness; Cao Rui takes the throne.{05}{05}{05}
+
+@41.160
+Zhuge Liang presents his Memorial on the Campaign.{05}{05}{05}
+
+@41.161
+Zhuge Liang begins his northern campaigns.{05}{05}{05}
+
+@41.162
+Meng Da rebels and is beheaded by Sima Yi.{05}{05}{05}
+
+@41.163
+Ma Su is defeated at Jieting.{05}{05}{05}
+
+@41.164
+Zhuge Liang executes Ma Su and resigns as Prime Minister.{05}{05}{05}
+
+@41.165
+Zhou Fang proposes a false surrender to Wei.{05}{05}{05}
+
+@41.166
+Lu Xun crushes Cao Xiu at Shiting.{05}{05}{05}
+
+@41.167
+Zhao Yun dies of illness.{05}{05}{05}
+
+@41.168
+Second northern campaign: the attack on Chencang fails.{05}{05}{05}
+
+@41.169
+Third northern campaign: Wudu and Yinping are taken.{05}{05}{05}
+
+@41.170
+Sun Quan becomes the first Emperor of Wu.{05}{05}{05}
+
+@41.171
+Cao Zhen and Sima Yi attack Hanzhong.{05}{05}{05}
+
+@41.172
+Zhuge Liang marches to Chenggu to defend Hanzhong.{05}{05}{05}
+
+@41.173
+Bad weather forces Cao Zhen and Sima Yi to withdraw.{05}{05}{05}
+
+@41.174
+Fourth northern campaign: the march on Mount Qi.{05}{05}{05}
+
+@41.175
+Short of supplies, Zhuge Liang withdraws.{05}{05}{05}
+
+@41.176
+Zhang He is killed pursuing the Shu army.{05}{05}{05}
+
+@41.177
+Chen Shou, author of the Records of the Three Kingdoms, is born.{05}{05}{05}
+
+@41.178
+Sun Quan offers Gongsun Yuan the title King of Yan, but is rebuffed.{05}{05}{05}
+
+@41.179
+Cao Rui makes Gongsun Yuan Duke of Lelang.{05}{05}{05}
+
+@41.180
+Fifth northern campaign: Zhuge Liang camps at Wuzhang Plains.{05}{05}{05}
+
+@41.181
+Zhuge Liang dies of illness at Wuzhang Plains.{05}{05}{05}
+
+@41.182
+Learning that Shu has withdrawn, Sima Yi pulls back.{05}{05}{05}
+
+@41.183
+Wei Yan is killed fighting Yang Yi.{05}{05}{05}
+
+@41.184
+Zhuge Liang is buried at Dingjun Shan.{05}{05}{05}
+
+@41.185
+Gongsun Yuan proclaims himself King of Yan.{05}{05}{05}
+
+@41.186
+Sima Yi executes Gongsun Yuan and his son.{05}{05}{05}
+
+@41.187
+Queen Himiko of Wa sends tribute to Wei.{05}{05}{05}
+
+@41.188
+Cao Rui dies of illness; Cao Fang takes the throne.{05}{05}{05}
+
+@41.189
+Cao Shuang takes control of Wei.{05}{05}{05}
+
+@41.190
+Zhuge Jin dies of illness.{05}{05}{05}
+
+@41.191
+Fei Yi becomes Grand General of Shu Han.{05}{05}{05}
+
+@41.192
+Cao Shuang attacks Hanzhong but is driven back.{05}{05}{05}
+
+@41.193
+Lu Xun dies of illness this year.{05}{05}{05}
+
+@41.194
+Jiang Wan dies of illness.{05}{05}{05}
+
+@41.195
+Sima Yi kills Cao Shuang and takes control of Wei.{05}{05}{05}
+
+@41.196
+Xiahou Ba defects to Shu Han.{05}{05}{05}
+
+@41.197
+Jiang Wei's first northern campaign: battle at Mount Niutou.{05}{05}{05}
+
+@41.198
+Sima Yi dies of illness.{05}{05}{05}
+
+@41.199
+Sun Quan dies of illness; Sun Liang takes the throne.{05}{05}{05}
+
+@41.200
+Fei Yi is killed by Guo Xun, a defector from Wei.{05}{05}{05}
+
+@41.201
+Jiang Wei's second campaign traps Sima Zhao at Mount Tielong.{05}{05}{05}
+
+@41.202
+Sun Jun kills Zhuge Ke.{05}{05}{05}
+
+@41.203
+Sima Shi deposes Cao Fang.{05}{05}{05}
+
+@41.204
+Sima Shi makes Cao Mao emperor.{05}{05}{05}
+
+@41.205
+Wu Qiujian and Wen Qin rebel against the Sima clan.{05}{05}{05}
+
+@41.206
+Sima Shi dies of illness.{05}{05}{05}
+
+@41.207
+Jiang Wei's third campaign: Didao is besieged.{05}{05}{05}
+
+@41.208
+Jiang Wei's fourth campaign: a heavy defeat at Duangu.{05}{05}{05}
+
+@41.209
+Angered by Sima Zhao's tyranny, Zhuge Dan rebels.{05}{05}{05}
+
+@41.210
+Zhuge Dan is killed in battle.{05}{05}{05}
+
+@41.211
+Jiang Wei's fifth campaign: the attack on Changcheng.{05}{05}{05}
+
+@41.212
+Sun Chen deposes Sun Liang and enthrones Sun Xiu.{05}{05}{05}
+
+@41.213
+Jiang Wei's sixth campaign: the attack on Mount Qi.{05}{05}{05}
+
+@41.214
+Sun Xiu beheads Sun Chen.{05}{05}{05}
+
+@41.215
+Sima Zhao has Jia Chong and Cheng Ji kill Cao Mao.{05}{05}{05}
+
+@41.216
+Sima Zhao makes Cao Huan emperor.{05}{05}{05}
+
+@41.217
+Jiang Wei's seventh campaign: the attack on Mount Qi.{05}{05}{05}
+
+@41.218
+Jiang Wei's eighth campaign: Xiahou Ba is killed.{05}{05}{05}
+
+@41.219
+Jiang Wei's ninth campaign: farming colonies at Tazhong.{05}{05}{05}
+
+@41.220
+The invasion of Shu Han begins.{05}{05}{05}
+
+@41.221
+Jiang Wei holds Jiange with elite troops.{05}{05}{05}
+
+@41.222
+Deng Ai attacks Yinping.{05}{05}{05}
+
+@41.223
+Zhuge Zhan and his son Zhuge Shang die at Mianzhu Pass.{05}{05}{05}
+
+@41.224
+Liu Chan surrenders at Chengdu; Shu Han falls.{05}{05}{05}
+
+@41.225
+Jiang Wei reluctantly surrenders to Zhong Hui.{05}{05}{05}
+
+@41.226
+Zhong Hui rebels at Chengdu.{05}{05}{05}
+
+@41.227
+Zhong Hui, Jiang Wei and Deng Ai die.{05}{05}{05}
+
+@41.228
+Sima Zhao becomes King of Jin.{05}{05}{05}
+
+@41.229
+Liu Chan is made Duke of Anle by Jin.{05}{05}{05}
+
+@41.230
+Sun Xiu dies.{05}{05}{05}
+
+@41.231
+Sun Hao becomes Emperor of Wu.{05}{05}{05}
+
+@41.232
+Sima Zhao dies of illness; Sima Yan succeeds him.{05}{05}{05}
+
+@41.233
+Cao Huan abdicates to Sima Yan; Wei falls.{05}{05}{05}
+
+@41.234
+Queen Iyo of Wa sends tribute to Jin.{05}{05}{05}
+
+@41.235
+Lu Kai becomes Left Prime Minister.{05}{05}{05}
+
+@41.236
+Yang Hu becomes Commander of Jingzhou.{05}{05}{05}
+
+@41.237
+Liu Chan dies.{05}{05}{05}
+
+@41.238
+The Battle of Xiling begins.{05}{05}{05}
+
+@41.239
+Lu Kang drives back the great Jin army at Xiling.{05}{05}{05}
+
+@41.240
+Lu Kang dies of illness this year.{05}{05}{05}
+
+@41.241
+Yang Hu dies.{05}{05}{05}
+
+@41.242
+On Yang Hu's recommendation, Du Yu becomes Commander of Jingzhou.{05}{05}{05}
+
+@41.243
+The invasion of Wu begins.{05}{05}{05}
+
+@41.244
+Wu falls; Jin unifies the realm.{05}{05}{05}
+
+@41.245
+Yuan Shao, who destroyed Gongsun Zan, and Cao Cao, who destroyed Lu Bu and Yuan Shu, could not both survive.{05}{05}{05}
+
+@41.246
+The time for a decisive battle had come.{05}{05}{05}
+
+@41.247
+But Cao Cao's army was far weaker than Yuan Shao's...{05}{05}{05}
+
+@41.248
+This battle decides our fate, but we are badly outnumbered. Above all, unless we defeat their generals Yan Liang and Wen Chou, we have no chance.{05}{05}{05}
+
+@41.249
+But I hear they are brave yet witless, and readily accept a duel.{05}{05}{05}
+
+@41.250
+Yes. So let Guan Yu lead and keep them in check.{05}{05}{05}
+
+@41.251
+Hey! You there! Are you Yan Liang?{05}{05}{05}
+
+@41.252
+What of it! I am Yan Liang! Out of my way if you want to live!{05}{05}{05}
+
+@41.253
+Those are my words!{05}{05}{05}
+
+@41.254
+You must be Wen Chou! I have come for your worthless life!{05}{05}{05}
+
+@41.255
+Enough talk! With skills like yours, one stroke will finish you.{05}{05}{05}
+
+@41.256
+Cao Cao won the first clash at Baima.{05}{05}{05}
+
+@41.257
+But Yuan Shao's army still held the upper hand.{05}{05}{05}
+
+@41.258
+We won at Baima, but we are still at a disadvantage. Is there a way out?{05}{05}{05}
+
+@41.259
+Yuan Shao's retainers are at odds and his sons fight over the succession. We had best strengthen our defenses and be ready...{05}{05}{05}
+
+@41.260
+Hmm, Yuan Shao never heeds his retainers. Anything could happen. We must not weaken our forces. We wait patiently for our chance. That is all!{05}{05}{05}
+
+@41.261
+Report! The enemy officer Xu You has sent a messenger. He wishes to surrender to us.{05}{05}{05}
+
+@41.262
+What, Xu You? Bring him to me at once.{05}{05}{05}
+
+@41.263
+Xu You sent me. My master wishes to serve under you.{05}{05}{05}
+
+@41.264
+Excellent! But why surrender to us?{05}{05}{05}
+
+@41.265
+Yuan Shao is indecisive and suspicious, and deaf to good advice. My master has lost faith in him. As a gift he offers this: Yuan Shao's food is guarded only by Chunyu Qiong. It is easily taken.{05}{05}{05}
+
+@41.266
+What! If we cut off their food, the tide will turn. Let Xu You throw Chunyu Qiong's troops into disorder. The rest attack and burn the food!{05}{05}{05}
+
+@41.267
+The enemy officer Xu You has turned! Chunyu Qiong is in confusion!{05}{05}{05}
+
+@41.268
+This is no time for that... I must find Guan Yu...{05}{05}{05}
+
+@41.269
+We have found General Guan Yu!{05}{05}{05}
+
+@41.270
+What, really! Hmm, we are on campaign. Leave Yuan Shao a letter. Good, everyone, withdraw at once!{05}{05}{05}
+
+@41.271
+Liu Bei's army has begun to withdraw.{05}{05}{05}
+
+@41.272
+Good, the enemy guard has collapsed. Set the fire!{05}{05}{05}
+
+@41.273
+Yuan Shao's food went up in flames. His army was as good as destroyed.{05}{05}{05}
+
+@41.274
+Having beaten Yuan Shao, the power of the north, Cao Cao set his sights south.{05}{05}{05}
+
+@41.275
+An army said to be 500,000 strong marched on Jingzhou.{05}{05}{05}
+
+@41.276
+Word has come that Liu Bei is fleeing to Jiangling.{05}{05}{05}
+
+@41.277
+Jiangling is rich in supplies. Liu Bei must not have it.{05}{05}{05}
+
+@41.278
+They say the enemy tactician Zhuge Liang is brilliant, and they have brave officers like Guan Yu and Zhang Fei. Stay on your guard!{05}{05}{05}
+
+@41.279
+Hey! Enemy officer, name yourself!{05}{05}{05}
+
+@41.280
+I am Zhao Zilong of Changshan! Whoever stands in my way dies!{05}{05}{05}
+
+@41.281
+Damn, such boasting! Have at you!{05}{05}{05}
+
+@41.282
+Zhao Yun dodged Zhang He's attack, but his horse fell into a pit. Suddenly a red light shone...{05}{05}{05}
+
+@41.283
+What was that light? ... ...The enemy officer got away?{05}{05}{05}
+
+@41.284
+Zhao Yun escaped by a hair's breadth.{05}{05}{05}
+
+@41.285
+That officer rides through our army as he pleases. Who is he?{05}{05}{05}
+
+@41.286
+Ah! It seems to be Zhao Yun.{05}{05}{05}
+
+@41.287
+Hmm, I would like him in my service. Pass the order: he must be taken alive!{05}{05}{05}
+
+@41.288
+Yes, sir!{05}{05}{05}
+
+@41.289
+Lord Cao Cao orders that Zhao Yun be taken alive.{05}{05}{05}
+
+@41.290
+Oh, Zhao Yun? Leave the rest to me!{05}{05}{05}
+
+@41.291
+Oh, Zhang Fei? Young Lord Adou is safe in my arms! I leave the rest to you. Hold off the pursuers.{05}{05}{05}
+
+@41.292
+Is Adou all right? Good, go quickly! Not one enemy soldier gets past me!!{05}{05}{05}
+
+@41.293
+Enemy officer, name yourself! Die by my Qinggang Sword! Come on!{05}{05}{05}
+
+@41.294
+I am Zhao Zilong of Changshan! With that Qinggang Sword, you must be Cao Cao's guard! Take this!{05}{05}{05}
+
+@41.295
+My lord! We have captured the enemy officer Zhao Yun!{05}{05}{05}
+
+@41.296
+Really? Excellent! He isn't badly hurt? Good, bring him here and untie him at once.{05}{05}{05}
+
+@41.297
+My lord! I regret to report that Zhao Yun has escaped.{05}{05}{05}
+
+@41.298
+I see... It cannot be helped. But to think he could break through such a siege... I truly wanted him in my service.{05}{05}{05}
+
+@41.299
+My lord! We have captured the enemy officer Zhang Fei!!{05}{05}{05}
+
+@41.300
+Really!! They say Zhang Fei is even stronger than Guan Yu... Bring him to me! But keep him bound!{05}{05}{05}
+
+@41.301
+Word has just come: Guan Yu has been captured.{05}{05}{05}
+
+@41.302
+Is that so! Do not shame him as a prisoner. Treat him as an honored guest. It has been long since we last drank together.{05}{05}{05}
+
+@41.303
+My lord, we have captured the enemy adviser Zhuge Liang!{05}{05}{05}
+
+@41.304
+Oh... Xu Shu thought very highly of him. I want to see for myself what kind of man he is. Bring him!{05}{05}{05}
+
+@41.305
+Cao Cao drove Liu Bei off at Changban and turned on Wu, but a fire attack dealt him a famous defeat.{05}{05}{05}
+
+@41.306
+Yet Cao Cao's hunger for conquest remained strong.{05}{05}{05}
+
+@41.307
+Liu Bei has taken Ba and Shu. We too must act. We attack Hanzhong now.{05}{05}{05}
+
+@41.308
+Hanzhong is well defended; a frontal attack will not work. And there are traps everywhere, so be careful.{05}{05}{05}
+
+@41.309
+This is also the home of the Five Pecks of Rice sect. Their advisers use magic to heal wounded troops. Take care.{05}{05}{05}
+
+@41.310
+I am Pang De! Come and die, you dogs of Cao Cao!{05}{05}{05}
+
+@41.311
+The Wei officers were shaken by the roar of Pang De, once a great general under Ma Chao.{05}{05}{05}
+
+@41.312
+Seeing Pang De's valor, Cao Cao wondered if he could win him over.{05}{05}{05}
+
+@41.313
+Pang De...? I must have him... Who can bring him over to us?{05}{05}{05}
+
+@41.314
+I have an idea. I hear the enemy officer Yang Song is a greedy little man. If we have Yang Song frame Pang De, Pang De will come over to us.{05}{05}{05}
+
+@41.315
+What, really? That eases my mind. Jia Xu, see to it!{05}{05}{05}
+
+@41.316
+Yang Song was known for his greed. Seizing on this, Jia Xu sent him a secret envoy with a large bribe.{05}{05}{05}
+
+@41.317
+Lord Yang Song, Lord Jia Xu has sent me.{05}{05}{05}
+
+@41.318
+You want me? You are no army envoy. What is this about?{05}{05}{05}
+
+@41.319
+We have a favor to ask of you, Lord Yang Song. Please accept these first.{05}{05}{05}
+
+@41.320
+Oh, this is... a golden breastplate!{05}{05}{05}
+
+@41.321
+Then the envoy produced a letter in Cao Cao's own hand. It promised a great reward if Pang De could be framed.{05}{05}{05}
+
+@41.322
+Hmm... Understood. Give my regards to Lord Jia Xu.{05}{05}{05}
+
+@41.323
+Yang Song hurried to Zhang Lu with slander: Pang De was in league with Cao Cao and planned to betray them.{05}{05}{05}
+
+@41.324
+What! He has forgotten all I did for him! Bring him here at once!{05}{05}{05}
+
+@41.325
+Falsely accused and unable to clear his name, Pang De resolved to charge Cao Cao's army and prove his innocence with his life.{05}{05}{05}
+
+@41.326
+Yang Song, you wretch, why frame me so? And my lord believes him! Watch me! I will beat Cao Cao's army if it kills me.{05}{05}{05}
+
+@41.327
+Pang De charged Cao Cao's army but fell into a pit and was captured. Cao Cao urged him to surrender.{05}{05}{05}
+
+@41.328
+Moved by Cao Cao's high regard, Pang De agreed to join him.{05}{05}{05}
+
+@41.329
+Cao Cao took Hanzhong, but his famed general Xiahou Yuan was killed by Liu Bei's army.{05}{05}{05}
+
+@41.330
+Soon after he withdrew from Hanzhong, word came that Guan Yu was on the attack.{05}{05}{05}
+
+@41.331
+Guan Yu is marching on Xuchang. If we cannot stop him, we will have to move the capital.{05}{05}{05}
+
+@41.332
+Let us ask Wu for help! If they strike from behind, Guan Yu will be cut off.{05}{05}{05}
+
+@41.333
+Yes! Fight alongside Wu with Cao Ren at the core. Xu Huang will soon arrive too. Hold the line together. I am counting on you.{05}{05}{05}
+
+@41.334
+I have long been looking for you, Guan Yu! Face me!{05}{05}{05}
+
+@41.335
+Who do you think you are? I have eyes only for Cao Cao!!{05}{05}{05}
+
+@41.336
+...I will never forgive you! Take this arrow!{05}{05}{05}
+
+@41.337
+Ah! Hmph! Aim better, that was nowhere near my heart!{05}{05}{05}
+
+@41.338
+Pang De's poisoned arrow struck Guan Yu's left arm.{05}{05}{05}
+
+@41.339
+Good, here is my chance! Guan Yu, have at you!!{05}{05}{05}
+
+@41.340
+Can a single arrow defeat Guan Yu? Come on, then!{05}{05}{05}
+
+@41.341
+But just as Pang De and Guan Yu were about to clash, the gong to withdraw sounded.{05}{05}{05}
+
+@41.342
+What, retreat? Curses... Guan Yu, we will fight another day!{05}{05}{05}
+
+@41.343
+Neither man could win.{05}{05}{05}
+
+@41.344
+Report! The scouts have returned.{05}{05}{05}
+
+@41.345
+What!? Nanjun taken by Wu?... It can't be! It must be a rumor spread by the enemy!{05}{05}{05}
+
+@41.346
+But the news has badly shaken the troops' morale.{05}{05}{05}
+

@@ -1,0 +1,73 @@
+# court = court ranks (21), gen = general ranks (50, the game prints "<rank>將軍" -> "<rank> General").
+# Glossary: notes/glossary.md.
+court	0	Emperor
+court	1	King
+court	2	Duke
+court	3	Chancellor
+court	4	Grand Marshal
+court	5	Grand Commandant
+court	6	Minister of the Masses
+court	7	Minister of Works
+court	8	Palace Minister
+court	9	Capital Commandant
+court	10	Guard Commandant
+court	11	Five Offices Leader
+court	12	Leader of the Left
+court	13	Leader of the Right
+court	14	Leader of the South
+court	15	Leader of the North
+court	16	Tiger Guard Leader
+court	17	Feather Guard Leader
+court	18	Governor
+court	19	Inspector
+court	20	None
+gen	0	Grand
+gen	1	Swift Cavalry
+gen	2	Chariot Cavalry
+gen	3	Guard
+gen	4	East-Conquering
+gen	5	South-Conquering
+gen	6	West-Conquering
+gen	7	North-Conquering
+gen	8	East-Guarding
+gen	9	South-Guarding
+gen	10	West-Guarding
+gen	11	North-Guarding
+gen	12	East-Pacifying
+gen	13	South-Pacifying
+gen	14	West-Pacifying
+gen	15	North-Pacifying
+gen	16	East-Subduing
+gen	17	South-Subduing
+gen	18	West-Subduing
+gen	19	North-Subduing
+gen	20	Left
+gen	21	Right
+gen	22	Front
+gen	23	Rear
+gen	24	Barbarian-Conquering
+gen	25	Army-Guarding
+gen	26	Frontier-Pacifying
+gen	27	State-Supporting
+gen	28	Might-Raising
+gen	29	Valor-Raising
+gen	30	Might-Shaking
+gen	31	Valor-Shaking
+gen	32	Might-Rousing
+gen	33	Valor-Rousing
+gen	34	Might-Proclaiming
+gen	35	Valor-Proclaiming
+gen	36	Bandit-Sweeping
+gen	37	Shining Valor
+gen	38	Shining Letters
+gen	39	Rebel-Chastising
+gen	40	Barbarian-Smashing
+gen	41	River-Spanning
+gen	42	State-Pacifying
+gen	43	Tactician
+gen	44	East-Overawing
+gen	45	South-Overawing
+gen	46	West-Overawing
+gen	47	North-Overawing
+gen	48	Lieutenant
+gen	49	Adjutant

@@ -1,0 +1,471 @@
+@17.0
+Ah, {C11}. I truly hope you will join our side.{05}{05}{05}
+
+@17.1
+You honor me. I will serve you with all my strength, {C11}.{05}{05}{05}
+
+@17.2
+{02}{01}f has come of age and now serves {02}{02}f.{05}{05}{05}
+
+@17.3
+{05}{05}{04}{02}{02}d{04}={02}{03}dI will repay your care in raising me with a vassal's loyalty.{05}{05}{05}I will train hard, to become as mighty as {C33} one day.{05}{05}{05}
+
+@17.4
+Our son is finally old enough to stand on his own.{05}{05}{05}
+
+@17.5
+{05}{05}{04}{02}{01}{f6}Daughter {02}{01}f has come of age.{05}{05}{05}Son {02}{01}f has come of age.{05}{05}{05}
+
+@17.6
+I am glad to serve you, {C11}.{05}{05}{05}
+
+@17.7
+The deadline to defect to {02}{01}f has passed. The pact is void.{05}{05}{05}
+
+@17.8
+The deadline for the joint revolt against {02}{01}f has passed, so the pact is void.{05}{05}{05}
+
+@17.9
+The agent planted with {02}{01}f has been caught.{05}{05}{05}
+
+@17.10
+{05}{05}{04}{02}){f1}{C11}, how many years have you served {02})f?{05}{05}{05}{C11}, how many years have you served us?{05}{05}{05}
+
+@17.11
+About %d years, I believe.{05}{05}{05}
+
+@17.12
+Oh, has it been that long already? Then I should reward your service anew.{05}{05}{05}
+
+@17.13
+{02}{02}f rewards {02}{01}f for many years of loyal service.{05}{05}{05}
+
+@17.14
+{02}{01}f is granted "{02}{1f}e."{05}{05}{05}
+
+@17.15
+{02}{01}f is appointed {02}3e General.{05}{05}{05}
+
+@17.16
+{02}{01}f is granted %d gold.{05}{05}{05}
+
+@17.17
+Far from the mortal world, deep in the remote mountains where immortals dwell...{05}{05}{05}
+
+@17.18
+There live the Southern Dipper and the Northern Dipper, who rule over life and death.{05}{05}{05}
+
+@17.19
+Northern Dipper, these are the most famous people in the mortal world now...{05}{05}{05}
+
+@17.20
+Oh, those people?{05}{05}{05}
+
+@17.21
+The most renowned right now must be {02}{01}f...{05}{05}{05}
+
+@17.22
+Yes. Everyone knows the name of {02}{01}f now.{05}{05}{05}
+
+@17.23
+But {02}{01}f is now famous throughout the land as well.{05}{05}{05}
+
+@17.24
+Yes. The one drawing the most attention now must be {02}{01}f.{05}{05}{05}
+
+@17.25
+{02}{01}f works hard too!{05}{05}{05}
+
+@17.26
+Indeed. Then let us lengthen the life of {02}{01}f.{05}{05}{05}
+
+@17.27
+Indeed. Then let us reward him with %d gold.{05}{05}{05}
+
+@17.28
+But whatever we say, the most astonishing is {02}{01}f, who achieved what none of us could have imagined.{05}{05}{05}
+
+@17.29
+Oh, quite so. Let us give that to {02}{01}f.{05}{05}{05}
+
+@17.30
+{02}{01}f receives "%s."{05}{05}{05}
+
+@17.31
+Then let us end here.{05}{05}{05}
+
+@17.32
+Hmm, let us watch slowly to the very end...{05}{05}{05}
+
+@17.33
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}o{C11}, we have come together today to offer counsel.{05}{05}{05}{C11}, we have come together today with a request.{05}{05}{05}
+
+@17.34
+What is it now?{05}{05}{05}
+
+@17.35
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}oSince ancient times, has any minister matched your merit? The Son of Heaven must make you a Duke in honor of your great deeds.{05}{05}{05}{C11}, since ancient times, has any minister matched your merit? The Son of Heaven must make you a Duke in honor of your great deeds.{05}{05}{05}
+
+@17.36
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}oSince ancient times, has any minister matched your merit? The Son of Heaven must make you a King in honor of your great deeds.{05}{05}{05}{C11}, since ancient times, has any minister matched your merit? The Son of Heaven must make you a King in honor of your great deeds.{05}{05}{05}
+
+@17.37
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}oSince ancient times, has any minister matched your merit? I believe you should take the imperial throne.{05}{05}{05}{C11}, since ancient times, has any minister matched your merit? I believe you should take the imperial throne.{05}{05}{05}
+
+@17.38
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}oSince ancient times, has any minister matched your merit? The Son of Heaven must name you Emperor in honor of your great deeds.{05}{05}{05}{C11}, since ancient times, has any minister matched your merit? The Son of Heaven must name you Emperor in honor of your great deeds.{05}{05}{05}
+
+@17.39
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}oSince ancient times, has any minister matched your merit? I believe you should succeed to the throne.{05}{05}{05}{C11}, since ancient times, has any minister matched your merit? I believe you should succeed to the throne.{05}{05}{05}
+
+@17.40
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}oSince ancient times, has any minister matched your merit? I believe you should succeed to the throne.{05}{05}{05}{C11}, since ancient times, has any minister matched your merit? I believe you should succeed to the throne.{05}{05}{05}
+
+@17.41
+Speak on whether {02}{01}f %s {02}Ge?{0a}(Current Influence: %d){05}{05}{05}
+
+@17.42
+Support (costs %d Influence){05}{05}{05}
+
+@17.43
+Oppose (costs %d Influence){05}{05}{05}
+
+@17.44
+Stay silent{05}{05}{05}
+
+@17.45
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}oYour merit is plain for all to see. I believe you should take the post of {02}Ge.{05}{05}{05}{C11}, your merit is plain for all to see. I believe you should take the post of {02}Ge.{05}{05}{05}
+
+@17.46
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}o{C11}, as a minister of the Han you already hold high office. What more could you want?{05}{05}{05}{C11}, as a minister of the Han you already hold high office. What more could you want?{05}{05}{05}
+
+@17.47
+Take the post of {02}Ge?{05}{05}{05}
+
+@17.48
+Proclaim yourself {02}Ge?{05}{05}{05}
+
+@17.49
+Then I will take the post of {02}Ge.{05}{05}{05}
+
+@17.50
+I am only a subject. How could I usurp the Son of Heaven's throne?{05}{05}{05}
+
+@17.51
+What shall the state be called? Is %s acceptable?{05}{05}{05}
+
+@17.52
+Give your view on the force's name?{0a}(Current Influence: %d){05}{05}{05}
+
+@17.53
+Speak (costs %d Influence){05}{05}{05}
+
+@17.54
+Stay silent{05}{05}{05}
+
+@17.55
+Decide the force's name.{0a}Up to 6 full-width characters.{05}{05}{05}
+
+@17.56
+{C11}, is %s acceptable?{05}{05}{05}
+
+@17.57
+What is the force's name?{05}{05}{05}
+
+@17.58
+Then the state shall be called %s.{05}{05}{05}
+
+@17.59
+{05}{05}{04}{02}{01}{f2}{02})f's King.{05}{05}{05}{05}{05}{04}{02}{01}{f3}{02})f's Duke.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=387{06}&{02}{01}{f4}Chancellor of State.{05}{05}{05}{05}{05}{04}{02}{01}{f4}Chancellor.{05}{05}{05}{02}{01}f.{05}{05}{05}
+
+@17.60
+As you command.{05}{05}{05}
+
+@17.61
+To honor your deeds for the House of Han, We grant you the Nine Bestowments and make you {02}Ge.{05}{05}{05}
+
+@17.62
+{05}{05}{04}{02}Gd{04}=0{J17063}{05}{05}{05}To honor your deeds for the House of Han, We make you {02}Ge.{05}{05}{05}
+
+@17.63
+{05}{05}{04}{02}{01}{f2}If the House of Han falls by Our hand, We cannot face Our ancestors. We wish to yield the throne to the King of {02})f.{05}{05}{05}{05}{05}{04}{02}{01}{f3}If the House of Han falls by Our hand, We cannot face Our ancestors. We wish to yield the throne to the Duke of {02})f.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=387{06}&{02}{01}{f4}If the House of Han falls by Our hand, We cannot face Our ancestors. We wish to yield the throne to the Chancellor of State.{05}{05}{05}{05}{05}{04}{02}{01}{f4}If the House of Han falls by Our hand, We cannot face Our ancestors. We wish to yield the throne to the Chancellor.{05}{05}{05}If the House of Han falls by Our hand, We cannot face Our ancestors. We wish to yield the throne to {02}{01}f.{05}{05}{05}
+
+@17.64
+Ah, I am unworthy of such an honor.{05}{05}{05}
+
+@17.65
+His Majesty has made me a Duke. From now on, all of you must aid me, and aid the House of Han all the more.{05}{05}{05}
+
+@17.66
+His Majesty has made me a King. From now on, all of you must aid me, and aid the House of Han all the more.{05}{05}{05}
+
+@17.67
+I hereby swear to take the throne of {02})f. From now on, all of you must lend me your strength.{05}{05}{05}
+
+@17.68
+From this day on, I am Emperor of {02})f. Henceforth, give me your full support.{05}{05}{05}
+
+@17.69
+From this day on, I am Emperor of {02})f. Henceforth, give me your full support.{05}{05}{05}
+
+@17.70
+From this day on, I am Emperor of {02})f. Henceforth, give me your full support.{05}{05}{05}
+
+@17.71
+Long live {02}{01}f!{05}{05}{05}
+
+@17.72
+{05}{05}{04}{02}Gd{04}=0Long live our Emperor!{05}{05}{05}Long live the {02}Ge of {02})f!{05}{05}{05}
+
+@17.73
+{05}{05}{04}{02}Gd{04}=0{02})e took the throne as {02}Ge of {02})f by abdication.{05}{05}{05}{02})e was made {02}Ge of {02})f.{05}{05}{05}
+
+@17.74
+{02})e took the title {02}Ge of {02})f.{05}{05}{05}
+
+@17.75
+{C25}, gather all ministers skilled in archery and riding, and let us hold a Tournament.{05}{05}{05}
+
+@17.76
+Hold a Tournament?{05}{05}{05}
+
+@17.77
+I see... What a pity.{05}{05}{05}
+
+@17.78
+My lord is holding a Tournament for his ministers. We hope {02}{01}f will be sure to take part.{05}{05}{05}
+
+@17.79
+Take part in the Tournament?{05}{05}{05}
+
+@17.80
+I see... What a pity.{05}{05}{05}
+
+@17.81
+My lord has gathered his ministers for a Tournament.{05}{05}{05}
+
+@17.82
+Watch the Tournament?{05}{05}{05}
+
+@17.83
+Is everyone here? Today is a fine chance to test your martial skill. Show us your very best.{05}{05}{05}
+
+@17.84
+{05}{05}{04}{02}{01}p{04}<{02}{02}p{J17085}{05}{05}{05}{01}S{02}{ca}%3So my opponent is {C11}! Let us have a good match!{05}{05}{05}So my opponent is {C11}! I will never lose!{05}{05}{05}So my opponent is {C11}! Victory is mine!{05}{05}{05}
+
+@17.85
+{01}S{02}{ca}%3So my opponent is {C11}! We are evenly matched.{05}{05}{05}So my opponent is {C11}! A strong one!{05}{05}{05}So my opponent is {C11}! Watch this!{05}{05}{05}
+
+@17.86
+Watch the bout between {02}{01}f and {02}{02}f?{05}{05}{05}
+
+@17.87
+Keep watching?{05}{05}{05}
+
+@17.88
+Splendid, {C11}! You shall be well rewarded!{05}{05}{05}
+
+@17.89
+{05}{05}{04}{02}{01}{f6}{06}&{02}{01}{96}{04}{7b}%4{05}{05}{05}{05}{05}{05}
+
+@17.90
+{05}{05}{04}{02}{01}{ed}{04}=%3000000Splendid, {C11}! I would reward you with gold, but this is all there is. Keep training and hone your skill even further!{05}{05}{05}Splendid, {C11}! Take this gold as your reward.{05}{05}{05}
+
+@17.91
+Thank you for your praise.{05}{05}{05}
+
+@17.92
+I raise your Wages by %d. Keep up your training.{05}{05}{05}
+
+@17.93
+I give you my treasured {02}{1f}e. Keep up your training.{05}{05}{05}
+
+@17.94
+I will train twice as hard from now on.{05}{05}{05}
+
+@17.95
+Second place {C0} is also rewarded.{05}{05}{05}
+
+@17.96
+The Tournament ends in grand style. First place {C0} receives a special reward.{05}{05}{05}
+
+@17.97
+{C11}, let us choose men of letters from among the ministers and hold a Poetry Contest.{05}{05}{05}
+
+@17.98
+Hold a Poetry Contest?{05}{05}{05}
+
+@17.99
+His Majesty is gathering his ministers for a Poetry Contest. We hope {02}{01}f will be sure to attend.{05}{05}{05}
+
+@17.100
+Take part in the Poetry Contest?{05}{05}{05}
+
+@17.101
+His Majesty is gathering his ministers for a Poetry Contest.{05}{05}{05}
+
+@17.102
+Watch the Poetry Contest?{05}{05}{05}
+
+@17.103
+Everyone is here. Today each of you will compose a fine poem to grace the banquet.{05}{05}{05}
+
+@17.104
+{C11} goes first? Surely it will be a fine poem.{05}{05}{05}
+
+@17.105
+{05}{05}{04}{02}{01}{f6}{06}&{02}{01}{96}{04}{7b}%4Ah!{05}{05}{05}Ah!{05}{05}{05}
+
+@17.106
+And last is {C11}? I am all ears.{05}{05}{05}
+
+@17.107
+{C11} is next? I look forward to a fine poem.{05}{05}{05}
+
+@17.108
+{05}{05}{04}{02}{01}d{04}=271{J17113}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=274{J17115}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=267{J17116}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=361{J17117}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=29{J17118}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=153{J17119}{05}{05}{05}{01}S{02}{ca}%8Oil burns itself in its own flame;{0a}great wealth only brings harm.{0a}A plain robe lasts a lifetime.{05}{05}{05}Long sword, Qin bow in hand;{0a}head severed, heart unbowed,{0a}brave and mighty in arms.{05}{05}{05}A sad song may stand for tears,{0a}a far gaze for going home.{0a}I long for home, heavy with grief.{05}{05}{05}A dried fish weeps crossing the river:{0a}regret now comes too late.{05}{05}{05}Longing for you makes me old;{0a}why is your carriage so slow?{0a}I grieve for the orchids...{05}{05}{05}The cock pheasant takes wing,{0a}slowly beating its feathers.{0a}My longing: a grief of my own making.{05}{05}{05}Southernwood, heavy with dew.{0a}I see my lord; my heart is glad.{0a}We feast and laugh together.{05}{05}{05}King Wen is on high,{0a}shining in Heaven.{0a}Zhou is an old state,{0a}but its mandate is new.{05}{05}{05}
+
+@17.109
+{05}{05}{04}{02}{01}d{04}=271{J17113}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=274{J17115}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=267{J17116}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=361{J17117}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=29{J17118}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=153{J17119}{05}{05}{05}{01}S{02}{ca}%8Qu Yuan, banished,{0a}wandered by the river pools,{0a}chanting along the marsh.{05}{05}{05}The world is muddy; I alone am clear.{0a}All men are drunk...{05}{05}{05}If the world is muddy,{0a}why not stir the mud{0a}and raise the waves?{05}{05}{05}When the Canglang is clear,{0a}I wash my hat strings in it;{0a}when the Canglang is muddy,{0a}I wash my feet in it.{05}{05}{05}Tall stands the mountain pine,{0a}the wind sighs in the valley.{0a}How fierce the wind's voice!{05}{05}{05}At midnight I cannot sleep;{0a}I rise and play the zither.{0a}Through thin curtains, the moon...{05}{05}{05}Envoi: It is over! No one in the land{0a}knows me. Why still long{0a}for the old capital?{05}{05}{05}Flutes and drums, oar songs rise;{0a}joy at its height, sorrow grows.{0a}Youth is brief; then comes age!{05}{05}{05}
+
+@17.110
+{05}{05}{04}{02}{01}d{04}=271{J17113}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=274{J17115}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=267{J17116}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=361{J17117}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=29{J17118}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=153{J17119}{05}{05}{05}{01}S{02}{ca}%7How the floating clouds drift!{0a}I would send my words with them,{0a}but they will not carry...{05}{05}{05}Not rhinos, not tigers, yet we roam{0a}the wilds. Pity us soldiers,{0a}no rest from dawn to dusk.{05}{05}{05}We fought south of the walls,{0a}we died north of the town;{0a}unburied, food for the crows.{05}{05}{05}Whose land is Haoli?{0a}It takes all souls, wise or foolish.{0a}Why does Death hurry us so?{05}{05}{05}The one I long for is on Mount Tai;{0a}I would go, but Liangfu bars the way...{05}{05}{05}The departed grow distant each day,{0a}the living grow closer each day.{0a}I go out the city gate and gaze...{05}{05}{05}My old mother is dead.{0a}I would repay her, but to whom now?{05}{05}{05}
+
+@17.111
+{05}{05}{04}{02}{01}d{04}=271{J17113}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=274{J17115}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=267{J17116}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=361{J17117}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=29{J17118}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=153{J17119}{05}{05}{05}{01}S{02}{ca}%7Endlessly yin and yang turn;{0a}life is like the morning dew.{0a}We are but brief guests here...{05}{05}{05}Thirsty, I shun Thief Spring;{0a}hot, I shun the evil tree's shade.{0a}Has the evil tree no branches?{05}{05}{05}The king raises an army;{0a}we ready our spears and lances{0a}and share your foe.{05}{05}{05}Seek joy while there is time;{0a}why wait for the year to come?{05}{05}{05}When winter thunder roars,{0a}when snow falls in summer,{0a}when Heaven and Earth merge,{0a}only then will I leave you.{05}{05}{05}On and on you go, on and on;{0a}parted from you in life,{0a}ten thousand li apart...{05}{05}{05}Life is under a hundred years,{0a}yet we worry for a thousand.{0a}Days are short, nights long.{05}{05}{05}
+
+@17.112
+{05}{05}{04}{02}{01}d{04}=271{J17113}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=274{J17115}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=267{J17116}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=361{J17117}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=29{J17118}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=153{J17119}{05}{05}{05}{01}S{02}{ca}%7One day, then one night,{0a}one night, then one dawn.{0a}My face changes, my spirit fades.{05}{05}{05}South Mountain towers high,{0a}the whirlwind howls.{0a}All are well; why am I alone harmed?{05}{05}{05}Wind and rain, dark as night,{0a}the cock crows on and on.{0a}I see my lord; how can I not rejoice!{05}{05}{05}Bare mulberries know the wind,{0a}the sea knows the cold.{0a}At home, each minds their own...{05}{05}{05}Green, green the riverside grass,{0a}lush the willows in the garden,{0a}fair the lady in the tower...{05}{05}{05}How bright the moon shines{0a}on the silk curtains of my bed.{0a}Troubled, I cannot sleep...{05}{05}{05}I would finish this song,{0a}come home to pour fine wine,{0a}and climb the hall with my zither.{05}{05}{05}
+
+@17.113
+{05}{05}{04}{02}{d5}{04}>%206{06}&{02}{c9}%10{J17114}{05}{05}{05}{01}S{02}{ca}%7Facing wine, we should sing;{0a}how long is a man's life?{0a}Like the morning dew...{05}{05}{05}Blue, blue is your collar;{0a}long, long is my longing.{0a}For you alone I muse to this day.{05}{05}{05}No mountain is too high,{0a}no sea too deep. The Duke of Zhou{0a}won all hearts under Heaven.{05}{05}{05}Bright, bright as the moon,{0a}when can it be grasped?{0a}Sorrow wells up without end.{05}{05}{05}An old steed in the stable{0a}still dreams of a thousand li.{0a}A hero in his twilight years{0a}never loses his fire.{05}{05}{05}White bones lie in the fields;{0a}for a thousand li, no cock crows.{0a}Of a hundred, one survives...{05}{05}{05}The dragon hides in deep springs,{0a}fierce beasts roam high ridges;{0a}a dying fox faces its home hill.{05}{05}{05}
+
+@17.114
+{01}S{02}{ca}%2North we climb the Taihang range;{0a}how hard, how towering!{0a}The Sheep Gut Trail twists on...{05}{05}{05}Why is my heart so heavy?{0a}I long to go home to the east.{0a}The water is deep, the bridges gone...{05}{05}{05}
+
+@17.115
+{01}S{02}{ca}%4In the northwest a cloud floats,{0a}tall as a carriage canopy.{0a}Alas, it came at the wrong time...{05}{05}{05}Autumn wind sighs, the air cools;{0a}leaves fall, dew turns to frost.{0a}Swallows go, geese fly south...{05}{05}{05}At dawn I awaited my fair one;{0a}by dusk she still had not come.{0a}The fine dishes go untasted...{05}{05}{05}Spring sunshine spreads its grace;{0a}all things shine with life...{05}{05}{05}
+
+@17.116
+{01}S{02}{ca}%11How bleak the open fields;{0a}no smoke for a thousand li.{0a}I think of my old home{0a}and choke, unable to speak.{05}{05}{05}The bright moon lights the tower,{0a}its glow lingering there.{0a}Above, a grieving wife...{05}{05}{05}Sad winds on the high terrace,{0a}dawn sun on the north wood.{0a}You are far, far away,{0a}past rivers wide and deep.{05}{05}{05}A white horse, golden bridle,{0a}gallops off to the northwest.{0a}Whose son is that, I ask...{05}{05}{05}When shall we meet again?{0a}I would be the southwest wind{0a}and fly forever to your arms.{05}{05}{05}Peaceful times are rare,{0a}fine gatherings cannot last.{0a}Heaven and Earth are endless;{0a}life is brief as morning frost.{05}{05}{05}See the sparrow in the hedge:{0a}fleeing the hawk, it hits the net.{0a}The netter rejoices at his catch...{05}{05}{05}Who knows my hardships?{0a}I would be grass in the forest,{0a}burned by wildfire in autumn.{05}{05}{05}I cast myself onto the blade;{0a}how can I cling to life?{0a}I cannot even mind my parents...{05}{05}{05}Sad winds in the tall trees,{0a}the sea raises its waves.{0a}With no sharp sword in hand,{0a}what use are many friends!{05}{05}{05}Beans are boiled for broth,{0a}strained to make a sauce.{0a}The stalks burn beneath the pot;{0a}the beans weep within.{05}{05}{05}
+
+@17.117
+{01}S{02}{ca}%6Watering horses by the Great Wall,{0a}the cold water chills their bones.{0a}I go to the Wall's officer...{05}{05}{05}Official work has its schedule;{0a}raise your rammers, keep time.{0a}A man would rather die fighting...{05}{05}{05}How the Great Wall stretches,{0a}on and on, three thousand li!{0a}The border towns are full of youths...{05}{05}{05}A letter back to the frontier:{0a}How harsh are the words you send...{05}{05}{05}If you bear a son, do not raise him;{0a}if a daughter, feed her well.{05}{05}{05}Since we wed, I have served you,{0a}my heart bound to yours.{0a}I know how hard the frontier is...{05}{05}{05}
+
+@17.118
+{01}S{02}{ca}%2The western capital is in chaos,{0a}jackals and tigers run wild.{0a}Again I leave the heartland...{05}{05}{05}I linger and pace to and fro;{0a}suddenly the sun is setting.{05}{05}{05}
+
+@17.119
+{01}S{02}{ca}%5Too many words ruin affairs;{0a}a leaky vessel holds nothing.{0a}A dike bursts from an ant hole.{05}{05}{05}I hear you but cannot see you;{0a}your light fades day by day.{0a}A lonely grave in the northwest{0a}waits long for you to come...{05}{05}{05}Slander harms the just,{0a}as clouds hide the white sun.{0a}Fine words hold no loyalty;{0a}lush blossoms bear no fruit...{05}{05}{05}In life I never knew my father;{0a}in death, who will know me?{0a}A lonely soul roams the dusk,{0a}drifting with nowhere to rest...{05}{05}{05}My seats are always full of guests,{0a}my cups never empty of wine.{05}{05}{05}
+
+@17.120
+{01}S{02}{ca}%8Hmm... Excellent! This poem... it moves me deeply!{05}{05}{05}This poem... it moves me deeply!{05}{05}{05}This poem speaks to my very heart!{05}{05}{05}What a beautiful poem!{05}{05}{05}Such perfect tones and rhymes!{05}{05}{05}Ah, I feel as if I were there!{05}{05}{05}Ah, words fail me. It is simply too beautiful!{05}{05}{05}I must see you in a new light, {C11}.{05}{05}{05}
+
+@17.121
+{01}S{02}{ca}%6Hmm, truly fine!{05}{05}{05}A high standard!{05}{05}{05}To reach this level is splendid!{05}{05}{05}Well written indeed, but something seems missing...{05}{05}{05}With a little better rhyme, it would be perfect...{05}{05}{05}For you, {C11}, is this not a fine work?{05}{05}{05}
+
+@17.122
+{01}S{02}{ca}%6Very ordinary.{05}{05}{05}There is no feeling in it at all!{05}{05}{05}It falls a little short.{05}{05}{05}I feel I have heard this poem somewhere before.{05}{05}{05}You had best go back and learn the basics.{05}{05}{05}Poetry must come from the heart. Vanity and posturing never make a good poem.{05}{05}{05}
+
+@17.123
+The contest is over. Now for the results.{05}{05}{05}
+
+@17.124
+The Poetry Contest ends in grand style. First place {C0} receives a special reward.{05}{05}{05}
+
+@17.125
+{C11}, you called for me?{05}{05}{05}
+
+@17.126
+{05}{05}{04}{02}{02}{7f}{04}=0{J17127}{05}{05}{05}{05}{05}{04}{02}{02}{7f}{04}=1{J17128}{05}{05}{05}{05}{05}{04}{02}{02}{7f}{04}=2{J17129}{05}{05}{05}{01}S{02}{ca}%2Ah, {C11}. I was waiting for you. You have long served with great merit, so I mean to raise you to 1st Class.{05}{05}{05}Ah, {C11}. I have been waiting for you. In view of your long service and merit, I mean to raise you to 1st Class.{05}{05}{05}
+
+@17.127
+{01}S{02}{ca}%2Ah, {C11}. I have been waiting for you. You have long served with great merit, so I mean to raise you to 4th Class.{05}{05}{05}Ah, {C11}. I have been waiting for you. You have long served with great merit, so I mean to raise you to 4th Class.{05}{05}{05}
+
+@17.128
+{01}S{02}{ca}%2Ah, {C11}. I have been waiting for you. You have long served with great merit, so I mean to raise you to 3rd Class.{05}{05}{05}Ah, {C11}. I have been waiting for you. You have long served with great merit, so I mean to raise you to 3rd Class.{05}{05}{05}
+
+@17.129
+{01}S{02}{ca}%2Ah, {C11}. I have been waiting for you. You have long served with great merit, so I mean to raise you to 2nd Class.{05}{05}{05}Ah, {C11}. I have been waiting for you. You have long served with great merit, so I mean to raise you to 2nd Class.{05}{05}{05}
+
+@17.130
+As you command. I am grateful for your favor.{05}{05}{05}
+
+@17.131
+{05}{05}{04}{02}{02}{80}{04}=%250{J17132}{05}{05}{05}{05}{05}{04}{02}{02}{7f}{04}=0I raise your Wages and grant you command of an army of 12000. Lend me even more of your strength from now on.{05}{05}{05}{05}{05}{04}{02}{02}{7f}{04}=1I raise your Wages and grant you command of an army of 14000. Lend me even more of your strength from now on.{05}{05}{05}{05}{05}{04}{02}{02}{7f}{04}=2I raise your Wages and grant you command of an army of 17000. Lend me even more of your strength from now on.{05}{05}{05}I raise your Wages and grant you command of an army of 20000. Lend me even more of your strength from now on.{05}{05}{05}
+
+@17.132
+{05}{05}{04}{02}{02}{7f}{04}=0Ah, from now on you shall command an army of 12000. Lend me even more of your strength.{05}{05}{05}{05}{05}{04}{02}{02}{7f}{04}=1From now on you shall command an army of 14000. Lend me even more of your strength.{05}{05}{05}{05}{05}{04}{02}{02}{7f}{04}=2Good. From now on you shall command an army of 17000. Lend me even more of your strength.{05}{05}{05}Mm. From now on you shall command an army of 20000. Lend me even more of your strength.{05}{05}{05}
+
+@17.133
+As you command. I will serve with all my strength until my dying day.{05}{05}{05}
+
+@17.134
+Locusts are spreading.{05}{05}{05}
+
+@17.135
+The map shows the cities struck by locusts.{05}{05}{05}
+
+@17.136
+Plague is spreading.{05}{05}{05}
+
+@17.137
+The map shows the cities struck by plague.{05}{05}{05}
+
+@17.138
+Swarms of locusts have appeared.{05}{05}{05}
+
+@17.139
+The people of {02}=e are restless, but there is not enough food to calm them.{05}{05}{05}
+
+@17.140
+The people of {02}=e have rioted. What will you do?{0a}(City Food: %d){05}{05}{05}
+
+@17.141
+In {02}=e the people clashed with the army, and there were casualties.{05}{05}{05}
+
+@17.142
+The riot in {02}=e has finally been put down.{05}{05}{05}
+
+@17.143
+The people have risen in revolt in several places.{05}{05}{05}
+
+@17.144
+The map shows the cities where the people revolted.{05}{05}{05}
+
+@17.145
+A fierce typhoon has struck.{05}{05}{05}
+
+@17.146
+The map shows the cities struck by the typhoon.{05}{05}{05}
+
+@17.147
+Rivers have flooded.{05}{05}{05}
+
+@17.148
+The map shows the cities struck by floods.{05}{05}{05}
+
+@17.149
+Plague is raging.{05}{05}{05}
+
+@17.150
+Blizzards have caused damage in many places.{05}{05}{05}
+
+@17.151
+The map shows the cities struck by blizzards.{05}{05}{05}
+
+@17.152
+This year brings a bounty harvest.{05}{05}{05}
+
+@17.153
+The map shows the cities with a bounty harvest.{05}{05}{05}
+
+@17.154
+The deadline has passed. The alliance between {02})e and {02}*e is canceled.{05}{05}{05}
+
+@17.155
+{05}{05}{04}{02})rThe deadline has passed. {02}*e has canceled the pact to attack {02}=e together.{05}{05}{05}The deadline has passed. {02})e has canceled the pact to attack {02}=e together.{05}{05}{05}
+
+@17.156
+{05}{05}{04}{02})rThe alliance period is over, so the pact with {02}*e to attack {02}=e together has ended too.{05}{05}{05}The alliance period is over, so the pact with {02})e to attack {02}=e together has ended too.{05}{05}{05}
+

@@ -1,0 +1,336 @@
+@13.1
+You.{05}{05}{05}
+
+@13.2
+Hey, you.{05}{05}{05}
+
+@13.3
+{05}{05}{04}{02}{01}d{04}=80{06}&{02}{02}d{04}=493{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{02}k{04}=8Please wait, brother. Did we not swear to die on the same day, the same month, the same year?{05}{05}{05}{05}{05}{04}{02}{01}d{04}=339{06}&{02}{02}d{04}=493{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{02}k{04}=8Wait, brother! Have you forgotten the oath we swore in the Peach Garden?{05}{05}{05}{05}{05}{04}{02}{02}d{04}=80{06}&{02}{01}d{04}=493{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8Wait, Guan Yu. Did we not swear to die on the same day, the same month, the same year? I still need your help. Please think again.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=339{06}&{02}{01}d{04}=493{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8Please wait, Zhang Fei. Did we not swear to die on the same day, the same month, the same year? I still need your strong arm. Please think again.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J13005}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J13006}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J13004}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%100{06}&{02}{c9}%50{J13004}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50Why resign so suddenly... So this is all our friendship meant to you.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50Such a grave matter cannot be decided on a whim. Hear me out first.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%81{06}&{02}{c9}%50Please wait, {C11}. Can you not hear the cries of the people suffering in fire and flood?{05}{05}{05}{05}{05}{04}{02}{01}|{04}{7d}%96{06}&{02}{02}k{04}=6{06}&{02}{c9}%50Our lord's army cannot do without a strategist like you. Please think again.{05}{05}{05}{05}{05}{04}{02}{01}|{04}{7d}%96{06}&{02}{02}k{04}=7{06}&{02}{c9}%50Only with you as Prefect will our lord's rule prosper.{05}{05}{05}{01}S{02}{ca}%2Wait. {C11}, are you unhappy with our lord?{05}{05}{05}{C11}, think it over again.{05}{05}{05}
+
+@13.4
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{C11}, where will you go, leaving me all alone? Think it over again.{05}{05}{05}{05}{05}{04}{02}{01}o{04}>{02}{02}o{C11}, you never once spoke to me about this. How can you say such a thing?{05}{05}{05}
+
+@13.5
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50Why resign so suddenly...? Surely our friendship means more than this.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50Do not be rash in such a grave matter. Let us go back and talk it over.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%85{06}|{02}{02}s{04}{7d}%85{06}|{02}{02}v{04}{7d}%85{06}|{02}{02}y{04}{7d}%85You are leaving me? Why! I still need your help so much. Will you not reconsider?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71{06}|{02}{02}s{04}{7d}%71{06}|{02}{02}v{04}{7d}%71{06}|{02}{02}y{04}{7d}%71{06}|{02}{02}k{04}=6{06}|{02}{02}k{04}=7Wait, {C11}. Why leave me so suddenly, now of all times, when I need every able man? I still need your help so much. Will you not reconsider?{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%81Wait, {C11}. Can you not hear the cries of the suffering people?{05}{05}{05}You are leaving me? Why! {C11}, will you not think it over once more?{05}{05}{05}
+
+@13.6
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{c9}%70{C11}, why did you not consult me on such a grave matter? Please think it through!{05}{05}{05}{05}{05}{04}{02}{01}|{04}{7d}%96{06}&{02}{01}{b3}{06}&{02}{01}{b3}{06}&{02}{c9}%50I respect your wishes, {C11}, but please think again!{05}{05}{05}{05}{05}{04}{02}{01}|{04}{7d}%96{06}&{02}{c9}%50{C11}, can you simply walk away and abandon us, who shed our blood for you?{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%80{06}&{02}{02}y{04}{7d}%85{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50Please wait. We all gathered because we shared your ideals and a common goal. To make that ideal real, {C11}, you have a duty to keep fighting for it.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%60{06}&{02}{02}y{04}{7d}%81{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50Please wait. We all gathered here out of admiration for your virtue, {C11}. Will you now simply abandon us? Think it over carefully!{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%71{06}&{02}{c9}%50{C11}, whatever happens, think it over carefully!{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%71{06}&{02}{c9}%50{C11}, whatever happens, think it over carefully!{05}{05}{05}{01}S{02}{ca}%2{C11}, please reconsider.{05}{05}{05}Can you leave us so easily? Please reconsider!{05}{05}{05}
+
+@13.8
+It warms my heart that you would have me stay... But my mind is made up. Forgive me...{05}{05}{05}
+
+@13.9
+I am truly sorry to refuse you. But my decision will not change. Forgive me!{05}{05}{05}
+
+@13.10
+{05}{05}{04}{02}{02}k{04}=8{J13012}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50...I hate to see you go, but since your mind is made up, take good care on the road. Please accept this money, in case of need!{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%61{06}&{02}{c9}%50We must part for now. It is not much money, but it comes from the heart!{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J13011}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%100{06}&{02}{c9}%50{J13011}{05}{05}{05}{01}S{02}{ca}%3This is so sudden, I have only this much money on me. Take it for your journey.{05}{05}{05}We have been friends, {C11}. You must take this money for your journey.{05}{05}{05}Our bond runs deep. You must accept this money.{05}{05}{05}
+
+@13.11
+{01}S{02}{ca}%2This is so sudden, I have only this much money on me. Take it for your journey.{05}{05}{05}Please, you must take this money, in case of need on the road.{05}{05}{05}
+
+@13.12
+{05}{05}{04}{02}{01}k{04}=6{06}&{02}{c9}%70So your mind is made up... Very well, I will say no more. At least take this money, so you have more for the road.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%80{06}&{02}{02}y{04}{7d}%85{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50It seems your mind is made up... Very well, I will not hold you back. The road is costly. It is not much, but keep this money for your journey.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%60{06}&{02}{02}y{04}{7d}%91{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50A last token of my regard. Please accept this money.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50It seems no pleading will keep you. There is no help for it. Please accept this money.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%61{06}&{02}{c9}%50A last token of my regard. It is not much money, but take it as a sign of my goodwill.{05}{05}{05}{J13011}{05}{05}{05}
+
+@13.13
+{05}{05}{04}{02}{02}k{04}=8{J13016}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J13015}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%100{06}&{02}{c9}%50{J13015}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50Until we meet again. If you need anything, send word to me at any time.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%61{06}&{02}{01}{b3}{06}&{02}{02}{b3}{06}&{02}{c9}%50I had hoped to fight at your side on the battlefield, {C11}... But every feast must end. Until we meet again.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50I never thought we would part like this, {C11}... What a pity.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}o{J13014}{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{d8}{02}{01}{02}{02}{J13014}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=5{06}&{02}{02}k{04}=7{06}&{02}{d8}{02}{01}{02}{02}{J13014}{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{02}k{04}=6{06}&{02}{d8}{02}{01}{02}{02}{J13014}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50We will meet again. Take care.{05}{05}{05}{01}S{02}{ca}%3Since you are so set on leaving, I will not try to stop you. Safe travels.{05}{05}{05}I will not forget you, {C11}.{05}{05}{05}Do not worry once you are gone. I will work hard, and do your share as well, {C11}.{05}{05}{05}
+
+@13.14
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50We will meet again sooner or later. Take care on the road.{05}{05}{05}{01}S{02}{ca}%4Since you are so set on leaving, I will not stop you. Please take care.{05}{05}{05}Do not worry once you are gone. I will work hard, and do your share as well, {C11}.{05}{05}{05}I will not forget you, {C11}.{05}{05}{05}Please take care on the road.{05}{05}{05}
+
+@13.15
+{05}{05}{04}{02}{01}p{04}{7d}%71{06}&{02}{01}{b3}{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{c9}%50{C11}, you have your own mind, so I will not try to persuade you. But I hope we never meet as foes on the battlefield.{05}{05}{05}{01}S{02}{ca}%2We must part for now. Let me see you on your way.{05}{05}{05}It will be lonely without you, {C11}. But it cannot be helped. Take good care of yourself, {C11}!{05}{05}{05}
+
+@13.16
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%70{J13017}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%100{06}&{02}{c9}%50{J13017}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6{06}&{02}{c9}%70It seems your mind is made up... Very well. Leave everything here to me.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%80{06}&{02}{02}y{04}{7d}%85{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50From now on, we will carry on your dream, {C11}.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%60{06}&{02}{02}y{04}{7d}%91{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50It is a great pity I can no longer serve someone like you, {C11}.{05}{05}{05}{05}{05}{04}{02}{01}{b3}{06}&{02}{01}{b3}{06}&{02}{c9}%50From now on, I will do all I can to guard the lands you leave behind, {C11}.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50We will meet again. If you need anything, send word to me at once.{05}{05}{05}{01}S{02}{ca}%3Leave the rest to us!{05}{05}{05}We will meet again sooner or later. Take care on the road.{05}{05}{05}I will not forget you, {C11}.{05}{05}{05}
+
+@13.17
+{01}S{02}{ca}%2We must part for now. Let me see you on your way!{05}{05}{05}It is a great pity I can no longer serve you, {C11}. But it cannot be helped. Take good care of yourself on the road, {C11}!{05}{05}{05}
+
+@13.19
+Thank you. Give everyone my regards! Farewell.{05}{05}{05}
+
+@13.20
+I am most grateful. Please give everyone my regards! Farewell...{05}{05}{05}
+
+@13.21
+...I see. Perhaps that was a little hasty.{05}{05}{05}
+
+@13.22
+Do you really wish to resign?{05}{05}{05}
+
+@13.23
+{05}{05}{04}{02}{01}{91}{02}{01}f has resigned.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8Ruler {02}{01}f has resigned.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {02}{01}f has resigned.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=7{02}=e Prefect {02}{01}f has resigned.{05}{05}{05}{02}{01}f of {02}=e has resigned.{05}{05}{05}
+
+@13.24
+{05}{05}{04}{02}{01}{93}{04}{7b}%5However long I serve {02}{02}f, I will never rise in the world. From this day on, I part ways with {02}{02}f and stand as my own master. All who are unhappy with {02}{02}f, follow me!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11The land has been at war for long. The people cry out ever louder for their country. To answer their wishes, I hereby declare independence. Now is the time to leave the foolish, useless {02}{02}f. All who would join my great cause, come to {02}=e!{05}{05}{05}{01}S{02}{ca}%2{02}{02}f has no real strength, and the world will only fall deeper into chaos. I can no longer serve a foolish, useless ruler. From today {02}=e is independent. All who share my aim, follow me!{05}{05}{05}{02}{02}f can never lead us to end this age of chaos. And so I declare {02}=e independent. I will end the chaos myself and bring light to the people. All true patriots, follow me.{05}{05}{05}
+
+@13.25
+{05}{05}{04}{02}{03}k{04}=4{02}=e Prefect {02}{01}f has declared independence and invited you to join. Will you join?{05}{05}{05}Prefect {02}{01}f has declared independence. Stay in {02}=e with {02}{01}f, or flee to a city of {02}{02}f?{05}{05}{05}
+
+@13.26
+{05}{05}{04}{02}{01}k{04}=4Accept{05}{05}{05}Stay{05}{05}{05}
+
+@13.27
+{05}{05}{04}{02}{01}k{04}=4Refuse{05}{05}{05}Flee{05}{05}{05}
+
+@13.28
+{02}{01}f of {02}=e has betrayed {02}{02}f and declared independence as a new force.{05}{05}{05}
+
+@13.29
+{05}{05}{04}{02}{01}{93}{04}{7d}%11Only you, {C25}, can fulfill my wish. I entrust everything to you.{05}{05}{05}{01}S{02}{ca}%2{C25}, I have come because there is a favor I must ask of you.{05}{05}{05}{C25}, I have come because there is a favor I must ask of you.{05}{05}{05}
+
+@13.30
+{01}S{02}{ca}%2{C11}, you look so grave. What is the matter?{05}{05}{05}{C11}, you are so formal. What is it?{05}{05}{05}
+
+@13.31
+{05}{05}{04}{02}{01}{93}{04}{7d}%11I served my lord in hope of ending the chaos in the land, but he lacks the strength. Now I believe only {C25} can bring peace to the realm. So I offer you {02}=e, the city I govern. Please accept me as your vassal.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5My lord is not worth serving. {C25} is the one I should follow. As proof of my sincerity, I offer you {02}=e, the city I govern. I beg you, accept me as your vassal.{05}{05}{05}{05}{05}{05}In this age, only {C25} can rule the realm. As Prefect, I offer my city of {02}=e to {C25}. Please take me into your service.{05}{05}{05}
+
+@13.32
+{02}{01}f of {02}=e offers to betray his lord and join us. Will you speak? (Your Influence: %d){05}{05}{05}
+
+@13.33
+Accept the defection (costs %d Influence){05}{05}{05}
+
+@13.34
+Refuse the defection (costs %d Influence){05}{05}{05}
+
+@13.35
+Make no proposal.{05}{05}{05}
+
+@13.36
+{05}{05}{04}{02}{01}{bc}{06}|{02}{01}d{04}=233The stars tell me someone from another force will bring us good fortune. Accept.{05}{05}{05}{05}{05}{04}{02}{03}{93}{04}{7b}%5We gain land without losing a single soldier. I say we accept at once.{05}{05}{05}{01}S{02}{ca}%2It is just what we hoped for. I think we should accept.{05}{05}{05}We must not miss such a chance. Accept.{05}{05}{05}
+
+@13.37
+{05}{05}{04}{02}{01}{bc}{06}|{02}{01}d{04}=233I read the stars last night. Someone from another force will bring misfortune. Be careful in this.{05}{05}{05}{05}{05}{04}{02}{03}{93}{04}{7b}%5He seems to be scheming something. I think we should refuse.{05}{05}{05}{01}S{02}{ca}%2This is too easy. I think it wiser to be careful.{05}{05}{05}This man seems to have hidden motives. We should not accept.{05}{05}{05}
+
+@13.38
+Accept the defection of {02}=e Prefect {02}{01}f?{05}{05}{05}
+
+@13.39
+{05}{05}{04}{02}{01}s{04}{7d}%81{06}&{02}{c9}%50The art of war prizes "victory without battle." {C11}, swear to be loyal to me from now on!{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7b}%5{06}&{02}{c9}%50I trust you. Swear your loyalty to me from now on.{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7d}%11{06}&{02}{c9}%50I believe your oath is true. I gladly accept your offer.{05}{05}{05}Very well, I accept your offer. Serve me well!{05}{05}{05}
+
+@13.40
+{05}{05}{04}{02}{02}{93}{04}{7b}%5{06}&{02}{c9}%50A man who so lightly hands over the lands his lord entrusted to him cannot be trusted. Let us forget this ever happened!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50Too sweet to be believed. Please leave.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{02}{93}{04}{7d}%11{06}&{02}{c9}%50I am truly grateful for your offer, {C11}, but I have ties with your lord too. I will keep today's talk quiet. If anything happens later, you may come to me again.{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7d}%11{06}&{02}{c9}%50I believe you, {C11}, but I have ties with your lord too. I will keep today's talk quiet. Come again when you truly need to!{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7d}%11{06}&{02}{c9}%50I am grateful for your goodwill, but the time is not yet right. We may speak of it again someday. Please leave.{05}{05}{05}I do not wish to harm my ties with your lord. Please leave.{05}{05}{05}
+
+@13.41
+{01}S{02}{ca}%3Thank you for thinking so highly of me. From now on, command me as you will.{05}{05}{05}I am most grateful. From now on I will be ever loyal to {C25}.{05}{05}{05}I am most grateful. I will return to {02}=e at once and make ready.{05}{05}{05}
+
+@13.42
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50You scorn me? Do not ever come to regret it!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{c9}%50A great pity, but it cannot be helped. Until we meet again.{05}{05}{05}{01}S{02}{ca}%2No choice. I will go back for today.{05}{05}{05}I see... A great pity indeed.{05}{05}{05}
+
+@13.43
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50I have seen through {02}{02}f. From now on I follow {02}{03}f, and {02}=e will be ruled by {02}{03}f. Anyone who objects may leave at once!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{c9}%50{02}{02}f has not the ability to save the people of the realm. {02}{03}f is the one who can achieve great things. I have decided to give {02}=e to {02}{03}f. Anyone who objects may leave at once.{05}{05}{05}{01}S{02}{ca}%2I have decided that {02}=e will now be ruled by {02}{03}f. Those who obey, stay. Those who object, leave this place at once.{05}{05}{05}From now on {02}=e leaves {02}{02}f and is ruled by {02}{03}f. Those who agree, stay here. Those who object, leave this place at once.{05}{05}{05}
+
+@13.44
+Prefect {02}{01}f has defected to {02}{03}f. Will you stay in {02}=e, or flee to a city ruled by {02}{02}f?{05}{05}{05}
+
+@13.45
+Stay{05}{05}{05}
+
+@13.46
+Flee{05}{05}{05}
+
+@13.47
+{02}{01}f has left {02}>e and fled to {02}=e.{05}{05}{05}
+
+@13.48
+{02}{01}f stays in {02}=e.{05}{05}{05}
+
+@13.49
+{02}{01}f of {02}=e has betrayed {02}{02}f and joined {02}{03}f.{05}{05}{05}
+
+@13.50
+{02}{01}f has refused the offer to defect.{05}{05}{05}
+
+@13.51
+{05}{05}{04}{02}{d9}{02}{02}{04}=0{J13055}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=4{J13053}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=5{06}&{02}{02}d{04}={02}{03}d{J13052}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}d{04}={02}{03}d{J13052}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{c9}%50Our lord has not the ability to save the people of the realm. I, {02}{01}f, obey the will of Heaven and declare independence. All who oppose {02}{03}f, follow me!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50{02}=e belongs to me, {02}{01}f, now! Anyone who objects, step forward!{05}{05}{05}{01}S{02}{ca}%2From now on {02}=e is ruled by me, {02}{01}f. All who share my aims, gather here.{05}{05}{05}{02}=e belongs to me, {02}{01}f, now! Who shares my aims!?{05}{05}{05}
+
+@13.52
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50I will serve {C29} no longer. {02}{02}f, prepare to die!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{c9}%50{C29} has not the ability to save the people of the realm. I, {02}{01}f, obey the will of Heaven and declare independence. All who oppose {02}{02}f, follow me!{05}{05}{05}{01}S{02}{ca}%2I will no longer be ruled by {C29}. {02}{02}f, accept the challenge of {02}{01}f!{05}{05}{05}I will not live under the same sky as {C29}. {02}{02}f, prepare to die!{05}{05}{05}
+
+@13.53
+{05}{05}{04}{02}{02}k{04}=8{J13054}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50Now this {02}=e belongs to me, {02}{01}f! Anyone who objects, step forward!{05}{05}{05}{01}S{02}{ca}%2From now on {02}=e is ruled by {02}{01}f. All with ambition, gather here!{05}{05}{05}From now on {02}=e is ruled by {02}{01}f. Who will follow me!?{05}{05}{05}
+
+@13.54
+{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{c9}%50I will be ruled by {C29} no longer. {02}{02}f, the sword of {02}{01}f will teach you the will of the people!{05}{05}{05}{01}S{02}{ca}%2I will be ruled by {C29} no longer. {02}{02}f, accept the challenge of {02}{01}f!{05}{05}{05}I will be ruled by {C29} no longer. {02}{02}f, face the judgment of justice!{05}{05}{05}
+
+@13.55
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50{02}=e is now ruled by {02}{01}f! Anyone who objects, step forward!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{c9}%50This city has long had no Prefect to guard it, and the people live in fear. How can this be borne? From now on {02}{01}f governs {02}=e. All with ambition, gather here!{05}{05}{05}{01}S{02}{ca}%2From now on {02}=e is governed by {02}{01}f. All with ambition, gather here!{05}{05}{05}From now on {02}=e is governed by me. Who will join me!?{05}{05}{05}
+
+@13.56
+{05}{05}{04}{02}{01}k{04}=4{02}{01}f has rebelled in {02}=e, a domain of {02}{02}f.{05}{05}{05}{02}{01}f, a vassal of {02}{02}f, has rebelled in {02}=e.{05}{05}{05}
+
+@13.57
+{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{02}y{04}{7d}%81{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%30My life is yours, {C11}. I will help you end this age of chaos and fight for justice.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%6{06}&{02}{01}{93}{04}{7b}%5{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%1{06}&{02}{c9}%50A chance in a thousand years! I, {02}{01}f, will lend you a hand too.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50Why did you not tell me sooner? Why so distant?{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%30I trust you, so I will help you.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%30{C11}, with {02}{01}f at your side, you have nothing to worry about.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%0My name is {02}{01}f. {C11}, when you raise your army, count me in.{05}{05}{05}{01}S{02}{ca}%2{C11}, I will lend you a hand too!{05}{05}{05}I have long waited for this chance. Let me lend you a hand!{05}{05}{05}
+
+@13.58
+{05}{05}{04}{02}{01}y{04}{7d}%81{06}&{02}{c9}%50We all admire {02}{01}f. We will follow {02}{01}f!{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%61{06}&{02}{01}y{04}{7b}%80{06}&{02}{c9}%50Our lives are in {02}{01}f's hands.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7b}%60{06}&{02}{c9}%50In this fight, {02}{01}f might win. All right, we follow {02}{01}f!{05}{05}{05}{05}{05}{04}{02}{c9}%1Rise up...!{05}{05}{05}For {02}{01}f, we too will serve like loyal hounds.{05}{05}{05}
+
+@13.59
+{02}{01}f has rebelled. Will you join the rebellion or crush it? Decide.{05}{05}{05}
+
+@13.60
+Join the rebellion.{05}{05}{05}
+
+@13.61
+Crush the rebellion.{05}{05}{05}
+
+@13.62
+These officers have followed {02}{01}f and joined the rebellion.{0a}%s{05}{05}{05}
+
+@13.63
+We failed to crush the rebellion. Our force has been seized by {02}{01}f.{05}{05}{05}
+
+@13.64
+The rebels have won. {02}{01}f is the new ruler.{05}{05}{05}
+
+@13.65
+{02}{01}f has been beheaded.{05}{05}{05}
+
+@13.66
+We failed to crush the rebellion. {02}{01}f has become an independent force.{05}{05}{05}
+
+@13.67
+The rebels have won. {02}{01}f has become an independent force.{05}{05}{05}
+
+@13.68
+The rebellion has been crushed. {02}{01}f has been beheaded.{05}{05}{05}
+
+@13.69
+The rebels have lost. {02}{01}f has been beheaded.{05}{05}{05}
+
+@13.70
+The rebellion has been crushed, but {02}{01}f has escaped.{05}{05}{05}
+
+@13.71
+The rebels have lost. {02}{01}f has fled.{05}{05}{05}
+
+@13.72
+Of the officers who joined the rebellion, these have resigned.{0a}%s{05}{05}{05}
+
+@13.73
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50Kings and generals are not born to it! From now on {02}=e is ruled by {02}{01}f! All who trust in their talents, come to me. I will let you show what you can do.{05}{05}{05}{01}S{02}{ca}%2From today {02}=e is ruled by {02}{01}f. All who would strive with me, gather here!{05}{05}{05}From now on {02}=e is ruled by me, {02}{01}f. All who would strive with me, follow me!{05}{05}{05}
+
+@13.74
+{02}{01}f of {02}=e has declared independence. Will you serve under {02}{01}f?{05}{05}{05}
+
+@13.75
+{02}{01}f has raised the banner of revolt in {02}=e.{05}{05}{05}
+
+@13.76
+{02}{01}f is now a vassal of {02}{02}f.{05}{05}{05}
+
+@13.77
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}o{06}&{02}{c9}%50I am so happy to serve at your side, {C25}.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%50From now on I am your vassal, {C11}. I look forward to your guidance.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}My life is yours, {C11}. I await your orders at any time.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{01}p{04}{7d}%71{06}&{02}{01}s{04}{7d}%71{06}&{02}{01}v{04}{7d}%71{06}&{02}{c9}%30With {02}{01}f here, you need not worry. Leave everything to me.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{01}p{04}{7d}%81{06}&{02}{c9}%30With {02}{01}f here, you need not worry. Leave the fighting to me.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{01}v{04}{7d}%81{06}&{02}{c9}%30With {02}{01}f here, you may rest easy. Leave domestic affairs to me.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{01}s{04}{7d}%81{06}&{02}{c9}%30With {02}{01}f here, rest easy. Leave all domestic affairs to me.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{c9}%30Under {C25}, my ideals may at last come true.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%6{06}&{02}{c9}%30{C25}, just watch what I can do.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%30I will be rewarded for my deeds, won't I?{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%10{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%30My life is yours, {C25}. Command me as you will.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%5{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%50{06}&{02}{c9}%30It is a great honor to serve {C25}.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%5{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%30When you call, I will come, across a thousand mountains and rivers.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%5{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30Nothing makes me happier than serving {C25}.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%5{06}&{02}{c9}%30I, {02}{01}f, swear loyalty to {C25} from this day on.{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30From now on I serve at the side of {C25}.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%30Thank you for taking me in. For {C25}, I will give my all.{05}{05}{05}{01}S{02}{ca}%4My life is yours, {C25}.{05}{05}{05}I am very glad to join {C25} in this great cause.{05}{05}{05}I mean to earn glory under {C25}. Watch me.{05}{05}{05}I have come at once, answering the call of {C25}.{05}{05}{05}
+
+@13.78
+{05}{05}{04}{02}{01}y{04}{7d}%81{06}&{02}{c9}%50We heard {02}{01}f will govern here, and the folk are overjoyed. We gathered some money. It is not much, but please accept it.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%61{06}&{02}{01}y{04}{7b}%80{06}&{02}{c9}%50This money is for our new lord, {02}{01}f. Do not scorn the sum. We hope {02}{01}f will achieve great things.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7b}%60{06}&{02}{c9}%50This money is for our new ruler, {02}{01}f. Please govern us well.{05}{05}{05}We long for this war to end soon. We hope {02}{01}f can grant our wish. Please accept this money.{05}{05}{05}
+
+@13.79
+{05}{05}{04}{02}{01}y{04}{7d}%81{06}&{02}{02}y{04}{7d}%91{06}&{02}{c9}%50{C25} is the hero who can save the people of the realm. I beg you, let me be your vassal.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%81{06}&{02}{c9}%50If it helps end this age of chaos, I will do anything.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%71{06}&{02}{c9}%50I wish to help {C25}, even if it costs me my life.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%91{06}&{02}{01}{b3}{06}&{02}{c9}%50Give me an army. Whatever the foe, I will leave none standing.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%71{06}&{02}{01}{b3}{06}&{02}{c9}%50I trust in my martial skill. I will surely excel on the battlefield.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%91{06}&{02}{c9}%50I will use all the strategy and tactics I have learned to serve {C25}.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%71{06}&{02}{c9}%50I have some confidence in my plots. Please let me join you.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%91{06}&{02}{c9}%50I will use all I have learned to enrich the state and strengthen the army.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%71{06}&{02}{c9}%50I have some confidence in politics. Please let me join you.{05}{05}{05}{05}{05}{04}{02}{01}o{04}>%59{06}&{02}{c9}%50Only {C25} is worth a lifetime of service. Please let me join you.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%61{06}&{02}{02}y{04}{7d}%91{06}&{02}{c9}%50I have long admired the virtue of {C25}. I beg you, let me join you.{05}{05}{05}{01}S{02}{ca}%5I wish to serve {C25}. I beg you, give me a post, however small.{05}{05}{05}I beg you, let me join you.{05}{05}{05}I have long wished to serve a wise lord like {C25}.{05}{05}{05}I have long wished to follow {C25}.{05}{05}{05}I resolved long ago to serve {C25}.{05}{05}{05}
+
+@13.80
+{02}{01}f seeks a post. Will you speak? (Your Influence: %d){05}{05}{05}
+
+@13.81
+Grant a post (costs %d Influence){05}{05}{05}
+
+@13.82
+Refuse service (costs %d Influence){05}{05}{05}
+
+@13.83
+Give no advice.{05}{05}{05}
+
+@13.84
+{05}{05}{04}{02}{ce}{02}{02}{02}{03}{06}&{02}{c9}%50It is hard to refuse a blood relative who seeks a post. Please accept.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7d}%81{06}&{02}{ce}{02}{01}{02}{03}{04}=0{06}&{02}{c9}%50I know this one very well. I can vouch that he is trustworthy.{05}{05}{05}{05}{05}{04}{02}{03}y{04}{7d}%91{06}&{02}{c9}%50This is a person of great virtue. We should give them a post.{05}{05}{05}{05}{05}{04}{02}{03}y{04}{7d}%71{06}&{02}{c9}%50This person can be trusted. I think we should accept.{05}{05}{05}{05}{05}{04}{02}{03}p{04}{7d}%81{06}&{02}{03}s{04}{7d}%81{06}&{02}{c9}%50A born commander. We must not let this one go.{05}{05}{05}{05}{05}{04}{02}{03}p{04}{7d}%91{06}&{02}{03}s{04}{7d}%71{06}&{02}{03}{b3}{06}&{02}{c9}%50A fine general, both brave and wise, and strong in battle. We must keep this one.{05}{05}{05}{05}{05}{04}{02}{03}p{04}{7d}%91{06}&{02}{03}{b3}{06}&{02}{c9}%50A warrior a match for ten thousand men. We should keep this one.{05}{05}{05}{05}{05}{04}{02}{03}p{04}{7d}%71{06}&{02}{03}{b3}{06}&{02}{c9}%50This one's fighting skill can be relied on. We must keep this one.{05}{05}{05}{05}{05}{04}{02}{03}y{04}{7d}%91{06}&{02}{03}s{04}>{02}{01}s{06}&{02}{03}y{04}{7d}%71{06}&{02}{c9}%50Such foresight and cunning are astonishing. I think we should accept.{05}{05}{05}{05}{05}{04}{02}{03}s{04}>{02}{01}s{06}&{02}{03}y{04}{7d}%71{06}&{02}{c9}%50This one's wits surpass my own. With such a mind here, I would rest easier.{05}{05}{05}{05}{05}{04}{02}{03}s{04}{7d}%91{06}&{02}{c9}%50This one always speaks good sense. I think we should accept.{05}{05}{05}{05}{05}{04}{02}{03}v{04}{7d}%91{06}&{02}{c9}%50This one always speaks good sense. I think we should accept.{05}{05}{05}{05}{05}{04}{02}{03}s{04}{7d}%71{06}&{02}{c9}%50This one's words are worth hearing. I think it is a good thing.{05}{05}{05}{05}{05}{04}{02}{03}v{04}{7d}%71{06}&{02}{c9}%50This one's words are worth hearing. I think it is good.{05}{05}{05}{05}{05}{04}{02}{03}y{04}{7d}%61{06}&{02}{c9}%50This person has insight. Do not refuse.{05}{05}{05}{01}S{02}{ca}%3I think we should accept.{05}{05}{05}I see no reason to refuse. I think it is a good thing.{05}{05}{05}To grow our force we must recruit more talent. Please accept.{05}{05}{05}
+
+@13.85
+{01}S{02}{ca}%3I agree with the Tactician. Grant the post.{05}{05}{05}If the Tactician says so, it must be right. Grant the post.{05}{05}{05}Very well. Accepted.{05}{05}{05}
+
+@13.86
+{05}{05}{04}{02}{ce}{02}{02}{02}{03}{06}&{02}{c9}%50A blood relative, yes, but I do not think we should accept lightly.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7d}%81{06}&{02}{ce}{02}{01}{02}{03}{04}=0{06}&{02}{c9}%50I know this one fairly well, but I am against taking them in.{05}{05}{05}{05}{05}{04}{02}{03}{93}{04}{7b}%5{06}&{02}{c9}%50This one has the skull of a traitor, an ill omen. I am against it.{05}{05}{05}{05}{05}{04}{02}{03}y{04}{7b}%40{06}&{02}{c9}%50I have heard no one speak well of this person. I say we refuse.{05}{05}{05}{05}{05}{04}{02}{03}s{04}>{02}{01}s{06}&{02}{01}y{04}{7b}%50{06}&{02}{c9}%50Very able, yes, but is too much ability not dangerous?{05}{05}{05}{05}{05}{04}{02}{03}p{04}{7d}%91{06}&{02}{03}{b3}{06}&{02}{c9}%50Admirable valor, but I think we should consider this carefully.{05}{05}{05}{05}{05}{04}{02}{03}p{04}{7d}%71{06}&{02}{03}{b3}{06}&{02}{c9}%50Skilled in arms, indeed, but I think we should consider this carefully.{05}{05}{05}{05}{05}{04}{02}{03}s{04}{7d}%91{06}&{02}{c9}%50This one is too able. I think we should consider this carefully.{05}{05}{05}{05}{05}{04}{02}{03}v{04}{7d}%91{06}&{02}{c9}%50This one has insight, but I think we should consider this carefully.{05}{05}{05}{05}{05}{04}{02}{03}s{04}{7d}%71{06}&{02}{c9}%50There is no problem with ability, but I think we should consider this carefully.{05}{05}{05}{05}{05}{04}{02}{03}v{04}{7d}%71{06}&{02}{c9}%50There is no problem with ability, but I think we should consider this carefully.{05}{05}{05}{05}{05}{04}{02}{03}y{04}{7d}%91{06}&{02}{c9}%50A fine person, but I think we should consider this carefully.{05}{05}{05}{05}{05}{04}{02}{03}s{04}{7d}%71{06}&{02}{c9}%50Nothing wrong with this one, but we should still consider it carefully.{05}{05}{05}{01}S{02}{ca}%3I do not think we should accept lightly.{05}{05}{05}I am against it.{05}{05}{05}I have a bad feeling. Let us consider this carefully.{05}{05}{05}
+
+@13.87
+{01}S{02}{ca}%3I see. Then we follow the Tactician's advice.{05}{05}{05}Since the Tactician says so, we refuse this time.{05}{05}{05}I agree with the Tactician. We refuse this time.{05}{05}{05}
+
+@13.88
+{02}{01}f asks to serve. Accept?{05}{05}{05}
+
+@13.89
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{J13092}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%50{J13091}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J13091}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%1{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%20{J13090}{05}{05}{05}Lord {02}{02}f says he will not hire someone of unknown origins like you.{05}{05}{05}
+
+@13.90
+Lord {02}{02}f says he does not know you well enough to take you in.{05}{05}{05}
+
+@13.91
+{05}{05}{04}{02}{02}{e0}{04}=0{06}&{02}{c9}%50{02}{02}f declines your request. {02}{02}f needs men of talent. Come back when you are more sure of yourself.{05}{05}{05}{05}{05}{04}{02}{02}{e0}{04}=1{06}&{02}{c9}%50{02}{02}f must decline your request this time, for {02}{02}f only employs people of renown. Come back when your fame has grown.{05}{05}{05}{05}{05}{04}{02}{02}{e0}{04}=2{06}&{02}{c9}%50{02}{02}f must decline your request this time. {02}{02}f always says those who preach loyalty and honor are too rigid.{05}{05}{05}Lord {02}{02}f must decline your request this time. But if you keep striving, you will be hired sooner or later.{05}{05}{05}
+
+@13.92
+{05}{05}{04}{02}{02}{e0}{04}=0{06}&{02}{c9}%50I am sorry, your request to serve was not accepted. {02}{02}f likes able vassals. Come back when you are more sure of yourself.{05}{05}{05}{05}{05}{04}{02}{02}{e0}{04}=1{06}&{02}{c9}%50I am sorry, your request to serve could not be granted. {02}{02}f prefers people of renown. Come back when your fame has grown.{05}{05}{05}{05}{05}{04}{02}{02}{e0}{04}=2{06}&{02}{c9}%50I am sorry, your request to serve was not granted, for {02}{02}f always says those who preach loyalty and honor are too rigid.{05}{05}{05}I am sorry, your request to serve could not be granted. But if you keep striving, you will be hired in the end.{05}{05}{05}
+
+@13.93
+{01}S{02}{ca}%3You have granted my request. I am truly grateful.{05}{05}{05}I am overjoyed to be a vassal of {C25}.{05}{05}{05}Thank you so much for granting me a post.{05}{05}{05}
+
+@13.94
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%50I am glad you have come to me.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50I am glad you have come to me.{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%91{06}&{02}{c9}%50To have someone of such virtue serve me is a great honor.{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%71{06}&{02}{c9}%50I have no reason to refuse talent like yours.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%91{06}&{02}{02}{b3}{06}&{02}{c9}%50A warrior a match for ten thousand has come to me. I cannot refuse.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{c9}%50A bold and fearless warrior like you has come to me. I cannot refuse.{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%91{06}&{02}{c9}%50Your wits are no less than those of Zhang Liang or Chen Ping. Why would I refuse?{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%71{06}&{02}{c9}%50I have no reason to refuse someone as learned and able as you. Serve me well.{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%91{06}&{02}{c9}%50I will rely on you for the affairs of the state. Serve me well.{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%71{06}&{02}{c9}%50I have no reason to refuse someone as learned and able as you. Serve me well.{05}{05}{05}{01}S{02}{ca}%3{C11}, I am glad you will join. Serve me loyally from now on.{05}{05}{05}{C11}, I am so glad you will join. Do your best here.{05}{05}{05}I hope you will do great things, {C11}.{05}{05}{05}
+
+@13.95
+{05}{05}{04}{02}{01}y{04}{7d}{02}{01}p{06}&{02}{01}y{04}{7d}{02}{01}s{06}&{02}{01}y{04}{7d}{02}{01}v{06}&{02}{01}y{04}{7d}%71{06}&{02}{c9}%50I will do my utmost to repay your kindness.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}{02}{01}y{06}&{02}{01}p{04}{7d}{02}{01}s{06}&{02}{01}p{04}{7d}{02}{01}v{06}&{02}{01}{b3}{06}&{02}{c9}%50I swear to Heaven I will not fail {C25}.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}{02}{01}y{06}&{02}{01}s{04}{7d}{02}{01}p{06}&{02}{01}s{04}{7d}{02}{01}v{06}&{02}{01}s{04}{7d}%71{06}&{02}{c9}%50I will do all I can to aid {C25}.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}{02}{01}y{06}&{02}{01}v{04}{7d}{02}{01}s{06}&{02}{01}v{04}{7d}{02}{01}p{06}&{02}{01}v{04}{7d}%71{06}&{02}{c9}%50My strength is small, but I will do my utmost to aid {C25}.{05}{05}{05}{01}S{02}{ca}%3Let me offer you what humble strength I have.{05}{05}{05}Leave everything to me, {02}{01}f.{05}{05}{05}I will do my utmost and fulfill my duty.{05}{05}{05}
+
+@13.96
+{05}{05}{04}{02}{01}{91}You have joined {02}{02}f.{05}{05}{05}{05}{05}{04}{02}{02}{91}You have hired {02}{01}f.{05}{05}{05}{05}{05}{04}{02}{d9}{02}{03}{J13097}{05}{05}{05}{02}=e's {02}{01}f is now a vassal of {02}{02}f.{05}{05}{05}
+
+@13.97
+{05}{05}{04}{02}{03}{91}{02}{02}f has accepted {02}{01}f's request to serve.{05}{05}{05}{02}=e's {02}{01}f is now a vassal of {02}{02}f.{05}{05}{05}
+
+@13.98
+{05}{05}{04}{02}{01}{91}You were refused service by {02}{02}f.{05}{05}{05}{05}{05}{04}{02}{02}{91}You refused to hire {02}{01}f.{05}{05}{05}{02}{02}f refused to hire {02}{01}f.{05}{05}{05}
+
+@13.99
+Bought {02}{1f}e from the merchant.{05}{05}{05}
+
+@13.100
+Sold {02}{1f}e to the merchant.{05}{05}{05}
+
+@13.101
+In {02}=e, you found a person named {02}{01}f.{05}{05}{05}
+
+@13.102
+{01}S{02}{ca}%2Forgive my sudden visit. Are you {02}{02}f?{05}{05}{05}Are you {02}{02}f?{05}{05}{05}
+
+@13.103
+{01}S{02}{ca}%2I am {02}{01}f. And you would be {C11}?{05}{05}{05}I am. And you are?{05}{05}{05}
+
+@13.104
+{05}{05}{04}{02}{01}{f8}I have long heard of you. I am {02}{01}f, styled {02}{01}h.{05}{05}{05}I have long heard of you. I am {02}{01}f.{05}{05}{05}
+
+@13.105
+{05}{05}{04}{02}{01}{f8}I am {02}{01}f, styled {02}{01}h. I am honored to meet you.{05}{05}{05}I am {02}{01}f. I am honored to meet you.{05}{05}{05}
+
+@13.106
+{05}{05}{04}{02}{ce}{02}{02}{02}{03}{06}&{02}{ce}{02}{01}{02}{03}{04}=0{C11}, you are related to Lord {02}{03}f. If we go to him, your family must give us support.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{02}{02}{03}{06}&{02}{ce}{02}{01}{02}{03}Your relative lives in {02}=e. If I go and persuade him, he will surely come to help us.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{03}{C11}, my relative {02}{03}f lives in {02}=e. Please allow me to go and persuade him to serve you.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{02}{02}{03}{04}{7d}%21{J13107}{05}{05}{05}{01}S{02}{ca}%2{C11}, a {C13108} named {02}{03}f lives in {02}=e. With your leave, shall I go and persuade them to serve?{05}{05}{05}{C11}, I know {02}{03}f of {02}=e very well. I would like to go and persuade him to serve you.{05}{05}{05}
+
+@13.107
+{01}S{02}{ca}%2I would like to persuade someone in {02}=e to join you, {C11}. Will you allow it?{05}{05}{05}It would be a waste to leave that talent in {02}=e unused. Shall we recruit them?{05}{05}{05}
+
+@13.108
+{05}{05}{04}{02}{03}{c8}{06}&{02}{c9}%80wealthy man{05}{05}{05}{05}{05}{04}{02}{03}{c7}{06}&{02}{c9}%80face reader{05}{05}{05}{05}{05}{04}{02}{03}{c5}{06}&{02}{c9}%80physician{05}{05}{05}{05}{05}{04}{02}{03}p{04}{7d}%91{06}&{02}{03}{b3}{06}&{02}{c9}%50man of might{05}{05}{05}{05}{05}{04}{02}{03}p{04}{7d}%71{06}&{02}{03}{b3}{06}&{02}{c9}%50warrior{05}{05}{05}{05}{05}{04}{02}{03}s{04}{7d}%91{06}&{02}{c9}%50wise man{05}{05}{05}{05}{05}{04}{02}{03}v{04}{7d}%91{06}&{02}{c9}%50wise man{05}{05}{05}{05}{05}{04}{02}{03}v{04}{7d}%71{06}&{02}{c9}%50scholar{05}{05}{05}{05}{05}{04}{02}{03}s{04}{7d}%71{06}&{02}{c9}%50scholar{05}{05}{05}{05}{05}{04}{02}{03}{bc}{06}&{02}{c9}%50scholar{05}{05}{05}{05}{05}{04}{02}{03}y{04}{7d}%81{06}&{02}{c9}%50man of renown{05}{05}{05}{05}{05}{04}{02}{03}{f6}{06}&{02}{c9}%50woman{05}{05}{05}{05}{05}{04}{02}{03}{f5}{06}&{02}{c9}%50man{05}{05}{05}person{05}{05}{05}
+
+@13.109
+{05}{05}{04}{02}{01}|{04}{7d}%95{06}&{02}{c9}%30I need able vassals like you, {C11}. I have no need for more retainers.{05}{05}{05}{01}S{02}{ca}%3I am sorry you came all this way, but we have no need of such talent for now.{05}{05}{05}I am sorry. Please come again another time.{05}{05}{05}We have enough retainers. We need none now.{05}{05}{05}
+
+@13.110
+{05}{05}{04}{02}{ce}{02}{01}{02}{03}Ah, I was thinking the same. Go and persuade them at once.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{02}{02}{03}You have such a relative? Go and persuade them at once.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7d}%1{J13111}{05}{05}{05}{01}S{02}{ca}%3If you recommend this person, I must meet them. Set out at once.{05}{05}{05}Just what I had in mind. Go and bring them here, quickly.{05}{05}{05}There is such a person in {02}=e? Be sure to bring them here.{05}{05}{05}
+
+@13.111
+{01}S{02}{ca}%2With such help, I would feel twice as confident. Set out at once.{05}{05}{05}A fine idea. Go and bring them here, quickly.{05}{05}{05}
+
+@13.112
+{01}S{02}{ca}%3I will go and persuade them at once. Await good news.{05}{05}{05}Then I will go to them at once and persuade them.{05}{05}{05}Yes. Then I will leave for {02}=e at once.{05}{05}{05}
+
+@13.113
+The recommendation of {02}{01}f failed.{05}{05}{05}
+
+@13.114
+The recommendation of {02}{01}f succeeded.{05}{05}{05}
+

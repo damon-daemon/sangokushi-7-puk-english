@@ -1,0 +1,291 @@
+@18.1
+Ah, you have come at just the right time.{05}{05}{05}
+
+@18.2
+{01}S{02}{ca}%2Welcome. Please, come in.{05}{05}{05}Ah, welcome.{05}{05}{05}
+
+@18.5
+{01}S{02}{ca}%3I was just thinking of going to %s. If it suits you, will you come along?{05}{05}{05}There is a famous site near here called %s. Why not take this chance to go together?{05}{05}{05}%s is close by. Shall we go and see it now?{05}{05}{05}
+
+@18.6
+{01}S{02}{ca}%3I was just thinking of going to %s. Why not take this chance to come along?{05}{05}{05}There is a famous site near here called %s. Why not take this chance to go together?{05}{05}{05}There is a famous site near here called %s. Shall we take this chance to see it?{05}{05}{05}
+
+@18.8
+{01}S{02}{ca}%2A splendid idea! I want to see it right away.{05}{05}{05}A splendid idea! Let us go together!{05}{05}{05}
+
+@18.9
+{01}S{02}{ca}%2Wonderful. I would like to go at once.{05}{05}{05}Wonderful. Let us set out right away.{05}{05}{05}
+
+@18.11
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51Welcome. Please, come in.{05}{05}{05}Ah, welcome.{05}{05}{05}
+
+@18.12
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51Welcome to my home. Please, come inside.{05}{05}{05}{01}S{02}{ca}%2Welcome to my home.{05}{05}{05}How good of you to come.{05}{05}{05}
+
+@18.14
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{01}{8d}{04}={02}{02}{8d}{06}&{02}{c9}%40I missed you so much that I dropped by to see you.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%40I missed you so much that I came to see you.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%61{06}&{02}{01}{f5}{06}&{02}{c9}%40{J18015}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%41{06}&{02}{01}{8d}{04}={02}{02}{8d}{06}&{02}{c9}%40I wanted to have a chat with you, so I dropped by.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%41{06}&{02}{c9}%50I wanted to have a chat with you, so here I am.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{01}{8d}{04}={02}{02}{8d}{06}&{02}{c9}%50I remembered your home was nearby, so I dropped by.{05}{05}{05}{01}S{02}{ca}%2I wanted to talk with you, so here I am.{05}{05}{05}How glad I am to find you well.{05}{05}{05}
+
+@18.15
+{05}{05}{04}{02}{01}{8d}{04}={02}{02}{8d}I thought we might share a few cups, so here I am.{05}{05}{05}I thought we might share a few cups, so here I am.{05}{05}{05}
+
+@18.16
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50I wanted to see you, so here I am.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%61{06}&{02}{01}{8d}{04}={02}{02}{8d}{06}&{02}{01}{f5}{06}&{02}{c9}%50I wanted to see you, so here I am.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%41{06}&{02}{01}{8d}{04}={02}{02}{8d}{06}&{02}{c9}%50I came to see how you are faring.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{01}{8d}{04}={02}{02}{8d}{06}&{02}{c9}%50I remembered your home was nearby, so I came to see you.{05}{05}{05}{01}S{02}{ca}%2I wanted to talk with you, so here I am.{05}{05}{05}You look hale and hearty. How glad I am.{05}{05}{05}
+
+@18.17
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8I hear there is still undiscovered talent in {02}=e.{05}{05}{05}{01}S{02}{ca}%2I hear talented people live in hiding in {02}=e. Finding them takes real effort.{05}{05}{05}They say there is still undiscovered talent in {02}=e.{05}{05}{05}
+
+@18.18
+{05}{05}{04}{02}{cc}{02}{01}{02}{02}{06}&{02}{04}d{04}={02}{01}dWe have long waited for our younger {C18035} {02}{03}f to come of age!{05}{05}{05}{05}{05}{04}{02}{cc}{02}{01}{02}{02}{06}&{02}{04}d{04}={02}{02}dHow long must we wait for our younger {C18035} {02}{03}f to come of age!{05}{05}{05}{05}{05}{04}{02}{cd}{02}{01}{02}{02}{06}&{02}{cd}{02}{01}{02}{03}How long must we wait for our younger {C18035} {02}{03}f to come of age!{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{02}k{04}=8{06}&{02}{04}d{04}={02}{02}dYou have a son, I hear, named {02}{03}f.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{06}&{02}{04}d{04}={02}{01}d{J18021}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{04}{06}&{02}{04}k{04}=8{06}&{02}{ce}{02}{02}{02}{03}{04}=0{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}d{04}!{02}{04}dMy lord has a son named {02}{03}f. The boy has a bright future.{05}{05}{05}{05}{05}{04}{02}{04}d{04}={02}{02}d{J18019}{05}{05}{05}{05}{05}{04}{02}{04}d{04}={02}{01}d{J18021}{05}{05}{05}{05}{05}{04}{02}{cd}{02}{02}{02}{03}{J18023}{05}{05}{05}{05}{05}{04}{02}{cd}{02}{01}{02}{03}{J18025}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{02}{02}{03}{J18027}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{03}{J18029}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{04}{04}{7d}%21{C36}'s child {02}{03}f is quite outstanding.{05}{05}{05}{C36} has a fine child named {02}{03}f.{05}{05}{05}
+
+@18.19
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J18020}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J18020}{05}{05}{05}Your child seems quite outstanding.{05}{05}{05}
+
+@18.20
+Your {C18030} will soon come of age. How exciting!{05}{05}{05}
+
+@18.21
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J18022}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J18022}{05}{05}{05}I have a humble son named {02}{03}f. I only hope he grows into a capable man.{05}{05}{05}
+
+@18.22
+My boy {02}{03}f will soon come of age. I can hardly wait!{05}{05}{05}
+
+@18.23
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J18024}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J18024}{05}{05}{05}Your younger {C18033} seems quite outstanding.{05}{05}{05}
+
+@18.24
+Your younger {C18033} will soon come of age. I look forward to it.{05}{05}{05}
+
+@18.25
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J18026}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J18026}{05}{05}{05}My younger brother {02}{03}f... How long until he comes of age!{05}{05}{05}
+
+@18.26
+My younger {C18035} {02}{03}f will soon come of age. The wait is hard.{05}{05}{05}
+
+@18.27
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J18028}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J18028}{05}{05}{05}Your kinsman {C18039} seems quite outstanding.{05}{05}{05}
+
+@18.28
+Your kinsman {C18039} will soon come of age. How pleasing.{05}{05}{05}
+
+@18.29
+My kinsman {02}{03}f will soon come of age. I can hardly wait.{05}{05}{05}
+
+@18.31
+{05}{05}{04}{02}{03}{f6}daughter{05}{05}{05}son{05}{05}{05}
+
+@18.32
+{05}{05}{04}{02}{03}{f6}daughter{05}{05}{05}son{05}{05}{05}
+
+@18.34
+{05}{05}{04}{02}{03}{f6}sister{05}{05}{05}brother{05}{05}{05}
+
+@18.35
+{05}{05}{04}{02}{03}{f6}sister{05}{05}{05}brother{05}{05}{05}
+
+@18.36
+{05}{05}{04}{02}{d8}{02}{01}{02}{04}{04}=0{06}&{02}{ce}{02}{01}{02}{03}If at all possible, I would rather not fight {C18039}.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{04}{04}=0Oh, is that so? How enviable.{05}{05}{05}{05}{05}{04}{02}{cc}{02}{01}{02}{02}{06}&{02}{04}d{04}={02}{02}dI cannot go on idling like this.{05}{05}{05}{05}{05}{04}{02}{cc}{02}{01}{02}{02}{06}&{02}{04}d{04}={02}{01}dI long for the day when we join hands to build a great cause.{05}{05}{05}{05}{05}{04}{02}{cd}{02}{01}{02}{02}{06}&{02}{cd}{02}{01}{02}{03}If we siblings stand together, we have nothing to fear.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{06}&{02}{04}d{04}={02}{01}dYes. That is what worries me.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{d8}{02}{02}{02}{04}{06}&{02}{04}k{04}=8{06}&{02}{ce}{02}{01}{02}{03}{04}=0If you would train me into someone useful, I would be most grateful.{05}{05}{05}{05}{05}{04}{02}{04}d{04}={02}{02}d{J18037}{05}{05}{05}{05}{05}{04}{02}{04}d{04}={02}{01}d{J18040}{05}{05}{05}{05}{05}{04}{02}{cd}{02}{02}{02}{03}{J18037}{05}{05}{05}{05}{05}{04}{02}{cd}{02}{01}{02}{03}{J18042}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{02}{02}{03}{J18037}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{03}{02}{03}f may yet achieve the great things you hope for. As kin, I would rejoice with you.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{04}{04}{7d}%51I have met the child a few times. I hope that day comes soon.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{04}{04}{7d}%21I have met the child a few times. I hope that day comes soon.{05}{05}{05}Is that so? How enviable!{05}{05}{05}
+
+@18.37
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J18038}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J18038}{05}{05}{05}That child has a bright future.{05}{05}{05}
+
+@18.38
+{05}{05}{04}{02}{03}p{04}{7d}%81{06}&{02}{03}{b3}{06}&{02}{c9}%50If {C18039} joins our ranks, I will feel all the more confident.{05}{05}{05}{05}{05}{04}{02}{03}{b3}{06}&{02}{c9}%50I am sure {C18039} will become the mainstay of our army.{05}{05}{05}{05}{05}{04}{02}{03}p{04}{7d}%61{06}&{02}{c9}%50I am sure {C18039} will become the mainstay of our army.{05}{05}{05}{05}{05}{04}{02}{03}v{04}{7d}%61{06}&{02}{c9}%50I am sure {C18039} will show the utmost skill in governing.{05}{05}{05}{05}{05}{04}{02}{03}s{04}{7d}%71{06}&{02}{c9}%50I am sure {C18039} will devise all manner of strategies for me.{05}{05}{05}{05}{05}{04}{02}{03}y{04}{7d}%71{06}&{02}{c9}%50I am sure {C18039} will not fail our hopes.{05}{05}{05}I am sure {C18039} will become a partner I can trust.{05}{05}{05}
+
+@18.39
+{05}{05}{04}{02}{ce}{02}{01}{02}{03}{02}{03}f{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{02}{03}f{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7d}%81{02}{03}f{05}{05}{05}Lord {02}{03}f{05}{05}{05}
+
+@18.40
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{J18041}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J18041}{05}{05}{05}No, no. However I look at it, I cannot feel at ease.{05}{05}{05}
+
+@18.41
+If {02}{03}f can achieve the great things you hope for, a parent could ask for nothing more.{05}{05}{05}
+
+@18.42
+{05}{05}{04}{02}{01}{f6}{02}{03}f may yet achieve the great things you hope for. As an elder sister, I would be content.{05}{05}{05}If {02}{03}f can achieve the great things you hope for, I will be content as an elder brother.{05}{05}{05}
+
+@18.43
+{05}{05}{04}{02}{02}{f5}{06}&{02}{03}{f5}brothers{05}{05}{05}{05}{05}{04}{02}{02}{f6}{06}&{02}{03}{f5}sister and brother{05}{05}{05}{05}{05}{04}{02}{02}{f5}{06}&{02}{03}{f6}brother and sister{05}{05}{05}{05}{05}{04}{02}{02}{f6}{06}&{02}{03}{f6}sisters{05}{05}{05}
+
+@18.45
+{01}S{02}{ca}%2I have just received news from {02}=e. Let me share it with you.{05}{05}{05}I have just finished scouting {02}=e. Let me tell you what I learned.{05}{05}{05}
+
+@18.46
+{01}S{02}{ca}%2I have just received news from {02}=e. Let me share it with you.{05}{05}{05}I have just scouted the inner workings of {02}=e. Let me tell you.{05}{05}{05}
+
+@18.47
+{05}{05}{04}{02}{d8}{02}{01}{02}{03}{06}&{02}{03}n{04}<%2{02}=e's {C32} has served {C36} only briefly, so {C36} does not trust that officer yet.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{03}{06}&{02}{01}|{04}{7d}%71{02}=e's {C32} is somewhat discontented with {C36}.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{03}{06}&{02}{01}|{04}{7b}%70{02}=e's {C32} harbors doubts about {C36}.{05}{05}{05}{C32} of {02}=e harbors doubts about the lord {02}{04}f.{05}{05}{05}
+
+@18.48
+{05}{05}{04}{02}?{91}{06}&{02}{c9}%50Floods have caused severe damage in {02}?e.{05}{05}{05}{05}{05}{04}{02}?{92}{06}&{02}?d{04}={02}>d{06}&{02}{c9}%50A raging typhoon has caused severe damage in {02}?e.{05}{05}{05}{05}{05}{04}{02}?{92}{06}&{02}?d{04}={02}=d{06}&{02}{c9}%50{02}?e was struck by a typhoon that caused great damage.{05}{05}{05}{05}{05}{04}{02}?{92}{06}&{02}{c9}%50The typhoon that hit {02}?e was a fierce one.{05}{05}{05}{05}{05}{04}{02}?{93}{06}&{02}?d{04}={02}=d{06}&{02}{c9}%50{02}?e has a bountiful harvest this year. What a joy.{05}{05}{05}{05}{05}{04}{02}?{93}{06}&{02}{c9}%50{02}?e has a bountiful harvest this year.{05}{05}{05}{05}{05}{04}{02}?{95}{06}&{02}{c9}%50Word is that a great swarm of locusts has struck {02}?e.{05}{05}{05}{05}{05}{04}{02}?{96}{06}&{02}{c9}%50Word is that plague is spreading in {02}?e.{05}{05}{05}{05}{05}{04}{02}?{94}{06}&{02}{d6}{04}=3{06}&{02}{c9}%50Word is that a fierce blizzard is raging in {02}?e.{05}{05}{05}{05}{05}{04}{02}?{98}{06}&{02}={98}{04}=0{06}&{02}{c9}%10Merchants are always coming and going in {02}?e. How enviable!{05}{05}{05}{05}{05}{04}{02}{d9}{02}{03}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30{J18054}{05}{05}{05}
+
+@18.53
+{05}{05}{04}{02}{01}{c7}{04}=0{06}&{02}{c9}%10They say many officers became famous through a critic's praise...{05}{05}{05}{05}{05}{04}{02}{01}{c6}{04}=0{06}&{02}{c9}%10They say a fortune-teller can even foresee the day a person will die.{05}{05}{05}{05}{05}{04}{02}{01}{c8}{04}=0{06}&{02}{c9}%10Some of the wealthy are rare good souls who will give money without security.{05}{05}{05}{05}{05}{04}{02}{01}{b3}{04}=0{06}&{02}{01}{b1}{04}=0{06}&{02}{c9}%10They say that where Safety is poor, hunters may even meet a tiger.{05}{05}{05}{01}S{02}{ca}%3A city with good Safety will slowly grow in population.{05}{05}{05}With good spy work, we can go straight to meet that city's officers.{05}{05}{05}If you truly win the people's Trust, domestic policy bears fruit easily.{05}{05}{05}
+
+@18.54
+{05}{05}{04}{02}{02}d{04}={02}{03}d{J18049}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{03}d{J18049}{05}{05}{05}{05}{05}{04}{02}{03}k{04}=8{J18049}{05}{05}{05}{05}{05}{04}{02}{03}{df}{04}=1{02}=e's Prefect {C32} tends to value domestic affairs.{05}{05}{05}{05}{05}{04}{02}{03}{df}{04}=2{02}=e's Prefect {C32} cares little for domestic affairs.{05}{05}{05}{05}{05}{04}{02}{03}{df}{04}=3{02}=e's Prefect {C32} puts the military first in everything.{05}{05}{05}{05}{05}{04}{02}{03}{df}{04}=4{02}=e's Prefect {C32} tends to put the military first.{05}{05}{05}{05}{05}{04}{02}{03}{df}{04}=5{02}=e's Prefect {C32} is fond of schemes.{05}{05}{05}{05}{05}{04}{02}{03}{df}{04}=6{02}=e's Prefect {C32} puts private matters before public duty.{05}{05}{05}The Prefect of {02}=e, {C32}, seems to have no grasp of strategy.{05}{05}{05}
+
+@18.55
+{05}{05}{04}{02}{01}s{04}{7d}%61{06}&{02}{04}{93}{04}{7b}%5{06}&{02}{04}y{04}{7d}%81{06}&{02}{c9}%30{C18060}{C36} seems broad-minded, but is in truth deeply suspicious.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%61{06}&{02}{04}{93}{04}{7b}%5{06}&{02}{04}s{04}{7d}%81{06}&{02}{c9}%30{C18060}{C36} is clever, but deeply suspicious.{05}{05}{05}{05}{05}{04}{02}{04}{93}{04}{7b}%5{06}&{02}{04}p{04}{7d}%81{06}&{02}{04}{96}{04}{7d}%5{06}&{02}{04}{b3}{06}&{02}{c9}%30{C18060}{C36} is brave, but deeply suspicious.{05}{05}{05}{05}{05}{04}{02}{04}{93}{04}{7b}%5{06}&{02}{04}{94}{04}{7d}%11{06}&{02}{c9}%30{C18060}{C36} is ambitious and always puts self-interest first.{05}{05}{05}{05}{05}{04}{02}{04}{93}{04}{7d}%11{06}&{02}{04}k{04}!8{06}&{02}{c9}%30{C18060}{C36} is a person of both loyalty and honor.{05}{05}{05}{05}{05}{04}{02}{04}{94}{04}{7d}%11{06}&{02}{04}k{04}=7{06}&{02}{d8}{02}{01}{02}{04}{06}&{02}{01}k{04}=8{C18060}Prefect {C36} is full of ambition. Be careful.{05}{05}{05}{05}{05}{04}{02}{04}{94}{04}{7d}%11{06}&{02}{04}k{04}=7{06}&{02}{d8}{02}{01}{02}{04}{06}&{02}{01}k{04}!8{C18060}Prefect {C36} harbors ambitions. I am certain of it.{05}{05}{05}{05}{05}{04}{02}{04}{94}{04}{7d}%11{06}&{02}{04}k{04}=7{06}&{02}{d8}{02}{01}{02}{04}{04}=0{06}&{02}{d8}{02}{02}{02}{04}{C18060}{C36} harbors ill intent. Making that one Prefect is dangerous.{05}{05}{05}{05}{05}{04}{02}{04}{93}{04}{7b}%5{C18060}{C36} values small gains over true duty.{05}{05}{05}{05}{05}{04}{02}{04}{93}{04}{7d}%11{C18060}{C36} values duty and keeps faith.{05}{05}{05}{05}{05}{04}{02}{04}{94}{04}{7b}%5{C18060}{C36} has no ambition at all.{05}{05}{05}{05}{05}{04}{02}{04}{94}{04}{7d}%11{06}&{02}{04}y{04}{7d}%81{C18060}{C36} harbors vast ambitions.{05}{05}{05}{05}{05}{04}{02}{04}{94}{04}{7d}%11{06}&{02}{04}p{04}{7d}%81{06}&{02}{04}{b3}{C18060}{C36} takes great pride in being brave.{05}{05}{05}{05}{05}{04}{02}{04}{94}{04}{7d}%11{06}&{02}{04}s{04}{7d}%71{C36} is gifted, and arrogant with it.{05}{05}{05}{05}{05}{04}{02}{04}{94}{04}{7d}%11{06}&{02}{04}v{04}{7d}%81{C18060}{C36} is gifted, and arrogant with it.{05}{05}{05}{05}{05}{04}{02}{04}{94}{04}{7d}%11{06}&{02}{04}p{04}{7d}%81{06}&{02}{04}s{04}{7d}%71{C18060}{C36} thinks very highly of those great gifts.{05}{05}{05}{05}{05}{04}{02}{04}{94}{04}{7d}%11{C18060}{C36} harbors great ambitions.{05}{05}{05}{J18052}{05}{05}{05}
+
+@18.56
+{05}{05}{04}{02}{04}{95}{04}{7d}%5{06}&{02}{04}{96}{04}{7d}%5{06}&{02}{04}{b3}{06}&{02}{04}p{04}{7d}%71{06}&{02}{04}s{04}{7d}%71{06}&{02}{c9}%30{C18060}{C36} is not only brave, but calm and wise as well.{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7d}%5{06}&{02}{04}{96}{04}{7d}%5{06}&{02}{04}{b3}{06}&{02}{04}p{04}{7d}%71{06}&{02}{04}s{04}{7d}%51{06}&{02}{c9}%30{C18060}{C36} is brave, but not reckless.{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7b}%4{06}&{02}{04}{b3}{06}&{02}{04}p{04}{7d}%61{06}&{02}{04}s{04}{7b}%50{06}&{02}{c9}%30{C18060}{C36} is brave, but lacks calm.{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7d}%5{06}&{02}{c9}%50{C18060}{C36} can face any sudden crisis calmly.{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7d}%5{06}&{02}{04}{93}{04}{7d}%11{06}&{02}{04}s{04}{7d}%71{06}&{02}{c9}%50{C18060}{C36} is clever and values honor.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7b}%6{06}&{02}{01}{95}{04}{7d}%4{06}&{02}{04}{96}{04}{7d}%5{06}&{02}{04}{95}{04}{7b}%4{06}&{02}{c9}%30{C18060}{C36} is blunt and hot-tempered.{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7b}%4{06}&{02}{04}{96}{04}{7d}%5{06}&{02}{04}k{04}=6{06}&{02}{d8}{02}{01}{02}{04}{06}&{02}{01}k{04}!8{C18060}{C36} is hot-tempered and lacks calm. As Tactician, I fear...{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7b}%4{06}&{02}{04}k{04}=6{06}&{02}{d8}{02}{01}{02}{04}{06}&{02}{01}k{04}!8{C18060}{C36} lacks decisiveness. As Tactician, I fear...{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7b}%4{06}&{02}{04}k{04}=6{06}&{02}{ce}{02}{01}{02}{04}{06}&{02}{01}k{04}!8{C18060}{C36} lacks decisiveness. Is that one fit to be Tactician...?{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7b}%4{06}&{02}{04}{96}{04}{7d}%6{C18060}{C36} is hot-tempered and lacks calm.{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7b}%4{06}&{02}{04}{96}{04}{7b}%4{C18060}{C36} lacks decisiveness.{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7d}%6{06}&{02}{04}{96}{04}{7d}%6{C18060}{C36} has both calm and courage.{05}{05}{05}{05}{05}{04}{02}{04}{95}{04}{7d}%6{06}&{02}{04}{96}{04}{7b}%4{C18060}{C36} has calm judgment.{05}{05}{05}{J18053}{05}{05}{05}
+
+@18.57
+{05}{05}{04}{02}{04}{df}{04}=1{06}&{02}{c9}%50{C36} tends to favor domestic affairs over the military.{05}{05}{05}{05}{05}{04}{02}{04}{df}{04}=2{06}&{02}{c9}%50{C36} leans somewhat toward domestic affairs over the military.{05}{05}{05}{05}{05}{04}{02}{04}{df}{04}=3{06}&{02}{c9}%50{C36} leans somewhat toward the military over domestic affairs.{05}{05}{05}{05}{05}{04}{02}{04}{df}{04}=4{06}&{02}{c9}%50{C36} tends to favor the military over domestic affairs.{05}{05}{05}{05}{05}{04}{02}{04}{df}{04}=5{06}&{02}{c9}%50{C36} believes in using schemes whenever the chance arises.{05}{05}{05}{05}{05}{04}{02}{04}{df}{04}=6{06}&{02}{c9}%50What a headache. {C36} always puts private matters before public duty.{05}{05}{05}{05}{05}{04}{02}{04}{df}{04}=6{06}&{02}{c9}%50How troubling. {C36} has no grasp of strategy.{05}{05}{05}{05}{05}{04}{02}{04}{e0}{04}=0{C36} values ability above all.{05}{05}{05}{05}{05}{04}{02}{04}{e0}{04}=1{C36} tends to favor people of fame.{05}{05}{05}{05}{05}{04}{02}{04}{e0}{04}=2{C36} never listens to advice from subordinates.{05}{05}{05}{C36} does not know how to gather talent.{05}{05}{05}
+
+@18.58
+{05}{05}{04}{02}{04}{c8}{06}&{02}{04}k{04}!8{06}&{02}{c9}%80In {02}@e there is a great merchant named {02}{04}f.{05}{05}{05}{05}{05}{04}{02}{04}{c8}{06}&{02}{04}k{04}=8{06}&{02}{c9}%80The ruler {02}{04}f is a person of great wealth.{05}{05}{05}{05}{05}{04}{02}{04}{c7}{06}&{02}{c9}%80{02}@e is home to {02}{04}f, famed as a judge of character.{05}{05}{05}{05}{05}{04}{02}{04}{c6}{06}&{02}{c9}%80{02}@e is home to {02}{04}f, famed for fortune-telling.{05}{05}{05}{05}{05}{04}{02}{04}{bc}{06}&{02}{c9}%80They say {C36} in {02}@e can foretell the future from the movement of the stars.{05}{05}{05}{05}{05}{04}{02}{04}{c5}{06}&{02}{c9}%80They say {02}{04}f in {02}@e can cure any illness, however difficult.{05}{05}{05}{05}{05}{04}{02}{04}{aa}{06}&{02}{c9}%80I hear {02}{04}f in {02}@e is devoted to inventing weapons and tools.{05}{05}{05}{05}{05}{04}{02}{04}{c4}{06}&{02}{c9}%80{02}@e is home to {02}{04}f, known for hard work.{05}{05}{05}{05}{05}{04}{02}{04}{ab}{06}&{02}{c9}%80I hear {C36} in {02}@e can train elephants for war.{05}{05}{05}{05}{05}{04}{02}{04}{c2}I hear {02}{04}f in {02}@e guards a legendary sacred beast.{05}{05}{05}{05}{05}{04}{02}{04}{df}{04}=6I hear {02}{04}f in {02}@e will do anything for a bribe.{05}{05}{05}{J18051}{05}{05}{05}
+
+@18.59
+{05}{05}{04}{02}{04}{c8}{06}&{02}{c9}%50{02}@e is home to {C36}, who is famous for great wealth.{05}{05}{05}{05}{05}{04}{02}{04}{c7}{06}&{02}{c9}%50{02}@e is home to {C36}, who is famed as a judge of character.{05}{05}{05}{05}{05}{04}{02}{04}{c6}{06}&{02}{c9}%50In {02}@e, {C36} is famed for accurate fortune-telling.{05}{05}{05}{05}{05}{04}{02}{04}{bc}{06}&{02}{c9}%50{02}@e is home to {C36}, who can foretell the future just by watching the stars move.{05}{05}{05}{05}{05}{04}{02}{04}{c5}{06}&{02}{c9}%50{02}@e is home to {C36}, who can cure any illness, however difficult.{05}{05}{05}{05}{05}{04}{02}{04}{aa}{06}&{02}{c9}%50{02}@e is home to {C36}, who is devoted to inventing weapons and tools.{05}{05}{05}{05}{05}{04}{02}{04}{c4}{06}&{02}{c9}%50{02}@e is home to {C36}, who is known for hard work.{05}{05}{05}{05}{05}{04}{02}{04}{ab}{06}&{02}{c9}%50In {02}@e, {C36} has a superb gift for training war elephants.{05}{05}{05}{05}{05}{04}{02}{04}{c2}{06}&{02}{c9}%50In {02}@e, {C36} has met a legendary sacred beast.{05}{05}{05}{05}{05}{04}{02}{04}{a9}{06}&{02}{c9}%50In {02}@e, {C36} is a superb spy.{05}{05}{05}{05}{05}{04}{02}{04}{b8}{06}&{02}{04}{ad}{06}&{02}{04}{b7}{06}&{02}{c9}%50In {02}@e, {C36} is a superb archer.{05}{05}{05}{05}{05}{04}{02}{04}{b0}{06}&{02}{c9}%50In {02}@e, {C36} is a skilled scout, ideal for finding traps.{05}{05}{05}{05}{05}{04}{02}{04}{b5}{06}&{02}{c9}%50{02}@e is home to {C36}, who can swiftly repair walls during a siege.{05}{05}{05}{05}{05}{04}{02}{04}{b6}{06}&{02}{c9}%50In {02}@e, {C36} commands a navy with breathtaking skill.{05}{05}{05}{05}{05}{04}{02}{04}{df}{04}=6{02}@e is home to {C36}, who is greedy and will do anything for a bribe.{05}{05}{05}{J18050}{05}{05}{05}
+
+@18.60
+{05}{05}{04}{02}{01}{8d}{04}={02}{04}{8d}{J18061}{05}{05}{05}{02}@e's {05}{05}{05}
+
+@18.63
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50Money has been tight lately. I am sorry to ask, but could you help me out?{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%50My expenses have been heavy and my funds are short. Could you help me out?{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50I am sorry, but my funds are short. Could you help me out?{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%50To be honest, I am short of funds. Could you lend me some?{05}{05}{05}You are one of the wealthiest people around. Forgive me for calling on you so boldly, but I have come to ask if you might lend me some funds.{05}{05}{05}
+
+@18.64
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50Money has been tight lately. I am sorry to ask, but could you help me out?{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%50My expenses have been too heavy. Could you help me out?{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50I am sorry, but my funds are short. Could you help me out?{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%50In truth, I am short of funds. Could you lend me some?{05}{05}{05}You are one of the wealthiest people around. Forgive me for calling on you so boldly, but I have come to ask if you might lend me some funds.{05}{05}{05}
+
+@18.65
+{01}S{02}{ca}%2My expenses have been too heavy and my funds are short. Might I ask for your support?{05}{05}{05}You are one of the wealthiest people around. Might I ask for your support?{05}{05}{05}
+
+@18.67
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50No need to be shy over such a small thing. Just ask. I am glad to be of service.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%50Why so formal? I am happy to help you.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50How could I refuse when you ask in person? Please take this gold.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%50Since you have asked, how could I refuse? Let me help you.{05}{05}{05}Understood. I will help you.{05}{05}{05}
+
+@18.68
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81{06}&{02}{c9}%50No need to be shy over such a small thing. Just ask. I will gladly help you.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%50Why so formal? I am happy to help you.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50Since it is you who asks, how could I refuse? Let me help.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%50Since it is you who asks, how could I refuse? Let me help you.{05}{05}{05}Understood. I will help you.{05}{05}{05}
+
+@18.69
+{01}S{02}{ca}%2If you put it that way, what can I do? Spend it wisely.{05}{05}{05}You are impossible. Very well, I will help you.{05}{05}{05}
+
+@18.71
+{01}S{02}{ca}%2Thank you so much. I will spend it carefully.{05}{05}{05}Thanks for your help. I will use it wisely.{05}{05}{05}
+
+@18.72
+{01}S{02}{ca}%2I am truly grateful. I will spend it carefully.{05}{05}{05}Thank you for your help. I am deeply in your debt.{05}{05}{05}
+
+@18.73
+{01}S{02}{ca}%2Just what I expected of you. I came to the right person.{05}{05}{05}Ah, it seems I came to the right place.{05}{05}{05}
+
+@18.75
+{01}S{02}{ca}%2A guest has just arrived. Shall I introduce you two?{05}{05}{05}There is someone I want you to meet today.{05}{05}{05}
+
+@18.76
+{01}S{02}{ca}%2A guest happens to be here today. Would you like to meet?{05}{05}{05}There is someone I want you to meet today.{05}{05}{05}
+
+@18.78
+{01}S{02}{ca}%2Please, do introduce us.{05}{05}{05}Who might that be?{05}{05}{05}
+
+@18.79
+{01}S{02}{ca}%2What a fine chance. Please introduce us at once.{05}{05}{05}Who is it?{05}{05}{05}
+
+@18.80
+{05}{05}{04}{02}{01}{f8}Greetings. My name is {02}{01}f, style name {02}{01}h.{05}{05}{05}Greetings. My name is {02}{01}f.{05}{05}{05}
+
+@18.81
+I am {C45} {02}{01}f. I look forward to knowing you.{05}{05}{05}
+
+@18.83
+{05}{05}{04}{02}{02}{99}{04}{7d}%5{06}&{02}{c9}%50Whatever brings you here? You came all this way though gravely ill. It must have been so hard for you.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%5{06}&{02}{d8}{02}{01}{02}{02}Should you not be resting at home? You are in poor health. Do not push yourself.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%5{06}&{02}{d8}{02}{01}{02}{02}{04}=0How are you feeling?{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%2{06}&{02}{c9}%50Whatever brings you here? If you push yourself in such poor health, your illness will only grow worse.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%2{06}&{02}{d8}{02}{01}{02}{02}Should you not be resting at home? You are in poor health. Do not push yourself.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%2{06}&{02}{d8}{02}{01}{02}{02}{04}=0How are you feeling?{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%50Your illness may not be grave, but do not push yourself. If it worsens, it will be hard to cure.{05}{05}{05}You look quite unwell...{05}{05}{05}
+
+@18.84
+{05}{05}{04}{02}{02}{99}{04}{7d}%5{06}&{02}{c9}%50Whatever brings you here? You are gravely ill and should not be wandering about. Do not overdo it.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%5{06}&{02}{d8}{02}{01}{02}{02}Should you not be resting at home? In your state, you must not push yourself.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%5{06}&{02}{d8}{02}{01}{02}{02}{04}=0How is your health?{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%2{06}&{02}{c9}%50Whatever brings you here? If you push yourself in such poor health, your illness will only grow worse.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%2{06}&{02}{d8}{02}{01}{02}{02}Should you not be resting at home? In your state, you must not push yourself.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%2{06}&{02}{d8}{02}{01}{02}{02}{04}=0How is your health?{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%50Your illness may not be grave, but do not push yourself. If it worsens, it will be hard to cure.{05}{05}{05}You seem quite unwell...{05}{05}{05}
+
+@18.86
+{01}S{02}{ca}%4Only you can cure this illness. Would you take a look?{05}{05}{05}I have a favor to ask. I hope your fine medical skill can cure my illness.{05}{05}{05}I have come to ask you to cure this illness with your fine medical skill.{05}{05}{05}Your medicine is finer than any doctor's nearby. Would you treat me?{05}{05}{05}
+
+@18.87
+{01}S{02}{ca}%4Only you can cure this illness. Would you treat me?{05}{05}{05}I have a favor to ask. I hope your fine medical skill can cure my illness.{05}{05}{05}I have come to ask you to cure this illness with your fine medical skill.{05}{05}{05}You are more trustworthy than any doctor nearby. Would you treat me?{05}{05}{05}
+
+@18.89
+{01}S{02}{ca}%3In your condition, I cannot let you go home. I will treat you right now.{05}{05}{05}Since you trust my medicine so, I will do my utmost to treat you.{05}{05}{05}How could I refuse your request? I will get ready at once.{05}{05}{05}
+
+@18.90
+{01}S{02}{ca}%3In your condition, I cannot let you go home. I will treat you right now.{05}{05}{05}Since you trust my medicine so, I will do my utmost to treat you.{05}{05}{05}How could I refuse your request? I will get ready right away.{05}{05}{05}
+
+@18.91
+{05}{05}{04}{02}{01}{99}{04}=%0{C0} has fully recovered.{05}{05}{05}{C0} has recovered.{05}{05}{05}
+
+@18.93
+{01}S{02}{ca}%4I was about to go hunting. Will you come along?{05}{05}{05}Shall we go out hunting together later?{05}{05}{05}Such fine weather. Is it not perfect for a hunt?{05}{05}{05}What a waste to stay shut indoors in such fine weather. I have an idea. Let us go hunting!{05}{05}{05}
+
+@18.94
+{01}S{02}{ca}%4I was about to go hunting. Will you come along?{05}{05}{05}Would you like to go hunting later?{05}{05}{05}Such fine weather. Is it not perfect for a hunt?{05}{05}{05}What a waste to stay shut indoors in such fine weather. I have an idea. Let us go hunting!{05}{05}{05}
+
+@18.96
+{01}S{02}{ca}%3I was just wanting to stretch my legs. Let us go together.{05}{05}{05}A fine idea. Now that it is settled, let us get ready to leave.{05}{05}{05}I was just about to invite you. Let us go at once.{05}{05}{05}
+
+@18.97
+{01}S{02}{ca}%3I was just wanting to stretch my legs. I will come too.{05}{05}{05}A fine idea. Now that it is settled, let us get ready to leave.{05}{05}{05}I was just about to invite you. Let us go at once.{05}{05}{05}
+
+@18.98
+{05}{05}{04}{02}{01}p{04}{7b}%69{06}&{02}{c9}%10What now? If I do not catch up with my companion soon, who knows what might appear around here. Hm? Something is moving. Ah... A t-tiger!!{05}{05}{05}{05}{05}{04}{02}{01}{b3}{04}=0{06}&{02}{c9}%10What now? If I do not catch up with my companion soon, who knows what might appear around here. Hm? Something is moving. Ah... A t-tiger!!{05}{05}{05}{01}S{02}{ca}%3I seem to have fallen far behind. I must hurry... Hm? Could that be... A t-tiger!!{05}{05}{05}Phew... I took my eyes off my companion for a moment, and now they are gone. Hm? Something is moving. Ah... A t-tiger!!{05}{05}{05}Phew... Chasing after my companion, I wandered to the end of the trail. Hm? Something is coming this way! Ah... A t-tiger!!{05}{05}{05}
+
+@18.99
+Fight the tiger?{05}{05}{05}
+
+@18.100
+But you are surrounded. There is no escape.{05}{05}{05}
+
+@18.101
+{01}S{02}{ca}%2{02}{01}f!! Splendid! I took the form of a tiger to seek one worthy of my service... Your strength has won me over. {02}{01}f, I will serve you.{05}{05}{05}{02}{01}f, splendid! In a tiger's form I have watched every warrior in the world... You alone are worthy of my help. When you need me on the battlefield, I will answer your call.{05}{05}{05}
+
+@18.102
+{02}{01}f has obtained {02}{1f}e.{05}{05}{05}
+
+@18.104
+{01}S{02}{ca}%3So you came all this way! If we do not head back now, night will fall.{05}{05}{05}Where did you go? I have been looking for you for ages.{05}{05}{05}Where did you run off to? I have been looking for you for ages.{05}{05}{05}
+
+@18.105
+{01}S{02}{ca}%3So you came all this way! If we do not head back soon, night will fall.{05}{05}{05}Where did you go? I have been looking for you for ages.{05}{05}{05}So you came all this way! I have been looking for you for ages.{05}{05}{05}
+
+@18.107
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%30Are you all right? I was attacked by a tiger and had a narrow escape, so I was worried about you.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30Are you all right? I was attacked by a tiger and had a narrow escape, so I was worried about you.{05}{05}{05}{01}S{02}{ca}%2Where did you run off to at a time like this? It was awful. I was attacked by a tiger!{05}{05}{05}Where did you run off to, more like? I went looking for you and met a tiger. It was awful!{05}{05}{05}
+
+@18.108
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%30Are you all right? I was attacked by a tiger, so I was all the more worried about you.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30Are you safe? I was attacked by a tiger, so I was all the more worried about you.{05}{05}{05}{01}S{02}{ca}%2Where did you run off to at a time like this? Poor me, attacked by a tiger, while you wander about!!{05}{05}{05}Where did you run off to, more like? While I was looking for you, a tiger appeared. What an ordeal.{05}{05}{05}
+
+@18.110
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%30What!? I am sorry. I never imagined this. ...And the tiger? What became of it?{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30What!? I am sorry. I never imagined this. ...And the tiger? What became of it?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7b}%70{06}&{02}{c9}%30Really!? What a stroke of bad luck! What became of the tiger?{05}{05}{05}{05}{05}{04}{02}{02}{b3}{04}=0{06}&{02}{c9}%30Really!? What a stroke of bad luck! So, what became of the tiger?{05}{05}{05}{01}S{02}{ca}%2What!? So what became of the tiger?{05}{05}{05}Ah! So, what became of the tiger?{05}{05}{05}
+
+@18.111
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%30What!? I am sorry. I never imagined this. ...And the tiger? What became of it?{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%30What!? I am sorry. I never imagined this. ...And the tiger? What became of it?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7b}%70{06}&{02}{c9}%30What!? What a stroke of bad luck! So, what became of the tiger?{05}{05}{05}{05}{05}{04}{02}{02}{b3}{04}=0{06}&{02}{c9}%30What!? What a stroke of bad luck! So, what became of the tiger?{05}{05}{05}{01}S{02}{ca}%2What!? So what became of the tiger?{05}{05}{05}So, what became of the tiger?{05}{05}{05}
+
+@18.113
+{05}{05}{04}{02}{01}{95}{04}{7d}%4{06}&{02}{c9}%30Nothing to worry about. I simply killed it.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%4{06}&{02}{c9}%30I killed it, of course!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{c9}%20I felt sorry for it, but I could not hold back, so I killed it.{05}{05}{05}{01}S{02}{ca}%2I killed it, of course.{05}{05}{05}Ha ha... I slew it!{05}{05}{05}
+
+@18.114
+{05}{05}{04}{02}{01}{95}{04}{7d}%4{06}&{02}{c9}%30Nothing to worry about. I simply killed it.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%4{06}&{02}{c9}%30I killed it, of course!{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{c9}%20I felt sorry for it, but I could not hold back. In the end, I killed it.{05}{05}{05}{01}S{02}{ca}%2I killed it, of course!{05}{05}{05}Ha ha... I slew it!{05}{05}{05}
+
+@18.115
+{02}{01}f has slain the tiger.{05}{05}{05}
+
+@18.117
+{01}S{02}{ca}%2Just as I expected of you! Legend says a sacred beast takes the form of a tiger among men... and aids only the wise.{05}{05}{05}Just as I expected of you! They say the legendary sacred beast takes the form of a tiger... and those it favors gain its help.{05}{05}{05}
+
+@18.118
+{01}S{02}{ca}%2You live up to your fame. By the way, legend says a sacred beast takes the form of a tiger among men... and aids only the wise.{05}{05}{05}You live up to your fame. By the way, legend says a sacred beast takes the form of a tiger among men... and those it favors gain its help.{05}{05}{05}
+
+@18.119
+{05}{05}{04}{02}{01}{99}{04}{7d}%5{02}{01}f barely escaped the tiger's jaws with life intact.{05}{05}{05}{05}{05}{04}{02}{01}{99}{04}{7d}%1{02}{01}f hurt a hand, but managed to escape the tiger's jaws.{05}{05}{05}{02}{01}f managed to escape the tiger's jaws.{05}{05}{05}
+
+@18.120
+{05}{05}{04}{02}{01}{99}{04}{7d}%5{06}&{02}{c9}%30Phew... I am safe here. I must tend this wound quickly...{05}{05}{05}{05}{05}{04}{02}{01}{99}{04}{7d}%1{06}&{02}{01}{96}{04}{7d}%4{06}&{02}{c9}%30Phew... Wrestling a tiger was far too reckless.{05}{05}{05}{05}{05}{04}{02}{01}{99}{04}{7d}%1{06}&{02}{c9}%30Phew... It does not seem to be following. ...Saved at last.{05}{05}{05}{01}S{02}{ca}%3Whew, I am safe here.{05}{05}{05}Phew... It does not seem to be following.{05}{05}{05}Phew... I am safe here. It will not follow, surely.{05}{05}{05}
+
+@18.122
+{05}{05}{04}{02}{02}{99}{04}{7d}%1{J18123}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%50What!? I am sorry. I never imagined this. Let us stop here for today and head home.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50What!? I am sorry. I never imagined this. Let us stop here for today and head home.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50Really!? ...I am glad you are safe. As nothing went wrong, let us stop for today and head home.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%4{06}&{02}{c9}%40A tiger? ...What rotten luck! Let us stop here for today and head home.{05}{05}{05}What!? What a stroke of bad luck! There may be more tigers. Let us hurry back.{05}{05}{05}
+
+@18.123
+{05}{05}{04}{02}{02}{99}{04}{7d}%5{06}&{02}{c9}%50I-is the wound serious? Let us go back at once.{05}{05}{05}{05}{05}{04}{02}{c9}%50You are not hurt? Then the important thing is to get back indoors quickly.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21What!? I am sorry. I never imagined this. Let us stop here for today and head home. Your health comes first. Rest well.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51What!? I am sorry. I never imagined this. Let us stop for today and head home. Your health comes first. Rest and recover.{05}{05}{05}What rotten luck, to meet with such a thing! Let us hurry back.{05}{05}{05}
+
+@18.124
+{05}{05}{04}{02}{02}{99}{04}{7d}%1{J18125}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{c9}%50What!? I am sorry. I never imagined this. Let us stop here for today and hurry home.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50What!? I am sorry. I never imagined this. Let us stop for today and head home.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{c9}%50Really!? ...I am glad you are safe. Had anything happened to you, it would have been terrible. Let us stop for today and hurry home.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%4{06}&{02}{c9}%40A tiger? ...What rotten luck! Let us stop here for today and head home.{05}{05}{05}What!? What a stroke of bad luck! There may be more tigers. Let us hurry back.{05}{05}{05}
+
+@18.125
+{05}{05}{04}{02}{02}{99}{04}{7d}%5{06}&{02}{c9}%50I-is the wound serious? Let us go back at once.{05}{05}{05}{05}{05}{04}{02}{c9}%50You are not hurt, are you? The important thing now is to get back indoors at once.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21What!? I am sorry. I never imagined this. Let us stop here for today. Hurry home and rest well.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51What!? I am sorry. I never imagined this. Let us stop here for today. Hurry home and rest well.{05}{05}{05}What rotten luck! Let us go back at once.{05}{05}{05}
+
+@18.126
+{02}{01}f did not dare fight the tiger and fled in panic.{05}{05}{05}
+

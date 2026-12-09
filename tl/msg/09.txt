@@ -1,0 +1,168 @@
+@9.0
+{05}{05}{04}{02}{01}d{04}!{02}{02}d{06}&{02}{01}d{04}!{02}{03}d{C32} will surely succeed in hiring {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}!{02}{02}d{06}&{02}{01}d{04}={02}{03}dLeave it to me. I will surely succeed in hiring {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{06}&{02}{01}d{04}!{02}{03}d{C32} should be able to hire {C36}.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{06}&{02}{01}d{04}={02}{03}dIf I go, I am sure I can hire {02}{04}f.{05}{05}{05}{C32} will probably succeed in hiring {C36}.{05}{05}{05}
+
+@9.1
+{05}{05}{04}{02}{01}d{04}!{02}{02}d{06}&{02}{03}k{04}=8Even for {C32}, I think hiring {C36} will be hard.{05}{05}{05}{05}{05}{04}{02}{01}d{04}!{02}{02}d{06}&{02}{01}d{04}!{02}{03}dSend {C32} to hire {C36}? I doubt it can be done.{05}{05}{05}{05}{05}{04}{02}{01}d{04}!{02}{02}d{06}&{02}{01}d{04}={02}{03}dForgive me, but I cannot promise to succeed in hiring {02}{04}f.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{06}&{02}{03}k{04}=8Even for {C32}, hiring {C36} will be hard...{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{06}&{02}{01}d{04}!{02}{03}dHiring {C36} will not be easy for {C32}...{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{06}&{02}{01}d{04}={02}{03}dI fear hiring {C36} would be hard for me...{05}{05}{05}Hiring {C36} will not be easy for {C32}...{05}{05}{05}
+
+@9.2
+{05}{05}{04}{02}{ce}{02}{02}{02}{03}{06}&{02}{c9}%70You and {02}{03}f are kin. Could you not bring them over to us?{05}{05}{05}{05}{05}{04}{02}{e3}{02}{02}{02}{03}{04}{7d}%81{06}&{02}{c9}%50I hear you and {02}{03}f are on good terms. Could you not win them over?{05}{05}{05}{05}{05}{04}{02}{e3}{02}{02}{02}{03}{04}{7b}%80{06}&{02}{e3}{02}{02}{02}{03}{04}{7d}%21{06}&{02}{c9}%30I hear you and {02}{03}f are friends. Could you not win them over?{05}{05}{05}{01}S{02}{ca}%2Is there truly no way to hire {02}{03}f?{05}{05}{05}Is there truly no way to bring {02}{03}f over to our side?{05}{05}{05}
+
+@9.3
+{C9004} asks to go and hire {C1}. Approve?{05}{05}{05}
+
+@9.4
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@9.5
+{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7d}%81{06}&{02}{c9}%50Leave it to me. I will bring {C32} back without fail.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{03}{06}&{02}{c9}%50Understood. I will do whatever it takes.{05}{05}{05}{01}S{02}{ca}%3Understood. I will do my best.{05}{05}{05}Understood. Await good news.{05}{05}{05}Understood. I will go to {02}{03}f at once.{05}{05}{05}
+
+@9.6
+{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7d}%81{06}&{02}{c9}%50I know {02}{03}f well, and that is exactly why I think hiring them will be hard.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7b}%80{06}&{02}{e3}{02}{01}{02}{03}{04}{7d}%21{06}&{02}{c9}%30I know {02}{03}f, but I doubt they would agree to serve.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{03}{06}&{02}{c9}%50We may be kin, but I doubt I can persuade them. Should we not give up?{05}{05}{05}{01}S{02}{ca}%3I do not think {02}{03}f is suitable. Perhaps you should consider someone else?{05}{05}{05}Forgive me, but the task is too heavy for me.{05}{05}{05}Forgive me, but I doubt I can persuade {02}{03}f.{05}{05}{05}
+
+@9.7
+{01}S{02}{ca}%4I see. A pity to leave such talent unserved, but it cannot be helped.{05}{05}{05}I see. No matter. Another time, then.{05}{05}{05}I see. If you say so, it cannot be helped.{05}{05}{05}I see. Very well, I will send someone else.{05}{05}{05}
+
+@9.8
+{05}{05}{04}{02}{01}k{04}=8{J9009}{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%71{06}&{02}{c9}%40With your help, the land would surely know peace. Trust me and join us.{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%81{06}&{02}{c9}%40{C11}, to unite the realm we need talent such as yours. Will you use it to aid my lord?{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%86{06}&{02}{c9}%40With a strategist like you, {C11}, our army would be unstoppable. Will you not join us and use your talents to the full?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{c9}%30My lord {02}{03}f thinks highly of your talents. Will you serve my lord?{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%71{06}&{02}{c9}%30My lord {02}{03}f thinks highly of your talents. Will you serve my lord?{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%71{06}&{02}{c9}%30My lord {02}{03}f thinks highly of your talents. Will you serve my lord?{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%71{06}&{02}{c9}%30My lord {02}{03}f thinks highly of your talents. Will you serve my lord?{05}{05}{05}{05}{05}{04}{02}{02}{b3}{06}&{02}{c9}%30My lord {02}{03}f thinks highly of your talents. Will you serve my lord?{05}{05}{05}{01}S{02}{ca}%2It is a shame to see your talent wasted like this. Why not serve {C32}?{05}{05}{05}Under {C32}, {C11}, you could use your talents to the full. Come with me to our camp.{05}{05}{05}
+
+@9.9
+{05}{05}{04}{02}{02}y{04}{7d}%71{06}&{02}{c9}%40If you serve us, we can surely restore peace to the land. Come with me to our camp.{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%81{06}&{02}{c9}%40{C11}, your views on government would surely benefit my rule. Will you join us and use your talents to the full?{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%86{06}&{02}{c9}%40To meet these chaotic times, I need a resourceful mind like yours, {C11}. Will you aid me with your wits?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{c9}%40If you serve us, my army will grow stronger than ever. Will you join us and use your talents?{05}{05}{05}{01}S{02}{ca}%2It is a shame to see your talent wasted like this. Will you serve me, for the sake of the people?{05}{05}{05}Under me, {C11}, your talents would shine all the more. Well? Trust me and come with me.{05}{05}{05}
+
+@9.10
+{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{c9}%50valor{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%81{06}&{02}{c9}%50wits{05}{05}{05}{01}S{02}{ca}%3strength{05}{05}{05}ability{05}{05}{05}talent{05}{05}{05}
+
+@9.11
+{02})e invites you to serve. Accept?{05}{05}{05}
+
+@9.12
+{05}{05}{04}{02}{02}k{04}=8{J9017}{05}{05}{05}{05}{05}{04}{02}{01}{91}{J9016}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=4{06}|{02}{01}k{04}=3{J9013}{05}{05}{05}{05}{05}{04}{02}{01}|{04}{7b}%70{06}&{02}{c9}%50I too am unhappy with my present lord and will not miss him. Please present me to {02}{03}f.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%81{06}&{02}{01}k{04}!4{06}&{02}{c9}%50My wish is to end this chaos as soon as I can... If that can come true, I will gladly bear the name of traitor.{05}{05}{05}{J9013}{05}{05}{05}
+
+@9.13
+{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7d}%21{J9014}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{03}y{04}{7d}%81{06}&{02}{c9}%30I have long hoped to serve someone of great ambition like {02}{03}f. Please present me to {02}{03}f.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{01}y{04}{7d}%51{06}&{02}{c9}%30For the sake of the people... Very well, I will go with you.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%5{06}&{02}{c9}%30I too do not wish to live out my days like this. I trust you, {C11}. Let me serve you.{05}{05}{05}{01}S{02}{ca}%3I too have long awaited the day I could rise again. Very well, I will follow {02}{03}f.{05}{05}{05}Only {02}{03}f is worthy of my loyalty. From now on I will serve {02}{03}f with all my heart.{05}{05}{05}Understood. If you think so highly of me, I will gladly help.{05}{05}{05}
+
+@9.14
+{05}{05}{04}{02}{ce}{02}{01}{02}{03}{06}&{02}{01}o{04}<{02}{03}o{J9015}{05}{05}{05}{01}S{02}{ca}%3I have decided to serve {02}{03}f. Let us go at once.{05}{05}{05}Only {02}{03}f is worthy of my loyalty. I will serve {02}{03}f with all my heart.{05}{05}{05}Very well. I will join the ranks of {02}{03}f.{05}{05}{05}
+
+@9.15
+{01}S{02}{ca}%3I have decided to serve {C32}. Let us go at once.{05}{05}{05}Only {C32} is worthy of my loyalty. I will serve {C32} with all my heart.{05}{05}{05}Very well. I will join the ranks of {C32}.{05}{05}{05}
+
+@9.16
+{05}{05}{04}{02}{ce}{02}{01}{02}{03}{06}|{02}{e3}{02}{01}{02}{03}{04}{7d}%21Understood. I will serve {C32} with all my heart. I will make ready now and come within the month. Please tell my new lord.{05}{05}{05}{02}{03}f is the lord I have long sought. It is decided: I will serve {02}{03}f with all my heart. I will make ready now and come within the month. Please pass this on.{05}{05}{05}
+
+@9.17
+{05}{05}{04}{02}{01}{91}{J9022}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=4{06}|{02}{01}k{04}=3{J9018}{05}{05}{05}{05}{05}{04}{02}{01}|{04}{7b}%70{06}&{02}{c9}%50I am unhappy with my present lord and will not miss him. Please arrange my defection.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%81{06}&{02}{01}k{04}!4{06}&{02}{c9}%50My wish is to end this chaos as soon as I can... If that can come true, I will gladly bear the name of traitor.{05}{05}{05}{J9018}{05}{05}{05}
+
+@9.18
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}{7d}{02}{02}o{J9019}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J9020}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{01}y{04}{7d}%51{06}&{02}{c9}%30For the sake of the people... It is decided. I will go with you.{05}{05}{05}{01}S{02}{ca}%3I too have long awaited the day I could rise again. It is decided: I will give my all for {C25}.{05}{05}{05}I too do not wish to live out my days like this. I have little talent, but I will do my utmost.{05}{05}{05}It is decided. If you think so highly of me, I will gladly help.{05}{05}{05}
+
+@9.19
+{05}{05}{04}{02}{01}{93}{04}{7d}%6{06}&{02}{01}y{04}{7d}%51{06}&{02}{c9}%30For the sake of the people... Very well. I will go with you.{05}{05}{05}{01}S{02}{ca}%3I too have long awaited the day I could rise again. Understood. I will serve {C25} with all my heart.{05}{05}{05}I too do not wish to live out my days like this. I have little talent, but I will offer what I have.{05}{05}{05}Very well. Since you think so highly of me, I will help.{05}{05}{05}
+
+@9.20
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}o{J9021}{05}{05}{05}{01}S{02}{ca}%3I have decided to serve {02}{02}f. Let us go at once.{05}{05}{05}Only {02}{02}f is worthy of my loyalty. I will serve {02}{02}f with all my heart.{05}{05}{05}Understood. I will join the ranks of {02}{02}f.{05}{05}{05}
+
+@9.21
+{01}S{02}{ca}%3I have decided to serve you, {C11}. Let us go at once.{05}{05}{05}Only you, {C11}, are worthy of my loyalty. I will serve you with all my heart.{05}{05}{05}Understood. I will join your ranks, {C11}.{05}{05}{05}
+
+@9.22
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}{7d}{02}{02}oUnderstood. I will serve you with all my heart, {C11}. I will make ready now and come within the month. Please wait for me.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}oUnderstood. I will serve you with all my heart, {C11}. I will make ready now and come within the month. Please wait for me.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21Understood. I will serve you with all my heart, {C11}. I will make ready now and come within the month. Please wait for me.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%71{06}&{02}{02}y{04}{7d}%71{06}&{02}{c9}%50Understood, {C25}. I, {02}{01}f, have made up my mind. To set this chaotic age right and save the suffering people, I will serve {02}{03}f. I will make ready now and come within the month. Please wait for me.{05}{05}{05}{C25} is the lord I have been seeking. Understood. I will serve {02}{03}f with all my heart. I will make ready now and come within the month. Please wait for me.{05}{05}{05}
+
+@9.24
+{05}{05}{04}{02}{02}{91}{J9025}{05}{05}{05}{01}S{02}{ca}%3You accept? Then my task is done. {C11}, let us go at once.{05}{05}{05}Then I am relieved. {C11}, I look forward to serving with you.{05}{05}{05}You accept? {C32} will be delighted. Let us work together from now on.{05}{05}{05}
+
+@9.25
+Ah, I see! Then I will go back first and report to {C32}.{05}{05}{05}
+
+@9.26
+{05}{05}{04}{02}{02}{91}{J9027}{05}{05}{05}{01}S{02}{ca}%3You accept? Excellent. {C11}, let us go at once.{05}{05}{05}Then I am relieved. {C11}, I look forward to serving with you.{05}{05}{05}Excellent. Let us work together for the good of the people.{05}{05}{05}
+
+@9.27
+Oh, I see. Then I will go back first and wait for you.{05}{05}{05}
+
+@9.28
+{05}{05}{04}{02}{01}k{04}=4{J9030}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}o{J9029}{05}{05}{05}{01}S{02}{ca}%2I have no wish to serve a new lord. Give it up.{05}{05}{05}Thank you for the offer, but I will not serve two masters.{05}{05}{05}
+
+@9.29
+{01}S{02}{ca}%2I have no wish to serve a new lord. Give it up.{05}{05}{05}Thank you for the offer, but I will not serve two masters. I am truly sorry.{05}{05}{05}
+
+@9.30
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}o{J9031}{05}{05}{05}{01}S{02}{ca}%2I enjoy my free life as it is. Give it up.{05}{05}{05}I wish to stay free for now. Give it up.{05}{05}{05}
+
+@9.31
+{01}S{02}{ca}%2I enjoy my free life as it is. I am truly sorry.{05}{05}{05}I would rather stay free for now. Give it up.{05}{05}{05}
+
+@9.32
+{01}S{02}{ca}%2I greatly enjoy my free life as it is. Please go back.{05}{05}{05}I wish to stay free for now. Please go back.{05}{05}{05}
+
+@9.33
+{05}{05}{04}{02}{01}y{04}{7d}%81{06}&{02}{c9}%50A great pity, but it cannot be helped. I will go back for now. If you change your mind, let me know at once.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{c9}%50You will not change your mind? Very well, I will come again.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7b}%51{06}&{02}{c9}%30I see. Very well. Do not regret it later.{05}{05}{05}{01}S{02}{ca}%4I see. Very well, I will go back for now.{05}{05}{05}You will not change your mind? Very well, I will come again.{05}{05}{05}I will go back for now. Please think it over.{05}{05}{05}That is a great pity.{05}{05}{05}
+
+@9.34
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}oAh, {C11}, I have been awaiting you.{05}{05}{05}{01}S{02}{ca}%2Ah, you have come?{05}{05}{05}Ah, {C11}, I have been awaiting you.{05}{05}{05}
+
+@9.35
+{05}{05}{04}{02}{01}y{04}{7d}%81{06}&{02}{c9}%60{02}{01}f has at last found someone worth serving. From now on I will give my all for you, {C11}.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}>{02}{02}oFrom now on, as your vassal, I will serve you, {C11}. Have no worry.{05}{05}{05}From now on, I will serve you with my life, {C11}.{05}{05}{05}
+
+@9.36
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}oI am deeply grateful. I am counting on you!{05}{05}{05}{01}S{02}{ca}%2I trust you. I look forward to your deeds.{05}{05}{05}I trust you will achieve great things, {C11}.{05}{05}{05}
+
+@9.37
+{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}oUnderstood.{05}{05}{05}Leave it to me.{05}{05}{05}
+
+@9.38
+{05}{05}{04}{02}{02}{91}In {02}=e, spies from another force are secretly at work, often meeting our officers.{05}{05}{05}In {02}=e, spies of unknown origin are secretly at work, often meeting officers of {02}{02}f.{05}{05}{05}
+
+@9.39
+{05}{05}{04}{02}{03}k{04}=4{J9040}{05}{05}{05}{05}{05}{04}{02})r{J9041}{05}{05}{05}{05}{05}{04}{02}{04}{91}{02}=e's officer {C2} has defected to {02})e.{05}{05}{05}{C2}, who served {02}*e, has joined {02})e.{05}{05}{05}
+
+@9.40
+{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}Hired {C2}, a Ronin in {02}=e.{05}{05}{05}{C2}, a Ronin in {02}=e, has joined {02})e.{05}{05}{05}
+
+@9.41
+{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}Hired {C2} away from {02}*e.{05}{05}{05}{C2}, who served {02}*e, has joined {02})e.{05}{05}{05}
+
+@9.42
+{05}{05}{04}{02}{01}{91}The offer to serve was refused.{05}{05}{05}Failed to hire {C0}.{05}{05}{05}
+
+@9.43
+{05}{05}{04}{02}{01}d{04}!{02}{02}d{06}&{02}{01}d{04}!{02}{03}dPerhaps {C32} can find the talent hidden in {02}=e.{05}{05}{05}{05}{05}{04}{02}{01}d{04}!{02}{02}d{06}&{02}{01}d{04}={02}{03}dThere should still be Ronin in {02}=e. I am sure I can find them.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{06}&{02}{01}d{04}!{02}{03}d{C32} will surely find the talent hidden in {02}=e.{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{06}&{02}{01}d{04}={02}{03}dIf I go, I will surely find the talent hidden in {02}=e.{05}{05}{05}{C32} may find the talent hidden in {02}=e.{05}{05}{05}
+
+@9.44
+{05}{05}{04}{02}{01}d{04}!{02}{02}dI wonder if there is still undiscovered talent in {02}=e...{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{06}&{02}{03}k{04}=8{02}=e seems to have no talent left.{05}{05}{05}There seems to be no talent left in {02}=e.{05}{05}{05}
+
+@9.45
+{01}S{02}{ca}%3There may yet be able people here in {02}=e. Will you search for them for me?{05}{05}{05}It is darkest under the lamp, they say. Could you look for overlooked talent here in {02}=e?{05}{05}{05}{C11}, I want you to search {02}=e for Ronin.{05}{05}{05}
+
+@9.46
+{C9047} asks to search for talent. Approve?{05}{05}{05}
+
+@9.47
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@9.48
+{01}S{02}{ca}%3Understood. I will go at once.{05}{05}{05}As you command. I will go at once.{05}{05}{05}Leave it to me. I will search house by house.{05}{05}{05}
+
+@9.49
+{01}S{02}{ca}%2I believe there is no talent left in this city. Please reconsider.{05}{05}{05}Forgive me. I doubt I can find anyone.{05}{05}{05}
+
+@9.50
+{01}S{02}{ca}%3If you say so, {C11}, it cannot be helped. Another time, then.{05}{05}{05}If you say so, {C11}, so be it. Another time, perhaps.{05}{05}{05}...I see. What a pity.{05}{05}{05}
+
+@9.51
+{05}{05}{04}{02}{01}k{04}=8{J9052}{05}{05}{05}{01}S{02}{ca}%2I could not find any talent.{05}{05}{05}Forgive me. I met no one of special note.{05}{05}{05}
+
+@9.52
+{01}S{02}{ca}%2I met no one of outstanding talent.{05}{05}{05}Forgive me. I found no one worth taking on.{05}{05}{05}
+
+@9.53
+Found a person named {02}{01}f.{05}{05}{05}
+
+@9.54
+{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}Took {C2}, a Ronin in {02}=e, into service.{05}{05}{05}{C2}, a Ronin in {02}=e, has joined {02})e.{05}{05}{05}
+
+@9.55
+Found a person named {02}{01}f, but the hiring failed.{05}{05}{05}
+
+@9.56
+No Ronin were found.{05}{05}{05}
+

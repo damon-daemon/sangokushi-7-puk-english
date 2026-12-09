@@ -1,0 +1,1131 @@
+# San7WPK.exe strings: VA<TAB>English (tools/exestr.py; "-" = keep the original)
+73bd30	Copyright(C) 2000,2001 KOEI Co., Ltd.
+73ccf0	Page   %2d/%2d
+73dec0	Arms
+73dec8	Units
+73ded4	Skills 2
+73dedc	Skills 1
+73dee4	Personal
+73deec	Military
+73def4	Status
+73e25c	Diplomacy
+73e5ac	Disaster
+73e5b4	Domestic
+73e974	Child Emperor
+73e97c	Soldier
+73e984	Officer
+73e98c	Envoy
+73e994	Child
+73e99c	Commoner
+73e9a4	New Emperor
+73e9ac	Emperor
+73f1b0	Version
+73f1bc	Close
+73f1c8	-
+73f288	CGraphicManager could not allocate %1d bytes of memory.
+7408a8	CHA +%d
+7408b4	POL +%d
+7408c0	INT +%d
+7408cc	WAR +%d
+741070	Friendship\nwith %s
+742320	Endless loop
+74232c	Out of memory (stringmessagebuffer)
+742350	Out of memory (stackbuffer)
+74236c	Out of memory.
+742380	Cannot open the message file.
+743a04	: alliance, %d months left
+743ac8	Victory
+743ad0	Defeat
+743ad8	%s army
+743c98	A battle is in progress.\n\n
+74401c	%s: spy report, %d months left.
+744238	%d, Month %2d
+744bfc	%d
+744c08	Could not open the chronicle file.
+744c1c	%3d          
+744c28	%3d, Month %2d 
+744c44	%s Chronicle\n\n
+74525c	Guard
+7454e0	Child
+745578	Farmer
+745610	Angler
+7456a8	Merchant
+745740	Shopkeeper
+745bfc	Please set the display to 800x600 or higher.
+745c28	Please set the display colors to High Color.
+745d58	Yes
+745d5c	No
+745d60	OK
+745d68	Cancel
+745d70	Close
+745dcc	%s failed.
+745dd8	Officer message manager init failed.
+745df4	Allocating officer message memory
+745e0c	Initializing message manager
+745e1c	Allocating message memory
+745e30	Initializing sound
+745e3c	No sound in this environment,\nbut the game can still be played.
+745e64	No CD, or the CD drive failed to initialize:\nno background music.
+745e98	Initializing graphics manager
+745eac	Startup check
+745eb8	Files needed to start are missing.
+745f90	Unexpected error. Code: %ld
+745fac	Could not register the file update.
+745fc4	Tried to set a display mode that does not exist.
+745fe8	Could not change the display mode.
+745ffc	An invalid check was made.
+746014	The computer must be restarted.
+74607c	 256 colors
+746084	  16 colors
+74608c	-
+74609c	-
+7460ac	\r\n\r\nAvailable display modes
+7460f0	\r\nMemory: %ldM\r\n
+746178	Unknown
+7461ac	\r\nplease send the warranty card and this file to our support department.\r\n
+7461d8	\r\nIf there is a problem with the product,
+7461ec	\r\n\r\nThis file helps us with support.
+746218	Thank you for purchasing Romance of the Three Kingdoms VII with Power Up Kit.
+74623c	\r\nDisplay colors: High Color\r\n
+746258	\r\nDisplay colors: True Color (24bit)\r\n
+74627c	\r\nDisplay colors: True Color (32bit)\r\n
+7462a0	\r\nScreen size: %s
+7462b0	1024x768
+7462bc	800x600
+7462c8	\r\n\r\nDisplay mode: %s
+7462dc	Full screen
+7462e4	Window
+7466f8	Choose your officers again (up to %d).
+74671c	Choose the officers the computer will play.
+746738	Let the computer play all officers\nand watch the outcome?
+74675c	Change who plays which officer
+746774	Stop
+74677c	Computer plays all
+746790	Computer plays chosen
+7467a4	Add player officer
+7468d8	Officer buffer setup error
+7468ec	Province buffer setup error
+746900	Emperor buffer setup error
+746914	Item buffer setup error
+746928	Ruler buffer setup error
+74693c	General buffer setup error
+746950	City buffer setup error
+746964	Rank buffer setup error
+746978	Battlefield buffer setup error
+746d1c	Peace has come to all of China.
+746da4	%s's %s
+746dac	%s's %s and %s
+746db8	%s and %s's %s
+747420	Romance of the Three Kingdoms VII with Power Up Kit
+74787c	Unit
+747d5c	WAR
+747d64	INT
+747d6c	POL
+747d74	CHA
+747d7c	Spy
+747d84	Invent
+747d8c	Breed
+747d94	Trade
+747d9c	Return Fire
+747da4	Counter
+747dac	Recover
+747db4	Scout
+747dbc	Peerless
+747dc4	Charge
+747dcc	Duel
+747dd4	Dash
+747ddc	Repair
+747de4	Navy
+747dec	Fire Arrow
+747df4	Volley
+747dfc	Riot
+747e04	Insight
+747e0c	Rumor
+747e14	Astronomy
+747e1c	Flood
+747e24	Rally
+747e2c	Jeer
+747e34	Sap
+747e3c	Genius
+747e44	Stigma
+747e4c	Action
+747e54	Train
+747e5c	Medicine
+747e64	Oracle
+747e6c	Judge
+747e74	Wealthy
+74a32c	Sound init failed.
+74a340	Sound creation failed.
+74a550	All cities
+74a55c	Port cities
+74a568	-
+74bd54	Diao Chan
+74db64	City
+74db6c	Name
+74db74	No.
+74dba0	Random
+74dba8	Amoral
+74dbb4	Fame-minded
+74dbc0	Ability-minded
+74dbcc	Greedy
+74dbd4	Plotter
+74dbdc	Military
+74dbe4	Balanced, aggressive
+74dbf0	Balanced
+74dbf8	Domestic
+74dc00	Indifferent
+74dc0c	None
+74dc10	1st Class
+74dc18	2nd Class
+74dc20	3rd Class
+74dc28	4th Class
+74dc30	5th Class
+74dc38	Very ill
+74dc40	Ill
+74dc48	Good
+74dc50	Viceroy
+74dc58	Valor
+74dc60	Diplomacy
+74dc68	Affairs
+74dc70	Tactics
+74dc78	Average
+74dc80	All-round
+74dc88	Tactician
+74dc90	General
+74dc98	Charismatic
+74dca0	Statesman
+74dca8	Scholar
+74dcb0	Warrior
+74dcb8	Dead
+74dcc0	Standby
+74dcc8	Undiscovered
+74dcd0	Ronin
+74dcd8	Officer
+74dce0	Tactician
+74dce8	Prefect
+74dcf0	Ruler
+74dcf8	Historical
+74dd00	Edited
+74dd08	Algorithm 20
+74dd10	Algorithm 19
+74dd18	Algorithm 18
+74dd20	Algorithm 17
+74dd28	Algorithm 16
+74dd30	Algorithm 15
+74dd38	Algorithm 14
+74dd40	Algorithm 13
+74dd48	Algorithm 12
+74dd50	Algorithm 11
+74dd58	Algorithm 10
+74dd60	Algorithm 09
+74dd68	Algorithm 08
+74dd70	Algorithm 07
+74dd78	Algorithm 06
+74dd80	Algorithm 05
+74dd88	Algorithm 04
+74dd90	Algorithm 03
+74dd98	Algorithm 02
+74dda0	Algorithm 01
+74dda8	Title No.
+74ddb4	Poetry wins
+74ddc4	Tournament wins
+74ddd4	Tigers slain
+74dde0	Duels drawn
+74ddec	Duels lost
+74ddf8	Duels won
+74de04	Enemies captured
+74de10	Times captured
+74de1c	Battles lost
+74de28	Battles won
+74de34	Campaigns
+74de40	Action recovery
+74de4c	Dislike period
+74de58	Money
+74de60	Surname
+74de64	Tiger
+74de68	Disliked officer
+74de74	Fame
+74de7c	Title
+74de84	Duel skill
+74de90	Last command
+74de9c	Bond
+74dea4	Alliance
+74deac	Comrades
+74deb4	Character
+74dec0	Strategy type
+74decc	Elephants
+74ded4	Crossbow
+74dedc	Heavy Cavalry
+74dee4	Cavalry
+74deec	Rattan Armor
+74def4	Infantry
+74defc	Tower Ship
+74df04	Assault Ship
+74df0c	Wooden Beast
+74df14	Elephant
+74df18	Fire Cannon
+74df20	Catapult
+74df28	Siege Tower
+74df30	Repeating Crossbow
+74df38	Crossbow
+74df3c	Iron Armor
+74df44	Barding
+74df4c	Horse
+74df54	Rattan Armor
+74df5c	Bow
+74df60	Data
+74df68	Items
+74df70	Max Troops
+74df7c	Biography 2
+74df84	Biography 1
+74df8c	Win over
+74df94	March
+74df9c	Ambush
+74dfa4	Subordinates
+74dfac	Strategy
+74dfb4	Reward
+74dfbc	Treason
+74dfc4	Lifespan
+74dfcc	Growth
+74dfd4	Health
+74dfdc	Sex
+74dfec	Courage
+74dff4	Calm
+74dffc	Ambition
+74e004	Honor
+74e00c	Next officer
+74e018	Player
+74e020	Won-over force
+74e02c	Ambush force
+74e038	Force
+74e040	Location
+74e048	Win-over period
+74e054	Ambush period
+74e060	Affinity
+74e068	Parents
+74e074	Bloodline No.
+74e080	Skill flags
+74e08c	Unit flags
+74e098	Unit type
+74e0a0	Drill
+74e0a8	Troops
+74e0b0	Fame
+74e0b8	Deeds
+74e0c0	Wages
+74e0c8	Class
+74e0d0	General Rank
+74e0d8	AP
+74e0e0	Loyalty
+74e0e8	CHA XP
+74e0f4	POL XP
+74e100	INT XP
+74e10c	WAR XP
+74e118	Age
+74e120	Service
+74e128	Birth year
+74e134	Debut year
+74e140	Status
+74e148	Portrait
+74e154	Reading 1
+74e15c	Style
+74e160	Name
+74e168	Officer ID
+74e178	Not set
+74e1a4	%s General %s
+74e1b8	Not done
+74e1bc	Done
+74e1cc	%s General
+74e1d8	The data may be damaged.\nIf the problem persists after reinstalling,\nplease contact our customer support.
+74e244	Out of memory.
+74e258	This save data cannot be used.
+74e270	Cannot open the file "%s".
+74e2f4	Saved.
+74e36c	Cannot create the file "%s".
+74e400	%d, Month %d
+74e40c	Sacred Beast
+74e414	Imperial Seal
+74e41c	Treatise
+74e424	History
+74e42c	Classic
+74e434	War Manual
+74e43c	Mystic Book
+74e444	Medical Book
+74e44c	Map
+74e454	Weapon
+74e45c	Steed
+74e464	Buy price
+74e46c	Sell price
+74e474	Trade
+74e47c	Price
+74e484	Next item
+74e490	Effect
+74e498	Picture
+74e4a0	Type
+74e4a8	Name
+74e4d8	Civil officer
+74e4e4	%s %d votes
+74e4ec	Info
+74e4f4	%s,\nwill you become %s's heir?
+74e510	Yue
+74e514	Wu
+74e518	Cai
+74e51c	Tang
+74e520	Man
+74e524	Ba
+74e528	Shu
+74e52c	Han
+74e530	Liang
+74e534	Qin
+74e538	Zhou
+74e53c	Han
+74e540	Chen
+74e544	Song
+74e548	Zheng
+74e54c	Wei
+74e550	Chu
+74e554	Jin
+74e558	Lu
+74e55c	Zhao
+74e560	Wei
+74e564	Qi
+74e568	Yan
+74e56c	Liao
+74e570	Hostility
+74e578	Hostile force
+74e584	Target force
+74e590	Flag No.
+74e59c	Flag
+74e5a4	Adjacent cities
+74e5b0	Joint defenses
+74e5c0	Joint pledges
+74e5d0	Treaties broken
+74e5e0	Treaties made
+74e5f0	Court support
+74e5fc	Production
+74e604	Strategic target
+74e610	Strategic policy
+74e61c	Military power
+74e624	Adjacent
+74e62c	Alliance term
+74e638	Friendship
+74e640	Emperor
+74e648	Base
+74e650	Joint term
+74e65c	Algorithm
+74e664	Target
+74e66c	Joint force
+74e678	Court Rank
+74e680	All troops
+74e688	Food
+74e690	Gold
+74e694	Force name
+74e69c	Ruler name
+74e72c	Cancel saving
+74e8f8	Peerless Hero
+74e904	Poet Sage
+74e90c	War God %s
+74e914	Poet Immortal
+74e91c	Demon King %s
+74e928	Sower of Discord
+74e930	Beast Envoy
+74e93c	Hypocrite
+74e944	Reaper %s
+74e94c	Ever-Victorious %s
+74e958	Divine Spear %s
+74e964	Tiger Slayer %s
+74e970	Message No.
+74e9a0	Invalid name
+74e9ac	Ordinary name.
+74e9bc	The name contains invalid characters.
+74e9dc	The name cannot use half-width characters.
+74e9f8	Names may only use Chinese characters.
+74ea10	The force is now called "%s".
+74ea28	Choose a title,\nup to %d full-width characters.
+74ea48	Title canceled.
+74ea58	The title is now "%s".
+74ea70	Yellow Crane Tower
+74ea78	Qiantang River
+74ea80	-
+74ea88	Ganlu Temple
+74ea90	Mount Lu
+74ea98	Guilin
+74eaa0	Yuquan Temple
+74eaa8	-
+74eab0	Longzhong
+74eab8	Tan Stream
+74eac0	Mount Song
+74eac8	Stone Forest
+74ead0	Baidi Castle
+74ead8	Three Gorges
+74eae0	Dujiangyan
+74eae8	Mount Zhongnan
+74eaf0	Shu Plank Road
+74eaf8	Sanmen Gorge
+74eb00	Mount Huang
+74eb08	Xima Terrace
+74eb10	Langya Terrace
+74eb18	Congtai of Handan
+74eb24	Lake Dongting
+74eb2c	-
+74eb34	Tomb of the First Emperor
+74eb40	White Horse Temple
+74eb48	Temple of Confucius
+74eb50	Mount Tai
+74eb58	Peach Garden
+74eb60	Great Wall
+74eb6c	Picture No.
+74eb78	Description
+74eba4	No.
+74ec18	-
+74ec28	-
+74ec38	-
+74ec44	-
+74ec50	-
+74ec58	-
+74ec60	-
+74ec64	W
+74ec68	S
+74ec6c	E
+74ec70	N
+74ec74	-
+74ec78	-
+74ec7c	-
+74ec80	-
+74ec84	-
+74ec88	-
+74ec8c	-
+74ec90	-
+74ec94	-
+74ec98	-
+74ec9c	-
+74eca0	-
+74eca4	-
+74eca8	-
+74ecac	-
+74ecb0	-
+74ecb4	F
+74ecb8	M
+74ecbc	-
+74ecc0	-
+74ecc4	%d months
+74ed04	Overwrite the file?
+74ef7c	%3d, Month %02d
+74efa8	Unusable
+74f030	Romance of the Three Kingdoms VII with Power Up Kit
+74f0e8	The scenario number differs.
+74f104	Unused
+74f10c	This save data cannot be used.
+74f128	The data may be damaged.\nIf the problem persists after reinstalling,\nplease contact our customer support.
+74f17c	This scenario data cannot be used:\nfile %s.
+74f198	Cannot open the file [%s].
+74f47c	near %s
+74f490	-
+74f498	Siege of Xiapi
+74f4b0	-
+74f4b8	Battle of Dingtao
+74f4d0	-
+74f4d8	Battle of Puyang
+74f4f0	-
+74f4f8	Siege of Chang'an
+74f510	-
+74f518	Battle of Hulao Pass
+74f530	Mount Dingjun
+74f538	Battle of Mount Dingjun
+74f550	-
+74f558	Siege of Yizhou
+74f570	-
+74f578	Pacification of Jingnan
+74f590	Bowang Slope
+74f598	Battle of Bowang
+74f5b0	-
+74f5b8	Relief of Xuzhou
+74f5d0	-
+74f5d8	Battle of Yiling
+74f5f0	-
+74f5f8	Struggle for Jingzhou
+74f610	-
+74f618	Battle of Ruxu
+74f630	Battle of Chibi
+74f648	Niuzhu
+74f650	Siege of Niuzhu
+74f668	Jingzhou
+74f670	Battle of Jingzhou
+74f688	-
+74f690	Battle of Hanzhong
+74f6a8	-
+74f6b0	Battle of Changban
+74f6c8	-
+74f6d0	Battle of Guandu
+74f6e8	-
+74f6f0	Battle of Baima
+74f720	Event
+74f728	Month
+74f72c	Year
+74f730	Date
+74f998	0->%5d
+74f9a0	Privilege
+74f9d4	Producing cities
+74f9e4	Skills
+74f9ec	Product
+74f9f4	Tech
+74fa38	This scenario data cannot be used.\n%s
+74fa50	Cannot open the file %s.
+74fa64	Nitrate
+74fa6c	Sulfur
+74fa74	Rattan
+74fa7c	Leather
+74fa84	Horses
+74fa88	Lumber
+74fa90	Ore
+74fa98	Plank road
+74faa0	Sea
+74faa8	River
+74fab0	Mountain
+74fab8	Normal
+74fac0	Academy city
+74facc	Ranch city
+74fad8	Metropolis
+74fae0	Ordinary city
+74faec	Military
+74faf4	Defense
+74fafc	Civil
+74fb04	Cut
+74fb0c	Link
+74fb14	Attack
+74fb1c	Food forecast
+74fb2c	Gold forecast
+74fb38	Spy period
+74fb44	Trust
+74fb50	Province
+74fb54	Distance
+74fb5c	Group
+74fb64	Resident merchant
+74fb70	Plague
+74fb78	Locusts
+74fb80	Blizzard
+74fb88	Bounty
+74fb90	Typhoon
+74fb98	Flood
+74fba0	Adjacent cities
+74fbac	Next city
+74fbb8	Link start
+74fbc4	Player location
+74fbd0	Player force
+74fbdc	Flag 2
+74fbe4	Flag 1
+74fbec	Delegate
+74fbf4	Sites
+74fc00	Features
+74fc08	Reserves
+74fc10	Adjacent flag
+74fc1c	Adjacency type
+74fc28	Defense
+74fc30	Safety
+74fc38	Max Commerce
+74fc44	Commerce
+74fc4c	Max Land
+74fc58	Land
+74fc60	Population
+74fc68	Flag No.
+74fc74	Mid-map coords
+74fc80	Coords
+74fc88	Reading 4
+74fd48	Officer not set
+74fd78	Not enough memory.
+74fe28	Thunder
+74fe30	Lightning Slash
+74fe38	Vacuum Slash
+74fe40	Flying Slash
+74fe48	Eagle Slash
+74fe50	Swallow Slash
+74fe58	Mighty Slash
+74fe60	Steel Slash
+74fe68	Thrust
+74fe70	Straight Slash
+74fe78	Cross Slash
+74fe80	Back Cross Slash
+74fe8c	Mountain Splitter
+74fe98	Side Thrust
+74fea0	Low Thrust
+74fea8	Chain Thrust
+74feb0	Off guard
+74feb8	War Cry
+74fec0	Waist Cut
+74fec8	Downward Cleave
+74fed0	Killing Thrust
+74fed8	Focus
+74fee0	Roar
+74fee8	Shout
+74fef0	Dodge
+74fef8	Claw
+74fefc	Ram
+74ff04	Fang
+74ff08	Cautious
+74ff14	Defensive
+74ff20	Normal
+74ff2c	Reckless
+74ff38	Cunning
+74ff44	Enter %s's duel tactic
+74ff58	%s wins.
+74ff64	The duel ends in a draw.
+750030	Choose %s's tactic
+750804	V
+750808	IV
+75080c	III
+750810	II
+750814	I
+750840	%s/V
+75139c	General
+7513a4	Mole
+7513ac	Skill flags
+7513b8	Unit flags
+7513c4	Reading 2
+754ad4	New officer
+754adc	Enemies captured
+754af0	Skill flags
+754afc	Unit flags
+7553f4	Plot
+755ae4	Reading 5
+755aec	City name
+75769c	* Unknown
+757824	Bond with %s
+757834	%s's Fame
+75889c	Final
+7588a4	Semifinal 2
+7588b4	Semifinal 1
+7588c4	Round 1, match 4
+7588d0	Round 1, match 3
+7588dc	Round 1, match 2
+7588e8	Round 1, match 1
+759010	Emperor Xian
+7593ec	Watch
+7593f4	Skip
+7593fc	Enter
+759474	Not enough entrants:\nthe Tournament is canceled.
+759574	by abdication, becomes
+759580	declares himself
+759588	ascends as
+759590	Petition (costs 100 Influence)
+7595a8	Do not petition
+7595b0	Oppose (costs 100 Influence)
+7595cc	Support (costs 100 Influence)
+759654	Invalid force name.
+759664	Valid force name.
+759674	The force name contains invalid characters.
+759694	The force name cannot use half-width characters.
+7596b0	Use Chinese characters for the force name.
+7596c8	Change
+7598d0	Liu Zhen
+7598d8	Ying Yang
+7598e0	Xu Gan
+7598e8	Ruan Ji
+75995c	Not enough entrants:\nthe Poetry Contest is canceled.
+759a0c	-
+759a10	-
+759a14	-
+759bd4	Southern Dipper
+759bdc	Northern Dipper
+759cc4	Suppress
+759ccc	Persuade (needs %d Food)
+759ce0	You fought with great courage.
+75b468	Could not initialize the application.
+75bdbc	Skill 2
+75bdc4	Skill 1
+75bdcc	Unit 2
+75bdd4	Unit 1
+75bddc	Fire Cannon
+75bde4	Merit
+75bdec	Command
+75bdf4	Hidden troops
+75bdfc	Free
+75be04	Provoke
+75be0c	Snare
+75be14	Confusion
+75be1c	Vigor
+75be24	Mobility
+75be2c	Plot
+75be34	Wounded
+75be3c	Turn order
+75be48	Side
+75be50	Corps
+75bfb8	Move
+75bfc0	Occupy
+75bfc8	Defend
+75bfd0	Attack
+75bfe0	Unit leader
+75bfe8	Adviser
+75bff0	Commander
+75bff8	Support army
+75c000	Relief army
+75c008	Joint army
+75c010	Reinforcements
+75c018	Main army
+75c020	Defender support
+75c030	Defender relief
+75c040	Defender main
+75c050	Attacker joint
+75c060	Attacker reinf.
+75c070	Attacker main
+75c0a4	Orders done
+75c0b0	No
+75c0b8	Delegated
+75c0c0	Yes
+75c0dc	Hold castle
+75c0e4	Surprise attack
+75c0ec	Intercept
+75c0f4	Surround
+75c0fc	Flank left
+75c108	Flank right
+75c114	Frontal assault
+75c160	Riot
+75c168	Conscript
+75c170	Burn food
+75c178	False report
+75c180	Empty castle
+75c188	Feint
+75c190	Tunnel
+75c198	Plunder
+75c1a0	Edict
+75c1a8	Assassinate
+75c1b0	Rush aid
+75c1b8	Discord
+75c1c0	Illusion
+75c1c8	Lightning
+75c1d0	Wind
+75c1d8	Weather
+75c1e0	Sorcery
+75c1e8	Dash
+75c1f0	Chain
+75c1f8	Poison
+75c200	Trap
+75c208	Rockfall
+75c210	Flood
+75c218	Fire
+75c268	No wind
+75c270	NW
+75c278	SW
+75c280	SE
+75c288	NE
+75c290	Snow
+75c294	Storm
+75c29c	Rain
+75c2a0	Cloudy
+75c2a4	Clear
+75c394	No units left to command:\nthe player is defeated.
+75c41c	Defense
+75c8cc	Execute
+75c8d4	Release
+75c8dc	Hire
+75c8e4	Cannot be released.
+75cc6c	%d,000
+75cc74	%d0,000
+75cc94	Camp
+75cc9c	Isle
+75cca0	Fort
+75cca4	Castle
+75cca8	Pass
+75ccac	Bridge
+75ccb0	In castle
+75ccb8	Shallows
+75ccc0	Forest
+75ccc8	Marsh
+75ccd0	Grass
+75ccd8	Plain
+75cce0	Road
+75cce8	Sea
+75ccec	River
+75ccf4	Hill
+75ccf8	Mountain
+75d398	Old man
+75d3a0	Soldier 2
+75d3a8	Soldier 1
+75d8c8	Enter movie No.
+75f5a0	Count
+75f5a8	Siege
+75f5b0	Field
+75f5b8	Upkeep
+75f5c0	Plot
+75fbec	%s withdrew safely.
+75fbfc	Very few
+75fc04	thousand
+75fc08	ten thousand
+75fc0c	About
+76b7e4	Roc
+76b7ec	Phoenix
+76b7f4	Qilin
+76b7fc	Yellow Dragon
+76b8e8	-
+76b900	All retreat
+76b908	All standby
+76b910	All break gate
+76b918	All-out attack
+76b920	Break gate
+76b928	Occupy
+76b930	Orders
+76b938	Imperial Edict
+76b940	Retreat
+76b948	Summon
+76b950	Heal
+76b958	Defect
+76b960	Evade
+76b968	Douse
+76b970	Discord
+76b978	Catapult
+76b980	Arrows
+76b988	Melee
+76c338	Morale
+76c560	People
+76c648	Spy
+76c730	The people of %s
+76c900	-
+76db48	Defender
+76db50	Attacker
+76e20c	Rebellion
+76f358	-
+76f384	-
+76f39c	%s Defense
+7701d8	Messenger
+7702c0	Assassin
+770338	Relief
+770340	Reinforce
+770348	Support
+770350	Joint
+771600	Atk: %8s: %5d -> %5d\nDef: %8s: %5d -> %5d
+771ab8	-
+771ad0	-
+771ae0	%8d/%8d  (%2d days)
+77217c	-
+7729c4	Self
+7729cc	Wealth
+7729d4	Appoint
+7729dc	Personnel
+7729e4	Social
+7729ec	Propose
+7729f4	Win over
+7729fc	Independence
+772a04	Uprising
+772a0c	Rebel
+772a14	Resign
+772a1c	Recommend
+772a24	Explore
+772a2c	Patrol
+772a34	Visit
+772a3c	Gift
+772a44	Letter
+772a4c	Withdraw
+772a54	Donate
+772a5c	Buy
+772a60	Sell
+772a64	Council
+772a6c	Dismiss
+772a74	Grant
+772a7c	Confiscate
+772a84	Transport
+772a8c	Wander
+772a94	Summon
+772a9c	Court
+772aa4	Break treaty
+772aac	Annex
+772ab4	Search
+772abc	Destroy
+772ac4	Rumor
+772acc	Buy
+772ad4	Sell
+772adc	Regroup
+772ae4	Fortify
+772aec	Cultivate
+772b68	Your status does not allow this.
+772b80	* Cannot carry out %s.
+772d7c	%s  [AP %3d/%3d]
+772e70	Player strategy
+772e7c	Ronin strategy
+772e8c	Officer strategy
+772e9c	Prefect strategy
+772eac	Tactician strategy
+772ebc	Ruler strategy
+772ecc	Force strategy
+772ed8	Game control
+77301c	Accept %s's proposal: %s?
+773030	Allow %s's request?
+773048	Refused %s.
+773104	Accept %s's offer of service?
+774aa0	* No affiliation.
+774d38	The target force does not exist.
+7754d0	No ability to train.
+776084	Choose the city to send reinforcements to.
+776234	* Invalid city.
+7777a4	Artisan
+777874	Garrison
+778434	* Unknown (Court)
+7784c4	Return rank
+77854c	Ask for Food
+7785d4	Ask for Reserves
+77865c	Ask for an item
+7786e4	Ask for wages
+77876c	Ask for alliance
+7787f4	Ask for Gold
+778e18	Not a player officer.
+77a910	Serves %s.
+77abbc	and %d others
+77ada0	Rebels against %s.
+77b06c	Resigns.
+77b4d0	Bond with %8s  %3s
+77b804	* Visit (unknown)
+77b9bc	First meeting
+77ba44	Visit sites
+77bad4	Longer life
+77bb5c	A patron's aid
+77bbe4	Ask for treatment
+77bc6c	Sick visit
+77bcf4	Discuss the heir
+77bd7c	Slander
+77be04	Reveal a pact
+77be8c	Voice discontent
+77c014	Foretell a death
+77c0a4	Hunt
+77c12c	Introduce a friend
+77c234	Gossip
+77c2bc	Judge people
+77d0f4	Official
+77d1ec	* Patrol (unknown)
+77da88	%s's Trust %d
+77e1c0	The teacher's ability is too low.
+77e1d8	Already studied this month.
+77e4f0	Not a valid city.
+77e9a0	\n%-8s%7d->%7d
+781c2c	Reset the edited contents?
+7832fc	* Unknown (Main)
+783ce4	* Unknown (Personal)
+783da8	Smithy
+783e2c	Grant arms (*hidden event)
+783ec4	Grant gold (*hidden event)
+783f5c	Grant beast (*hidden event)
+783f74	Before you stands\nwhat seems to be %s.\nWhat will you do?
+783f98	Leave it
+783fa0	Take it
+783fa8	Just take it
+783fb4	Buy for %d (you have %d)
+783fcc	%s decided to return\nto their city.
+783fe8	Meet the smith?
+783ff8	I see...
+784004	The robbery failed.
+784010	The robbery succeeded.
+78401c	Refused.
+784028	Obtained %s.
+7846cc	Adjust info
+7846d8	Adjust messages
+7846e4	Choose scenario
+7846f0	Scenario 1
+7846f8	Scenario
+784700	Scenario 3
+784708	Scenario 4
+784710	Scenario 5
+784718	Scenario 6
+784720	Scenario 7
+784728	Scenario PKPK
+784738	Scenario PK1
+784744	Scenario PK2
+784750	Scenario PK3
+78475c	Scenario PK4
+784768	Scenario PK5
+784774	Short
+784778	Unlimited
+7849a4	Choose your officers (up to 8)
+7849c4	Choose your officer.
+7849d8	%s: is this OK?
+7851fc	Values under 40 count as 40,\n100 counts as 99
+78624c	S%d %d, Month %d %s
+78625c	%3d  %3d  %s
+7863c8	Could not load scenario %d.
+786594	S%d %3d, Month %2d %s
+7865a8	PKS%d %3d, Month %2d %s
+786c4c	%s  %s  Status: %s  At: %s
+786c68	%s  %s  Status: %s  At: %s
+786c84	S%d  %3d, Month %2d  %s
+786c98	PKS%d  %3d, Month %2d  %s
+786cb0	Update the data?
+786cc4	Cancel registering the new officer?
+786e98	%s, the officer to delete, has %d children.\nRemove their parent links first,\nthen delete the officer?
+787184	An officer named %s already exists.
+7871a4	Registered officers
+7871b0	Historical officers
+7871bc	Valid name.
+7871cc	Use Chinese characters for the name.
+7871e0	Invalid officer given name: %s ( %d bytes).\n
+787200	Invalid officer surname: %s ( %d bytes).\n
+787220	This officer is set as someone's parent, so the birth year cannot change.
+787260	This officer has parents set,\nso the birth year cannot change. Parents: %s
+7872a8	Change the registered officer's data?
+787ba0	Change the bloodline settings?
+787bb4	Clear the bloodline settings?
+787d8c	Birth years must differ by 16 years or more.
+787da8	Already has 5 children.
+787dbc	Not a valid choice.
+787f28	Remove parent link
+787f38	Set parent link
+787f48	New officers without parents
+787f60	Show parent links
+788860	Cancel registering the new item?
+788cb4	Invalid item name: %s ( %d bytes).\n
+788cd4	An item of the same name exists in %s.
+788cec	Registered items
+788cf8	Historical items
+788d04	Valid name.
+788d14	Names may only use Chinese characters.
+788d2c	Valid description.
+788d3c	Descriptions may only use Chinese characters.
+788d54	Update the registered item data?
+789478	Cancel the changes to the historical officer?
+789af0	Update the historical officer data?
+78a79c	* This officer is set as someone's parent, so the birth year cannot change.
+78a7d4	* This officer has parents set, so the birth year cannot change.\n Parents: %s
+78a814	An officer of the same name exists in %s.
+78a82c	The name contains invalid characters.
+78a848	The name cannot use half-width characters.
+78a860	Invalid officer given name: %s ( %d bytes).\n
+78a880	Invalid officer surname: %s ( %d bytes).\n
+78a8a0	Update the registered officer data?
+78aeb0	Tribute envoy
+78aebc	Yang Hu and Lu Kang: Yang Hu sends medicine
+78aed8	Yang Hu and Lu Kang: Lu Kang sends wine
+78aef4	Yang Hu and Lu Kang: the hunt
+78af04	Fledgling Phoenix, no county clerk
+78af14	The Five Tiger Generals
+78af20	Not the Wu Meng of old
+78af2c	Zuo Ci visits the hero
+78af3c	Xu Shu arrives
+78af48	Dian Wei chases a tiger
+78af58	The five Ma brothers
+78af6c	The Nine-Rank System
+78af78	Farm colonies: completed
+78af88	Farm colonies: begun
+78af98	Liu Bei warns about Ma Su
+78afb4	Gan Ning flees to Wu
+78afc4	Heroes over warm wine
+78afd4	Sun Ce trades the Seal for troops
+78afe8	Bronze Sparrow Terrace: archery contest
+78aff8	Bronze Sparrow Terrace: completed
+78b00c	Bronze Sparrow Terrace: construction begins
+78b024	Bronze Sparrow Terrace: the bronze bird
+78b034	The hunt at Xutian
+78b040	Lu Meng and Jiang Qin study
+78b054	Yi Ji on the horse Dilu
+78b064	Lament of the idle thighs
+78b070	Not the equal of the Beard
+78b07c	Three visits: Kongming joins
+78b090	Three visits: Liu Bei meets Zhuge Jun
+78b0a8	Three visits: at the thatched hut
+78b0c0	Chain plot: Lu Bu kills Dong Zhuo
+78b0d4	Chain plot: Diao Chan divides Dong and Lu
+78b0ec	Chain plot: Diao Chan charms Dong Zhuo
+78b100	Chain plot: Diao Chan charms Lu Bu
+78bab8	New force %d
+78bf58	--- yrs
+78bf60	%3d yrs
+78bf68	Scenario %03d (%03d)
+78bf7c	PK scenario %1d (%03d)
+78c1c0	Valid biography.
+78c1d0	Use Chinese characters in the biography.
+78c31c	All officers
+7fd984	Text files (*.txt)|*.txt||
+8e1ec4	%s (born %d)

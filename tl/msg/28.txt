@@ -1,0 +1,222 @@
+@28.0
+{05}{05}{04}{02}Gd{04}=0{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=1{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=2{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=3{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=4{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=5{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=6{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=7{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=8{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=9{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=10{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=11{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=12{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=13{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=14{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=15{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=16{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=17{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=18{J28001}{05}{05}{05}{05}{05}{04}{02}Gd{04}=19{J28001}{05}{05}{05}In %d, Month %d, {02})e unified all of China.{05}{05}{05}
+
+@28.1
+{05}{05}{04}{02}){f1}In %d, Month %d, {02})f, {02}Ge of {02})e, unified all of China.{05}{05}{05}In %d, Month %d, {02}Ge {02})e unified all of China.{05}{05}{05}
+
+@28.2
+Congratulations, Your Majesty, on completing the great task of uniting the realm.{05}{05}{05}
+
+@28.3
+{05}{05}{04}{02}{01}{f6}Thank you all for your efforts.{05}{05}{05}Yes. Thank you all for your efforts.{05}{05}{05}
+
+@28.4
+Not at all. In truth, this is the fruit of your virtue, {C11}.{05}{05}{05}
+
+@28.5
+Just so. Listen to the voices outside. Beyond the palace walls, the multitudes who support you, {C11}, are cheering with joy.{05}{05}{05}
+
+@28.6
+Ah, I hear them too. It is the sound of an old age departing and a new life arriving.{05}{05}{05}
+
+@28.7
+Indeed. We are greatly honored to serve Your Majesty.{05}{05}{05}
+
+@28.8
+As founder of a new dynasty, I swear I will strive to be a good emperor. You too must give me your full support.{05}{05}{05}
+
+@28.9
+{05}{05}{04}{02}{02}{f2}Congratulations, King {02})f, on uniting the realm.{05}{05}{05}Congratulations, Duke {02})f, on uniting the realm.{05}{05}{05}
+
+@28.10
+Yes. The long years of war are finally over.{05}{05}{05}
+
+@28.11
+The people too joyfully welcome this day, singing the praises of {C28012}.{05}{05}{05}{C0}
+
+@28.12
+{05}{05}{04}{02}{02}{f2}{02})f the King{05}{05}{05}{02})f the Duke{05}{05}{05}
+
+@28.13
+At last you are {C28012}, and the realm is united under you... At last I have found a wise lord...{05}{05}{05}
+
+@28.14
+Your achievements are truly unmatched in history. We hope you will heed the people's wishes and take the throne.{05}{05}{05}
+
+@28.15
+No. I already stand below one man and above all others. What more could I want...{05}{05}{05}
+
+@28.16
+{05}{05}{04}{02}{01}{f4}{02}{01}f united the realm and took real power at court, governing with trusted aides. Under Chancellor {02}{01}f, the court regained its old glory.{05}{05}{05}{02}{01}f united the realm and was named Chancellor by the court. Under the Chancellor's rule, the court regained its old prestige.{05}{05}{05}
+
+@28.17
+The long years of war brought ruin and untold suffering to the people. Let us never allow such a nightmare to happen again.{05}{05}{05}
+
+@28.18
+Chancellor, if we trace the cause back to before the Yellow Turban Rebellion: the Ten Attendants who ruled the court ignored the good of the state, lined their own pockets and wrecked the government. That was the cause.{05}{05}{05}
+
+@28.19
+Indeed. As the old saying goes, the realm does not fall into chaos by itself; it is the corruption of officials that causes it.{05}{05}{05}
+
+@28.20
+Just so. We must think first of the people, serve His Majesty with our lives, restore the good name of the Han and govern the state well. So I ask you all to keep up your good work. I am counting on you.{05}{05}{05}
+
+@28.22
+Tactician {02}{02}f left without a single word for {02}{01}f.{05}{05}{05}
+
+@28.23
+{C11}, is this right? At least see {C32} once!{05}{05}{05}
+
+@28.24
+Let it be... Seeing {C32} would only add to the sorrow.{05}{05}{05}
+
+@28.25
+Your mind is made up?{05}{05}{05}
+
+@28.26
+I no longer wish to be tangled in the strife of the world. From now on I will live apart from it and devote myself to self-cultivation.{05}{05}{05}
+
+@28.27
+Do you mean to become an immortal?{05}{05}{05}
+
+@28.28
+An immortal...? That does not sound so bad. Well, farewell. Give my regards to {C32}.{05}{05}{05}
+
+@28.29
+Without Tactician {02}{02}f, {02}{01}f could never have united the realm. All saw these deeds, and yielding to everyone's wishes, {02}{02}f accepted the post of Chancellor.{05}{05}{05}
+
+@28.30
+I am deeply humbled to receive the post of Chancellor. Though I, {02}{01}f, am of little talent, I will give my all and not fail your trust. My policy is to value propriety and honor the loyal and good; to serve His Majesty with steadfast loyalty and keep to a vassal's duty; to avoid repeating the mistakes that ruined the Han; and to build the nation's prosperity with high and low united as one.{05}{05}{05}
+
+@28.32
+Without Tactician {02}{02}f, {02}{01}f could never have united the realm. In reward, {02}{02}f was made Grand Commandant, first of the Three Excellencies.{05}{05}{05}
+
+@28.33
+Congratulations on becoming Grand Commandant.{05}{05}{05}
+
+@28.34
+Yes. This too I owe to all of you.{05}{05}{05}
+
+@28.35
+Not at all. Uniting the realm was a great work achieved by {C32} and you together, {C11}. No one but you could be Grand Commandant.{05}{05}{05}
+
+@28.36
+From now on, let the Three Excellencies join forces in support of {C32}!{05}{05}{05}
+
+@28.37
+Yes. This is only the beginning. Harder tasks lie ahead.{05}{05}{05}
+
+@28.38
+{02}{01}f founded a new government and rewarded merit, naming {02}{02}f, whose deeds were outstanding, Grand Marshal in command of all the armies. Grand Marshal {02}{02}f gathered all the officers and men before the palace and addressed them from a platform.{05}{05}{05}
+
+@28.39
+We have united the realm, and every enemy has been destroyed. But we must not grow careless, for at any time outlaws like the Yellow Turbans may rise again. Comrades, let us stand together and protect His Majesty! The tragedies of the past must never be repeated. Together, let us keep the realm at peace!{05}{05}{05}
+
+@28.40
+Yes, sir! Long live Lord {02}{01}f!{05}{05}{05}
+
+@28.41
+Long live Lord {02}{01}f!{05}{05}{05}
+
+@28.42
+{02}{01}f founded a new government and rewarded merit, naming {02}{02}f, whose deeds were outstanding, Minister of the Masses, one of the Three Excellencies.{05}{05}{05}
+
+@28.43
+I never dreamed I would hold so high an office.{05}{05}{05}
+
+@28.44
+You are too modest. Of all the founding vassals, your merit is the greatest, {C11}. I do not think the post of Minister of the Masses does justice to your great deeds.{05}{05}{05}
+
+@28.45
+Wh-why, what are you saying? I am more than content. I would never dream of reaching higher.{05}{05}{05}
+
+@28.46
+Forgive me. I meant nothing by it.{05}{05}{05}
+
+@28.47
+One who cares too much about rank cannot give his all to the work. Whatever post you hold, give it your utmost. That is the true loyalty of an official.{05}{05}{05}
+
+@28.48
+Thank you for the lesson. I underestimated you!{05}{05}{05}
+
+@28.49
+News that {02}{01}f has united the realm has reached Prefect {02}{02}f, who guards {02}=e!{05}{05}{05}
+
+@28.50
+Congratulations on Lord {02}{01}f's victory.{05}{05}{05}
+
+@28.51
+Yes. Thank you all for your efforts.{05}{05}{05}
+
+@28.52
+Not at all, not at all. We owe the life we have today to Lord {02}{01}f.{05}{05}{05}
+
+@28.53
+From now on the realm will be at peace, and there will be no more war.{05}{05}{05}
+
+@28.54
+Yes. Now farmers can return to their fields and merchants to their markets, and this ravaged land will thrive as before. I believe this will console those who died in the wars. It is also my own wish.{05}{05}{05}
+
+@28.55
+Yet though {02}{01}f had united China, foreign raids had not ceased. Above all, the Xiongnu nomads of the north often crossed the Great Wall to raid Bingzhou and Yongzhou. Furious, {02}{01}f ordered the brave {02}{02}f to lead an army north.{05}{05}{05}
+
+@28.56
+This northern campaign will be a great battle. I can hardly wait.{05}{05}{05}
+
+@28.57
+{02}{01}f, do not be careless. The Xiongnu have long been our most dangerous foe... Their Great Khan above all is a mighty warrior and a cunning schemer. This will not be an easy fight.{05}{05}{05}
+
+@28.58
+You may be right, but our army has united all of China. We need not fear the likes of the Xiongnu. Watch -- I will make them regret invading our land.{05}{05}{05}
+
+@28.59
+Well said! With such spirit, we are sure to win!{05}{05}{05}
+
+@28.60
+All of China rejoiced in the unification. Famed for literary talent, {02}{01}f had been named a Gentleman drafting official documents, and worked day and night at a brand-new desk. With many plans to handle for the new regime, {02}{01}f was busy indeed.{05}{05}{05}
+
+@28.61
+Quick, present this to His Majesty.{05}{05}{05}
+
+@28.62
+Yes, at once! Lord {02}{01}f, should you not rest a while first? You look very tired.{05}{05}{05}
+
+@28.63
+What are you saying? There is no time to rest! I think this new regime still has many shortcomings... If things go on like this, people like the Yellow Turbans may appear again. So my work must be finished as soon as possible.{05}{05}{05}
+
+@28.64
+So that is what you think... Very well, I will not press you.{05}{05}{05}
+
+@28.65
+News that {02}{01}f had united all of China spread across the land, and people celebrated the coming of peace. {02}{02}f had then been sent to govern a small remote county. Time flew like an arrow, and several years passed in that post.{05}{05}{05}
+
+@28.66
+Hey there, old fellow, how is this year's harvest?{05}{05}{05}
+
+@28.67
+Ah, another fine harvest this year.{05}{05}{05}
+
+@28.68
+Is that so? That is good to hear.{05}{05}{05}
+
+@28.69
+Since you came here as magistrate, sir, you built waterwheels and canals to water the fields, so every year brings a fine harvest. We owe it all to you, sir.{05}{05}{05}
+
+@28.70
+{05}{05}{04}{02}{01}{f6}{06}&{02}{01}{96}{04}>%4I am counting on you.{05}{05}{05}{05}{05}{04}{02}{01}{f6}{06}&{02}{01}{96}{04}{7b}%4I am counting on you.{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}>%4I am counting on you.{05}{05}{05}{05}{05}{04}{02}{01}o{04}>%59I am counting on you.{05}{05}{05}I am counting on you.{05}{05}{05}
+
+@28.71
+Not at all, not at all. This is the fruit of your own hard work in the fields. I only lent a little help. Let us hope next year brings a fine harvest too.{05}{05}{05}
+
+@28.72
+With all of China united, {02}{01}f returned home and lived a quiet life apart from the world, farming in fine weather and reading in the rain.{05}{05}{05}
+
+@28.73
+Ah, another fine day. Working outdoors in weather like this does the heart good. Ah, I never thought I would live such peaceful days. The wars of those years seem like a dream. Spending my life farming like this would not be so bad... No, I cannot end my life like this. I must set a great goal and work hard for it.{05}{05}{05}
+
+@28.74
+Oh? What did you say?{05}{05}{05}
+
+@28.75
+{05}{05}{04}{02}{01}{f6}Nothing, just talking to myself. It will soon be dark. Less talk and more work.{05}{05}{05}Nothing, just talking to myself. It will soon be dark. Less talk and more work.{05}{05}{05}
+

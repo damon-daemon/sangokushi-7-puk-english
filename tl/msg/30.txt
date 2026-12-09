@@ -1,0 +1,711 @@
+@30.0
+A horse red as flame all over, 18 feet tall. Said to run 1000 li (400 km) a day.{05}{05}{05}
+
+@30.1
+Dilu names a horse's facial marking. Such a horse is said to bring harm to its master.{05}{05}{05}
+
+@30.2
+Cao Cao's favorite horse, ridden at the Xutian hunt with Emperor Xian.{05}{05}{05}
+
+@30.3
+Cao Cao's favorite horse. Its name means "No Shadow": it ran too fast to cast one. Ferghana breed.{05}{05}{05}
+
+@30.4
+A famed Central Asian horse, also called "blood-sweating" (its sweat looks like blood).{05}{05}{05}
+
+@30.5
+The precious sword Cao Cao borrowed from Wang Yun to kill Dong Zhuo. Set with seven gems.{05}{05}{05}
+
+@30.6
+Paired with the Qinggang Sword; owned by Cao Cao. Yitian means "piercing the heavens".{05}{05}{05}
+
+@30.7
+Paired with the Yitian Sword; said to cut iron like mud. Zhao Yun took it at Changban.{05}{05}{05}
+
+@30.8
+A halberd with a crescent blade at its tip. Lu Bu's weapon of choice.{05}{05}{05}
+
+@30.9
+Guan Yu's great blade, forged by a smith when he took up arms. Weighs 82 jin.{05}{05}{05}
+
+@30.10
+Zhang Fei's steel spear, forged by a smith when he took up arms. 18 feet long.{05}{05}{05}
+
+@30.11
+Cheng Pu's spear, its point curved like a snake. Used in his fight with Cai Mao.{05}{05}{05}
+
+@30.12
+Liu Bei's paired swords, made by the village smith when he took up arms.{05}{05}{05}
+
+@30.13
+Sun Jian's blade, with which he led the fight against Dong Zhuo. Never left his hand.{05}{05}{05}
+
+@30.14
+Ji Ling's great blade, weighing 50 jin, with three points.{05}{05}{05}
+
+@30.15
+Dian Wei's twin halberds, 80 jin each. Stolen by Hu Che-Er in the war with Zhang Xiu.{05}{05}{05}
+
+@30.16
+Xu Huang's axe, used against such warriors as Xu Chu, Yan Liang and Guan Yu.{05}{05}{05}
+
+@30.17
+Huang Gai's iron whip, in fact a short iron club.{05}{05}{05}
+
+@30.18
+A spear whose head bristles with iron spikes. Used by Sha Moke, king of the Wuling tribes.{05}{05}{05}
+
+@30.19
+Hidden weapon: two iron weights on a cord, thrown. Wang Shuang's weapon.{05}{05}{05}
+
+@30.20
+Hidden weapon: short halberds thrown like knives. Dian Wei's weapon.{05}{05}{05}
+
+@30.21
+Hidden weapon: small throwing knives, used by Lady Zhurong, wife of Meng Huo.{05}{05}{05}
+
+@30.22
+Hidden weapon: a short halberd. In the novel, Taishi Ci used it fighting Sun Ce.{05}{05}{05}
+
+@30.23
+Hidden weapon: a tube hidden in the sleeve that shoots short arrows by spring.{05}{05}{05}
+
+@30.24
+Zhang Song's secret map of Shu's 5 commanderies and 41 counties, given to Liu Bei.{05}{05}{05}
+
+@30.25
+Lu Kai's map of the south, presented to Zhuge Liang on his southern campaign.{05}{05}{05}
+
+@30.26
+A book of the immortals with a hundred cures, found by Yu Ji by a spring at Quyang.{05}{05}{05}
+
+@30.27
+Hua Tuo's own medical compendium, named for the blue bag in which it was kept.{05}{05}{05}
+
+@30.28
+A book of the immortals in three volumes (Heaven, Earth, Man), found by Zuo Ci in a cliff on Mount Emei.{05}{05}{05}
+
+@30.29
+A book of the immortals given to Zhang Jiao by the Old Sage of Nanhua. Tells how to call wind and rain.{05}{05}{05}
+
+@30.30
+The essence of Sun Wu's art of war (Wu, Spring and Autumn era). Survives in Cao Cao's annotated edition.{05}{05}{05}
+
+@30.31
+The war manual Zhuge Liang passed to Jiang Wei before he died. Said to cover orders and formations.{05}{05}{05}
+
+@30.32
+A war manual by Taigong Wang. Some say Zhang Liang received it from an immortal.{05}{05}{05}
+
+@30.33
+Cao Cao's war manual. He burned it himself after Zhang Song mocked it.{05}{05}{05}
+
+@30.34
+Classic: the sayings of Confucius. One of the Four Books, with Mencius, Great Learning and the Mean.{05}{05}{05}
+
+@30.35
+A Taoist classic, said to be by Laozi, founder of Taoism.{05}{05}{05}
+
+@30.36
+The teachings and deeds of the Taoist Zhuangzi. Also called the True Classic of Nanhua.{05}{05}{05}
+
+@30.37
+Classic: a collection of ancient songs and poems, compiler unknown. One of the Five Classics.{05}{05}{05}
+
+@30.38
+Classic: legends and history, mostly Zhou records. One of the Five Classics.{05}{05}{05}
+
+@30.39
+Classic: records on rites from the Qin and Han. One of the Five Classics.{05}{05}{05}
+
+@30.40
+Classic: a Zhou book of divination. One of the Five Classics.{05}{05}{05}
+
+@30.41
+Classic: Zuo Qiuming's commentary on the Spring and Autumn Annals, one of the Five Classics.{05}{05}{05}
+
+@30.42
+History by Sima Qian of the Western Han, from legendary times to Emperor Wu of Han.{05}{05}{05}
+
+@30.43
+History by Ban Gu of the Eastern Han. The official history of the Western Han, 100 volumes.{05}{05}{05}
+
+@30.44
+History: schemes the Warring States strategists put to the lords. Compiled by Liu Xiang of Han.{05}{05}{05}
+
+@30.45
+Treatise by He Yan of Wei, a commentary on the Analects. The oldest one to survive complete.{05}{05}{05}
+
+@30.46
+Treatise by Cao Pi, Emperor Wen of Wei, judging people and politics of all times and places.{05}{05}{05}
+
+@30.47
+Treatise Wei Zhao wrote at Sun He's order, on board games as useless to body and mind.{05}{05}{05}
+
+@30.48
+Treatise by Wang Ji, criticizing the customs of the age while Cao Shuang held power.{05}{05}{05}
+
+@30.49
+Treatise by Wang Chang, arguing that Wei's laws were too harsh and must be reformed.{05}{05}{05}
+
+@30.50
+Treatise by Cao Zhi on Taoist adepts.{05}{05}{05}
+
+@30.51
+Treatise by Kan Ze on the calendar and the seasons. Sun Quan adopted it as Wu's calendar.{05}{05}{05}
+
+@30.52
+Treatise by Yan Jun analyzing the Book of Songs, the Book of Documents and the Three Rites.{05}{05}{05}
+
+@30.53
+Treatise by Qiao Zhou on the gains and harms of war, written in Liu Chan's reign.{05}{05}{05}
+
+@30.54
+The seal the First Emperor made of fine Lantian jade, proof of the imperial throne.{05}{05}{05}
+
+@30.55
+The nine gifts an emperor grants for outstanding merit.{05}{05}{05}
+
+@30.56
+Dug up by Cao Cao after he took Jizhou. Xun You cited a legend of Shun to call it a good omen.{05}{05}{05}
+
+@30.57
+The feather fan Zhuge Liang always carried.{05}{05}{05}
+
+@30.58
+A gilt bronze lamp in the shape of a kneeling palace maid.{05}{05}{05}
+
+@30.59
+A gilt bronze censer shaped like Mount Bo, home of the immortals.{05}{05}{05}
+
+@30.60
+A square jar decorated with dragons.{05}{05}{05}
+
+@30.61
+A lacquered wooden cauldron: clouds in red and silver on black.{05}{05}{05}
+
+@30.62
+A bronze jar inlaid with gold, with birds as a lucky sign.{05}{05}{05}
+
+@30.63
+The jade disc of the tale "returning the jade intact to Zhao".{05}{05}{05}
+
+@30.64
+A bronze lamp in the shape of an ox.{05}{05}{05}
+
+@30.65
+A gilt bronze inkstone set with gems.{05}{05}{05}
+
+@30.66
+A white jade disc carved with two dragons.{05}{05}{05}
+
+@30.67
+A bronze mirror engraved with nobles and sacred beasts.{05}{05}{05}
+
+@30.68
+In the Five Phases, four beasts guard the four quarters; this sacred beast holds the center.{05}{05}{05}
+
+@30.69
+A mythical beast said to appear when a sage rules well.{05}{05}{05}
+
+@30.70
+A mythical bird of good omen, seen when a true Son of Heaven is born.{05}{05}{05}
+
+@30.71
+A mythical bird, the Kun fish transformed. Said to fly 90,000 li in one flight.{05}{05}{05}
+
+@30.72
+Always retreats safely from battle.{05}{05}{05}
+
+@30.73
+Raises charisma to 100.{05}{05}{05}
+
+@30.74
+Can be summoned to the battlefield.{05}{05}{05}
+
+@30.75
+{05}{05}{04}{02}{01}{eb}{J30129}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30079}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30077}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30076}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Not bad at all. Now try this!{05}{05}{05}{01}S{02}{ca}%2Hyaaah...!{05}{05}{05}Take this! Chain Thrust!! How's that?!{05}{05}{05}
+
+@30.76
+{01}S{02}{ca}%3Hyaaah...!{05}{05}{05}Chain Thrust!{05}{05}{05}Hyah, hyah! Hyah!{05}{05}{05}
+
+@30.77
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30078}{05}{05}{05}{01}S{02}{ca}%3Chain Thrust!{05}{05}{05}Hyah, hyah! Hyah!{05}{05}{05}Chain Thrust!{05}{05}{05}
+
+@30.78
+{01}S{02}{ca}%3Chain Thrust!{05}{05}{05}Hyah, hyah! Hyah!{05}{05}{05}Chain Thrust!{05}{05}{05}
+
+@30.79
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30081}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30080}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Not bad at all. Now try this!{05}{05}{05}{01}S{02}{ca}%2Hyah!{05}{05}{05}Hyah! Chain Thrust!{05}{05}{05}
+
+@30.80
+{01}S{02}{ca}%3How about this!{05}{05}{05}Hyah!{05}{05}{05}Hyah! Chain Thrust!{05}{05}{05}
+
+@30.81
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30082}{05}{05}{05}{01}S{02}{ca}%3How about this!{05}{05}{05}Hey, ha!{05}{05}{05}Chain Thrust!{05}{05}{05}
+
+@30.82
+{01}S{02}{ca}%3How about this!{05}{05}{05}Hey, ha!{05}{05}{05}Chain Thrust!{05}{05}{05}
+
+@30.83
+{05}{05}{04}{02}{01}{eb}{J30129}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30087}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30085}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30084}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Fighting the likes of you is a waste of my time!{05}{05}{05}{01}S{02}{ca}%2Hyah, hyah!{05}{05}{05}Take this!{05}{05}{05}
+
+@30.84
+{01}S{02}{ca}%2How's that!{05}{05}{05}Hyah, hyah!{05}{05}{05}
+
+@30.85
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30086}{05}{05}{05}{01}S{02}{ca}%3How about this!{05}{05}{05}Hyah, hyah!{05}{05}{05}Don't underestimate me!{05}{05}{05}
+
+@30.86
+{01}S{02}{ca}%2How about this!{05}{05}{05}Hyah, hyah!{05}{05}{05}
+
+@30.87
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30089}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30088}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Crossing blades with the likes of you is a waste of my time!{05}{05}{05}{01}S{02}{ca}%2Hey! Ha!{05}{05}{05}How about this!{05}{05}{05}
+
+@30.88
+{01}S{02}{ca}%2Hey! Ha!{05}{05}{05}How about this!!{05}{05}{05}
+
+@30.89
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30090}{05}{05}{05}{01}S{02}{ca}%3Come on!{05}{05}{05}Hey! Ha!{05}{05}{05}Don't underestimate me!{05}{05}{05}
+
+@30.90
+{01}S{02}{ca}%2Come on!{05}{05}{05}Hey! Ha!{05}{05}{05}
+
+@30.91
+{05}{05}{04}{02}{01}{eb}{J30129}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30095}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30093}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30092}{05}{05}{05}{01}S{02}{ca}%3Hyah! Hyah! Pay attention!{05}{05}{05}Behold my secret move!{05}{05}{05}Can you dodge this one? Dodge it if you can!{05}{05}{05}
+
+@30.92
+{01}S{02}{ca}%2Hyah, hyah! Fight properly!{05}{05}{05}Behold my secret move!{05}{05}{05}
+
+@30.93
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30094}{05}{05}{05}{01}S{02}{ca}%3How's that!{05}{05}{05}Ha!{05}{05}{05}Don't underestimate me!{05}{05}{05}
+
+@30.94
+{01}S{02}{ca}%2How's that!{05}{05}{05}Ha!{05}{05}{05}
+
+@30.95
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30097}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30096}{05}{05}{05}{01}S{02}{ca}%3Pay attention!{05}{05}{05}Behold my secret move!{05}{05}{05}Can you dodge this one? I doubt it!{05}{05}{05}
+
+@30.96
+{01}S{02}{ca}%2Pay attention!{05}{05}{05}Take this blow!{05}{05}{05}
+
+@30.97
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30098}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30It isn't over until the very end!{05}{05}{05}{01}S{02}{ca}%2Hey! Ha!{05}{05}{05}Don't underestimate me!{05}{05}{05}
+
+@30.98
+{01}S{02}{ca}%2It isn't over until the very end!{05}{05}{05}Hey! Ha!{05}{05}{05}
+
+@30.99
+{05}{05}{04}{02}{01}{eb}{J30129}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30102}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30101}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30100}{05}{05}{05}{01}S{02}{ca}%3Enough talk!{05}{05}{05}Come on, how about this!{05}{05}{05}Hyaaah...! Hyaaah...!{05}{05}{05}
+
+@30.100
+{01}S{02}{ca}%3Enough talk!{05}{05}{05}Come on, how about this!{05}{05}{05}Hyaaah...! Hyaaah...!{05}{05}{05}
+
+@30.101
+{01}S{02}{ca}%3Enough talk!{05}{05}{05}Hyaaah...! How about this!{05}{05}{05}Hyah, hyah!{05}{05}{05}
+
+@30.102
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30104}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30103}{05}{05}{05}{01}S{02}{ca}%3Enough talk!{05}{05}{05}How about this?!{05}{05}{05}Hey, hyaaah...!{05}{05}{05}
+
+@30.103
+{01}S{02}{ca}%3Is that all you've got?{05}{05}{05}How about this?!{05}{05}{05}Hey, hyaaah...!{05}{05}{05}
+
+@30.104
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30105}{05}{05}{05}{01}S{02}{ca}%3Is that all you've got?{05}{05}{05}Hyaaah...! How about this?!{05}{05}{05}Hey, hyaaah...!{05}{05}{05}
+
+@30.105
+{01}S{02}{ca}%3Is that all you've got!{05}{05}{05}Hyaaah...! How about this?!{05}{05}{05}Hey, hyaaah...!{05}{05}{05}
+
+@30.106
+{05}{05}{04}{02}{01}{eb}{J30129}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30110}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30108}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30107}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Still not taking this seriously?{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can you dodge this one!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.107
+{01}S{02}{ca}%2Have at you!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.108
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30109}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can't dodge it?! You're nothing special!{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Still careless? Don't blame me if you get hurt!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.109
+{01}S{02}{ca}%2Still careless? You'll get hurt!{05}{05}{05}Hyaaah...{05}{05}{05}
+
+@30.110
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30112}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30111}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30You can't even dodge that?!{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Don't get cocky! Let's see you dodge this one!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.111
+{01}S{02}{ca}%2Have at you!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.112
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30113}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30You can't even dodge that?! You're nothing special!{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Still careless? Don't blame me if you get hurt!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.113
+{01}S{02}{ca}%3You can't even dodge that?!{05}{05}{05}Still careless? Don't blame me if you get hurt!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.114
+{05}{05}{04}{02}{01}{eb}{J30129}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30118}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30116}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30115}{05}{05}{05}{01}S{02}{ca}%3Behold my Cross Slash!{05}{05}{05}Take this! Hyah! Hyah! Hyah!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.115
+{01}S{02}{ca}%3Behold my Cross Slash!{05}{05}{05}Hyah! Hyah! Hyah!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.116
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30117}{05}{05}{05}{01}S{02}{ca}%3Cross Slash!{05}{05}{05}Hyah! Hyah!{05}{05}{05}Hey, hyah! Hyah!{05}{05}{05}
+
+@30.117
+{01}S{02}{ca}%3Take this! Cross Slash!!{05}{05}{05}Hyah, hyah! Hyah!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.118
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30120}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30119}{05}{05}{05}{01}S{02}{ca}%3Behold my Cross Slash!{05}{05}{05}Hyah, hyah! Hyah!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.119
+{01}S{02}{ca}%3Behold my Cross Slash!{05}{05}{05}Hyah, hyah! Well? Take another!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.120
+{01}S{02}{ca}%3Behold my Cross Slash!{05}{05}{05}Hyah, hyah!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.121
+{05}{05}{04}{02}{01}{eb}{J30129}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30125}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30123}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30122}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Well? Well? Come at me with all you've got!{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30No way! Done for already?{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.122
+{01}S{02}{ca}%2No way! Done for already?{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.123
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30124}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30No way! Running off so soon?!{05}{05}{05}{01}S{02}{ca}%2Take this!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.124
+{01}S{02}{ca}%2No way! Running off so soon?!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.125
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30127}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30126}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30What's wrong?! Come at me!{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30No way! Done for already?!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.126
+{01}S{02}{ca}%2No way! Done for already?{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.127
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30128}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30No way! No way! Running off so soon?!{05}{05}{05}{01}S{02}{ca}%2Take this!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.128
+{01}S{02}{ca}%2No way! Running off so soon?!!{05}{05}{05}Hey, hyah!{05}{05}{05}
+
+@30.129
+{05}{05}{04}{02}{01}p{04}{7d}%100{06}&{02}{c9}%30Hyaaah...! Hyaaah...!{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%95{06}&{02}{01}p{04}{7b}%99{06}&{02}{c9}%30Hyah, hyah!{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%90{06}&{02}{01}p{04}{7b}%94{06}&{02}{c9}%30Hyah, hyah.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%80{06}&{02}{01}p{04}{7b}%89{06}&{02}{c9}%30Hyah! Hyah!{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7b}%79{06}|{02}{01}{b3}{04}=0{J30130}{05}{05}{05}{01}S{02}{ca}%3Hyah-hyah!!!{05}{05}{05}Hyah, hyaaah...!{05}{05}{05}Hyah! Hyah!!!{05}{05}{05}
+
+@30.130
+{01}S{02}{ca}%3Hyaaah...!{05}{05}{05}Hyaaah...!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.131
+{05}{05}{04}{02}{01}{eb}{J30154}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30135}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30133}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30132}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can you withstand this blow from {02}{01}f?!{05}{05}{05}{01}S{02}{ca}%2Hyah, hyah, hyah!{05}{05}{05}Take this! Triple Thrust!!{05}{05}{05}
+
+@30.132
+{01}S{02}{ca}%3You can't block the thrusts of {02}{01}f, can you?!{05}{05}{05}Hyah, hyah, hyah!{05}{05}{05}Take this! Triple Thrust!!{05}{05}{05}
+
+@30.133
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30134}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30I have a secret move too!{05}{05}{05}{01}S{02}{ca}%2Hyah, hyah, hyah!{05}{05}{05}Triple Thrust!{05}{05}{05}
+
+@30.134
+{01}S{02}{ca}%3I have a secret move too!{05}{05}{05}Hyah, hyah, hyah!{05}{05}{05}Triple Thrust!{05}{05}{05}
+
+@30.135
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30137}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30136}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can you block these thrusts from {02}{01}f?!{05}{05}{05}{01}S{02}{ca}%2Hyah, hyah, hyah!{05}{05}{05}Take this! Triple Thrust!!{05}{05}{05}
+
+@30.136
+{01}S{02}{ca}%3Can you block these thrusts from {02}{01}f?!{05}{05}{05}Hyah, hyah, hyah!{05}{05}{05}Take this! Triple Thrust!!{05}{05}{05}
+
+@30.137
+{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30I have a secret move too!{05}{05}{05}{01}S{02}{ca}%2Hyah, hyah, hyah!{05}{05}{05}Triple Thrust!{05}{05}{05}
+
+@30.138
+{05}{05}{04}{02}{01}{eb}{J30154}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30142}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30140}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30139}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can you withstand the attack of {02}{01}f?!{05}{05}{05}{01}S{02}{ca}%2Hyah, hyah, hyaaah...!{05}{05}{05}Hyaaah... You're finished!{05}{05}{05}
+
+@30.139
+{01}S{02}{ca}%2{C11}, can you withstand the attack of {02}{01}f?!{05}{05}{05}Hyah, hyah, hyaaah...!{05}{05}{05}
+
+@30.140
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30141}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Those who underestimate me will regret it!{05}{05}{05}{01}S{02}{ca}%2Hyah, hyah, hyaaah...!{05}{05}{05}Hyaaah...! You're finished!{05}{05}{05}
+
+@30.141
+{01}S{02}{ca}%2Underestimate me and you'll regret it!{05}{05}{05}Hyah, hyah, hyaaah...!{05}{05}{05}
+
+@30.142
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30144}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30143}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can you withstand the attack of {02}{01}f?!{05}{05}{05}{01}S{02}{ca}%2Hyah, hyah, hyaaah...!{05}{05}{05}Hyah! You're finished!{05}{05}{05}
+
+@30.143
+{01}S{02}{ca}%2Can you withstand the attack of {02}{01}f?!{05}{05}{05}Hyah, hyah, hyaaah...!{05}{05}{05}
+
+@30.144
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30145}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Underestimate me and you'll regret it!{05}{05}{05}{01}S{02}{ca}%2Hyah, hyah, hyaaah...!{05}{05}{05}Hyaaah...! You're finished!{05}{05}{05}
+
+@30.145
+{01}S{02}{ca}%2Those who dare underestimate me will regret it!{05}{05}{05}Hyah, hyah, hyaaah...!{05}{05}{05}
+
+@30.146
+{05}{05}{04}{02}{01}{eb}{J30154}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30150}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30148}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30147}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30What's wrong? What's wrong? You're wide open!{05}{05}{05}{01}S{02}{ca}%2Ha! Had enough?{05}{05}{05}Hyah, hyah, hyaaah...!{05}{05}{05}
+
+@30.147
+{01}S{02}{ca}%2What's wrong? What's wrong? You're wide open!{05}{05}{05}Hyah, hyah, hyaaah...!{05}{05}{05}
+
+@30.148
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30149}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Where's all that bluster now?!{05}{05}{05}{01}S{02}{ca}%2An opening! Hyaaah...!{05}{05}{05}Hyah, hyah, hyah!{05}{05}{05}
+
+@30.149
+{01}S{02}{ca}%2An opening! Hyaaah...!{05}{05}{05}Hyah, hyah, hyah!{05}{05}{05}
+
+@30.150
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30152}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30151}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30You've had it this time!{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Hyah, hyah! What's wrong?! You're wide open!{05}{05}{05}Hyah, hyah, hyaaah...!{05}{05}{05}
+
+@30.151
+{01}S{02}{ca}%2Hyah, hyah! What's wrong? You're wide open!{05}{05}{05}Hyah, hyah, hyaaah...!{05}{05}{05}
+
+@30.152
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30153}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Ah, where's all that bluster now?!{05}{05}{05}{01}S{02}{ca}%2An opening! Hyah, hyah, hyah!{05}{05}{05}Hyah, hyah, hyah!{05}{05}{05}
+
+@30.153
+{01}S{02}{ca}%2An opening! Hyah, hyah, hyah!{05}{05}{05}Hyah, hyah, hyah!{05}{05}{05}
+
+@30.154
+{05}{05}{04}{02}{01}p{04}{7d}%100{06}&{02}{c9}%30Hyah, hyaaah... Hyaaah...!{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%95{06}&{02}{01}p{04}{7b}%99{06}&{02}{c9}%30Hyah, hyah, hyaaah...!{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%90{06}&{02}{01}p{04}{7b}%94{06}&{02}{c9}%30Hyaaah... Hyaaah...!{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%80{06}&{02}{01}p{04}{7b}%89{06}&{02}{c9}%30Hyah, hyah, hyah!{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7b}%79{06}|{02}{01}{b3}{04}=0{J30155}{05}{05}{05}{01}S{02}{ca}%3Hyah, hyah, hyah!{05}{05}{05}Hyah! Hyah! Hyah!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.155
+{01}S{02}{ca}%3Hyah, hyah, hyah!{05}{05}{05}Hyah! Hyah! Hyaaah...!{05}{05}{05}Hyaaah...!!{05}{05}{05}
+
+@30.156
+{05}{05}{04}{02}{01}{eb}Hyaaah...!{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30159}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30158}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30157}{05}{05}{05}{01}S{02}{ca}%3This move will finish you! Hyaaah...!{05}{05}{05}Come on!! Hyaaah...!{05}{05}{05}There! Swallow Slash!{05}{05}{05}
+
+@30.157
+{01}S{02}{ca}%3This move ends it! Hyaaah...!{05}{05}{05}Come on!! Hyaaah...!{05}{05}{05}There! Swallow Slash!{05}{05}{05}
+
+@30.158
+{01}S{02}{ca}%3I just learned this move! How's that!{05}{05}{05}Come on, hyaaah...!{05}{05}{05}Swallow Slash!{05}{05}{05}
+
+@30.159
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30161}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30160}{05}{05}{05}{01}S{02}{ca}%3This move will drive you off! Hyaaah...!{05}{05}{05}Come on!! Hyaaah...{05}{05}{05}There! Swallow Slash!{05}{05}{05}
+
+@30.160
+{01}S{02}{ca}%3This move ends it!! Hyaaah...!{05}{05}{05}Come on! Hyaaah...!{05}{05}{05}There! Swallow Slash!{05}{05}{05}
+
+@30.161
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30162}{05}{05}{05}{01}S{02}{ca}%3You've had it this time, haven't you?!{05}{05}{05}Come on!! Hyaaah...!{05}{05}{05}Swallow Slash!{05}{05}{05}
+
+@30.162
+{01}S{02}{ca}%3You've had it this time, haven't you?!{05}{05}{05}Come on!! Hyaaah...!{05}{05}{05}Swallow Slash!{05}{05}{05}
+
+@30.163
+{05}{05}{04}{02}{01}{eb}Hyaaah...!{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30166}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30165}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30164}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can you stop a blow with all my strength behind it? Take this!{05}{05}{05}{01}S{02}{ca}%2Come! To the death! Hyaaah...!!{05}{05}{05}Hyaaah... Hyaaah...!{05}{05}{05}
+
+@30.164
+{01}S{02}{ca}%3To the death! Hyaaah...!!{05}{05}{05}Hyaaah... Hyaaah...!{05}{05}{05}Come, feel my full strength!{05}{05}{05}
+
+@30.165
+{01}S{02}{ca}%3Now the tables have turned! Hyah!!{05}{05}{05}Hyaaah... Hyaaah...!{05}{05}{05}This blow will finish you!{05}{05}{05}
+
+@30.166
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30168}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30167}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can you stop a blow with all my strength behind it? Try it!{05}{05}{05}{01}S{02}{ca}%2Come! We fight to the death here! Hyah...!!{05}{05}{05}Hyaaah... Hyaaah...!{05}{05}{05}
+
+@30.167
+{01}S{02}{ca}%3To the death! Hyaaah...!!{05}{05}{05}Hyah...! Hyah...!{05}{05}{05}Come, feel my full strength!{05}{05}{05}
+
+@30.168
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30169}{05}{05}{05}{01}S{02}{ca}%3Now the tables have turned! Hyah!!{05}{05}{05}Hyaaah... Hyah...!{05}{05}{05}This blow will finish you!{05}{05}{05}
+
+@30.169
+{01}S{02}{ca}%3Now the tables have turned! Hyah!{05}{05}{05}Hyaaah... Hyah!{05}{05}{05}This blow will finish you!{05}{05}{05}
+
+@30.170
+{05}{05}{04}{02}{01}{eb}Hyah, hyah, hyaaah...!{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30174}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30172}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30171}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Watch! This is how a weapon is used! Hyaaah...!{05}{05}{05}{01}S{02}{ca}%2This is my true strength! Hyah, hyah, hyah!{05}{05}{05}Take this! Whirling Storm!! There!{05}{05}{05}
+
+@30.171
+{01}S{02}{ca}%3Come on, hyaaaah...!{05}{05}{05}This is my true strength! Hyah, hyah, hyah!{05}{05}{05}This ends you! Whirling Storm, there!{05}{05}{05}
+
+@30.172
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30173}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30You'll regret underestimating me! Hyah, hyah, hyaaah...!{05}{05}{05}{01}S{02}{ca}%2This is my true strength! Hyah, hyah, hyah!{05}{05}{05}Take this! There, Whirling Storm!{05}{05}{05}
+
+@30.173
+{01}S{02}{ca}%2This is my true strength! Hyah, hyah, hyaaah...!{05}{05}{05}Come on, Whirling Storm! There!{05}{05}{05}
+
+@30.174
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30176}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30175}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Watch closely! This is how a weapon is used! Hyaaah...!{05}{05}{05}{01}S{02}{ca}%2This is the true strength of {02}{01}f! Hyah, hyah, hyaaah...!{05}{05}{05}Take this! There, Whirling Storm!{05}{05}{05}
+
+@30.175
+{01}S{02}{ca}%3Come on! Hyaaah...!{05}{05}{05}This is my true strength! Hyah, hyah, hyaaah...!{05}{05}{05}Take this! There, Whirling Storm!{05}{05}{05}
+
+@30.176
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30177}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Look down on me and you'll regret it. Hyah, hyah, hyaaah...!{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30This is the strength of {02}{01}f! Hyah, hyah, hyaaah...!!{05}{05}{05}Take this! Whirling Storm, there!{05}{05}{05}
+
+@30.177
+{01}S{02}{ca}%2This is my true strength! Hyah, hyah, hyaaah...!!{05}{05}{05}Take this! Whirling Storm, there!{05}{05}{05}
+
+@30.178
+{05}{05}{04}{02}{01}{eb}Hyaaah...! Hyaaah...!{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30182}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30180}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30179}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30You could never read this secret move. Hyaaah...!{05}{05}{05}{01}S{02}{ca}%2It seems this duel is mine! Hyaaah...!{05}{05}{05}Come on! Deadly Vacuum Thrust!{05}{05}{05}
+
+@30.179
+{01}S{02}{ca}%2It seems this duel is mine! Hyaaah...!{05}{05}{05}Take this! There, Vacuum Thrust!{05}{05}{05}
+
+@30.180
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30181}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can you dodge this blow from {02}{01}f?!{05}{05}{05}{01}S{02}{ca}%2Come on!! Hyaaah...!{05}{05}{05}There! Vacuum Thrust!{05}{05}{05}
+
+@30.181
+{01}S{02}{ca}%2Take this!! Hyaaah...!{05}{05}{05}There! Vacuum Thrust!{05}{05}{05}
+
+@30.182
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30184}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30183}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can you read this secret art of mine? Hyaaaah...!{05}{05}{05}{01}S{02}{ca}%2It seems this duel is mine! Hyaaah...!!{05}{05}{05}Take this! There, Vacuum Thrust!{05}{05}{05}
+
+@30.183
+{01}S{02}{ca}%2It seems this duel is mine! Hyaaah...!{05}{05}{05}Take this! Deadly Vacuum Thrust!{05}{05}{05}
+
+@30.184
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30185}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30You can't dodge this thrust from {02}{01}f, can you?!{05}{05}{05}{01}S{02}{ca}%2Come on!! Hyaaah...!{05}{05}{05}There! Vacuum Thrust!{05}{05}{05}
+
+@30.185
+{01}S{02}{ca}%2Come on!! Hyaaaah...{05}{05}{05}There! Vacuum Thrust!{05}{05}{05}
+
+@30.186
+{05}{05}{04}{02}{01}{eb}Hyaaah...!{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30189}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30188}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30187}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Horse and rider alike! Deadly Lightning Slash!{05}{05}{05}{01}S{02}{ca}%2This furious blow will run you through! Hyaaah...!{05}{05}{05}Hyaaaah... Hyaaaah...!{05}{05}{05}
+
+@30.187
+{01}S{02}{ca}%2Hyaaaah... Hyaaaah...!{05}{05}{05}Victory is mine! There, Lightning Slash!{05}{05}{05}
+
+@30.188
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30187}{05}{05}{05}{01}S{02}{ca}%3Take this blow with all my might! Hyaaaah...!{05}{05}{05}Hyaaah... Hyaaaah...!{05}{05}{05}Deadly Lightning Slash!{05}{05}{05}
+
+@30.189
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30191}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30190}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Horse and rider alike! There! Lightning Slash!{05}{05}{05}{01}S{02}{ca}%2Can you stop this furious blow? Hyaaaah...!{05}{05}{05}Hyaaaah...! Hyaaaah...!{05}{05}{05}
+
+@30.190
+{01}S{02}{ca}%2Hyaaaah...! Hyaaaah...!{05}{05}{05}Victory is mine! There, Lightning Slash!{05}{05}{05}
+
+@30.191
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30190}{05}{05}{05}{01}S{02}{ca}%3Take this blow with all my might! Hyaaaah...!{05}{05}{05}Hyaaaah... Hyaaaah...!{05}{05}{05}There, Lightning Slash!{05}{05}{05}
+
+@30.192
+{05}{05}{04}{02}{01}{eb}Hyaaah...! Hyah!{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30195}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30194}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30193}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Hyaaaah...! Off your horse!{05}{05}{05}{01}S{02}{ca}%2Oh, you're a tough one! Take this!{05}{05}{05}Hyaaaah... Hyaaaah...!{05}{05}{05}
+
+@30.193
+{01}S{02}{ca}%2Oh, this is tiresome! One stroke will finish you!{05}{05}{05}Hyaaaah... Hyaaaah...!{05}{05}{05}
+
+@30.194
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30193}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Hyaaaah...! I'll cut you off your horse!{05}{05}{05}{01}S{02}{ca}%2Oh, you're a tough one! Take this!{05}{05}{05}Hyaaaah... Hyaaaah...!{05}{05}{05}
+
+@30.195
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30197}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30196}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Hyaaah...! I'll cut you off your horse!{05}{05}{05}{01}S{02}{ca}%2Oh, you're a tough one! Eat this!{05}{05}{05}Hyaaaah... Hyaaaah...!{05}{05}{05}
+
+@30.196
+{01}S{02}{ca}%2Oh, you're a tough one! One stroke will finish you!{05}{05}{05}Hyaaaah... Hyaaaah...!{05}{05}{05}
+
+@30.197
+{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Hyaaah...! Off your horse!{05}{05}{05}{01}S{02}{ca}%2Oh, you're a tough one! Take this!{05}{05}{05}Hyaaaah... Hyaaaah...!{05}{05}{05}
+
+@30.198
+{05}{05}{04}{02}{01}{eb}{J30205}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30202}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30200}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30199}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Your technique is full of openings!{05}{05}{05}{01}S{02}{ca}%2Useless! Take this!{05}{05}{05}Skill like that will never beat me!{05}{05}{05}
+
+@30.199
+{01}S{02}{ca}%3{C11}, your technique is all openings!{05}{05}{05}Useless! Hyaaah...!{05}{05}{05}That little bit of skill won't beat me!{05}{05}{05}
+
+@30.200
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30201}{05}{05}{05}{01}S{02}{ca}%3That was close! Here's one back!{05}{05}{05}Pay attention!{05}{05}{05}Hyah, take that!{05}{05}{05}
+
+@30.201
+{01}S{02}{ca}%3That was close. Here's one back!{05}{05}{05}Pay attention!{05}{05}{05}Here's one back, hyah!{05}{05}{05}
+
+@30.202
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30204}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30203}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Your technique has far too many openings!{05}{05}{05}{01}S{02}{ca}%2Useless! Take this!{05}{05}{05}Skill like that will never beat me!{05}{05}{05}
+
+@30.203
+{01}S{02}{ca}%3Useless! Hyah!!{05}{05}{05}{C11}, your technique is full of openings!{05}{05}{05}Skill like that won't beat me!{05}{05}{05}
+
+@30.204
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30201}{05}{05}{05}{01}S{02}{ca}%3That was close! Here's one back!{05}{05}{05}Hey, pay attention, will you?!{05}{05}{05}I've seen through your moves! Here's my answer!{05}{05}{05}
+
+@30.205
+{05}{05}{04}{02}{01}p{04}{7b}%79{06}|{02}{01}{b3}{04}=0{J30206}{05}{05}{05}{01}S{02}{ca}%2Hyaaah... Hyaaah...!{05}{05}{05}Hyah, hyaaah...!{05}{05}{05}
+
+@30.206
+{01}S{02}{ca}%2Hyaaah... Hyaaah...!{05}{05}{05}Hyah, hyah!{05}{05}{05}
+
+@30.207
+{05}{05}{04}{02}{01}{eb}{J30214}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30211}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30209}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30208}{05}{05}{05}{01}S{02}{ca}%3Moves like that lack bite!{05}{05}{05}Watch closely!{05}{05}{05}That little skill could never beat {02}{01}f!{05}{05}{05}
+
+@30.208
+{01}S{02}{ca}%3An attack that weak?{05}{05}{05}Hahaha, watch closely!{05}{05}{05}That little skill could never beat {02}{01}f!!{05}{05}{05}
+
+@30.209
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30210}{05}{05}{05}{05}{05}{04}{02}{c9}%50Too dangerous!{05}{05}{05}{01}S{02}{ca}%2What good is an attack like that!{05}{05}{05}I saw through your moves long ago!{05}{05}{05}
+
+@30.210
+{05}{05}{04}{02}{c9}%50Too dangerous!{05}{05}{05}{01}S{02}{ca}%2An attack like that is useless!{05}{05}{05}{C11}, your attacks are a sad letdown!{05}{05}{05}
+
+@30.211
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30213}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30212}{05}{05}{05}{01}S{02}{ca}%3Can an attack like that hurt anyone?!{05}{05}{05}Aim before you strike!{05}{05}{05}Skill like that could never beat {02}{01}f!{05}{05}{05}
+
+@30.212
+{01}S{02}{ca}%3An attack like that is useless!{05}{05}{05}Look before you strike!{05}{05}{05}That little skill can't beat {02}{01}f!{05}{05}{05}
+
+@30.213
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30210}{05}{05}{05}{05}{05}{04}{02}{c9}%50Too dangerous!{05}{05}{05}{01}S{02}{ca}%2An attack like that is useless!{05}{05}{05}What a disappointing attack!{05}{05}{05}
+
+@30.214
+{05}{05}{04}{02}{01}p{04}{7b}%79{06}|{02}{01}{b3}{04}=0{J30215}{05}{05}{05}{01}S{02}{ca}%2Hyah, take this!{05}{05}{05}Hyah!{05}{05}{05}
+
+@30.215
+{01}S{02}{ca}%2Hyaaah...{05}{05}{05}Take this...{05}{05}{05}
+
+@30.216
+{05}{05}{04}{02}{01}{eb}{J30221}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30219}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30218}{05}{05}{05}{05}{05}{04}{02}{01}d{04}=515{J30217}{05}{05}{05}{01}S{02}{ca}%3Hyaaah...!{05}{05}{05}God of War, grant me strength!{05}{05}{05}Yes, strength fills my body!{05}{05}{05}
+
+@30.217
+{01}S{02}{ca}%3Hyaaah...!{05}{05}{05}Time for my best moves!{05}{05}{05}Behold what I can do!{05}{05}{05}
+
+@30.218
+{01}S{02}{ca}%3Hyah...!{05}{05}{05}God of War, protect me!{05}{05}{05}Yes! Strength fills my body!{05}{05}{05}
+
+@30.219
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30220}{05}{05}{05}{01}S{02}{ca}%3Hyaaah...!{05}{05}{05}God of War, grant me strength!{05}{05}{05}Yes! Strength fills my heart!{05}{05}{05}
+
+@30.220
+{01}S{02}{ca}%3Hyah...!{05}{05}{05}God of War, protect me!{05}{05}{05}Yes, strength fills my body!{05}{05}{05}
+
+@30.221
+{05}{05}{04}{02}{01}p{04}{7b}%79{06}|{02}{01}{b3}{04}=0{J30222}{05}{05}{05}{01}S{02}{ca}%2Hyah...{05}{05}{05}It's no use!{05}{05}{05}
+
+@30.222
+{01}S{02}{ca}%2Hyah...{05}{05}{05}It's no use!{05}{05}{05}
+
+@30.223
+{05}{05}{04}{02}{01}d{04}=100{06}&{02}{c9}%70Hahaha, is there anyone who can kill me?!{05}{05}{05}{05}{05}{04}{02}{01}{eb}{J30229}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30227}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30225}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30224}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%25How could the likes of you be a match for me!{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%25{02}{02}f, are you afraid of me?!{05}{05}{05}{01}S{02}{ca}%2One on one, the outcome is plain to see!{05}{05}{05}You still hope to beat me?!{05}{05}{05}
+
+@30.224
+{01}S{02}{ca}%4{C11}, you are no match for me!{05}{05}{05}This contest is mine!{05}{05}{05}{C11}, you still hope to beat me?!{05}{05}{05}{C11}, come at me all you like!{05}{05}{05}
+
+@30.225
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30226}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30{02}{02}f, are you afraid?!{05}{05}{05}{01}S{02}{ca}%2You won't accept it until we settle this!{05}{05}{05}The strong don't always win, but the winner is always strong!{05}{05}{05}
+
+@30.226
+{01}S{02}{ca}%3You won't accept it until we settle this!{05}{05}{05}The strong don't always win, but the winner is always strong!{05}{05}{05}{C11}, come at me!{05}{05}{05}
+
+@30.227
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30228}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30224}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Can the likes of you beat me?!{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30Scared, {02}{02}f?!{05}{05}{05}{01}S{02}{ca}%2Let me take your measure!{05}{05}{05}If you think you can beat me, come and try!{05}{05}{05}
+
+@30.228
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{J30226}{05}{05}{05}{05}{05}{04}{02}{02}{eb}{04}=0{06}&{02}{c9}%30{02}{02}f, are you scared?!{05}{05}{05}{01}S{02}{ca}%2You won't accept it until we settle this!{05}{05}{05}The strong don't always win, but the winner is always strong!{05}{05}{05}
+
+@30.229
+{05}{05}{04}{02}{01}p{04}{7b}%79{06}|{02}{01}{b3}{04}=0{J30230}{05}{05}{05}{01}S{02}{ca}%2Hyah...!{05}{05}{05}Hyah...!{05}{05}{05}
+
+@30.230
+{01}S{02}{ca}%2Hyaaah...!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.231
+{05}{05}{04}{02}{01}{eb}{J30235}{05}{05}{05}{05}{05}{04}{02}{01}{f6}{J30233}{05}{05}{05}{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30232}{05}{05}{05}{01}S{02}{ca}%3Hyaaah...!{05}{05}{05}Right, we settle this here!{05}{05}{05}My chance to win!{05}{05}{05}
+
+@30.232
+{01}S{02}{ca}%3Hyaaah...!{05}{05}{05}Right, we settle this here.{05}{05}{05}This fight is mine!{05}{05}{05}
+
+@30.233
+{05}{05}{04}{02}{01}p{03}+%10{04}<{02}{02}p{06}|{02}{01}{b3}{04}=0{J30234}{05}{05}{05}{01}S{02}{ca}%3Hyaaah...!{05}{05}{05}Right, we settle this here!{05}{05}{05}My chance to win!{05}{05}{05}
+
+@30.234
+{01}S{02}{ca}%3Hyaaah...!{05}{05}{05}Right, we settle this here!{05}{05}{05}This fight is mine!{05}{05}{05}
+
+@30.235
+{05}{05}{04}{02}{01}p{04}{7b}%79{06}|{02}{01}{b3}{04}=0{J30236}{05}{05}{05}{01}S{02}{ca}%2Hyaaah...!{05}{05}{05}Hyaaah...!{05}{05}{05}
+
+@30.236
+{01}S{02}{ca}%2Hyaaah...!{05}{05}{05}Hyaaah...!{05}{05}{05}
+

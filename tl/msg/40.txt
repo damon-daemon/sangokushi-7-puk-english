@@ -1,0 +1,504 @@
+@40.0
+In the castle...{05}{05}{05}
+
+@40.1
+My lord, a man named Zuo Ci asks to see you.{05}{05}{05}
+
+@40.2
+Hmm... Very well! Show him in.{05}{05}{05}
+
+@40.3
+I am Zuo Ci, styled Yuanfang.{05}{05}{05}
+
+@40.4
+Zuo Ci?! What do you want?{05}{05}{05}
+
+@40.5
+No need to be so fierce with an old man like me... You already enjoy wealth and glory. Cling no longer to the mortal world.{05}{05}{05}
+
+@40.6
+What are you saying? I must unite this chaotic age.{05}{05}{05}
+
+@40.7
+Leave that to someone else. Come with me instead, and seek the Way of the immortals!{05}{05}{05}
+
+@40.8
+Leave it to whom? I cannot give up halfway.{05}{05}{05}
+
+@40.9
+Not so. Leave it to {02}{01}f. That one will surely bring peace to the realm.{05}{05}{05}
+
+@40.10
+Wh-what! You... {02}{02}f sent you, didn't they?!{05}{05}{05}
+
+@40.11
+I only speak the truth. Do not be angry. Come! Cast off the world and seek the Way!{05}{05}{05}
+
+@40.12
+{02}{01}f, will you step down?{05}{05}{05}
+
+@40.13
+Truly?{05}{05}{05}
+
+@40.14
+...Perhaps that is for the best. I leave what follows to you all.{05}{05}{05}
+
+@40.15
+{02}{01}f gave up the throne of ruler.{05}{05}{05}
+
+@40.16
+Nonsense! Throw this fellow out!{05}{05}{05}
+
+@40.17
+Ha ha ha... I was leaving anyway. Sooner or later, you will understand.{05}{05}{05}
+
+@40.18
+Lu Meng and Lu Su met for the first time in a long while.{05}{05}{05}
+
+@40.19
+It has been a long time. Are you well?{05}{05}{05}
+
+@40.20
+I hear you have been studying hard of late...{05}{05}{05}
+
+@40.21
+I am making up for what I never learned before.{05}{05}{05}
+
+@40.22
+As they talked, Lu Su found that Lu Meng's learning had grown greatly. He was not the man he once was.{05}{05}{05}
+
+@40.23
+Ah... I am impressed, truly. You are no longer the Lu Meng of old!{05}{05}{05}
+
+@40.24
+Learning grows day by day. A scholar parted from you for three days must be looked at with new eyes.{05}{05}{05}
+
+@40.25
+Lu Su now both respected and admired Lu Meng's progress.{05}{05}{05}
+
+@40.26
+Liu Bei named his Five Tiger Generals: Guan Yu, Zhang Fei, Zhao Yun, Huang Zhong and Ma Chao.{05}{05}{05}
+
+@40.27
+Today I name you the Five Tiger Generals. I look to you for new feats from now on.{05}{05}{05}
+
+@40.28
+As first of the Five Tigers, I will give my all to restore the Han.{05}{05}{05}
+
+@40.29
+Brother, whenever there's a battle from now on, send me, Zhang Fei!{05}{05}{05}
+
+@40.30
+Thank you, my lord. I swear to serve you to the death.{05}{05}{05}
+
+@40.31
+What an honor. I will not lose to the young ones, and I will live up to your favor, my lord.{05}{05}{05}
+
+@40.32
+I am newly come, yet you treat me so generously. Command me as you will, my lord; I will serve you faithfully.{05}{05}{05}
+
+@40.33
+Liu Bei received a report.{05}{05}{05}
+
+@40.34
+My lord, many people in {02}=e have complaints.{05}{05}{05}
+
+@40.35
+What? Complaints? About what?{05}{05}{05}
+
+@40.36
+Yes. They say Pang Tong in {02}=e neglects his duties and drinks all day.{05}{05}{05}
+
+@40.37
+What, is that true? I will send someone to see at once.{05}{05}{05}
+
+@40.38
+Yes, someone should go to {02}=e. But whom shall we send?{05}{05}{05}
+
+@40.39
+Let me see...{05}{05}{05}
+
+@40.40
+Send an officer?{05}{05}{05}
+
+@40.41
+Just then, Zhang Fei happened to pass by.{05}{05}{05}
+
+@40.42
+Ah, just in time. Zhang Fei! Zhang Fei!{05}{05}{05}
+
+@40.43
+Oh, Brother. What is it?{05}{05}{05}
+
+@40.44
+Well, there is something I would like you to do.{05}{05}{05}
+
+@40.45
+Oh, just say the word!{05}{05}{05}
+
+@40.46
+I hear Pang Tong neglects his work and the people are complaining. Will you look into it?{05}{05}{05}
+
+@40.47
+What! I'll go and drag that fellow here in ropes...{05}{05}{05}
+
+@40.48
+Don't be rash. Find out the facts first. He is in {02}=e. Go!{05}{05}{05}
+
+@40.49
+Hmph... If he really is slacking off, I won't let him get away with it.{05}{05}{05}
+
+@40.50
+Zhang Fei set off for {02}=e at once.{05}{05}{05}
+
+@40.51
+Oh, General! Go and see Pang Tong!{05}{05}{05}
+
+@40.52
+Yes, I know. Pang Tong! Pang Tong, come out!!{05}{05}{05}
+
+@40.53
+...What a racket! My head is splitting from last night's wine! Keep it down.{05}{05}{05}
+
+@40.54
+Pang Tong! I am Zhang Fei! You neglect your duties -- what have you to say for yourself!{05}{05}{05}
+
+@40.55
+Oh, s-so you're Zhang Fei? I h-hear you like your drink too. How about a cup?{05}{05}{05}
+
+@40.56
+Curse you... Enough talk. Get to work!{05}{05}{05}
+
+@40.57
+Work? That little bit can be done in a day. What's the fuss?{05}{05}{05}
+
+@40.58
+Why, you... Very well, I'll wait until tomorrow. Watch yourself!!{05}{05}{05}
+
+@40.59
+All right, keep it down. My head is ringing...{05}{05}{05}
+
+@40.60
+The next morning... Pang Tong strolled in and set to work on the backlog.{05}{05}{05}
+
+@40.61
+Hmph, can you really do it? I'll be watching you.{05}{05}{05}
+
+@40.62
+But to Zhang Fei's surprise, he finished it all in no time.{05}{05}{05}
+
+@40.63
+I'd never have guessed. You are quite able, sir. Forgive my rudeness.{05}{05}{05}
+
+@40.64
+Not at all. Is there any more work? That was too easy.{05}{05}{05}
+
+@40.65
+I'll go back and tell my brother to give you a high post. Wait here a while.{05}{05}{05}
+
+@40.66
+Zhang Fei hurried to see Liu Bei.{05}{05}{05}
+
+@40.67
+...And so, he is a remarkable fellow. Oh, and there's this letter too.{05}{05}{05}
+
+@40.68
+Wh-why, these are letters of recommendation from Kongming and Lu Su! I have slighted a wise man.{05}{05}{05}
+
+@40.69
+And so Pang Tong's Fame rose further.{05}{05}{05}
+
+@40.70
+...On second thought, never mind. It's nothing serious.{05}{05}{05}
+
+@40.71
+Zhang Fei went to see Liu Bei...{05}{05}{05}
+
+@40.72
+Oh, someone seems to be coming.{05}{05}{05}
+
+@40.73
+Brother! It's me, Zhang Fei. I've got some fine wine here.{05}{05}{05}
+
+@40.74
+Pardon me, but there is a matter. Will you take care of it?{05}{05}{05}
+
+@40.75
+Oh, what is it? Just say the word!{05}{05}{05}
+
+@40.76
+This Pang Tong neglects his duties and the people are complaining. Can you look into it?{05}{05}{05}
+
+@40.77
+What! I'll go and drag the wretch here in ropes...{05}{05}{05}
+
+@40.78
+No, don't be rash. Find out what is going on first. He is in {02}=e. Go!{05}{05}{05}
+
+@40.79
+To {02}=e?{05}{05}{05}
+
+@40.80
+All right, understood. But if he's slacking off, I'll give him a good thrashing.{05}{05}{05}
+
+@40.81
+Zhang Fei hurried to {02}=e.{05}{05}{05}
+
+@40.82
+Oh, General, go and see Pang Tong, quickly!{05}{05}{05}
+
+@40.83
+Yes, I know. Pang Tong! Pang Tong, come out!!{05}{05}{05}
+
+@40.84
+Who's there... What's all this noise so early? My head still hurts! Keep it down.{05}{05}{05}
+
+@40.85
+Pang Tong! It's me, Zhang Fei!! Why aren't you doing your work!{05}{05}{05}
+
+@40.86
+Oh, so you're Zhang Fei? I hear you love your drink too. How about a cup?{05}{05}{05}
+
+@40.87
+Curse you... Enough talk. I said get to work!{05}{05}{05}
+
+@40.88
+Work? That paperwork takes a day at most. No need to glare and bristle so.{05}{05}{05}
+
+@40.89
+Why, you wretch... Very well, I'll wait until tomorrow. Watch yourself!!{05}{05}{05}
+
+@40.90
+All right, all right. Keep it down. My head is bursting...{05}{05}{05}
+
+@40.91
+The next day, Pang Tong strolled in and began on the backlog.{05}{05}{05}
+
+@40.92
+Hmph, can you finish it? I'll keep an eye on you so you don't slip away.{05}{05}{05}
+
+@40.93
+But to Zhang Fei's surprise, Pang Tong finished all the work in no time.{05}{05}{05}
+
+@40.94
+I'd never have guessed. You really are able. Forgive my rudeness.{05}{05}{05}
+
+@40.95
+Not at all, not at all. Is there any more work? It's easy!{05}{05}{05}
+
+@40.96
+I'll urge my brother to give you a high post. Wait here a while.{05}{05}{05}
+
+@40.97
+Zhang Fei hurried to see Liu Bei.{05}{05}{05}
+
+@40.98
+...That's how it was. He's really something. Oh, and here's a letter.{05}{05}{05}
+
+@40.99
+Wh-why, these are letters of recommendation from Kongming and Lu Su. I have slighted a wise man.{05}{05}{05}
+
+@40.100
+And so Pang Tong's Fame rose further.{05}{05}{05}
+
+@40.101
+No, but... Brother, send someone else! You needn't handle every little thing.{05}{05}{05}
+
+@40.102
+In that case, forget I said anything.{05}{05}{05}
+
+@40.103
+Yang Hu led his soldiers on a hunt near the enemy border.{05}{05}{05}
+
+@40.104
+General Yang Hu, isn't that an enemy general hunting over there?{05}{05}{05}
+
+@40.105
+Yes, that must be the enemy general Lu Kang.{05}{05}{05}
+
+@40.106
+Then shall we attack?{05}{05}{05}
+
+@40.107
+No. We must not make a sneak attack.{05}{05}{05}
+
+@40.108
+Y-yes, sir.{05}{05}{05}
+
+@40.109
+Do not cross the border!{05}{05}{05}
+
+@40.111
+After the hunt, Yang Hu had his men check the arrows in the game.{05}{05}{05}
+
+@40.112
+Send back to General Lu Kang all game not shot by our arrows.{05}{05}{05}
+
+@40.113
+Yes, sir. (And after we worked so hard to catch it...){05}{05}{05}
+
+@40.114
+The next day, Yang Hu's men brought the game to Lu Kang.{05}{05}{05}
+
+@40.115
+A truly upright man. What gift should I send in return...{05}{05}{05}
+
+@40.116
+Lu Kang went hunting while patrolling.{05}{05}{05}
+
+@40.117
+General Lu Kang! There are troops over there. Enemy troops.{05}{05}{05}
+
+@40.118
+General Yang Hu guards this border, doesn't he? Good. We will not act rashly.{05}{05}{05}
+
+@40.120
+...Even so, those soldiers are well drilled. We cannot let our guard down...{05}{05}{05}
+
+@40.121
+The hunt ended without trouble. The next day...{05}{05}{05}
+
+@40.122
+Yang Hu sent game to Lu Kang.{05}{05}{05}
+
+@40.123
+This must be the game we shot! A truly upright man. What gift should I send in return...{05}{05}{05}
+
+@40.124
+Lu Kang kept pondering what gift to send Yang Hu in return.{05}{05}{05}
+
+@40.125
+General Lu Kang, you called for me?{05}{05}{05}
+
+@40.126
+Go to General Yang Hu and give him this wine.{05}{05}{05}
+
+@40.127
+Oh? Why send wine to an enemy general...?{05}{05}{05}
+
+@40.128
+It is a gift in return. That is how one should behave.{05}{05}{05}
+
+@40.129
+I see. I understand.{05}{05}{05}
+
+@40.130
+In Yang Hu's castle{05}{05}{05}
+
+@40.131
+You returned our game the other day, so General Lu Kang has sent me with wine.{05}{05}{05}
+
+@40.132
+Oh, has he! He is too kind.{05}{05}{05}
+
+@40.133
+Then I will take my leave.{05}{05}{05}
+
+@40.134
+Thank you for your trouble. Give my regards to General Lu Kang.{05}{05}{05}
+
+@40.136
+His men feared the wine was poisoned, but Yang Hu paid it no mind.{05}{05}{05}
+
+@40.137
+Mm, fine wine indeed. I must send him something in return.{05}{05}{05}
+
+@40.138
+I have returned. General Yang Hu was very pleased.{05}{05}{05}
+
+@40.139
+Was he! Excellent. Thank you for your trouble.{05}{05}{05}
+
+@40.140
+Lu Kang sent a man to Yang Hu's camp.{05}{05}{05}
+
+@40.141
+Lord Lu Kang sent me to bring you a letter.{05}{05}{05}
+
+@40.142
+Oh, did he! Is General Lu Kang well?{05}{05}{05}
+
+@40.143
+Ah... well...{05}{05}{05}
+
+@40.144
+What is it?{05}{05}{05}
+
+@40.145
+In truth, he has a bad stomach ailment and has been in bed for days.{05}{05}{05}
+
+@40.146
+I see... I have good medicine here. Take it to General Lu Kang.{05}{05}{05}
+
+@40.147
+Oh... Thank you so much.{05}{05}{05}
+
+@40.148
+The envoy returned to Lu Kang.{05}{05}{05}
+
+@40.149
+Ugh, the pain... Oh, you are back. Thank you for your trouble.{05}{05}{05}
+
+@40.150
+Yes... General Yang Hu sent you medicine...{05}{05}{05}
+
+@40.151
+Oh, did he! Splendid. Brew it for me at once.{05}{05}{05}
+
+@40.152
+But... Please think again. It may be poison!{05}{05}{05}
+
+@40.153
+He is not that sort of man. Rest easy... ...Gulp.{05}{05}{05}
+
+@40.154
+G-General!? It was poison! Spit it out, quickly!{05}{05}{05}
+
+@40.155
+Silence. It is only a little bitter... No need to make a fuss.{05}{05}{05}
+
+@40.156
+Hmm... Yang Hu is truly a great man. I would rather not have him as an enemy.{05}{05}{05}
+
+@40.157
+And so the two kept up their friendship.{05}{05}{05}
+
+@40.158
+My lord! An envoy from the eastern land of Wa asks to see you!{05}{05}{05}
+
+@40.159
+What? Wa? From across the sea... Bring him up. I will see him.{05}{05}{05}
+
+@40.160
+The man from Wa wore strange clothes, and all watched him with keen interest.{05}{05}{05}
+
+@40.161
+I come from the land of Wa to pay my respects.{05}{05}{05}
+
+@40.162
+You have traveled far. Thank you for your trouble.{05}{05}{05}
+
+@40.163
+I hear that the lands of Lord {02}{01}f are the greatest in the Middle Kingdom.{05}{05}{05}
+
+@40.164
+Even across the sea they know? The unification of the realm is not far off.{05}{05}{05}
+
+@40.165
+Wonderful. Here is tribute from our king. Please accept it.{05}{05}{05}
+
+@40.166
+And here is a gold seal and bronze mirrors for your king, as a token of friendship!{05}{05}{05}
+
+@40.167
+What an honor. I will faithfully report this to my king.{05}{05}{05}
+
+@40.168
+Well, the road home is full of perils. I wish you a safe journey.{05}{05}{05}
+
+@40.170
+The envoy from Wa departed.{05}{05}{05}
+
+@40.171
+Wa? I would like to see it with my own eyes.{05}{05}{05}
+

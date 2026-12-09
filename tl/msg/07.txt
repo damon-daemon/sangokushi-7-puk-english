@@ -1,0 +1,204 @@
+@7.2
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J7003}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J7004}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J7005}{05}{05}{05}To win over {C36}, you can safely leave it to {C32}.{05}{05}{05}
+
+@7.3
+{05}{05}{04}{02}{02}d{04}={02}{03}dGetting {C36} to defect will be easy.{05}{05}{05}I am confident I can get {C36} to defect.{05}{05}{05}
+
+@7.4
+{C32} should be able to make {C36} defect.{05}{05}{05}
+
+@7.5
+{C32} should be able to make {C36} defect.{05}{05}{05}
+
+@7.6
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J7007}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J7008}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J7009}{05}{05}{05}If you want {C36} to delay the defection, send {C32}.{05}{05}{05}
+
+@7.7
+{05}{05}{04}{02}{02}d{04}={02}{03}dGetting {C36} to put off the agreed time of defection again will be easy.{05}{05}{05}Getting {C36} to put off the agreed time of defection again will be easy.{05}{05}{05}
+
+@7.8
+{C32} can get {C36} to put off the agreed day of defection.{05}{05}{05}
+
+@7.9
+You, {C11}, could get {C36} to put off the agreed day of defection.{05}{05}{05}
+
+@7.12
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J7013}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J7014}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J7015}{05}{05}{05}Even if {C32} tries to win over {C36}, it is sure to fail.{05}{05}{05}
+
+@7.13
+{05}{05}{04}{02}{02}d{04}={02}{03}dMe, persuade {C36} to defect? Quite impossible.{05}{05}{05}I have no confidence I can get {C36} to defect.{05}{05}{05}
+
+@7.14
+I do not think {C32} can win over {C36}.{05}{05}{05}
+
+@7.15
+Even for you, {C11}, persuading {C36} would be hard.{05}{05}{05}
+
+@7.16
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J7017}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J7018}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J7019}{05}{05}{05}Even if {C32} goes, {C36} will not agree to put off the day of defection.{05}{05}{05}
+
+@7.17
+{05}{05}{04}{02}{02}d{04}={02}{03}dPutting off the agreed day of defection seems too hard for me...{05}{05}{05}Put off the agreed day? I cannot do it.{05}{05}{05}
+
+@7.18
+Getting the agreed day put off seems too much for {C32}...{05}{05}{05}
+
+@7.19
+Even if you go yourself, {C11}, persuading {C36} again will be hard.{05}{05}{05}
+
+@7.20
+{C11}, I would like to arrange with {C32} to change sides and join us.{05}{05}{05}
+
+@7.21
+{C7022} asks to carry out "Win over" on {02}{02}f. Approve?{05}{05}{05}
+
+@7.22
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@7.23
+{05}{05}{04}{02}{e3}{02}{01}{02}{03}{04}{7d}%81{06}&{02}{c9}%50Never fear. I will surely win {C32} over.{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{c9}%50Understood. {C32} is my kin. I should be able to persuade them.{05}{05}{05}{01}S{02}{ca}%3Never fear.{05}{05}{05}With my silver tongue, I will surely win {C32} over.{05}{05}{05}That is easily done.{05}{05}{05}
+
+@7.24
+{05}{05}{04}{02}{01}k{04}=8{J7025}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7b}%4{J7026}{05}{05}{05}{01}S{02}{ca}%3I am not interested. I cannot accept this time.{05}{05}{05}I am truly sorry. I have other business and cannot get away.{05}{05}{05}I am truly sorry to disappoint you this time.{05}{05}{05}
+
+@7.25
+{01}S{02}{ca}%2Not now.{05}{05}{05}{C11}, surely there are other things we should be doing.{05}{05}{05}
+
+@7.26
+{01}S{02}{ca}%2It is too hard for me. I have no confidence I can succeed. I am truly sorry.{05}{05}{05}I could never win {C32} over. It is beyond me.{05}{05}{05}
+
+@7.27
+{05}{05}{04}{02}{02}k{04}=8{J7028}{05}{05}{05}{01}S{02}{ca}%3Hm, I see. No help for it. I will ask someone else.{05}{05}{05}I will ask you another time.{05}{05}{05}What a pity.{05}{05}{05}
+
+@7.28
+{01}S{02}{ca}%2Forgive me.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@7.29
+{01}S{02}{ca}%3If our camp is to rise, we need your {C7039}. So that {C7038} may prevail, come and show your talents.{05}{05}{05}{C11}, you are neglected despite your {C7039}. Why not turn on {C36} and join us? You will be treated well.{05}{05}{05}At the side of {C36}, your {C7039} is wasted. At the side of {C7038}, your talents, {C11}, would surely shine.{05}{05}{05}
+
+@7.30
+{05}{05}{04}{02}{01}d{04}={02}{02}d{C0} invites you to defect. Accept?{05}{05}{05}{C0} invites you to betray {C1}. Accept?{05}{05}{05}
+
+@7.31
+{05}{05}{04}{02}{01}|{04}{7b}%70I am unhappy with my lord too, and have no reason to stay. In my position, it is best to win great merit on the battlefield as a gift for {02}{04}f when I join.{05}{05}{05}...Very well. But leaving {C32} now would be of no use. Here is the plan: I march with {02}{03}f's army, and when I get {02}{04}f's signal, I change sides.{05}{05}{05}
+
+@7.32
+{05}{05}{04}{02}{02}|{04}{7b}%70{06}&{02}{01}d{04}={02}{03}d{J7033}{05}{05}{05}{05}{05}{04}{02}{02}|{04}{7b}%70{J7034}{05}{05}{05}{01}S{02}{ca}%2Good. In battle, be sure to play your part.{05}{05}{05}Good. As soon as you see our signal, join our army.{05}{05}{05}
+
+@7.33
+{01}S{02}{ca}%2Then it is agreed.{05}{05}{05}Excellent. After our victory, your deeds will be rewarded.{05}{05}{05}
+
+@7.34
+{01}S{02}{ca}%2Just what I hoped to hear.{05}{05}{05}What! {C7038} will be pleased too!{05}{05}{05}
+
+@7.35
+{05}{05}{04}{02}{01}|{04}{7b}%70{06}&{02}{01}{93}{04}{7d}%7{J7036}{05}{05}{05}{01}S{02}{ca}%3What use am I to you? Please leave.{05}{05}{05}Betray my lord, you say? Having come to serve my lord, I cannot betray him. Why say such a thing? Please leave.{05}{05}{05}What are you saying? My loyalty will never change, whatever {C7038} may offer.{05}{05}{05}
+
+@7.36
+{01}S{02}{ca}%2Thank you for the offer, but my lord has been very good to me. I can never betray him.{05}{05}{05}I have a conscience. I will not betray my lord so lightly.{05}{05}{05}
+
+@7.37
+{01}S{02}{ca}%2A great pity. Then we will meet on the battlefield.{05}{05}{05}A great pity that you will not bring your {C7039} to our camp.{05}{05}{05}
+
+@7.39
+{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}valor{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b1}valor{05}{05}{05}{01}S{02}{ca}%3strength{05}{05}{05}ability{05}{05}{05}talent{05}{05}{05}
+
+@7.40
+{05}{05}{04}{02}{02}{91}A spy from another force is active in {02}=e, and seems to be meeting your officers.{05}{05}{05}A spy from another force is active in {02}=e, and seems to be meeting officers of {02}{02}f.{05}{05}{05}
+
+@7.41
+{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}{02}*e's {02}{03}f has been won over.{05}{05}{05}{02})e's {02}{01}f has won over {02}{03}f of {02}*e.{05}{05}{05}
+
+@7.42
+The attempt to win over {02}{01}f has failed.{05}{05}{05}
+
+@7.43
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J7044}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J7045}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J7046}{05}{05}{05}{C32} can spread rumors in {02}=e.{05}{05}{05}
+
+@7.44
+Spreading rumors in {02}=e will be easy.{05}{05}{05}I can surely spread rumors in {02}=e.{05}{05}{05}
+
+@7.45
+{C32} can surely spread rumors in {02}=e.{05}{05}{05}
+
+@7.46
+For {C32}, spreading rumors in {02}=e will be easy.{05}{05}{05}
+
+@7.47
+{05}{05}{04}{02}{01}d{04}={02}{03}d{J7048}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J7050}{05}{05}{05}{05}{05}{04}{02}{02}d{04}={02}{03}d{J7051}{05}{05}{05}{05}{05}{04}{02}=s{04}{7d}%90{02}=e is well policed. Rumors will not spread there.{05}{05}{05}I do not quite trust {C32} to spread rumors in {02}=e. Better not.{05}{05}{05}
+
+@7.48
+{05}{05}{04}{02}{02}d{04}={02}{03}d{J7049}{05}{05}{05}{05}{05}{04}{02}=s{04}{7d}%90{02}=e is well policed. I do not think rumors will spread.{05}{05}{05}I have no confidence I can spread rumors in {02}=e.{05}{05}{05}
+
+@7.49
+{05}{05}{04}{02}=s{04}{7d}%90{02}=e is well policed. I do not think rumors will take hold.{05}{05}{05}I have no confidence I can spread rumors in {02}=e.{05}{05}{05}
+
+@7.50
+{05}{05}{04}{02}=s{04}{7d}%90Given the Safety of {02}=e, even {C32} could not spread rumors there.{05}{05}{05}The people of {02}=e will not listen to rumors spread by {C32}.{05}{05}{05}
+
+@7.51
+{05}{05}{04}{02}=s{04}{7d}%90{02}=e is well policed. I do not think rumors can spread.{05}{05}{05}I think it will be hard to make the people of {02}=e believe the rumors.{05}{05}{05}
+
+@7.52
+{01}S{02}{ca}%2{C11}, I would like to spread rumors in {02}=e and throw it into chaos.{05}{05}{05}{C11}, to help our plans along, I would like to throw {02}=e into chaos.{05}{05}{05}
+
+@7.53
+{C7054} asks to carry out "Rumor" in {02}=e. Approve?{05}{05}{05}
+
+@7.54
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@7.55
+{01}S{02}{ca}%3Never fear. I will surely throw {02}=e into chaos.{05}{05}{05}Understood. I will spread rumors in {02}=e and shake the people's hearts.{05}{05}{05}That is easily done.{05}{05}{05}
+
+@7.56
+{05}{05}{04}{02}{01}k{04}=8{J7057}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7b}%4{J7058}{05}{05}{05}{01}S{02}{ca}%3I am not interested. I cannot accept this time.{05}{05}{05}I am truly sorry. I have other work and cannot get away.{05}{05}{05}I am truly sorry to disappoint you this time.{05}{05}{05}
+
+@7.57
+{01}S{02}{ca}%2Not now.{05}{05}{05}{C11}, surely there are other things to do.{05}{05}{05}
+
+@7.58
+{05}{05}{04}{02}=s{04}{7d}%90Spreading rumors in a well-policed city like {02}=e will never work. Let it be.{05}{05}{05}{01}S{02}{ca}%2It is too heavy a task for me. I have no confidence I can succeed. I am truly sorry.{05}{05}{05}Do not ask me. Find someone else.{05}{05}{05}
+
+@7.59
+{05}{05}{04}{02}{02}k{04}=8{J7060}{05}{05}{05}{01}S{02}{ca}%3Hm, I see. No help for it. I must find someone else.{05}{05}{05}I will come to you another time.{05}{05}{05}What a pity.{05}{05}{05}
+
+@7.60
+{01}S{02}{ca}%2Forgive me.{05}{05}{05}I did not think it through beforehand.{05}{05}{05}
+
+@7.61
+{05}{05}{04}{02}{01}s{04}{7d}%90Listen well, everyone! {02}{02}f takes bribes from officials and lets them do as they please.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%80Have you heard? A great battle will soon break out around {02}=e.{05}{05}{05}They say {02}{02}f has been embezzling the gold and food of {02}=e to line his own pockets.{05}{05}{05}
+
+@7.62
+{05}{05}{04}{02}{02}s{04}{7d}%90What! Isn't it {02}{01}f's duty to root out corrupt officials?{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%80What? We can't just ignore that. It may be for {02}{01}f, but every war eats up so much gold, food and men. We can't bear it.{05}{05}{05}The gold and food we toiled to pay are being wasted. The scoundrel!{05}{05}{05}
+
+@7.63
+{05}{05}{04}{02}{02}s{04}{7d}%90What nonsense! {02}{01}f is not that sort. Where did you come from, you!{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%80What! With {02}{01}f here, we win every battle. {02}=e is safe. No need to worry.{05}{05}{05}With {02}{01}f here, nothing like that would happen.{05}{05}{05}
+
+@7.64
+{05}{05}{04}{02}{03}s{04}{7d}%90{J7065}{05}{05}{05}{05}{05}{04}{02}{03}s{04}{7d}%80{C11}, without the people's trust, how can you hold power? Go on like this and defeat is certain. I want no part of it.{05}{05}{05}Is that true? Who would have thought {C11} was so greedy...{05}{05}{05}
+
+@7.65
+{05}{05}{04}{02}{01}v{04}{7d}%80{06}|{02}{01}s{04}{7d}%80{C11}, you neglect your duties and think only of lining your pockets. Your good name is ruined.{05}{05}{05}Who would have thought... Hearing this, I have no heart for work.{05}{05}{05}
+
+@7.66
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J7067}{05}{05}{05}{01}S{02}{ca}%2The rumor worked. {02}=e is in chaos.{05}{05}{05}{02}=e seems to have believed the rumor easily.{05}{05}{05}
+
+@7.67
+{01}S{02}{ca}%2All went well.{05}{05}{05}With nothing but my tongue, I threw a whole city into chaos. How delightful.{05}{05}{05}
+
+@7.68
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J7069}{05}{05}{05}{01}S{02}{ca}%2I am truly sorry. The people of {02}=e were not moved by the rumor.{05}{05}{05}The people saw through the rumor. No help for it. My skill fell short.{05}{05}{05}
+
+@7.69
+{05}{05}{04}{02}=s{04}{7d}%90Shaking the people of {02}=e was a little too much.{05}{05}{05}I did my best...{05}{05}{05}
+
+@7.70
+{05}{05}{04}{02}={85}{J7071}{05}{05}{05}{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}Rumors were spread in {02}=e, ruled by {02}*e.{05}{05}{05}{02})e's {02}{01}f spread rumors in {02}=e, ruled by {02}*e.{05}{05}{05}
+
+@7.71
+Ill talk of {02}*e seems to be spreading in {02}=e.{05}{05}{05}
+
+@7.72
+The attempt to spread rumors in {02}=e has failed.{05}{05}{05}
+

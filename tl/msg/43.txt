@@ -1,0 +1,513 @@
+@43.0
+Lord {02}{01}f, to unify the land you must first secure your base. Shall we make it our goal to unify {02}{0b}e?{05}{05}{05}
+
+@43.1
+{01}S{02}{ca}%2{C11}, what should we do now to unify the land?{05}{05}{05}{C11}, what should our army do now to gain supremacy?{05}{05}{05}
+
+@43.2
+{01}S{02}{ca}%2Would it not be best to unify {02}{0b}e and bring it under our control?{05}{05}{05}Let us take control of {02}{0b}e and expand our power from there.{05}{05}{05}
+
+@43.3
+{01}S{02}{ca}%2{C11}, to expand our power we must first unify {02}{0b}e. I wish to entrust this task to you.{05}{05}{05}{C11}, I must have {02}{0b}e at all costs. I leave the matter entirely to you.{05}{05}{05}
+
+@43.4
+Goal: unify {02}{0b}e. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@43.5
+{05}{05}{04}{02}{d7}{04}{7b}%6Reject the goal to unify {02}{0b}e? No goal will then be set until Month 7.{05}{05}{05}Reject the goal to unify {02}{0b}e? No goal will then be set until Month 1 next year.{05}{05}{05}
+
+@43.6
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J43007}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J43008}{05}{05}{05}{01}S{02}{ca}%2Perhaps it is too early for that now.{05}{05}{05}We should rethink unifying {02}{0b}e.{05}{05}{05}
+
+@43.7
+{01}S{02}{ca}%2{C11}, there is no need to rush to unify {02}{0b}e. Surely there are more important matters.{05}{05}{05}Perhaps it is too early for that now.{05}{05}{05}
+
+@43.8
+{01}S{02}{ca}%2{C11}, there is little to gain by rushing to take {02}{0b}e now. I believe other matters come first.{05}{05}{05}I think it is still too early.{05}{05}{05}
+
+@43.9
+{05}{05}{04}{02}{02}k{04}=8{J43010}{05}{05}{05}{01}S{02}{ca}%2I thought this a fine opportunity, but it seems {C11} sees it differently.{05}{05}{05}Is that so? Then do as you see fit.{05}{05}{05}
+
+@43.10
+{01}S{02}{ca}%2Then I shall take my leave. Forgive me.{05}{05}{05}That is a great pity.{05}{05}{05}
+
+@43.11
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J43012}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J43013}{05}{05}{05}Our goal for now is to unify {02}{0b}e.{05}{05}{05}
+
+@43.12
+{01}S{02}{ca}%2Understood. Now is the time to unify {02}{0b}e and expand our power.{05}{05}{05}Unifying {02}{0b}e will be our foundation.{05}{05}{05}
+
+@43.13
+{01}S{02}{ca}%2Understood. I will take {02}{0b}e and lay it at your feet.{05}{05}{05}Leave it to me! I will win {02}{0b}e for you, you will see.{05}{05}{05}
+
+@43.14
+%d, Month %d: {02}{0b}e was unified.{05}{05}{05}
+
+@43.15
+At last, {02}{0b}e is ours!{05}{05}{05}
+
+@43.16
+{01}S{02}{ca}%2{C11}, congratulations on unifying {02}{0b}e.{05}{05}{05}{C11}, look! Our banners fly over {02}{0b}e!{05}{05}{05}
+
+@43.17
+I mean to make {02}{0b}e our base and bring the whole land under our control. I will count on your help.{05}{05}{05}
+
+@43.18
+{01}S{02}{ca}%2Our banners now fly over every city of {02}{0b}e. I have returned in triumph.{05}{05}{05}I have brought all of {02}{0b}e under our control and returned in triumph.{05}{05}{05}
+
+@43.19
+{01}S{02}{ca}%2{C11}, well done! You have accomplished it for me. I thank you.{05}{05}{05}Taking {02}{0b}e is a great turning point. I am most grateful to {C11}.{05}{05}{05}
+
+@43.20
+%d, Month %d: {02}{0b}e was not unified before the deadline.{05}{05}{05}
+
+@43.21
+Was my strength not enough? It cannot be helped.{05}{05}{05}
+
+@43.22
+{C11}, it is a pity we did not conquer {02}{0b}e.{05}{05}{05}
+
+@43.23
+{01}S{02}{ca}%2It cannot be helped. We must try twice as hard from now on!{05}{05}{05}It cannot be helped. My ability fell short.{05}{05}{05}
+
+@43.24
+{01}S{02}{ca}%2{C11}, forgive me. I failed to conquer {02}{0b}e.{05}{05}{05}{C11}, it was beyond my power. I could not unify {02}{0b}e.{05}{05}{05}
+
+@43.25
+{01}S{02}{ca}%2It is a pity, but we must have {02}{0b}e no matter what. I will still count on your help.{05}{05}{05}It is a pity, but it cannot be helped.{05}{05}{05}
+
+@43.26
+%d, Month %d: {02}{0b}e was unified through the efforts of other officers.{05}{05}{05}
+
+@43.27
+{01}S{02}{ca}%2It is splendid that {02}{0b}e is ours. But {C11}, what did you contribute this time?{05}{05}{05}With {02}{0b}e in hand, we have taken a great step toward unifying the land. But {C11}, what have you been doing?{05}{05}{05}
+
+@43.28
+{01}S{02}{ca}%2I did not take even one city. I am ashamed.{05}{05}{05}I have nothing to say.{05}{05}{05}
+
+@43.29
+{01}S{02}{ca}%2I expect more of you from now on.{05}{05}{05}Was I wrong to entrust this to {C11}?{05}{05}{05}
+
+@43.30
+%d, Month %d: You no longer serve the same force, so the goal is void.{05}{05}{05}
+
+@43.31
+%d, Month %d: Your force has changed, so the goal is void.{05}{05}{05}
+
+@43.32
+{01}S{02}{ca}%2{C11}, please send troops to take {02}=e as a base for expanding our territory.{05}{05}{05}{C11}, please attack {02}=e and make it ours.{05}{05}{05}
+
+@43.33
+Goal: take {02}=e. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@43.34
+{05}{05}{04}{02}{d7}{04}{7b}%6Reject the goal to take {02}=e? No goal will then be set until Month 7.{05}{05}{05}Reject the goal to take {02}=e? No goal will then be set until Month 1 next year.{05}{05}{05}
+
+@43.35
+{01}S{02}{ca}%2I believe it is too early to attack {02}=e.{05}{05}{05}Our cities are not yet ready for war.{05}{05}{05}
+
+@43.36
+{01}S{02}{ca}%2You do not want to be Prefect of new lands? That is a pity.{05}{05}{05}I meant to give a territory to {C11}, but... that is a pity.{05}{05}{05}
+
+@43.37
+{01}S{02}{ca}%2Understood. I will take {02}=e, you will see.{05}{05}{05}Leave it to me! I will make {02}=e ours, you will see.{05}{05}{05}
+
+@43.38
+%d, Month %d: {02}=e was taken.{05}{05}{05}
+
+@43.39
+At last, {02}=e is ours!{05}{05}{05}
+
+@43.40
+{01}S{02}{ca}%2{C11}, congratulations on taking {02}=e.{05}{05}{05}{C11}, look! Our banners fly over {02}=e!{05}{05}{05}
+
+@43.41
+Good. Now is the time to bring the whole land under our control. I will count on your help.{05}{05}{05}Good! Taking {02}=e is cause for celebration!{05}{05}{05}
+
+@43.42
+{01}S{02}{ca}%2{C11}, we have taken {02}=e.{05}{05}{05}{C11}, {02}=e has fallen and our banners fly there.{05}{05}{05}
+
+@43.43
+{01}S{02}{ca}%2{C11}, you have finally done it.{05}{05}{05}Good! I thank {C11} for all you have done.{05}{05}{05}
+
+@43.44
+%d, Month %d: {02}=e was not taken before the deadline.{05}{05}{05}
+
+@43.45
+{01}S{02}{ca}%2{02}=e was too well defended to break. A pity.{05}{05}{05}I never thought we would fail to take even {02}=e. A great pity.{05}{05}{05}
+
+@43.46
+{C11}, the attack on {02}=e has been a disappointment.{05}{05}{05}
+
+@43.47
+{01}S{02}{ca}%2It is a pity, but my ability has its limits. It cannot be helped.{05}{05}{05}I am ashamed of myself.{05}{05}{05}
+
+@43.48
+{01}S{02}{ca}%2{C11}, the attack on {02}=e failed. I am truly sorry.{05}{05}{05}{C11}, my ability fell short. I could not take {02}=e.{05}{05}{05}
+
+@43.49
+{01}S{02}{ca}%2It is a pity, but we must take {02}=e no matter what. I will still rely on you.{05}{05}{05}It is a pity, but it cannot be helped.{05}{05}{05}
+
+@43.50
+%d, Month %d: {02}=e was taken by another officer.{05}{05}{05}
+
+@43.51
+{01}S{02}{ca}%2I am delighted that {02}=e is ours! But {C11}, what did you contribute this time?{05}{05}{05}I planned to use {02}=e as a base to expand our power. But {C11}, what have you been doing?{05}{05}{05}
+
+@43.52
+{01}S{02}{ca}%2I could not take {02}=e myself. I am ashamed.{05}{05}{05}I was of no use. I am truly sorry.{05}{05}{05}
+
+@43.53
+{01}S{02}{ca}%2I hope you will do better from now on.{05}{05}{05}Do better next time.{05}{05}{05}
+
+@43.54
+%d, Month %d: You no longer serve the same force, so the goal is void.{05}{05}{05}
+
+@43.55
+%d, Month %d: Your force has changed, so the goal is void.{05}{05}{05}
+
+@43.56
+Lord {02}{01}f, to win wars we need the right equipment. Shall we set up the means to produce %s ourselves?{05}{05}{05}
+
+@43.57
+{01}S{02}{ca}%2{C11}, what should we do first so that our army may one day rule the land?{05}{05}{05}{C11}, what must we do now to prepare for the coming wars?{05}{05}{05}
+
+@43.58
+{01}S{02}{ca}%2We too need the means to produce %s.{05}{05}{05}We should set up what is needed to stock %s.{05}{05}{05}
+
+@43.59
+{01}S{02}{ca}%2{C11}, to strengthen the army we must be able to produce %s.{05}{05}{05}{C11}, we must be able to produce %s.{05}{05}{05}
+
+@43.60
+Goal: be able to produce %s. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@43.61
+{05}{05}{04}{02}{d7}{04}{7b}%6Reject the goal to produce %s? No goal will then be set until Month 7.{05}{05}{05}Reject the goal to produce %s? No goal will then be set until Month 1 next year.{05}{05}{05}
+
+@43.62
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J43063}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J43064}{05}{05}{05}{01}S{02}{ca}%2I think it is still too early.{05}{05}{05}Even without %s, we will not necessarily lose battles.{05}{05}{05}
+
+@43.63
+{01}S{02}{ca}%2{C11}, we can win battles without %s. Surely there are more important matters.{05}{05}{05}I think it is still too early.{05}{05}{05}
+
+@43.64
+{01}S{02}{ca}%2{C11}, I do not think %s is so important. I believe other matters come first.{05}{05}{05}I think it is still too early.{05}{05}{05}
+
+@43.65
+{05}{05}{04}{02}{02}k{04}=8{J43066}{05}{05}{05}{01}S{02}{ca}%2{C11}, from now on %s will be vital in battle. It is a great pity that {C11} does not seem to understand that.{05}{05}{05}Is that so? Then do as you see fit.{05}{05}{05}
+
+@43.66
+{01}S{02}{ca}%3Then I shall take my leave.{05}{05}{05}That is a great pity.{05}{05}{05}Does {C11} not wish to win wars...?{05}{05}{05}
+
+@43.67
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J43068}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J43069}{05}{05}{05}Our goal for now is to be able to produce %s.{05}{05}{05}
+
+@43.68
+{01}S{02}{ca}%2Understood. I will prepare what is needed to produce %s.{05}{05}{05}Our army needs %s. Let us see to it at once!{05}{05}{05}
+
+@43.69
+{01}S{02}{ca}%2Understood. I will try to produce %s.{05}{05}{05}Leave it to me! I will do my utmost to build the strongest army.{05}{05}{05}
+
+@43.70
+%d, Month %d: We are now able to produce %s.{05}{05}{05}
+
+@43.71
+Everything needed to produce %s is in place.{05}{05}{05}
+
+@43.72
+{01}S{02}{ca}%2{C11}, we can finally produce %s.{05}{05}{05}{C11}, all is ready for producing %s.{05}{05}{05}
+
+@43.73
+Good! Let us put %s to good use and take the land. I will count on your help.{05}{05}{05}
+
+@43.74
+{01}S{02}{ca}%2{C11}, the preparations to produce %s are complete.{05}{05}{05}{C11}, everything is ready to produce %s.{05}{05}{05}
+
+@43.75
+{01}S{02}{ca}%2{C11}, at last you have done it.{05}{05}{05}I thank {C11} for your efforts.{05}{05}{05}
+
+@43.76
+%d, Month %d: We could not produce %s before the deadline.{05}{05}{05}
+
+@43.77
+We still cannot produce %s. A pity, but it cannot be helped.{05}{05}{05}
+
+@43.78
+{C11}, we are still unable to produce %s.{05}{05}{05}
+
+@43.79
+A pity, but it cannot be helped. I will still count on your help.{05}{05}{05}
+
+@43.80
+{01}S{02}{ca}%2{C11}, I could not set up the production of %s. I am truly sorry.{05}{05}{05}{C11}, there was not enough time to set up the production of %s.{05}{05}{05}
+
+@43.81
+{01}S{02}{ca}%2A pity, but we will not give up. I will still rely on you.{05}{05}{05}A great pity, but it cannot be helped.{05}{05}{05}
+
+@43.82
+%d, Month %d: Another officer made us able to produce %s.{05}{05}{05}
+
+@43.83
+{01}S{02}{ca}%2If we can produce %s, our army will grow stronger and the land will soon be ours. But it seems {C11} was of no use.{05}{05}{05}With %s, our troops will be invincible. I look forward to the next war. But {C11}, what have you been doing all this time?{05}{05}{05}
+
+@43.84
+{01}S{02}{ca}%2I achieved nothing. I am ashamed.{05}{05}{05}I am truly sorry. I was useless.{05}{05}{05}
+
+@43.85
+{01}S{02}{ca}%2This task was too much for {C11}.{05}{05}{05}I expect better of {C11} from now on.{05}{05}{05}
+
+@43.86
+%d, Month %d: You no longer serve the same force, so the goal is void.{05}{05}{05}
+
+@43.87
+%d, Month %d: Your force has changed, so the goal is void.{05}{05}{05}
+
+@43.88
+For you, Lord {02}{01}f, the forces of {02}{03}f are a threat. Shall we make it our goal to destroy them?{05}{05}{05}
+
+@43.89
+{01}S{02}{ca}%2{C11}, what should we do now to take the land?{05}{05}{05}{C11}, what should we do first so that our army may rule the land?{05}{05}{05}
+
+@43.90
+{01}S{02}{ca}%2I believe the best plan is to defeat our old foe {02}{03}f and take his lands.{05}{05}{05}I believe we should destroy the forces of {02}{03}f and expand our territory.{05}{05}{05}
+
+@43.91
+{01}S{02}{ca}%2{C11}, to expand our power we must destroy our enemy {02}{03}f.{05}{05}{05}If we are to rule, we must destroy {02}{03}f now. {C11}, I send you to defeat {02}{03}f.{05}{05}{05}
+
+@43.92
+Goal: destroy {02}{01}f. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@43.93
+{05}{05}{04}{02}{d7}{04}{7b}%6Reject the goal to destroy {02}{01}f? No goal will then be set until Month 7.{05}{05}{05}Reject the goal to destroy {02}{01}f? No goal will then be set until Month 1 next year.{05}{05}{05}
+
+@43.94
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J43095}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J43096}{05}{05}{05}{01}S{02}{ca}%2I think it is still too early.{05}{05}{05}It would be unwise to fight {C32} now.{05}{05}{05}
+
+@43.95
+{01}S{02}{ca}%2If we fight {C32} now, we too will suffer heavy losses. Let us not.{05}{05}{05}Our army is not yet strong enough. I do not think it wise; it is still too early.{05}{05}{05}
+
+@43.96
+{01}S{02}{ca}%2I think it is too early to make an enemy of {C32}. It would cost us dearly too.{05}{05}{05}I am against it. We should wait and watch for now.{05}{05}{05}
+
+@43.97
+{05}{05}{04}{02}{02}k{04}=8{J43098}{05}{05}{05}{01}S{02}{ca}%2What could matter more now than defeating {02}{03}f? {C11}, you are short-sighted.{05}{05}{05}{C11}, do you fear {02}{03}f? Very well, do as you see fit.{05}{05}{05}
+
+@43.98
+{01}S{02}{ca}%3I shall take my leave.{05}{05}{05}That is a great pity.{05}{05}{05}I thought now was a fine opportunity. A great pity.{05}{05}{05}
+
+@43.99
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J43100}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J43101}{05}{05}{05}Good! Our goal for now is to destroy {02}{03}f.{05}{05}{05}
+
+@43.100
+{01}S{02}{ca}%2Very well! Our goal will be to destroy the forces of {02}{03}f.{05}{05}{05}Good! If we are to rule, this is a hurdle we must clear. {02}{03}f must be destroyed.{05}{05}{05}
+
+@43.101
+{01}S{02}{ca}%2Understood. I will absorb all the forces of {02}{03}f.{05}{05}{05}Rest assured! I will make {02}{03}f surrender.{05}{05}{05}
+
+@43.102
+%d, Month %d: The goal of destroying {02}{02}f was achieved.{05}{05}{05}
+
+@43.103
+At last, our old foe {02}{03}f is destroyed.{05}{05}{05}
+
+@43.104
+{01}S{02}{ca}%2{C11}, congratulations on defeating {02}{03}f.{05}{05}{05}{C11}, the forces of {02}{03}f have finally surrendered!{05}{05}{05}
+
+@43.105
+{01}S{02}{ca}%2Nothing could please me more than the fall of {02}{03}f.{05}{05}{05}Good! I am deeply moved. At last I can breathe easier.{05}{05}{05}
+
+@43.106
+{01}S{02}{ca}%2{C11}, the banners of {02}{03}f have finally been lowered.{05}{05}{05}{C11}, the forces of {02}{03}f have finally been destroyed.{05}{05}{05}
+
+@43.107
+{C11}, you have done it at last. A remarkable achievement.{05}{05}{05}
+
+@43.108
+%d, Month %d: {02}{02}f was not destroyed before the deadline.{05}{05}{05}
+
+@43.109
+The forces of {02}{03}f still stand. I was no match for them.{05}{05}{05}
+
+@43.110
+{01}S{02}{ca}%2{C11}, the forces of {02}{03}f still stand, with no sign of decline.{05}{05}{05}{C11}, I think the goal of defeating {02}{03}f was rash.{05}{05}{05}
+
+@43.111
+{01}S{02}{ca}%2A pity, but it cannot be helped. I will still count on your help.{05}{05}{05}My ability fell short. A great pity! But we must find a way to defeat {02}{03}f.{05}{05}{05}
+
+@43.112
+{01}S{02}{ca}%2My ability fell short; I could not defeat the forces of {02}{03}f. I am ashamed.{05}{05}{05}{C11}, the campaign against {02}{03}f failed. I am truly sorry.{05}{05}{05}
+
+@43.113
+{01}S{02}{ca}%2A pity, but regrets are useless now. I will still count on your help.{05}{05}{05}I should have helped you more.{05}{05}{05}
+
+@43.114
+%d, Month %d: {02}{02}f was destroyed by another officer.{05}{05}{05}
+
+@43.115
+{01}S{02}{ca}%2With {02}{03}f destroyed, my name will go down in history! But it was no thanks to {C11}.{05}{05}{05}At last {02}{03}f, that thorn in our side, is gone. But {C11}, what have you been doing all this time?{05}{05}{05}
+
+@43.116
+{01}S{02}{ca}%2I was of no use when it mattered. I am ashamed.{05}{05}{05}I am truly sorry. I was useless.{05}{05}{05}
+
+@43.117
+{01}S{02}{ca}%2I thought {C11} would be of at least some use.{05}{05}{05}It seems entrusting this to {C11} was a mistake!{05}{05}{05}
+
+@43.118
+%d, Month %d: You no longer serve the same force, so the goal is void.{05}{05}{05}
+
+@43.119
+%d, Month %d: Your force has changed, so the goal is void.{05}{05}{05}
+
+@43.120
+%d, Month %d: The forces of {02}{02}f were destroyed by {02}{03}f, so the goal is void.{05}{05}{05}
+
+@43.121
+To think {02}{04}f beat us to it. A pity.{05}{05}{05}
+
+@43.122
+{C11}, the army of {02}{03}f has fallen to {02}{04}f before we could defeat it.{05}{05}{05}
+
+@43.123
+{01}S{02}{ca}%3What! Someone beat us to it.{05}{05}{05}Is that so? Our enemy is gone, then...{05}{05}{05}I see. {C32} had made so many enemies...{05}{05}{05}
+
+@43.124
+{01}S{02}{ca}%2{C11}, the head of {02}{03}f has gone to {C36}. How shameful.{05}{05}{05}{C11}, {C36} defeated {02}{03}f before us. My ability fell short. I am truly sorry.{05}{05}{05}
+
+@43.125
+{01}S{02}{ca}%2A pity, but nothing can be done now. I will still count on your help.{05}{05}{05}I see... By {02}{04}f...{05}{05}{05}
+
+@43.126
+%d, Month %d: The forces of {02}{02}f were destroyed, so the goal is void.{05}{05}{05}
+
+@43.127
+{C11}, I have long wished to make you a Prefect. But you may not yet have the ability. From today, apply yourself.{05}{05}{05}
+
+@43.128
+Goal: become a Prefect. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@43.129
+{05}{05}{04}{02}{d7}{04}{7b}%6Reject the goal to become a Prefect? No goal will then be set until Month 7.{05}{05}{05}Reject the goal to become a Prefect? No goal will then be set until Month 1 next year.{05}{05}{05}
+
+@43.130
+{01}S{02}{ca}%2{C11}, I do not think I am suited to be a Prefect.{05}{05}{05}{C11}, I do not think I am up to the post of Prefect.{05}{05}{05}
+
+@43.131
+{01}S{02}{ca}%2I had such hopes for you... A great pity!{05}{05}{05}I was sure you would make something of yourself!{05}{05}{05}
+
+@43.132
+{01}S{02}{ca}%2Understood. You will see my worth.{05}{05}{05}I will soon do great things, worthy of a Prefect.{05}{05}{05}
+
+@43.133
+%d, Month %d: Appointed Prefect.{05}{05}{05}
+
+@43.134
+{01}S{02}{ca}%2{C11}, I expect great things of you as Prefect.{05}{05}{05}{C11}, from now on you are my right hand. Use your talents to the full.{05}{05}{05}
+
+@43.135
+%d, Month %d: Not appointed Prefect before the deadline.{05}{05}{05}
+
+@43.136
+{01}S{02}{ca}%2You are loyal and diligent, and I would gladly make you a Prefect. But it is a key post, and you may not be suited to it.{05}{05}{05}It seems I expected too much of you.{05}{05}{05}
+
+@43.137
+{01}S{02}{ca}%2I have failed your expectations. Forgive me.{05}{05}{05}My ability still falls short. Forgive me.{05}{05}{05}
+
+@43.138
+%d, Month %d: You no longer serve the same force, so the goal is void.{05}{05}{05}
+
+@43.139
+%d, Month %d: Your force has changed, so the goal is void.{05}{05}{05}
+
+@43.140
+%d, Month %d: You have become a Liege, so the goal is void.{05}{05}{05}
+
+@43.141
+%d, Month %d: Appointed Tactician; the goal is achieved.{05}{05}{05}
+
+@43.142
+I think you are better suited to be Tactician than Prefect. From now on, as my right hand, show me what you can do.{05}{05}{05}
+
+@43.143
+{C11}, I have long wished to make you my Tactician. But you are not yet able enough. From today, I hope you will apply yourself.{05}{05}{05}
+
+@43.144
+Goal: become Tactician. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@43.145
+{05}{05}{04}{02}{d7}{04}{7b}%6Reject the goal to become Tactician? No goal will then be set until Month 7.{05}{05}{05}Reject the goal to become Tactician? No goal will then be set until Month 1 next year.{05}{05}{05}
+
+@43.146
+{01}S{02}{ca}%2{C11}, I think I would struggle as Tactician.{05}{05}{05}{C11}, I do not think I am up to the post of Tactician.{05}{05}{05}
+
+@43.147
+{01}S{02}{ca}%2I always had high hopes for you. A great pity.{05}{05}{05}I was sure you would achieve great things.{05}{05}{05}
+
+@43.148
+{01}S{02}{ca}%2Understood. You will see my worth.{05}{05}{05}I will soon prove myself worthy of a Tactician.{05}{05}{05}
+
+@43.149
+%d, Month %d: Appointed Tactician.{05}{05}{05}
+
+@43.150
+{01}S{02}{ca}%3{C11}, I expect great things of you as Tactician.{05}{05}{05}{C11}, from now on you will assist me as my right hand.{05}{05}{05}From now on, your counsel will shape our future. Judge carefully and advise me well.{05}{05}{05}
+
+@43.151
+%d, Month %d: Not appointed Tactician before the deadline.{05}{05}{05}
+
+@43.152
+{01}S{02}{ca}%2{C11}, as I am, I could never serve as Tactician. I will keep training.{05}{05}{05}It seems you expected too much of me.{05}{05}{05}
+
+@43.153
+{01}S{02}{ca}%2I have failed your expectations. Forgive me.{05}{05}{05}My ability fell short. Forgive me.{05}{05}{05}
+
+@43.154
+%d, Month %d: You no longer serve the same force, so the goal is void.{05}{05}{05}
+
+@43.155
+%d, Month %d: Your force has changed, so the goal is void.{05}{05}{05}
+
+@43.156
+%d, Month %d: You have become a Liege, so the goal is void.{05}{05}{05}
+
+@43.157
+{C11}, I would give you a higher post, but I cannot promote one without deeds. Earn merit, so that I can make you %s.{05}{05}{05}
+
+@43.158
+Goal: be promoted to %s. Deadline: %d, Month %d (%d months). Agreed?{05}{05}{05}
+
+@43.159
+{05}{05}{04}{02}{d7}{04}{7b}%6Reject the goal of promotion to %s? No goal will then be set until Month 7.{05}{05}{05}Reject the goal of promotion to %s? No goal will then be set until Month 1 next year.{05}{05}{05}
+
+@43.160
+{01}S{02}{ca}%2I have no confidence that I could serve as %s. Please excuse me.{05}{05}{05}I do not seek promotion. I am content as I am.{05}{05}{05}
+
+@43.161
+{01}S{02}{ca}%2{C11}, you truly want for nothing.{05}{05}{05}If {C11} does not wish it, so be it.{05}{05}{05}
+
+@43.162
+{01}S{02}{ca}%2Understood. I hope to earn promotion soon.{05}{05}{05}Leave it to me! I will work hard and not fail your expectations.{05}{05}{05}
+
+@43.163
+%d, Month %d: Promoted to %s.{05}{05}{05}
+
+@43.164
+{C11}, I expect great things of you as %s.{05}{05}{05}
+
+@43.165
+%d, Month %d: Not promoted to %s before the deadline.{05}{05}{05}
+
+@43.166
+{01}S{02}{ca}%2{C11}, a pity! I cannot yet promote you to %s.{05}{05}{05}It seems I expected too much of {C11}.{05}{05}{05}
+
+@43.167
+{01}S{02}{ca}%2I have failed your expectations. Forgive me.{05}{05}{05}I did not try hard enough. Forgive me.{05}{05}{05}
+
+@43.168
+%d, Month %d: You no longer serve the same force, so the goal is void.{05}{05}{05}
+
+@43.169
+%d, Month %d: Your force has changed, so the goal is void.{05}{05}{05}
+
+@43.170
+%d, Month %d: You have become a Liege, so the goal is void.{05}{05}{05}
+

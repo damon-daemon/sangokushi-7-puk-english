@@ -1,0 +1,321 @@
+@35.0
+Welcome, welcome!{05}{05}{05}
+
+@35.1
+Ah! Master {02}{01}f, thank you for your purchase just now. Much obliged.{05}{05}{05}
+
+@35.2
+Ah! Master {02}{01}f, thank you for selling to me just now. Much obliged.{05}{05}{05}
+
+@35.3
+We usually do business here.{05}{05}{05}
+
+@35.4
+We are merchants. We go wherever there is profit, so we may not be here next month.{05}{05}{05}
+
+@35.5
+Ah, wait! Talk to me later. You are scaring the fish away.{05}{05}{05}
+
+@35.6
+Sigh... Nothing.{05}{05}{05}
+
+@35.7
+There are no fish left in this pond.{05}{05}{05}
+
+@35.8
+I have caught %d fish this month.{05}{05}{05}
+
+@35.9
+{05}{05}{04}{02}{01}{b3}{06}&{02}{01}p{04}>%79{J35010}{05}{05}{05}{05}{05}{04}{02}{01}{b1}{06}&{02}{01}p{04}>%79{J35010}{05}{05}{05}{05}{05}{04}{02}{01}s{04}>%79{C35011}, look at Lord {02}{01}{ef} there. Wow, he looks so clever.{05}{05}{05}{05}{05}{04}{02}{01}v{04}>%79{C35011}, Lord {02}{01}{ef} there is a man of wide learning.{05}{05}{05}{C35011}, Lord {02}{01}{ef} there looks so grand.{05}{05}{05}
+
+@35.10
+{C35011}, look! Lord {02}{01}{ef} is so strong and mighty.{05}{05}{05}
+
+@35.11
+{05}{05}{04}{02}{01}{f6}{J35012}{05}{05}{05}{05}{05}{04}{02}{01}o{04}>%59Grandpa{05}{05}{05}{05}{05}{04}{02}{01}o{04}<%40Mister{05}{05}{05}Grandpa{05}{05}{05}
+
+@35.12
+{05}{05}{04}{02}{01}o{04}>%59Granny{05}{05}{05}{05}{05}{04}{02}{01}o{04}<%40Miss{05}{05}{05}Auntie{05}{05}{05}
+
+@35.13
+{05}{05}{04}{02}=s{04}>%79All quiet!{05}{05}{05}{05}{05}{04}{02}=s{04}>%59Thank you for your hard work.{05}{05}{05}Patrol duty is tiring.{05}{05}{05}
+
+@35.14
+{05}{05}{04}{02}=o{04}>%599The richest fields in the land!!{05}{05}{05}{05}{05}{04}{02}=o{04}>%299I can hardly wait for harvest day.{05}{05}{05}Heave-ho, heave-ho... This soil will not loosen one bit.{05}{05}{05}
+
+@35.15
+{05}{05}{04}{02}{d6}{04}=1Welcome! Oh, that girl over there is calling you.{05}{05}{05}{05}{05}{04}{02}=q{04}>%599Business is booming.{05}{05}{05}{05}{05}{04}{02}=q{04}>%299Not bad.{05}{05}{05}Cheap, cheap! Come and buy!{05}{05}{05}
+
+@35.16
+{05}{05}{04}{02}{01}{96}{04}>%9{06}&{02}{01}{95}{04}<%6{02}{01}f drills us very strictly.{05}{05}{05}{05}{05}{04}{02}{01}{84}{04}<%85{06}&{02}{01}p{04}<%60{02}{01}f's drills are easy.{05}{05}{05}Thanks to Lord {02}{01}f's drills, our army grows stronger by the day.{05}{05}{05}
+
+@35.17
+{05}{05}{04}{02}=s{04}<%60Safety in this city is poor. Be careful if you go out at night...{05}{05}{05}{05}{05}{04}{02}=s{04}<%80Safety in this city is a little worrying. I hope I am just imagining things...{05}{05}{05}{05}{05}{04}{02}{d6}{04}=2Money has been tight lately...{05}{05}{05}{05}{05}{04}{02}{d6}{04}=3Not a coin left...{05}{05}{05}What shall I eat tonight...{05}{05}{05}
+
+@35.18
+{05}{05}{04}{02}{01}{82}{04}>%20000Oh, Lord {02}{01}{e7}, you have become quite famous.{05}{05}{05}{05}{05}{04}{02}{01}{82}{04}>%1000Ah, you are {02}{01}{e7}!{05}{05}{05}Ah, you must be {02}{01}{e7}!{05}{05}{05}
+
+@35.19
+{05}{05}{04}{02}={80}{04}=4Look, fresh, isn't it? Just caught.{05}{05}{05}{05}{05}{04}{02}{d6}{04}=2Ugh, what a stink.{05}{05}{05}{05}{05}{04}{02}{d6}{04}=3Ah, my neck hurts...{05}{05}{05}{05}{05}{04}{02}{d7}{04}=%5Splash, splash...{05}{05}{05}What is it? Leave me alone. You will tip the boat!{05}{05}{05}
+
+@35.20
+{05}{05}{04}{02}{01}k{04}=5{06}|{02}{01}k{04}=6{06}|{02}{01}k{04}=7{J35021}{05}{05}{05}{05}{05}{04}{02}{d7}{04}=%1Happy New Year!{05}{05}{05}{05}{05}{04}{02}{d7}{04}=%12Another year is finally over.{05}{05}{05}{05}{05}{04}{02}{d6}{04}=0It gets warmer day by day.{05}{05}{05}{05}{05}{04}{02}{d6}{04}=1It is so hot.{05}{05}{05}{05}{05}{04}{02}{d6}{04}=2It is getting cooler.{05}{05}{05}This winter will be cold too.{05}{05}{05}
+
+@35.21
+{05}{05}{04}{02}{01}{7f}{04}=0Ah, Lord {02}{01}f, at 500 Deeds you become 4th Class. Keep it up!{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}=1Ah, Lord {02}{01}f, at 1500 Deeds you become 3rd Class. Keep it up!{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}=2Ah, Lord {02}{01}f, at 5000 Deeds you become 2nd Class. Do your best.{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}=3Ah, Lord {02}{01}f, at 10000 Deeds you become 1st Class. Do your best.{05}{05}{05}Lord {02}{01}f, you are already 1st Class. Keep up the good work!{05}{05}{05}
+
+@35.22
+{05}{05}{04}{02}{cf}{02}{02}{02}{04}{J35023}{05}{05}{05}{01}S{02}{ca}%3An alliance would help our strategy. Accept it.{05}{05}{05}An alliance with {C36} would benefit us too. Please accept.{05}{05}{05}It is not a bad thing.{05}{05}{05}
+
+@35.23
+{01}S{02}{ca}%2We still need the alliance with {C36}. Please accept.{05}{05}{05}It is not a bad thing.{05}{05}{05}
+
+@35.24
+{01}S{02}{ca}%3With {C36} fighting beside us, our chances are better.{05}{05}{05}A favor done now will pay off later. Please accept.{05}{05}{05}It is not a bad thing.{05}{05}{05}
+
+@35.25
+{01}S{02}{ca}%3I regret that we can no longer stand against {C36}...{05}{05}{05}If we resist further, more will die. We have no choice but to surrender...{05}{05}{05}As things stand, we have no options left...{05}{05}{05}
+
+@35.26
+{01}S{02}{ca}%3It is the Court's demand. What more is there to say? There is no shame in accepting.{05}{05}{05}The Han may be in decline, but the Emperor's name still carries weight. I think we should accept.{05}{05}{05}Please accept.{05}{05}{05}
+
+@35.27
+{05}{05}{04}{02}{cf}{02}{02}{02}{04}{J35028}{05}{05}{05}{01}S{02}{ca}%3It does us no good at all. I am against it.{05}{05}{05}Joining hands with {C36} is dangerous. Please refuse.{05}{05}{05}I have no interest.{05}{05}{05}
+
+@35.28
+{01}S{02}{ca}%3We no longer need an alliance with {C36}. Please refuse.{05}{05}{05}An alliance with {C36} will never do us any good. I think we should refuse.{05}{05}{05}I have no interest.{05}{05}{05}
+
+@35.29
+{01}S{02}{ca}%3Even if we help, it will not change the war. Please refuse.{05}{05}{05}If we agree, we will only be used by {C36}. I think we had better refuse.{05}{05}{05}There is no point.{05}{05}{05}
+
+@35.30
+{01}S{02}{ca}%3We can still resist. If we surrender, all our efforts will have been in vain.{05}{05}{05}If you truly care for the people, you must not yield to {02}{04}f. We must fight to the end.{05}{05}{05}Throw this rude envoy out.{05}{05}{05}
+
+@35.31
+{01}S{02}{ca}%3Even if it is the Court's wish, we cannot obey such a demand.{05}{05}{05}If we agree even to this, it will hinder our rule in the future.{05}{05}{05}We cannot accept such a demand.{05}{05}{05}
+
+@35.32
+{05}{05}{04}{02}{cf}{02}{01}{02}{02}Extend the alliance with {02}{01}f by %d months? (Alliance with {02}{01}f: %d months left.){05}{05}{05}Accept a %d-month alliance with {02}{01}f?{05}{05}{05}
+
+@35.33
+{05}{05}{04}{02}{cf}{02}{02}{02}{03}{02}{01}f asks for a joint attack on {02}=e, held by {02}{02}f. Accept? (We are allied with {02}{02}f.){05}{05}{05}{02}{01}f asks for a joint attack on {02}=e, held by {02}{02}f. Accept? (We are not allied with {02}{02}f.){05}{05}{05}
+
+@35.34
+Accept {02}{01}f's call to surrender?{05}{05}{05}
+
+@35.35
+Return the rank of {02}Ge to the Court?{05}{05}{05}
+
+@35.36
+Hand over %d food from {02}=e? ({02}=e Food: %d){05}{05}{05}
+
+@35.37
+Disband %d Reserves in {02}=e? ({02}=e Reserves: %d){05}{05}{05}
+
+@35.38
+Hand over {02}{1f}e?{05}{05}{05}
+
+@35.39
+Raise {02}{01}f's Wages?{05}{05}{05}
+
+@35.40
+Form a %d-month alliance with {02}{01}f?{05}{05}{05}
+
+@35.41
+Hand over %d gold from {02}=e? ({02}=e Gold: %d){05}{05}{05}
+
+@35.42
+{05}{05}{04}{02}{02}k{04}=8{J35043}{05}{05}{05}{01}S{02}{ca}%2Splendid. This is {C32}'s goodwill. Of course I accept.{05}{05}{05}Splendid. Give my regards to {C32}.{05}{05}{05}
+
+@35.43
+Splendid. This is {C32}'s goodwill. Of course I must accept.{05}{05}{05}
+
+@35.44
+{05}{05}{04}{02}{cf}{02}{01}{02}{02}{J35045}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8Very well, {C11}. I look forward to working with you.{05}{05}{05}Very well. Give my regards to {C32}.{05}{05}{05}
+
+@35.45
+{05}{05}{04}{02}{02}k{04}=8Very well, {C11}. From now on, let us work together.{05}{05}{05}Very well. Give my regards to {C32}.{05}{05}{05}
+
+@35.46
+{05}{05}{04}{02}{02}k{04}=8Very well, {C11}. With this, the attack on {02}=e is sure to succeed.{05}{05}{05}Very well. Give my regards to {C32}.{05}{05}{05}
+
+@35.47
+{01}S{02}{ca}%2We have no choice but to heed {C32} and surrender.{05}{05}{05}Very well. We may as well surrender.{05}{05}{05}
+
+@35.48
+{05}{05}{04}{02}{02}k{04}=8{J35049}{05}{05}{05}{01}S{02}{ca}%2Surely you know what {C32} means by this!{05}{05}{05}This is so sudden. Tell {C32} not to regret it.{05}{05}{05}
+
+@35.49
+{01}S{02}{ca}%2Surely you know full well what you mean by this, {C11}!{05}{05}{05}This makes no sense, {C11}. Regret will come too late.{05}{05}{05}
+
+@35.50
+{01}S{02}{ca}%2Oh, I see. I leave it to you from now on.{05}{05}{05}Oh, I see. {02}{01}f, thank you for your efforts.{05}{05}{05}
+
+@35.51
+{01}S{02}{ca}%2I cannot defy His Majesty's will. I accept.{05}{05}{05}As His Majesty commands.{05}{05}{05}
+
+@35.52
+{05}{05}{04}{02}{cf}{02}{01}{02}{02}{J35054}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J35053}{05}{05}{05}{01}S{02}{ca}%2This does us no good. Please go back.{05}{05}{05}I am sorry, but {C32} cannot be trusted. Please go back.{05}{05}{05}
+
+@35.53
+{01}S{02}{ca}%2This does us no good. Please go back.{05}{05}{05}I am sorry, but we do not trust you, {C11}. Please go back.{05}{05}{05}
+
+@35.54
+{05}{05}{04}{02}{02}k{04}=8{J35055}{05}{05}{05}{01}S{02}{ca}%2This no longer does us any good. I am sorry.{05}{05}{05}I am sorry, but {C32} can no longer be trusted. Please go back.{05}{05}{05}
+
+@35.55
+{01}S{02}{ca}%2This no longer does us any good. I am sorry.{05}{05}{05}I am sorry, but we can no longer trust you, {C11}. Please go back.{05}{05}{05}
+
+@35.56
+{05}{05}{04}{02}{02}k{04}=8{J35057}{05}{05}{05}{01}S{02}{ca}%2Even if we help, we have no chance of winning. Sorry, we cannot agree.{05}{05}{05}I am sorry, but we are busy drilling our troops. We cannot agree.{05}{05}{05}
+
+@35.57
+{01}S{02}{ca}%2Even if we help, we have no chance of winning. We cannot agree.{05}{05}{05}I am sorry, but we are busy drilling our troops. We cannot agree.{05}{05}{05}
+
+@35.58
+{05}{05}{04}{02}{02}k{04}=8{J35059}{05}{05}{05}{01}S{02}{ca}%2What? How could we surrender to {02}{03}f! We will fight to the very end.{05}{05}{05}We will not bow to {02}{03}f's tyranny. We will fight to the end!{05}{05}{05}
+
+@35.59
+{01}S{02}{ca}%2{C11}, we will fight to the end. Who wins is yet to be seen.{05}{05}{05}Do not underestimate us. Please go back.{05}{05}{05}
+
+@35.60
+{01}S{02}{ca}%2I am truly sorry. Even if it is an imperial edict, I cannot obey.{05}{05}{05}I am sorry. I cannot accept such an order.{05}{05}{05}
+
+@35.61
+{05}{05}{04}{02}{01}k{04}=8{J35062}{05}{05}{05}{01}S{02}{ca}%2Let us keep good relations from now on.{05}{05}{05}My lord will be very pleased.{05}{05}{05}
+
+@35.62
+Let us keep good relations from now on.{05}{05}{05}
+
+@35.63
+{05}{05}{04}{02}{cf}{02}{01}{02}{02}{J35064}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8You accept? Splendid. We look forward to working with you.{05}{05}{05}You accept? I am glad to do my part for the prosperity of us both.{05}{05}{05}
+
+@35.64
+{05}{05}{04}{02}{01}k{04}=8Splendid, {C11}. From now on, let us go forward together.{05}{05}{05}Many thanks. Together we will be invincible.{05}{05}{05}
+
+@35.65
+{05}{05}{04}{02}{01}k{04}=8{J35066}{05}{05}{05}{01}S{02}{ca}%2Splendid. If we work together, we will win every battle.{05}{05}{05}Splendid. My lord will be pleased too.{05}{05}{05}
+
+@35.66
+Splendid. If we work together, we will surely win.{05}{05}{05}
+
+@35.67
+{05}{05}{04}{02}{01}k{04}=8{J35068}{05}{05}{05}{01}S{02}{ca}%2You have finally made up your mind. A wise decision.{05}{05}{05}{C25} is truly a reasonable man. Splendid.{05}{05}{05}
+
+@35.68
+{01}S{02}{ca}%2A wise decision. It harms neither side.{05}{05}{05}{C11}, you are truly reasonable. Splendid.{05}{05}{05}
+
+@35.69
+{05}{05}{04}{02}{01}k{04}=8{J35070}{05}{05}{05}Of course. I will tell {C25} exactly as you say.{05}{05}{05}
+
+@35.70
+Of course. I have passed it on as you said.{05}{05}{05}
+
+@35.71
+Yes, many thanks.{05}{05}{05}
+
+@35.72
+...Forgive me. I was testing your heart. His Majesty was not wrong about you. Do not betray his hopes. You are granted the rank of {02}Ge.{05}{05}{05}
+
+@35.73
+Oh, is that so? Then, as a reward for your service, you are granted the rank of {02}Ge.{05}{05}{05}
+
+@35.74
+Yes, many thanks. I swear to be even more loyal from now on.{05}{05}{05}
+
+@35.75
+{05}{05}{04}{02}{cf}{02}{01}{02}{02}{J35077}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J35076}{05}{05}{05}{01}S{02}{ca}%2So be it, {C25}. You will regret this.{05}{05}{05}So be it, {C25}. There will be no second chance.{05}{05}{05}
+
+@35.76
+{01}S{02}{ca}%2So be it, {C11}. You will regret this.{05}{05}{05}So be it, {C11}. There will be no second chance.{05}{05}{05}
+
+@35.77
+{05}{05}{04}{02}{01}k{04}=8{J35078}{05}{05}{05}{01}S{02}{ca}%2So be it, {C25}. Do not come to regret it.{05}{05}{05}So be it, {C25}. There will be no second chance.{05}{05}{05}
+
+@35.78
+{01}S{02}{ca}%2So that is how you view our alliance, {C11}. Do not regret it.{05}{05}{05}If that is what you say, I must go. But {C25}, there will be no second chance.{05}{05}{05}
+
+@35.79
+{05}{05}{04}{02}{01}k{04}=8{J35080}{05}{05}{05}{01}S{02}{ca}%2Nothing can be done. We will win by our own strength.{05}{05}{05}I see... It cannot be helped.{05}{05}{05}
+
+@35.80
+{01}S{02}{ca}%2Nothing can be done. We will win by our own strength.{05}{05}{05}I see... It cannot be helped.{05}{05}{05}
+
+@35.81
+{05}{05}{04}{02}{01}k{04}=8{J35082}{05}{05}{05}{01}S{02}{ca}%2So be it. Next time I will make {C25} kneel before me and beg for mercy.{05}{05}{05}I see... {C25}, we shall see.{05}{05}{05}
+
+@35.82
+{01}S{02}{ca}%2So be it, {C11}. Do not regret it later!{05}{05}{05}I see... It cannot be helped. Next time we meet, I will make you kneel before me and beg for mercy, {C11}.{05}{05}{05}
+
+@35.83
+{01}S{02}{ca}%2I see... It cannot be helped.{05}{05}{05}His Majesty thought {02}{01}f would gladly agree...{05}{05}{05}
+
+@35.84
+{05}{05}{04}{02}{01}d{04}={02}{02}dHis Majesty is delighted and has sent an envoy.{05}{05}{05}{01}S{02}{ca}%2{C11}, His Majesty is delighted and has sent an envoy. Please go and receive him.{05}{05}{05}Congratulations! His Majesty has sent an envoy to see you, {C11}.{05}{05}{05}
+
+@35.85
+{05}{05}{04}{02}{01}d{04}={02}{02}dEveryone, prepare to receive the envoy.{05}{05}{05}{01}S{02}{ca}%2I see. Good, I will receive him at once. Bring him here.{05}{05}{05}I see. Then let us prepare to receive him at once.{05}{05}{05}
+
+@35.86
+It is against my wishes, but I will accept {02}{02}f's call to surrender. Thank you all for serving me so loyally all this time.{05}{05}{05}
+
+@35.87
+{05}{05}{04}{02}{01}{91}{02}{04}f accepted the gift and seemed pleased.{05}{05}{05}{05}{05}{04}{02}{02}{91}{06}|{02}{03}{91}Sent an envoy of friendship to {02}{04}f.{05}{05}{05}{02}{03}f sent an envoy of friendship to {02}{04}f.{05}{05}{05}
+
+@35.88
+{05}{05}{04}{02}{cf}{02}{01}{02}{04}{J35091}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J35090}{05}{05}{05}{05}{05}{04}{02}{01}{91}Formed a %d-month alliance with {02}{04}f.{05}{05}{05}{05}{05}{04}{02}{d9}{02}{05}{J35089}{05}{05}{05}{05}{05}{04}{02}{04}{91}Formed a %d-month alliance with {02}{03}f.{05}{05}{05}{02}{03}f and {02}{04}f formed a %d-month alliance.{05}{05}{05}
+
+@35.89
+{05}{05}{04}{02}{04}{91}{06}|{02}{05}{91}Formed a %d-month alliance with {02}{03}f.{05}{05}{05}{02}{03}f and {02}{04}f formed a %d-month alliance.{05}{05}{05}
+
+@35.90
+{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}Formed a %d-month alliance with {02}{04}f.{05}{05}{05}{05}{05}{04}{02}{d9}{02}{05}{J35089}{05}{05}{05}{05}{05}{04}{02}{04}{91}Formed a %d-month alliance with {02}{03}f.{05}{05}{05}{02}{03}f and {02}{04}f formed a %d-month alliance.{05}{05}{05}
+
+@35.91
+{05}{05}{04}{02}{d9}{02}{02}{J35093}{05}{05}{05}{05}{05}{04}{02}{01}{91}The alliance with {02}{04}f was extended by %d months.{05}{05}{05}{05}{05}{04}{02}{d9}{02}{05}{J35092}{05}{05}{05}{05}{05}{04}{02}{04}{91}The alliance with {02}{03}f was extended by %d months.{05}{05}{05}The alliance with {02}{03}f was extended by %d months.{05}{05}{05}
+
+@35.92
+{05}{05}{04}{02}{04}{91}{06}|{02}{05}{91}The alliance with {02}{03}f was extended by %d months.{05}{05}{05}The alliance between {02}{03}f and {02}{04}f was extended by %d months.{05}{05}{05}
+
+@35.93
+{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}The alliance with {02}{04}f was extended by %d months.{05}{05}{05}{05}{05}{04}{02}{d9}{02}{05}{J35092}{05}{05}{05}{05}{05}{04}{02}{04}{91}The alliance with {02}{03}f was extended by %d months.{05}{05}{05}The alliance between {02}{03}f and {02}{04}f was extended by %d months.{05}{05}{05}
+
+@35.94
+{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}Made a pact with {02}{04}f for a joint attack on {02}=e.{05}{05}{05}{05}{05}{04}{02}{d9}{02}{05}{J35095}{05}{05}{05}{05}{05}{04}{02}{04}{91}Made a pact with {02}{03}f for a joint attack on {02}=e.{05}{05}{05}{02}{03}f and {02}{04}f made a pact for a joint attack on {02}=e.{05}{05}{05}
+
+@35.95
+{05}{05}{04}{02}{04}{91}{06}|{02}{05}{91}Made a pact with {02}{03}f for a joint attack on {02}=e.{05}{05}{05}{02}{03}f and {02}{04}f made a pact for a joint attack on {02}=e.{05}{05}{05}
+
+@35.96
+{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}{02}{04}f accepted the call to surrender.{05}{05}{05}{05}{05}{04}{02}{d9}{02}{05}{J35097}{05}{05}{05}{05}{05}{04}{02}{04}{91}The call to surrender was accepted.{05}{05}{05}{02}{04}f accepted {02}{03}f's call to surrender.{05}{05}{05}
+
+@35.97
+{05}{05}{04}{02}{04}{91}{06}|{02}{05}{91}The call to surrender was accepted.{05}{05}{05}{02}{04}f accepted {02}{03}f's call to surrender.{05}{05}{05}
+
+@35.98
+{05}{05}{04}{02}{01}{91}{06}|{02}{02}{91}The alliance with {02}{04}f was ended.{05}{05}{05}{05}{05}{04}{02}{d9}{02}{05}{J35099}{05}{05}{05}{05}{05}{04}{02}{04}{91}{02}{03}f ended the alliance.{05}{05}{05}{02}{03}f ended the alliance with {02}{04}f.{05}{05}{05}
+
+@35.99
+{05}{05}{04}{02}{04}{91}{06}|{02}{05}{91}{02}{03}f ended the alliance.{05}{05}{05}{02}{03}f ended the alliance with {02}{04}f.{05}{05}{05}
+
+@35.100
+{02}{01}f was appointed {02}Ge.{05}{05}{05}
+
+@35.101
+{01}S{02}{ca}%2Receiving this post is the fruit of your efforts. Well done, {C11}.{05}{05}{05}It is thanks to you that I received this rank. Thank you so much, {C11}.{05}{05}{05}
+
+@35.102
+{01}S{02}{ca}%2On behalf of all of us who serve you, {C11}, congratulations.{05}{05}{05}Ah, I am so glad the mission went safely.{05}{05}{05}
+
+@35.103
+{05}{05}{04}{02}{01}{91}{02}{01}f's officers grow ever more distrustful of their ruler.{05}{05}{05}The officers grow ever more distrustful of {02}{01}f.{05}{05}{05}
+
+@35.104
+Alliance talks with {02}{01}f failed.{05}{05}{05}
+
+@35.105
+Talks with {02}{01}f on a joint attack failed.{05}{05}{05}
+
+@35.106
+The attempt to persuade {02}{01}f to surrender has failed.{05}{05}{05}
+

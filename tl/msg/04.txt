@@ -1,0 +1,342 @@
+@4.0
+Requires %d AP.{05}{05}{05}
+
+@4.1
+The agent needs 50 AP.{05}{05}{05}
+
+@4.2
+The issuer needs 10 AP.{05}{05}{05}
+
+@4.3
+The issuer needs 10 AP.{05}{05}{05}
+
+@4.4
+The issuer needs 10 AP.{05}{05}{05}
+
+@4.5
+No officer can carry this out.{05}{05}{05}
+
+@4.6
+No officer can be targeted.{05}{05}{05}
+
+@4.7
+No officer can be appointed.{05}{05}{05}
+
+@4.8
+All abilities are at their limit.{05}{05}{05}
+
+@4.9
+No officer can be taught.{05}{05}{05}
+
+@4.10
+All officers' Wages are at their limit.{05}{05}{05}
+
+@4.11
+No officer leads troops.{05}{05}{05}
+
+@4.12
+Drill is at its limit.{05}{05}{05}
+
+@4.13
+The ruler holds no items.{05}{05}{05}
+
+@4.14
+No officer can receive a grant.{05}{05}{05}
+
+@4.15
+No officer has anything to confiscate.{05}{05}{05}
+
+@4.16
+The ruler needs a Court Rank.{05}{05}{05}
+
+@4.17
+No officer can receive a grant.{05}{05}{05}
+
+@4.18
+Not enough influence to speak.{05}{05}{05}
+
+@4.19
+Strategy commands can be used only once a month.{05}{05}{05}
+
+@4.20
+All officers in {02}=e already have every arm {02}=e can produce.{05}{05}{05}
+
+@4.21
+You have already acted this month.{05}{05}{05}
+
+@4.22
+The city needs at least %d Gold.{05}{05}{05}
+
+@4.23
+The city needs at least 1000 Gold.{05}{05}{05}
+
+@4.24
+The city has no Gold.{05}{05}{05}
+
+@4.25
+You need at least 10 Money.{05}{05}{05}
+
+@4.26
+You need 200 Money.{05}{05}{05}
+
+@4.27
+The city has no Food.{05}{05}{05}
+
+@4.28
+The city lacks Food.{05}{05}{05}
+
+@4.29
+The city's Gold is at its limit.{05}{05}{05}
+
+@4.30
+The city's Food is at its limit.{05}{05}{05}
+
+@4.31
+You don't have enough Money to buy the item.{05}{05}{05}
+
+@4.32
+There are no items.{05}{05}{05}
+
+@4.33
+Your Money is at its limit.{05}{05}{05}
+
+@4.34
+There is no merchant.{05}{05}{05}
+
+@4.35
+Land is at its limit.{05}{05}{05}
+
+@4.36
+Commerce is at its limit.{05}{05}{05}
+
+@4.37
+Safety is at its limit.{05}{05}{05}
+
+@4.38
+There are no arms to produce.{05}{05}{05}
+
+@4.39
+Tech is at its limit.{05}{05}{05}
+
+@4.40
+Defense is at its limit.{05}{05}{05}
+
+@4.41
+There is no city to attack.{05}{05}{05}
+
+@4.42
+You have already conscripted this month.{05}{05}{05}
+
+@4.43
+You cannot conscript in a city with a Population under 50000.{05}{05}{05}
+
+@4.44
+All officers in the city are at their Troops and Reserves limits.{05}{05}{05}
+
+@4.45
+You cannot send orders to a city with no road to it.{05}{05}{05}
+
+@4.46
+You can only raise an uprising in an empty city.{05}{05}{05}
+
+@4.47
+You cannot serve in an empty city.{05}{05}{05}
+
+@4.48
+You cannot rebel in an empty city.{05}{05}{05}
+
+@4.49
+No city can be targeted.{05}{05}{05}
+
+@4.50
+No city can be spied on.{05}{05}{05}
+
+@4.51
+There is no city to move to.{05}{05}{05}
+
+@4.52
+There is no city to summon from.{05}{05}{05}
+
+@4.53
+There is no city to transport to.{05}{05}{05}
+
+@4.54
+The city has no Gold, Food or Reserves to transport.{05}{05}{05}
+
+@4.55
+Alliances with all forces are at their maximum term.{05}{05}{05}
+
+@4.56
+Friendship with all forces is at its limit.{05}{05}{05}
+
+@4.57
+You have no allied forces.{05}{05}{05}
+
+@4.58
+There is no city for a joint attack.{05}{05}{05}
+
+@4.59
+There are no other forces.{05}{05}{05}
+
+@4.60
+Not possible while the ruler is Emperor.{05}{05}{05}
+
+@4.61
+Only possible in your current city ({02}=e).{05}{05}{05}
+
+@4.62
+Only possible in cities of your force.{05}{05}{05}
+
+@4.63
+Only possible in your current city ({02}=e).{05}{05}{05}
+
+@4.64
+Only possible in cities of your force.{05}{05}{05}
+
+@4.65
+You rule no city besides your current one.{05}{05}{05}
+
+@4.66
+None of your cities has a Prefect, so this is not possible.{05}{05}{05}
+
+@4.67
+No Domestic command can be carried out.{05}{05}{05}
+
+@4.68
+No Domestic command can be proposed.{05}{05}{05}
+
+@4.69
+No Military command can be carried out.{05}{05}{05}
+
+@4.70
+No Military command can be proposed.{05}{05}{05}
+
+@4.71
+No Personnel command can be carried out.{05}{05}{05}
+
+@4.72
+No Personnel command can be proposed.{05}{05}{05}
+
+@4.73
+No Diplomacy command can be carried out.{05}{05}{05}
+
+@4.74
+No Diplomacy command can be proposed.{05}{05}{05}
+
+@4.75
+No officer or city can be targeted.{05}{05}{05}
+
+@4.76
+No officer or city can be targeted.{05}{05}{05}
+
+@4.77
+No Wealth command can be carried out.{05}{05}{05}
+
+@4.78
+No officer can be targeted.{05}{05}{05}
+
+@4.79
+No Self command can be carried out.{05}{05}{05}
+
+@4.80
+No officer can receive a proposal, so you cannot propose.{05}{05}{05}
+
+@4.81
+%s is now %d.{05}{05}{05}
+
+@4.82
+%s rose by %d.{05}{05}{05}
+
+@4.83
+%s fell by %d.{05}{05}{05}
+
+@4.84
+Unsaved progress will be lost. Load anyway?{05}{05}{05}
+
+@4.85
+Unsaved progress will be lost. Return to the setup screen anyway?{05}{05}{05}
+
+@4.86
+Unsaved progress will be lost. Quit the game anyway?{05}{05}{05}
+
+@4.87
+Return to the setup screen?{05}{05}{05}
+
+@4.88
+Quit the game?{05}{05}{05}
+
+@4.89
+Failed to load the scenario data.{05}{05}{05}
+
+@4.90
+Failed to load the new officer data.{05}{05}{05}
+
+@4.91
+Failed to save the new officer data.{05}{05}{05}
+
+@4.92
+A file the game needs is missing or damaged. The game cannot continue and will now quit.{05}{05}{05}
+
+@4.93
+Failed to load the new officer biography data.{05}{05}{05}
+
+@4.94
+Failed to save the new officer biography data.{05}{05}{05}
+
+@4.95
+Failed to load the registered item data.{05}{05}{05}
+
+@4.96
+Failed to save the registered item data.{05}{05}{05}
+
+@4.97
+Failed to load the item description data.{05}{05}{05}
+
+@4.98
+Failed to save the item description data.{05}{05}{05}
+
+@4.99
+{05}{05}{04}{02}{01}k{04}=7{J4100}{05}{05}{05}After this move, these officers will go from Prefect to Officer. All right?{0a}%s{05}{05}{05}
+
+@4.100
+If you move, your Status will go from Prefect to Officer. Is that all right?{05}{05}{05}
+
+@4.101
+{05}{05}{04}{02}{02}k{04}=8{C11}, will you move to {02}=e?{05}{05}{05}{01}S{02}{ca}%3{C11}, will you move to {02}=e?{05}{05}{05}{C11}, how about moving to {02}=e?{05}{05}{05}{C11}, would you move to {02}=e?{05}{05}{05}
+
+@4.102
+{05}{05}{04}{02}{02}k{04}=7{J4103}{05}{05}{05}{C4104} asks you to move to {02}=e. Will you accept?{05}{05}{05}
+
+@4.103
+{C4104} asks you to move to {02}=e. If you move, your Status will become Officer. Will you accept?{05}{05}{05}
+
+@4.104
+{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@4.105
+{05}{05}{04}{02}{01}k{04}=8Very well, as you say.{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J4106}{05}{05}{05}{01}S{02}{ca}%4Very well.{05}{05}{05}Very well, I'll do as you say.{05}{05}{05}Very well, I'll move at once.{05}{05}{05}Since you ask it yourself, {C11}, I have no reason to refuse.{05}{05}{05}
+
+@4.106
+{01}S{02}{ca}%3Very well.{05}{05}{05}That's easily done.{05}{05}{05}Rest assured. I'll pack at once and move to {02}>e.{05}{05}{05}
+
+@4.107
+{05}{05}{04}{02}{01}k{04}=8{J4108}{05}{05}{05}{01}S{02}{ca}%5I'm truly sorry, but please forgive me. I cannot agree.{05}{05}{05}I cannot agree. I believe the time is not yet right.{05}{05}{05}I'm truly sorry, but I have other matters to attend to. I have no time.{05}{05}{05}I'm truly sorry, but there is much left unfinished here.{05}{05}{05}I refuse. I cannot leave here yet.{05}{05}{05}
+
+@4.108
+I cannot leave here yet.{05}{05}{05}Please find someone else.{05}{05}{05}
+
+@4.109
+{05}{05}{04}{02}{02}k{04}=8{J4110}{05}{05}{05}{01}S{02}{ca}%3What a pity.{05}{05}{05}Then I must find someone else.{05}{05}{05}I see. It can't be helped. I'll find someone else.{05}{05}{05}
+
+@4.110
+{01}S{02}{ca}%3Forgive me for meddling.{05}{05}{05}That was presumptuous of me.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@4.111
+Moved to {02}=e.{05}{05}{05}
+
+@4.112
+{05}{05}{04}{02}>{86}The following officers moved from {02}=e to {02}>e.{0a}%s{05}{05}{05}The following officers moved from {02}=e to {02}>e.{0a}%s{05}{05}{05}
+
+@4.113
+The following officers are now ordinary Officers.{0a}%s{05}{05}{05}
+

@@ -1,0 +1,159 @@
+@31.0
+TAbout "Cultivate"{0a}M[Affected by]{0a}* Agent's POL{0a}* City's Trust (you as agent){0a}[Effect]{0a}* + City Land{0a}* - City Gold{0a}* - City Safety{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10 x agents){0a}[Hints]{0a}* Higher Land brings a bigger{0a}  food harvest in Month 7.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.1
+TAbout "Commerce"{0a}M[Affected by]{0a}* Agent's POL{0a}* City's Trust (you as agent){0a}[Effect]{0a}* + Commerce; - Gold, Safety{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10 x agents){0a}[Hints]{0a}* Higher Commerce brings more{0a}  gold each season, and{0a}  merchants stay more often.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.2
+TAbout "Safety"{0a}M[Affected by]{0a}* Agent's POL{0a}* City's Trust (you as agent){0a}[Effect]{0a}* + City Safety; - Gold{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10 x agents){0a}[Hints]{0a}* Higher Safety raises growth{0a}  of population and merchant{0a}  visits, and guards against{0a}  enemy Plot: Destroy.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.3
+TAbout "Production"{0a}M[Affected by]{0a}* Agent's Tech and Skills{0a}* Products in your territory{0a}* City's features{0a}[Effect]{0a}* + Target's Arms; - Gold{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Arms let you choose the unit{0a}  type when marching and give{0a}  more attacks in battle.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.4
+TAbout "Tech"{0a}M[Affected by]{0a}* Agent's INT{0a}* City's Trust (you as agent){0a}[Effect]{0a}* + City Tech{0a}* - City Gold{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10 x agents){0a}[Hints]{0a}* Higher Tech lets the city{0a}  produce more kinds of Arms.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.5
+TAbout "Fortify"{0a}M[Affected by]{0a}* City's Trust (you as agent){0a}[Effect]{0a}* + City Defense{0a}* - City Gold{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10 x agents){0a}[Hints]{0a}* Higher Defense helps you{0a}  in siege battles.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.6
+TAbout "March"{0a}M[Affected by]{0a}* Agent's WAR, agents, troops{0a}[Effect]{0a}* + Deeds/Fame (agent){0a}* Win: + cities you rule{0a}[AP cost] 50 (issuer 10 x agents){0a}[Hints]{0a}* 2+ agents: name an Adviser;{0a}  the higher his INT, the better.{0a}* Non-infantry units need Arms.{0a}* Food comes from this city;{0a}  cities by the target can help.{0a}* Take empty cities with March.{05}{05}{05}
+
+@31.7
+TAbout "Conscript"{0a}M[Affected by]{0a}* Agent's CHA, city's Pop.{0a}* City's Trust (you as agent){0a}[Effect]{0a}* + Troops; - Gold, Food{0a}* - Safety, Population{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Troop limit depends on rank.{0a}* Unassigned troops become{0a}  the city's Reserves.{0a}* Or just regroup troops.{05}{05}{05}
+
+@31.8
+TAbout "Drill"{0a}M[Affected by]{0a}* Agent's WAR{0a}* City's troops{0a}[Effect]{0a}* + Drill of agent's troops{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10 x agents){0a}[Hints]{0a}* Higher Drill raises a unit's{0a}  attack and mobility in battle.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.9
+TAbout "Buy"{0a}M[Affected by]{0a}* Agent's Trade skill{0a}[Effect]{0a}* + City Food; - Gold{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* An agent with the Trade skill{0a}  buys at lower prices.{0a}* Merchants stay more in cities{0a}  with high Commerce, Safety;{0a}  some cities often have them.{05}{05}{05}
+
+@31.10
+TAbout "Sell"{0a}M[Effect]{0a}* + City Gold; - Food{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Merchants stay more in cities{0a}  with high Commerce, Safety;{0a}  some cities often have them.{05}{05}{05}
+
+@31.11
+TAbout "Hire"{0a}M[Affected by]{0a}* Agent's CHA{0a}* Agent's Bond with target{0a}[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[On success]{0a}* + Officers in your force{0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Ronin: found in agent's city.{0a}* Other forces' officers: in{0a}  cities you have spied on, or{0a}  with Bond 1 or more.{05}{05}{05}
+
+@31.12
+TAbout "Search"{0a}M[Affected by]{0a}* Agent's CHA{0a}[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[On success]{0a}* + Officers in your force{0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Searches the agent's city{0a}  for officers.{0a}* Officers found can be hired{0a}  right away.{05}{05}{05}
+
+@31.13
+TAbout "Move"{0a}M[Effect]{0a}* + Officers in target city{0a}* - Officers in this city{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10 x agents){0a}[Hints]{0a}* Move between your cities{0a}  linked by road.{0a}* As an Officer: self only.{0a}* No gold, food or Reserves.{0a}* A Prefect who moves to the{0a}  city of the liege or another{0a}  Prefect becomes an Officer.{05}{05}{05}
+
+@31.14
+TAbout "Summon"{0a}M[Effect]{0a}* + Officers in this city{0a}* - Officers in target city{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10 x agents){0a}[Hints]{0a}* Call officers from your{0a}  cities linked by road.{0a}* No gold, food or Reserves.{0a}* A Prefect summoned to the{0a}  city of the liege or another{0a}  Prefect becomes an Officer.{05}{05}{05}
+
+@31.15
+TAbout "Envoy"{0a}M[Affected by]{0a}* Agent's POL{0a}* Gift (1000 or more){0a}[Effect]{0a}* + Friendship; - City Gold{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Higher Friendship: less risk{0a}  of attack, and Alliance and{0a}  Joint requests go better.{0a}* A refused envoy is never{0a}  captured.{05}{05}{05}
+
+@31.16
+TAbout "Alliance"{0a}M[Affected by]{0a}* Agent's POL, Bond with liege{0a}* Friendship between forces{0a}* Gift (1000 or more){0a}[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[On success]{0a}* + Term, Friendship; - Gold{0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Allies can't fight each other.{0a}* Alliances can be extended.{0a}* Envoys are never captured.{05}{05}{05}
+
+@31.17
+TAbout "Joint"{0a}M[Affected by]{0a}* Agent's POL, Bond with liege{0a}* Friendship between forces{0a}* Gift (1000 or more){0a}[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[On success]{0a}* Joint attack; - City Gold{0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* A force allied with your{0a}  target will refuse.{0a}* Envoys are never captured.{05}{05}{05}
+
+@31.18
+TAbout "Annex"{0a}M[Affected by]{0a}* Agent's POL, Bond with liege{0a}* Friendship between forces{0a}* Cities, officers, troops{0a}[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[On success]{0a}* + Cities and officers{0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* On success, all their cities{0a}  and officers become yours.{0a}* Envoys are never captured.{05}{05}{05}
+
+@31.19
+TAbout "Break treaty"{0a}M[Effect]{0a}* The alliance ends{0a}* - Friendship with target{0a}* - Loyalty of your officers{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Envoys are never captured.{05}{05}{05}
+
+@31.20
+TAbout "Court"{0a}M[Affected by]{0a}* Agent's POL{0a}* Gift{0a}[Effect]{0a}* + Court favor, liege's Title{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Court favor rises faster if{0a}  you protect Emperor Xian.{0a}* Past a certain Court favor an{0a}  imperial envoy comes; grant{0a}  his request to get a Title.{05}{05}{05}
+
+@31.21
+TAbout "Defection"{0a}M[Affected by]{0a}* Agent's INT{0a}* Agent's Bond with target{0a}[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[On success]{0a}* Target defects in battle{0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Targets: officers in spied{0a}  cities, or Bond 1+ to issuer.{0a}* The effect lasts 6 months.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.22
+TAbout "Rumor"{0a}M[Affected by]{0a}* Agent's INT{0a}* INT of target city's officers{0a}* Target's Trust (you as agent){0a}[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[On success]{0a}* - Target city's Safety{0a}* - Its officers' Loyalty{0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Only for cities you spied on.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.23
+TAbout "Ambush"{0a}M[Affected by]{0a}* Agent's INT{0a}* Target officer's INT{0a}[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[On success]{0a}* Enemy unit confused (battle){0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Targets: officers in spied{0a}  cities, or Bond 1+ to issuer.{0a}* The effect lasts 6 months.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.24
+TAbout "Destroy"{0a}M[Affected by]{0a}* Agent's INT{0a}* Target city's Safety{0a}* Target's Trust (you as agent){0a}[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[On success]{0a}* - Target city's Defense{0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Only for cities you spied on.{0a}* Lower Defense eases sieges.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.25
+TAbout "Spy"{0a}M[Affected by]{0a}* Agent's INT, Spy skill{0a}[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[On success]{0a}* + Spy term on target city{0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Spy skill: nearby cities too.{0a}* As Ronin, Officer or Tactician{0a}  you must act yourself.{0a}* Spied cities allow Plot and{0a}  Social, and show their data.{05}{05}{05}
+
+@31.26
+TAbout "Wander"{0a}M[Effect]{0a}* Move to another city{0a}* + Agent's Fame{0a}[AP cost] 50{05}{05}{05}
+
+@31.27
+TAbout "Transport"{0a}M[Effect]{0a}* + Deeds/Fame (agent, issuer){0a}[AP cost] 50 (issuer 10){0a}[Hints]{0a}* Send gold, food and Reserves{0a}  to your cities linked by road.{0a}* As an Officer: self only.{05}{05}{05}
+
+@31.28
+TAbout "Wages"{0a}M[Effect]{0a}* + Target officers' Loyalty{0a}[AP cost] 10 x target officers{0a}[Hints]{0a}* The Loyalty gain differs with{0a}  each officer's character.{0a}* Higher wages raise gold{0a}  spending; if you can't pay,{0a}  Loyalty falls.{05}{05}{05}
+
+@31.29
+TAbout "Tactician"{0a}M[Effect]{0a}* New Tactician{0a}* + Appointee's Loyalty{0a}* - Loyalty of the one replaced{0a}[AP cost] 10{0a}[Hints]{0a}* The Tactician advises on{0a}  whether the liege's orders{0a}  are wise.{0a}* There is only one Tactician.{05}{05}{05}
+
+@31.30
+TAbout "Prefect"{0a}M[Effect]{0a}* New Prefect{0a}* + Appointee's Loyalty{0a}* - Loyalty of the one replaced{0a}[AP cost] 10{0a}[Hints]{0a}* One Prefect per city.{0a}* The liege is always Prefect{0a}  of the city he is in.{0a}* A Prefect who loses the post{0a}  by moving away keeps his{0a}  Loyalty.{05}{05}{05}
+
+@31.31
+TAbout "General"{0a}M[Affected by]{0a}* Liege's Title{0a}[Effect]{0a}* +/- General rank{0a}* + Loyalty if named/promoted{0a}* - Loyalty if removed/demoted{0a}[AP cost] 10{0a}[Hints]{0a}* Only a liege with a Title can{0a}  appoint or remove Generals.{0a}* Ranks depend on his Title.{0a}* Loyalty and Ploy pts change{0a}  with the rank.{05}{05}{05}
+
+@31.32
+TAbout "Council"{0a}M[Effect]{0a}* Change the city's Policy{0a}[AP cost] 10{0a}[Hints]{0a}* Only in cities with a Prefect.{0a}* After choosing a Defend or{0a}  Military policy, choose the{0a}  target city to attack.{0a}* If linked by road, you can{0a}  still give direct orders to{0a}  a city with a policy.{05}{05}{05}
+
+@31.33
+TAbout "Grant"{0a}M[Effect]{0a}* - Liege's Items{0a}* + Target's Items{0a}* + Target's Loyalty{0a}* - Liege's abilities{0a}* + Target's abilities{0a}[AP cost] 10{0a}[Hints]{0a}* The Loyalty gain differs with{0a}  each officer's character.{0a}* Of several Items of one type,{0a}  only the best takes effect.{05}{05}{05}
+
+@31.34
+TAbout "Confiscate"{0a}M[Effect]{0a}* + Liege's Items{0a}* - Target's Items{0a}* - Target's Loyalty{0a}* + Liege's abilities{0a}* - Target's abilities{0a}[AP cost] 10{0a}[Hints]{0a}* The Loyalty loss differs with{0a}  each officer's character.{0a}* Of several Items of one type,{0a}  only the best takes effect.{05}{05}{05}
+
+@31.35
+TAbout "Dismiss"{0a}M[Effect]{0a}* - Officers in your force{0a}[AP cost] 10 x dismissed officers{0a}[Hints]{0a}* Dismissed officers become{0a}  Ronin.{0a}* Their troops become the{0a}  city's Reserves.{05}{05}{05}
+
+@31.36
+TAbout "Buy"{0a}M[Affected by]{0a}* Agent's Trade skill{0a}[Effect]{0a}* + Agent's Items, abilities{0a}* - Agent's Money{0a}[AP cost] 20{0a}[Hints]{0a}* Trade skill lowers prices.{0a}* Of several Items of one type,{0a}  only the best takes effect.{0a}* Merchants stay more in cities{0a}  with high Commerce, Safety;{0a}  some cities often have them.{05}{05}{05}
+
+@31.37
+TAbout "Sell"{0a}M[Effect]{0a}* - Agent's Items, abilities{0a}* + Agent's Money{0a}[AP cost] 20{0a}[Hints]{0a}* Of several Items of one type,{0a}  only the best takes effect.{0a}* Merchants stay more in cities{0a}  with high Commerce, Safety;{0a}  some cities often have them.{05}{05}{05}
+
+@31.38
+TAbout "Donate"{0a}M[Effect]{0a}* - Agent's Money{0a}* + Agent's Deeds/Fame{0a}[AP cost] 10{0a}[Hints]{0a}* Giving money raises your{0a}  Deeds and Fame.{0a}* A Tactician also gains Voice.{05}{05}{05}
+
+@31.39
+TAbout "Withdraw"{0a}M[Effect]{0a}* + Agent's Money{0a}[AP cost] 10{0a}[Hints]{0a}* Depending on the amount,{0a}  the city's Trust may fall.{05}{05}{05}
+
+@31.40
+TAbout "Letter"{0a}M[Effect]{0a}* + Bond with target officer{0a}[AP cost] 10{0a}[Hints]{0a}* Targets: officers of your{0a}  force, Ronin in your cities,{0a}  officers in spied cities,{0a}  or anyone with Bond 1+.{0a}* A reply may come.{0a}* Bond rises to 50 at most.{05}{05}{05}
+
+@31.41
+TAbout "Gift"{0a}M[Effect]{0a}* + Bond with target officer{0a}* - Agent's Money{0a}[AP cost] 30{0a}[Hints]{0a}* Targets: officers of your{0a}  force, Ronin in your cities,{0a}  officers in spied cities,{0a}  or anyone with Bond 1+.{0a}* If Status or Bond differ too{0a}  much, they may refuse to meet.{05}{05}{05}
+
+@31.42
+TAbout "Visit"{0a}M[Effect]{0a}* + Bond with target officer{0a}[AP cost] 40{0a}[Hints]{0a}* Targets: officers of your{0a}  force, Ronin in your cities,{0a}  officers in spied cities,{0a}  or anyone with Bond 1+.{0a}* You hear all kinds of rumors,{0a}  and events may occur.{0a}* If Status or Bond differ too{0a}  much, they may refuse to meet.{05}{05}{05}
+
+@31.43
+TAbout "Study"{0a}M[Affected by]{0a}* Agent's Study skill{0a}[Effect]{0a}* + Agent's abilities, Skills{0a}[AP cost] 30{0a}[Hints]{0a}* Study skill: much better.{0a}* Studying alone, you may{0a}  sometimes learn a Skill.{0a}* You can learn from a strong{0a}  officer in the same city.{0a}* If Status or Bond differ too{0a}  much, he may refuse to teach.{05}{05}{05}
+
+@31.44
+TAbout "Patrol"{0a}M[Effect]{0a}* + Trust of this city{0a}[AP cost] 30{0a}[Hints]{0a}* High Trust helps Domestic,{0a}  Plot, Rebel and Uprising.{0a}* On patrol the people may{0a}  make requests; how you deal{0a}  with them raises or lowers{0a}  Trust, or raises your Fame{0a}  and Deeds.{05}{05}{05}
+
+@31.45
+TAbout "Explore"{0a}M[Affected by]{0a}* Agent's CHA{0a}[On success]{0a}* + Ronin in target city{0a}[AP cost] 40{0a}[Hints]{0a}* Ronin found can be hired{0a}  through Recommend.{05}{05}{05}
+
+@31.46
+TAbout "Recommend"{0a}M[Affected by]{0a}* Agent's CHA{0a}* Bond with the liege{0a}* Bond with the target{0a}[On success]{0a}* + Officers in this city{0a}* + Agent's Deeds/Fame{0a}[AP cost] 40{0a}[Hints]{0a}* You can recommend officers{0a}  with Bond 1 or more.{05}{05}{05}
+
+@31.47
+TAbout "Resign"{0a}M[Effect]{0a}* You become Ronin{0a}[AP cost] 10{0a}[Hints]{0a}* Troops become city Reserves.{0a}* You lose your General rank.{0a}* A liege or Prefect resigning{0a}  lowers the city's Trust.{05}{05}{05}
+
+@31.48
+TAbout "Independence"{0a}M[Affected by]{0a}* Agent's CHA{0a}* Bond with Ronin{0a}* Local officers' Bond, Loyalty{0a}[On success]{0a}* You become a liege{0a}[AP cost] 40{0a}[Hints]{0a}* You may recruit Ronin in{0a}  spied or old-force cities,{0a}  or with Bond 1 or more.{0a}* Officers here who don't join{0a}  move to an old-force city.{05}{05}{05}
+
+@31.49
+TAbout "Defect"{0a}M[Affected by]{0a}* Agent's CHA{0a}* Local officers' Bond, Loyalty{0a}[On success]{0a}* You change forces{0a}[AP cost] 30{0a}[Hints]{0a}* Forces allied or friendly{0a}  with your current one may{0a}  refuse you.{0a}* Officers here who won't{0a}  follow move to an old-force{0a}  city.{05}{05}{05}
+
+@31.50
+TAbout "Rebel"{0a}M[Affected by]{0a}* Agent's WAR, CHA, troops{0a}* Local officers' Bond, Loyalty{0a}* City's Trust and Safety{0a}[On success]{0a}* You become a liege{0a}[AP cost] 40{0a}[Hints]{0a}* Win in his city: take his force.{0a}* Officers here side by Bond.{0a}* High Trust, low Safety: the{0a}  people may join in.{0a}* Fail: death if caught, else Ronin.{05}{05}{05}
+
+@31.51
+TAbout "Uprising"{0a}M[Affected by]{0a}* Agent's CHA{0a}* Bond with Ronin{0a}* City's Trust{0a}[Effect]{0a}* You become a liege{0a}[AP cost] 40{0a}[Hints]{0a}* You may recruit Ronin in{0a}  spied cities or this city,{0a}  or with Bond 1 or more.{0a}* With high Trust, the people{0a}  offer gold and food.{05}{05}{05}
+
+@31.52
+TAbout "Enlist"{0a}M[Affected by]{0a}* Bond with the liege{0a}* Agent's Fame{0a}[On success]{0a}* You become an Officer{0a}[AP cost] 20{0a}[Hints]{0a}* High Bond with the liege{0a}  makes success likely.{0a}* Some lieges hire only men{0a}  of enough Fame.{05}{05}{05}
+

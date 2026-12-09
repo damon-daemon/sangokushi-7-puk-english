@@ -1,0 +1,291 @@
+@32.0
+{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30Blast! A surprise attack! If we do not restore order quickly, the results will be dire!{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%71{06}&{02}{c9}%30No! A surprise attack! If we do not restore order quickly, the results will be dire!{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{01}s{04}{7b}%50{06}&{02}{01}{f5}{06}&{02}{c9}%30A surprise attack! Curse them, the cowards! Ah, do not panic! Calm down! Everyone, calm down!{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30A surprise attack! Curse them, the cowards!{05}{05}{05}{01}S{02}{ca}%3No! A surprise attack!{05}{05}{05}A surprise attack! Curses, we are done for!{05}{05}{05}A surprise attack! Who would have thought the enemy would appear here!{05}{05}{05}
+
+@32.1
+The surprise attack succeeded. {02}{02}f's army is in chaos.{05}{05}{05}
+
+@32.2
+{05}{05}{04}{02}{01}s{04}{7d}%71{06}&{02}{c9}%30Hah! Did you think we would just sit still? Kill! Kill them all!{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}>%5{06}&{02}{c9}%30Fools! Did you think we would just sit there like idiots?{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30Hah! At last, {02}{02}f's army! Go and meet your maker.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%30Hah! The enemy is in chaos! Kill them! Leave no one alive!{05}{05}{05}{01}S{02}{ca}%3The enemy is in chaos! Crush them in one push!{05}{05}{05}The surprise attack worked! {02}{02}f's army is in chaos. This is our chance!{05}{05}{05}The plan worked! Listen, all! Crush {02}{02}f's army in one push!{05}{05}{05}
+
+@32.3
+{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30I knew you would attack! Just you wait!{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30Fools, you think you can surprise us? We were ready long ago!{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30We will not fall for such a petty trick! Counterattack!{05}{05}{05}{01}S{02}{ca}%3Hmph! Did you think we could not see through such a petty trick?{05}{05}{05}We will not let such a petty surprise attack succeed!{05}{05}{05}Idiots, a surprise attack on us is useless!{05}{05}{05}
+
+@32.4
+The surprise attack was seen through! {02}{01}f's army is in chaos.{05}{05}{05}
+
+@32.5
+{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30The surprise attack failed! All units, guard yourselves and attack {02}{02}f's army!{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%71{06}&{02}{c9}%30Our surprise attack was seen through! All units, break out of the confusion! Or we will be wiped out!{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30The surprise attack failed, but the battle is not lost. Fight on and meet the enemy!{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30Curses, the surprise attack failed... All units, break out of the confusion, or we will be wiped out.{05}{05}{05}{01}S{02}{ca}%3No, the enemy spotted us. Now we have no choice but to fight!{05}{05}{05}The surprise attack failed! All units, engage the enemy at once!{05}{05}{05}No, they saw through it! Counterattack now, or we will be wiped out!{05}{05}{05}
+
+@32.6
+{05}{05}{04}{02}{01}k{04}=8{J32008}{05}{05}{05}I am {02}{01}f, Commander of this attack on {02}=e.{05}{05}{05}
+
+@32.7
+{05}{05}{04}{02}{01}{f6}{05}{05}{05}{05}{05}{05}
+
+@32.8
+I will take overall command of this attack on {02}=e myself.{05}{05}{05}
+
+@32.9
+{05}{05}{04}{02}{01}k{04}=8{J32010}{05}{05}{05}I am {02}{01}f, Commander of the defense of {02}=e.{05}{05}{05}
+
+@32.10
+I will take overall command of the defense of {02}=e myself.{05}{05}{05}
+
+@32.11
+{C11} comes with us as Adviser. Now, {C11}, please explain the situation of this battle.{05}{05}{05}
+
+@32.12
+Very well, I will explain the situation of this battle.{05}{05}{05}
+
+@32.13
+Yes. First, our own army's situation.{05}{05}{05}
+
+@32.14
+First, our army's situation.{05}{05}{05}
+
+@32.15
+We have no reinforcements. We must rely on ourselves alone.{05}{05}{05}
+
+@32.16
+We have no reinforcements, so our army must rely on its own strength.{05}{05}{05}
+
+@32.17
+{02}=e has sent reinforcements to help us. %s is expected to reach the battlefield in %d days.{05}{05}{05}
+
+@32.18
+Reinforcements were sent from {02}=e to aid us. %s is expected in %d days.{05}{05}{05}
+
+@32.19
+{05}{05}{04}{02}){f1}{J32020}{05}{05}{05}Reinforcements were sent to aid us from {02}=e in {02})e's lands. %s is expected in %d days.{05}{05}{05}
+
+@32.20
+Reinforcements were sent to aid us from {02}=e in {02})f's lands. %s is expected in %d days.{05}{05}{05}
+
+@32.21
+{05}{05}{04}{02}){f1}{J32022}{05}{05}{05}Reinforcements were sent to aid us from {02}=e in {02})e's lands. Reports say %s will arrive in %d days.{05}{05}{05}
+
+@32.22
+Reinforcements were sent to aid us from {02}=e in {02})f's lands. We hear %s will arrive in %d days.{05}{05}{05}
+
+@32.23
+{05}{05}{04}{02}){f1}{J32024}{05}{05}{05}Reinforcements were sent to aid us from {02}=e and from {02}>e in {02})e's lands. %s from {02}=e plans to arrive in %d days; %s from {02}>e in {02})e's lands is expected in %d days.{05}{05}{05}
+
+@32.24
+Reinforcements were sent to aid us from {02}=e and from {02}>e in {02})f's lands. %s from {02}=e is expected in %d days; %s from {02}>e in {02})f's lands is expected in %d days.{05}{05}{05}
+
+@32.25
+{05}{05}{04}{02}){f1}{J32026}{05}{05}{05}Reinforcements were sent to aid us from {02}=e and from {02}>e in {02})e's lands. %s from {02}=e is expected in %d days; %s from {02}>e in {02})e's lands is expected in %d days.{05}{05}{05}
+
+@32.26
+Reinforcements were sent to aid us from {02}=e and from {02}>e in {02})f's lands. We hear %s from {02}=e is expected in %d days; %s from {02}>e in {02})f's lands in %d days.{05}{05}{05}
+
+@32.27
+Next, the terrain. If the enemy comes out to meet us, this area shown on the map will be the battlefield.{05}{05}{05}
+
+@32.28
+Next, the terrain. If we fight in the field, the battle will be fought around here.{05}{05}{05}
+
+@32.29
+Next, the terrain. If the enemy comes out to meet us, this area shown on the map will be the battlefield.{05}{05}{05}
+
+@32.30
+Next, the terrain. If we fight in the field, this area shown on the map is the best place for battle.{05}{05}{05}
+
+@32.31
+I fear the enemy will mass its troops at this point on the map.{05}{05}{05}
+
+@32.32
+Next, the enemy. We do not know who their Commander or Adviser is, or even whether they have reinforcements.{05}{05}{05}
+
+@32.33
+Next, the enemy. We do not know who their Commander or Adviser is, or even whether they have reinforcements.{05}{05}{05}
+
+@32.34
+{05}{05}{04}{02}{03}s{04}>%70{06}&{02}{04}s{04}>%80{J32035}{05}{05}{05}{05}{05}{04}{02}{03}s{04}<%50{06}&{02}{04}s{04}<%60{J32036}{05}{05}{05}Next, the enemy. Reports say their Commander is {02}{03}f, with {02}{04}f as Adviser. We must not underestimate them.{05}{05}{05}
+
+@32.35
+Next, the enemy. Reports say their Commander is {02}{03}f and their Adviser {02}{04}f, so we must be very careful.{05}{05}{05}
+
+@32.36
+Next, the enemy. Reports say their Commander is {02}{03}f and their Adviser {02}{04}f. They are not hard to deal with, but we must still be careful in our strategy.{05}{05}{05}
+
+@32.37
+Next, the enemy. Reports say their Commander is {02}{03}f.{05}{05}{05}
+
+@32.38
+Next, the enemy. Reports say their Commander is {02}{02}f and their Adviser {02}{03}f. We must not underestimate them.{05}{05}{05}
+
+@32.39
+Next, the enemy. Reports say their Commander is {02}{02}f.{05}{05}{05}
+
+@32.41
+Lastly, the enemy seems to have no reinforcements, so we can fight without worrying about our rear.{05}{05}{05}
+
+@32.42
+Finally, the enemy seems to have reinforcements. Be on your guard.{05}{05}{05}
+
+@32.43
+Finally, the enemy seems to have reinforcements. Take care.{05}{05}{05}
+
+@32.44
+From this information, I expect the enemy to launch a surprise attack... Please be on your guard!{05}{05}{05}
+
+@32.45
+From this information, I expect the enemy to come out and meet us. I think they will most likely deploy like this...{05}{05}{05}
+
+@32.46
+From this, I expect the enemy to defend the castle. If so, our army can march unhindered to the walls of {02}=e.{05}{05}{05}
+
+@32.47
+From this information, I expect the enemy to advance to the center of the field and try a frontal assault.{05}{05}{05}
+
+@32.48
+From this information, I expect the enemy's main force to swing around to the left flank.{05}{05}{05}
+
+@32.49
+From this information, I expect the enemy's main force to swing around to the right flank.{05}{05}{05}
+
+@32.50
+In my humble opinion, the enemy will use its larger numbers to try to surround us.{05}{05}{05}
+
+@32.51
+Now, our battle plan for this %s battle at {02}=e...{05}{05}{05}
+
+@32.52
+What battle plan should we adopt...? I would like to hear your opinion, {C11}.{05}{05}{05}
+
+@32.53
+Yes. I believe...{05}{05}{05}
+
+@32.54
+{05}{05}{04}{02}{01}s{04}<%40{J32055}{05}{05}{05}Yes. Then let me explain my plan.{05}{05}{05}
+
+@32.55
+Yes, I think... Hmm, well...{05}{05}{05}
+
+@32.56
+I believe we should use "%s" in this battle.{05}{05}{05}
+
+@32.57
+How about a surprise attack?{05}{05}{05}
+
+@32.58
+{05}{05}{04}{02}){f1}{J32059}{05}{05}{05}I think it best to meet {02})e's army in the field. I have also worked out how to deploy our units. Please take a look.{05}{05}{05}
+
+@32.59
+I think it best to meet {02})f's army in the field. I have also worked out how to deploy our units. Please look.{05}{05}{05}
+
+@32.60
+I say we should not fight in the field, but hold the castle against them.{05}{05}{05}
+
+@32.61
+We will set traps near the place of battle.{05}{05}{05}
+
+@32.62
+I have also chosen effective plots that give us a chance of victory.{05}{05}{05}
+
+@32.63
+What do you think? Please decide, Commander.{05}{05}{05}
+
+@32.64
+In this battle we use "%s". Fight with care, everyone!{05}{05}{05}
+
+@32.65
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50{J32066}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{c9}%50{J32066}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{01}s{04}{7b}{02}{02}s{06}&{02}{c9}%50Just what I expect of you, {C11}. A fine plan. We will use "%s" in this battle. Win great honors, everyone.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50{C11}, your plan is just what I had in mind. We will use "%s". May victory be ours from the start!{05}{05}{05}{C11}, your plan is excellent. We will use "%s" in this battle. Fight bravely, everyone.{05}{05}{05}
+
+@32.66
+{C11}, your plan is good. We will use "%s" in this battle. Everyone, give it your all.{05}{05}{05}
+
+@32.67
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50{J32068}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{c9}%50{J32068}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{c9}%50Hmm, forgive me, {C11}, but I cannot take your advice. We will use "%s" in this battle. Fight bravely, everyone.{05}{05}{05}Hmm, I cannot adopt this plan. We will use "%s" in this battle. Fight bravely, everyone!{05}{05}{05}
+
+@32.68
+Hmm, I cannot adopt this plan. I overrule the Adviser. We will use "%s" in this battle. Everyone, give it your all!{05}{05}{05}
+
+@32.70
+Delegate the deployment?{05}{05}{05}
+
+@32.71
+Deploy {02}{01}f.{05}{05}{05}
+
+@32.72
+Deployment complete.{05}{05}{05}
+
+@32.73
+No plots have been chosen. Finish anyway?{05}{05}{05}
+
+@32.74
+No traps set and no plots chosen. Finish anyway?{05}{05}{05}
+
+@32.75
+Traps only work in field battles. Remove all the traps you set?{05}{05}{05}
+
+@32.76
+Reply?{05}{05}{05}
+
+@32.77
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%0{06}&{02}{02}{82}{04}{7d}%8000A letter from {C45} {02}{02}f? What could they want with me?{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%0{06}&{02}{02}{82}{04}{7d}%3000{06}&{02}{02}{82}{04}{7b}%8000{06}&{02}{c9}%50A letter from {C45} {02}{02}f? What could they want with me?{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%0{06}&{02}{d8}{02}{01}{02}{02}Oh, a letter from Lord {02}{02}f.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%0A letter from {C45} {02}{02}f? Hmm, I do not know them.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%1{06}&{02}{e3}{02}{01}{02}{02}{04}{7b}%50Oh, a letter from an acquaintance.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=35{06}&{02}{01}k{04}!8{06}&{02}{01}s{04}{7b}%80{06}&{02}{01}v{04}{7b}%80{06}&{02}{c9}%50Oh, a letter. Somebody read it to me.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=35A letter for me? What could it be about?{05}{05}{05}{01}S{02}{ca}%2Oh, a letter from a friend. Let me read it at once.{05}{05}{05}A letter from a friend? Where is it? Bring it here, quickly.{05}{05}{05}
+
+@32.78
+{01}S{02}{ca}%2Hmm, hmm.{05}{05}{05}Heh heh.{05}{05}{05}
+
+@32.79
+{05}{05}{04}{02}{01}k{04}=7{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30To live up to your high hopes, I will do my utmost to be a good Prefect.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=7{06}&{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30To live up to your high hopes, I will do my utmost to be a good Prefect.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30To live up to your high hopes, I will do my utmost to be a good Tactician.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6{06}&{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30To live up to your high hopes, I will do my utmost to be a good Tactician.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=4{06}&{02}{c9}%30Perhaps it is time to seek a wiser lord.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{J32080}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%50{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%35{J32081}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%35{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J32084}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%20{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%1{J32088}{05}{05}{05}{J32090}{05}{05}{05}
+
+@32.80
+{05}{05}{04}{02}{02}k{04}!4{06}&{02}{02}k{04}!8{06}&{02}{01}k{04}!8{06}&{02}{02}|{04}{7b}%69{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30...It seems you are unhappy with your present situation.{05}{05}{05}{05}{05}{04}{02}{02}k{04}!8{06}&{02}{02}k{04}!4{06}&{02}{02}|{04}{7b}%69{06}&{02}{d8}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30...It seems you are unhappy with your present lord.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{01}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30How good it is to fight side by side with you under the same banner.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{01}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30If I could, I would fight side by side with you under the same banner.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%91{06}&{02}{02}{b3}{06}&{02}{01}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30A mighty warrior like you is a treasure to the state. With you on the field, I feel all the more confident.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{01}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30If possible, I hope you will join my banner and fight for me.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%61{06}&{02}{02}v{04}{7d}%61{06}&{02}{c9}%30That is the very root of good government.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%61{06}&{02}{02}s{04}{7d}%61{06}&{02}{c9}%30In devising strategy, that is what matters most.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%61{06}&{02}{02}y{04}{7d}%61{06}&{02}{c9}%30In any age, that is what matters.{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%61{06}&{02}{02}k{04}!8{06}&{02}{01}y{04}{7d}%61{06}&{02}{c9}%30Next time I would like a long talk with you about the future of the state.{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%61{06}&{02}{02}k{04}=8{06}&{02}{01}y{04}{7d}%61{06}&{02}{c9}%30Next time I would like to hear your views on how to govern a state.{05}{05}{05}{J32081}{05}{05}{05}
+
+@32.81
+{05}{05}{04}{02}{02}y{04}{7b}%30{06}&{02}{c9}%30...Up to the old tricks again, it seems.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=339{06}&{02}{c9}%30...Up to the old tricks again, it seems.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%71{06}&{02}{01}{b3}{06}&{02}{02}p{04}{7d}%71{06}&{02}{01}{b3}{06}&{02}{d8}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30When next we meet, let us test our skill at arms.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%71{06}&{02}{01}{b3}{06}&{02}{02}p{04}{7d}%71{06}&{02}{01}{b3}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30When next we meet, let us test our skill at arms.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%51{06}&{02}{02}v{04}{7d}%71{06}&{02}{c9}%30Such superb views on politics.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%51{06}&{02}{02}s{04}{7d}%81{06}&{02}{c9}%30These ideas never fail to surprise me.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{02}y{04}{7d}%71{06}&{02}{c9}%30Here is someone truly worthy of trust.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{02}y{04}{7d}%71{06}&{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30Here is someone truly worthy of trust.{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J32082}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{02}k{04}=8{J32083}{05}{05}{05}{J32085}{05}{05}{05}
+
+@32.82
+{05}{05}{04}{02}{02}p{04}{7d}%61{06}&{02}{c9}%30On the battlefield, you are one I can rely on greatly.{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%61{06}&{02}{c9}%30I hope you will show your skill in devising plots.{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%61{06}&{02}{c9}%30In governing, I look forward to seeing your skill.{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%61{06}&{02}{c9}%30When it comes to hiring talent, I hope for your help.{05}{05}{05}{J32085}{05}{05}{05}
+
+@32.83
+{05}{05}{04}{02}{01}k{04}!4{06}&{02}{01}|{04}{7b}%69{06}&{02}{c9}%70Why would anyone send me such a letter...? Perhaps I have misread it.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%61{06}&{02}{c9}%30It seems great deeds on the battlefield are expected of me.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%61{06}&{02}{c9}%30When you plot against enemy states, I will surely lend you a hand.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%61{06}&{02}{c9}%30If you order me to govern for you, I will not fail your high hopes.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%61{06}&{02}{c9}%30It seems my connections are wanted.{05}{05}{05}To think I would receive such a letter... I will not fail these high hopes in me.{05}{05}{05}
+
+@32.84
+{05}{05}{04}{02}{02}y{04}{7b}%30{06}&{02}{c9}%30Up to the old tricks again, it seems.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=339{06}&{02}{c9}%30...Up to the old tricks again, it seems.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%71{06}&{02}{01}{b3}{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{c9}%30It seems my prowess is being tested.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%91{06}&{02}{02}{b3}{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30No wonder your fame spreads far. How good to have you in our camp.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%91{06}&{02}{02}{b3}{06}&{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{c9}%30No wonder your fame spreads far. With you leading our army, we are invincible.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7d}%91{06}&{02}{01}{b3}{06}&{02}{02}p{04}{7d}%91{06}&{02}{02}{b3}{06}&{02}{d8}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30No wonder your fame spreads far... To meet you on the field would be an honor.{05}{05}{05}{05}{05}{04}{02}{01}p{04}{7b}%90{06}&{02}{02}p{04}{7d}%91{06}&{02}{02}{b3}{06}&{02}{d8}{02}{01}{02}{02}{04}=0{06}&{02}{c9}%30No wonder your fame spreads far... Truly a warrior who could hold a pass against ten thousand.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%51{06}&{02}{02}v{04}{7d}%91{06}&{02}{c9}%30Such devotion to the state and its people is as plain as the sun and moon.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%41{06}&{02}{02}v{04}{7d}%71{06}&{02}{c9}%30Such keen and original views on the world.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%51{06}&{02}{02}s{04}{7d}%91{06}&{02}{c9}%30Such far-reaching plans. I am deeply impressed.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%41{06}&{02}{02}s{04}{7d}%71{06}&{02}{c9}%30A truly brilliant mind.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51{06}&{02}{02}y{04}{7d}%91{06}&{02}{c9}%30Such devotion to the state and its people is as plain as the sun and moon.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%41{06}&{02}{02}y{04}{7d}%71{06}&{02}{c9}%30A truly remarkable person.{05}{05}{05}{J32085}{05}{05}{05}
+
+@32.86
+{05}{05}{04}{02}{01}{8d}{04}!{02}{02}{8d}{06}&{02}{c9}%50I wish you good health.{05}{05}{05}When you visit me, I will tell you what I know.{05}{05}{05}
+
+@32.87
+{05}{05}{04}{02}{01}{8d}{04}!{02}{02}{8d}{06}&{02}{c9}%50I trust you are well!{05}{05}{05}When you visit, I will tell you everything I know.{05}{05}{05}
+
+@32.88
+{05}{05}{04}{02}{02}y{04}{7b}%40{06}&{02}{c9}%30Hard to believe.{05}{05}{05}{05}{05}{04}{02}{01}v{04}{7d}%51{06}&{02}{c9}%30I see. Now I understand what this means.{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%71{06}&{02}{c9}%30I see. Now I understand what this means.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%51{06}&{02}{02}s{04}{7d}%71{06}&{02}{c9}%30I see. An interesting idea.{05}{05}{05}{05}{05}{04}{02}{c9}%30Now, what should I do?{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J32089}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}&{02}{01}o{04}<{02}{02}o{J32089}{05}{05}{05}{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{d8}{02}{01}{02}{02}{J32089}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=5{06}&{02}{02}k{04}=7{06}&{02}{d8}{02}{01}{02}{02}{J32089}{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{02}k{04}=6{06}&{02}{d8}{02}{01}{02}{02}{J32089}{05}{05}{05}{01}S{02}{ca}%2If they wish to meet, I cannot shut my door on them.{05}{05}{05}It might be good to meet them next time.{05}{05}{05}
+
+@32.89
+{01}S{02}{ca}%2If they wish to meet, I cannot shut my door on them.{05}{05}{05}Next time, let us try meeting. I may learn more about them.{05}{05}{05}
+
+@32.90
+{05}{05}{04}{02}{01}v{04}{7d}%31{06}&{02}{02}v{04}{7b}%30{06}&{02}{c9}%50What sloppy handwriting. I wonder if it could be any better.{05}{05}{05}{05}{05}{04}{02}{01}s{04}{7d}%31{06}&{02}{02}s{04}{7b}%30{06}&{02}{c9}%50What sloppy handwriting. I wonder if it could ever improve.{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%81{06}|{02}{02}v{04}{7d}%81{06}|{02}{02}s{04}{7d}%81So it is Lord {02}{02}f... A remarkable person, it seems.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71So it is Lord {02}{02}f... They say this one is very sure of their skill at arms.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7b}%50{06}|{02}{02}v{04}{7b}%40{06}|{02}{02}s{04}{7b}%40It is hard to judge from this letter alone.{05}{05}{05}So it is Lord {02}{02}f... Best to keep this one in mind.{05}{05}{05}
+
+@32.91
+{01}S{02}{ca}%4Reward good and punish evil.{05}{05}{05}Foster industry; enrich the state and strengthen the people.{05}{05}{05}Spread our fine cultural traditions.{05}{05}{05}Gather the wise and spread benevolent rule.{05}{05}{05}
+
+@32.92
+{01}S{02}{ca}%4Read widely and learn from the culture of the ancients.{05}{05}{05}Gather information from every region.{05}{05}{05}Humbly seek the counsel of the wise.{05}{05}{05}Strike first and seize the initiative.{05}{05}{05}
+
+@32.93
+{01}S{02}{ca}%4Forgo small gains for the greater good.{05}{05}{05}Make many friends and broaden your knowledge.{05}{05}{05}Humbly seek the counsel of the wise.{05}{05}{05}Rule with benevolence and heed the people.{05}{05}{05}
+
+@32.94
+{01}S{02}{ca}%2a fierce general{05}{05}{05}a hero{05}{05}{05}
+
+@32.95
+{01}S{02}{ca}%2cultivation{05}{05}{05}developing commerce{05}{05}{05}
+
+@32.96
+{01}S{02}{ca}%2searching{05}{05}{05}hiring{05}{05}{05}
+
+@32.97
+{C0} has sent a reply.{05}{05}{05}
+
+@32.98
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}{04}=0{J32099}{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{01}k{04}=8I look forward to great deeds from you. I hope we can learn from each other.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{02}k{04}=8I have read your letter. To live up to your high hopes, I will do my utmost.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%41{06}&{02}{01}{f5}{06}&{02}{02}{f5}{06}&{02}{02}k{04}!8{06}&{02}{c9}%30When next we meet, let us drink fine wine all night long.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21{06}&{02}{02}k{04}!8{06}&{02}{c9}%50We are kindred spirits. Next time, let us meet and talk at length.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%21I have read your letter. If you need anything, contact me at any time.{05}{05}{05}To understand each other better, let us meet and talk next time.{05}{05}{05}
+
+@32.99
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%41I am well too. If the chance comes, let us meet and talk at length.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%40{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%31I am well too. I eagerly await the day we meet again.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%30{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%21To understand each other better, let us talk face to face if we can.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%20{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%1I have read your letter. If you need anything, contact me at any time.{05}{05}{05}I have read your letter. When the time is right, let us meet and talk.{05}{05}{05}
+

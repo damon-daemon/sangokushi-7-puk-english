@@ -1,0 +1,540 @@
+@29.0
+Carry out "%s".{0a}Carry out "%s".{05}{05}{05}
+
+@29.1
+Cancel "%s".{0a}Cancel "%s"{05}{05}{05}
+
+@29.2
+Propose "%s".{0a}Propose "%s"{05}{05}{05}
+
+@29.3
+Withdraw the proposal "%s".{0a}Withdraw "%s"{05}{05}{05}
+
+@29.4
+Approve "%s".{0a}Approve "%s"{05}{05}{05}
+
+@29.5
+Reject "%s".{0a}Reject "%s"{05}{05}{05}
+
+@29.6
+Cancel the selection.{0a}Cancel selection{05}{05}{05}
+
+@29.7
+{0a}Cancel selection{05}{05}{05}
+
+@29.8
+{0a}Confirm selection{05}{05}{05}
+
+@29.9
+{0a}Select all, from the top of the list{05}{05}{05}
+
+@29.10
+{0a}Clear all selections{05}{05}{05}
+
+@29.11
+"%s" follows the city's Policy.{0a}Fits the Policy{05}{05}{05}
+
+@29.12
+"%s" goes against the city's Policy.{0a}Against the Policy{05}{05}{05}
+
+@29.13
+(AP  order %d  agent %d)%s{05}{05}{05}
+
+@29.14
+(AP  agent %d)%s{05}{05}{05}
+
+@29.15
+(AP  order %d){05}{05}{05}
+
+@29.16
+Cultivate to raise the city's Land.{05}{05}{05}
+
+@29.17
+Select officers to cultivate (max. 10) (candidates: %d){0a}Select officers to cultivate{05}{05}{05}
+
+@29.18
+Select officers to cultivate in {02}=e (max. 10).{05}{05}{05}
+
+@29.19
+Raise the city's Commerce.{05}{05}{05}
+
+@29.20
+Select officers for Commerce (max. 10) (candidates: %d){0a}Select officers for Commerce{05}{05}{05}
+
+@29.21
+Select officers for Commerce in {02}=e (max. 10).{05}{05}{05}
+
+@29.22
+Raise the city's Safety.{05}{05}{05}
+
+@29.23
+Select officers for Safety (max. 10) (candidates: %d){0a}Select officers for Safety{05}{05}{05}
+
+@29.24
+Select officers for Safety in {02}=e (max. 10).{05}{05}{05}
+
+@29.25
+Produce arms for an officer.{05}{05}{05}
+
+@29.26
+Select the officer to receive the arms (candidates: %d).{0a}Select the receiving officer{05}{05}{05}
+
+@29.27
+Select the arms to produce (candidates: %d).{0a}Select the arms to produce{05}{05}{05}
+
+@29.28
+Select the officer to produce them (candidates: %d).{0a}Select the producing officer{05}{05}{05}
+
+@29.29
+Select the officer to receive the arms.{05}{05}{05}
+
+@29.30
+Select the arms to produce.{05}{05}{05}
+
+@29.31
+Select the officer to produce in {02}=e.{05}{05}{05}
+
+@29.32
+Raise the city's Tech.{05}{05}{05}
+
+@29.33
+Select officers for Tech (max. 10) (candidates: %d){0a}Select officers for Tech{05}{05}{05}
+
+@29.34
+Select officers for Tech in {02}=e (max. 10).{05}{05}{05}
+
+@29.35
+Raise the city's Defense.{05}{05}{05}
+
+@29.36
+Select officers to fortify (max. 10) (candidates: %d){0a}Select officers to fortify{05}{05}{05}
+
+@29.37
+Select officers to fortify in {02}=e (max. 10).{05}{05}{05}
+
+@29.38
+Form the %s that will march.{05}{05}{05}
+
+@29.39
+Select the city to attack (candidates: %d){0a}Select the city to attack{05}{05}{05}
+
+@29.40
+Select officers to march. Only officers with troops can go (max. %d) (candidates: %d){0a}Select marching officers{05}{05}{05}
+
+@29.41
+Select the Commander. A ruler or Prefect must be Commander (candidates: %d){0a}Select Commander{05}{05}{05}
+
+@29.42
+Select the Adviser (candidates: %d){0a}Select Adviser{05}{05}{05}
+
+@29.43
+{05}{05}{04}{02}{d9}{02}{01}{J29044}{05}{05}{05}Select the unit type.{0a}Select or change unit type{05}{05}{05}
+
+@29.44
+Select the unit type (available: %s){0a}Select or change unit type{05}{05}{05}
+
+@29.45
+Shows the officer serving as Commander.{0a}Commander{05}{05}{05}
+
+@29.46
+Shows the officer serving as Adviser.{0a}Adviser{05}{05}{05}
+
+@29.47
+Choose the city to attack from {02}=e.{05}{05}{05}
+
+@29.48
+Select officers to march from {02}=e (max. 10).{05}{05}{05}
+
+@29.49
+Select officers to march from {02}=e (max. 10).{05}{05}{05}
+
+@29.50
+Select the officer to serve as Commander.{05}{05}{05}
+
+@29.51
+Select the officer to serve as Adviser.{05}{05}{05}
+
+@29.52
+Form the %s that will march.{05}{05}{05}
+
+@29.53
+Select officers to march. Only officers with troops can go (max. 10) (candidates: %d){05}{05}{05}Select marching officers{05}{05}{05}
+
+@29.54
+Select the unit type (available: %s){0a}Select or change unit type{05}{05}{05}
+
+@29.55
+Select officers in {02}=e to reinforce {02}>e (max. 5).{05}{05}{05}
+
+@29.56
+Select officers in {02}=e to fight jointly with {02})e (max. 5).{05}{05}{05}
+
+@29.57
+Select officers in {02}>e to relieve {02}=e (max. 5).{05}{05}{05}
+
+@29.58
+Select officers of {02})e to support {02}=e (max. 5).{05}{05}{05}
+
+@29.59
+Select the city to request %s from.{05}{05}{05}
+
+@29.60
+Select the city to send %s from.{05}{05}{05}
+
+@29.61
+Select the force to request %s from.{05}{05}{05}
+
+@29.62
+Conscript and regroup, or only regroup.{05}{05}{05}
+
+@29.63
+Select the officer to conscript (candidates: %d){0a}Select the conscripting officer{05}{05}{05}
+
+@29.64
+Assign the city's Reserves to officers from the top of the list, each up to the maximum.{0a}Max out each officer's troops{05}{05}{05}
+
+@29.65
+Turn the troops of all officers into the city's Reserves.{0a}All troops to Reserves{05}{05}{05}
+
+@29.66
+Enter the number of soldiers to conscript. Conscript only once a month.{0a}Enter number to conscript{05}{05}{05}
+
+@29.67
+Conscript only once a month, and only with a Population over 50000.{0a}Cannot conscript{05}{05}{05}
+
+@29.68
+Enter the troops to assign. An officer's maximum depends on Class.{0a}Enter troops to assign{05}{05}{05}
+
+@29.69
+Sort officers by name; click again to reverse.{0a}Sort by name{05}{05}{05}
+
+@29.70
+Sort officers by rank; click again to reverse.{0a}Sort by rank{05}{05}{05}
+
+@29.71
+Sort officers by WAR; click again to reverse.{0a}Sort by WAR{05}{05}{05}
+
+@29.72
+Sort officers by INT; click again to reverse.{0a}Sort by INT{05}{05}{05}
+
+@29.73
+Sort officers by unit type; click again to reverse.{0a}Sort by unit{05}{05}{05}
+
+@29.74
+Sort officers by troop drill; click again to reverse.{0a}Sort by drill{05}{05}{05}
+
+@29.75
+Sort officers by troops; click again to reverse.{0a}Sort by troops{05}{05}{05}
+
+@29.76
+Select the officer to conscript in {02}=e.{05}{05}{05}
+
+@29.77
+Raise the troops' Drill.{05}{05}{05}
+
+@29.78
+Select officers to drill (max. 10) (candidates: %d){0a}Select officers to drill{05}{05}{05}
+
+@29.79
+Select officers to drill in {02}=e.{05}{05}{05}
+
+@29.80
+Buy food for the city.{05}{05}{05}
+
+@29.81
+Select the officer to buy (candidates: %d){0a}Select the buying officer{05}{05}{05}
+
+@29.82
+Enter the amount of food to buy.{0a}Enter food to buy{05}{05}{05}
+
+@29.83
+Select the officer to buy in {02}=e.{05}{05}{05}
+
+@29.84
+Sell the city's food.{05}{05}{05}
+
+@29.85
+Select the officer to sell (candidates: %d){0a}Select the selling officer{05}{05}{05}
+
+@29.86
+Enter the amount of food to sell.{0a}Enter food to sell{05}{05}{05}
+
+@29.87
+Select the officer to sell in {02}=e.{05}{05}{05}
+
+@29.88
+Search for Ronin.{05}{05}{05}
+
+@29.89
+Select the officer to search (candidates: %d){0a}Select the searching officer{05}{05}{05}
+
+@29.90
+Select the officer to search in {02}=e.{05}{05}{05}
+
+@29.91
+Hire a Ronin in the city, or an officer of another force.{05}{05}{05}
+
+@29.92
+Select the officer to hire (candidates: %d){0a}Select the officer to hire{05}{05}{05}
+
+@29.93
+Select the officer to do the hiring (candidates: %d){0a}Select the hiring officer{05}{05}{05}
+
+@29.94
+Select the hiring officer{05}{05}{05}
+
+@29.95
+Select the officer to do the hiring in {02}=e.{05}{05}{05}
+
+@29.96
+Move officers to another city.{05}{05}{05}
+
+@29.97
+Select the destination city (candidates: %d){0a}Select the destination{05}{05}{05}
+
+@29.98
+Select officers to move (max. 10) (candidates: %d){0a}Select officers to move{05}{05}{05}
+
+@29.99
+Enter the gold to move with the officers.{0a}Enter gold to move{05}{05}{05}
+
+@29.100
+Enter the food to move with the officers.{0a}Enter food to move{05}{05}{05}
+
+@29.101
+Enter the Reserves to move with the officers.{0a}Enter Reserves to move{05}{05}{05}
+
+@29.102
+Select a destination from {02}=e. Linked cities in your territory need not be adjacent.{05}{05}{05}
+
+@29.103
+Select officers to move from {02}=e (max. 10).{05}{05}{05}
+
+@29.104
+Summon officers from other cities to {02}=e.{05}{05}{05}
+
+@29.105
+Select officers to summon to {02}=e (max. 10) (candidates: %d){0a}Select officers to summon{05}{05}{05}
+
+@29.106
+Select officers to summon to {02}=e (max. 10).{05}{05}{05}
+
+@29.107
+Send an envoy with gifts to another force to raise Friendship.{05}{05}{05}
+
+@29.108
+Select the force to send an envoy to (candidates: %d).{0a}Select the force{05}{05}{05}
+
+@29.109
+Select the officer to act as envoy (candidates: %d){0a}Select envoy{05}{05}{05}
+
+@29.110
+Enter the gift of gold (min. 1000).{0a}Enter the gift of gold{05}{05}{05}
+
+@29.111
+Select the force to send an envoy to.{05}{05}{05}
+
+@29.112
+Select the officer to act as envoy.{05}{05}{05}
+
+@29.113
+Form an alliance with another force.{05}{05}{05}
+
+@29.114
+Select the force to ally with (candidates: %d){0a}Select the force to ally with{05}{05}{05}
+
+@29.115
+Select the officer to act as envoy (candidates: %d){0a}Select envoy{05}{05}{05}
+
+@29.116
+Enter the length of the alliance (max. 60 months).{0a}Enter alliance length{05}{05}{05}
+
+@29.117
+Enter the gift of gold (min. 1000).{0a}Enter the gift of gold{05}{05}{05}
+
+@29.118
+Select the force to ally with.{05}{05}{05}
+
+@29.119
+Select the officer to act as envoy.{05}{05}{05}
+
+@29.120
+Ask an allied force to send troops for a joint attack.{05}{05}{05}
+
+@29.121
+Select the force to ask for a joint attack (candidates: %d).{0a}Select the force to ask{05}{05}{05}
+
+@29.122
+Select the city to attack jointly (candidates: %d){0a}Select the city to attack.{05}{05}{05}
+
+@29.123
+Select the officer to act as envoy (candidates: %d){0a}Select envoy{05}{05}{05}
+
+@29.124
+Enter the gift of gold (min. 1000){0a}Enter the gift of gold{05}{05}{05}
+
+@29.125
+Select the force to ask for a joint attack.{05}{05}{05}
+
+@29.126
+Select the city to attack jointly.{05}{05}{05}
+
+@29.127
+Select the officer to act as envoy.{05}{05}{05}
+
+@29.128
+Urge another force to surrender.{05}{05}{05}
+
+@29.129
+Select the force to urge to surrender (candidates: %d){0a}Select the force to urge{05}{05}{05}
+
+@29.130
+Select the officer to act as envoy (candidates: %d){0a}Select envoy{05}{05}{05}
+
+@29.131
+Select the force to urge to surrender.{05}{05}{05}
+
+@29.132
+Select the officer to act as envoy.{05}{05}{05}
+
+@29.133
+Break an alliance with another force.{05}{05}{05}
+
+@29.134
+Select the force to break the alliance with (candidates: %d){0a}Select the force to break with{05}{05}{05}
+
+@29.135
+Select the officer to act as envoy (candidates: %d){0a}Select envoy{05}{05}{05}
+
+@29.136
+Select the force to break the alliance with.{05}{05}{05}
+
+@29.137
+Select the officer to act as envoy{05}{05}{05}
+
+@29.138
+Raise your standing with the Han Court.{05}{05}{05}
+
+@29.139
+Select the officer to act as envoy (candidates: %d){0a}Select envoy{05}{05}{05}
+
+@29.140
+Enter the gift of gold (min. 1000){0a}Enter the gift of gold{05}{05}{05}
+
+@29.141
+Select the officer to act as envoy.{05}{05}{05}
+
+@29.142
+Make an officer of another force turn coat in battle.{05}{05}{05}
+
+@29.143
+Select the officer to win over (candidates: %d){0a}Select the officer to win over{05}{05}{05}
+
+@29.144
+Select the officer to do it (candidates: %d){0a}Select the agent{05}{05}{05}
+
+@29.145
+Select the officer to win over.{05}{05}{05}
+
+@29.146
+Select the officer to do it.{05}{05}{05}
+
+@29.147
+Spread rumors in another force's city to lower its Safety and its officers' Loyalty.{05}{05}{05}
+
+@29.148
+Select the city to spread rumors in (candidates: %d){0a}Select the city for rumors{05}{05}{05}
+
+@29.149
+Select the officer to spread rumors (candidates: %d){0a}Select the rumor agent{05}{05}{05}
+
+@29.150
+Select the city to spread rumors in.{05}{05}{05}
+
+@29.151
+Select the officer to spread rumors.{05}{05}{05}
+
+@29.152
+Plant spies among another force's officers to cause confusion in battle.{05}{05}{05}
+
+@29.153
+Select the target officer for the ambush (candidates: %d){0a}Select the target officer{05}{05}{05}
+
+@29.154
+Select the officer to set the ambush (candidates: %d){0a}Select the ambush agent{05}{05}{05}
+
+@29.155
+Select the target officer for the ambush.{05}{05}{05}
+
+@29.156
+Select the officer to set the ambush.{05}{05}{05}
+
+@29.157
+Damage the walls of another force's city to lower its Defense.{05}{05}{05}
+
+@29.158
+Select the city to sabotage (candidates: %d){0a}Select the target city{05}{05}{05}
+
+@29.159
+Select the officer to sabotage (candidates: %d){0a}Select the sabotage agent{05}{05}{05}
+
+@29.160
+Select the city to sabotage.{05}{05}{05}
+
+@29.161
+Select the officer to sabotage.{05}{05}{05}
+
+@29.162
+Gather intelligence on another city.{05}{05}{05}
+
+@29.163
+Select the city to spy on (candidates: %d){0a}Select the target city{05}{05}{05}
+
+@29.164
+Select the officer to spy (candidates: %d){0a}Select the spying officer{05}{05}{05}
+
+@29.165
+Select the city to spy on.{05}{05}{05}
+
+@29.166
+Select the officer to spy.{05}{05}{05}
+
+@29.167
+Move to another city.{05}{05}{05}
+
+@29.168
+Select the destination city (candidates: %d){0a}Select the destination city.{05}{05}{05}
+
+@29.169
+Select the destination city; it need not be adjacent.{05}{05}{05}
+
+@29.170
+End the turn.{05}{05}{05}
+
+@29.171
+{0a}End the turn.{05}{05}{05}
+
+@29.172
+Transport gold, food or Reserves to another city.{05}{05}{05}
+
+@29.173
+Select the city to transport to (candidates: %d){0a}Select the city to transport to{05}{05}{05}
+
+@29.174
+Select the officer to transport (candidates: %d){0a}Select the transporting officer{05}{05}{05}
+
+@29.175
+Enter the gold to transport.{0a}Enter the gold to transport{05}{05}{05}
+
+@29.176
+Enter the food to transport.{0a}Enter the food to transport{05}{05}{05}
+
+@29.177
+Enter the Reserves to transport.{0a}Enter the Reserves to transport{05}{05}{05}
+
+@29.178
+Select the city to transport to from {02}=e. Linked own cities need not be adjacent.{05}{05}{05}
+
+@29.179
+Select the officer to transport from {02}=e.{05}{05}{05}
+

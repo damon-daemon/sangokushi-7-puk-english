@@ -1,0 +1,330 @@
+@34.0
+{0a}Can make foot and arrow attacks{05}{05}{05}
+
+@34.1
+{0a}Can form Rattan Armor units{05}{05}{05}
+
+@34.2
+{0a}Can form Cavalry units{05}{05}{05}
+
+@34.3
+{0a}Needed to form Heavy Cavalry{05}{05}{05}
+
+@34.4
+{0a}Needed to form Heavy Cavalry{05}{05}{05}
+
+@34.5
+{0a}Can form Crossbow units{05}{05}{05}
+
+@34.6
+{0a}Only Crossbow can fire double volleys{05}{05}{05}
+
+@34.7
+{0a}Can form Tower units{05}{05}{05}
+
+@34.8
+{0a}Can form Catapult units{05}{05}{05}
+
+@34.9
+{0a}Only Catapults can bombard{05}{05}{05}
+
+@34.10
+{0a}Can form Elephant units{05}{05}{05}
+
+@34.11
+{0a}Raises attack of foot-type units only{05}{05}{05}
+
+@34.12
+{0a}Less mobility used on rivers, shallows{05}{05}{05}
+
+@34.13
+{0a}Less mobility used at sea{05}{05}{05}
+
+@34.14
+{0a}Can spy on cities around the target too{05}{05}{05}
+
+@34.15
+{0a}More kinds of arms can be produced{05}{05}{05}
+
+@34.16
+{0a}Raises animals{05}{05}{05}
+
+@34.17
+{0a}Buys Food and items cheaply{05}{05}{05}
+
+@34.18
+{0a}Can counter arrow attacks{05}{05}{05}
+
+@34.19
+{0a}Counters certain ploys{05}{05}{05}
+
+@34.20
+{0a}Can cure own units' bad status{05}{05}{05}
+
+@34.21
+{0a}Sight not affected by weather{05}{05}{05}
+
+@34.22
+{0a}Nullifies enemy encirclement{05}{05}{05}
+
+@34.23
+{0a}Can Charge{05}{05}{05}
+
+@34.24
+{0a}Advantage in duels{05}{05}{05}
+
+@34.25
+{0a}Can use the "Dash" ploy{05}{05}{05}
+
+@34.26
+{0a}Can use the "Repair" ploy{05}{05}{05}
+
+@34.27
+{0a}Advantage in naval battles{05}{05}{05}
+
+@34.28
+{0a}Can make Missile attacks{05}{05}{05}
+
+@34.29
+{0a}Can make Volley attacks{05}{05}{05}
+
+@34.30
+{0a}Can use the "Riot" ploy{05}{05}{05}
+
+@34.31
+{0a}Can use the "Chain" and "Discord" ploys{05}{05}{05}
+
+@34.32
+{0a}Can use the "Rumor" ploy{05}{05}{05}
+
+@34.33
+{0a}Can use the "Weather" and "Wind" ploys{05}{05}{05}
+
+@34.34
+{0a}Can use the "Flood" ploy{05}{05}{05}
+
+@34.35
+{0a}Can use the "Rally" ploy{05}{05}{05}
+
+@34.36
+{0a}Can use the "Jeer" ploy{05}{05}{05}
+
+@34.37
+{0a}Can use the "Sap" ploy{05}{05}{05}
+
+@34.38
+{0a}More ploys to choose from{05}{05}{05}
+
+@34.39
+{0a}Proof of one chosen by Heaven{05}{05}{05}
+
+@34.40
+{0a}Recovers more AP{05}{05}{05}
+
+@34.41
+{0a}More experience from Study{05}{05}{05}
+
+@34.42
+{0a}Restores health; can use the "Heal" ploy{05}{05}{05}
+
+@34.43
+{0a}Can use the "Oracle" ploy{05}{05}{05}
+
+@34.44
+{0a}Can judge visiting guests{05}{05}{05}
+
+@34.45
+{0a}Has income besides wages{05}{05}{05}
+
+@34.46
+{0a}Can form Foot units{05}{05}{05}
+
+@34.47
+{0a}Cannot form Foot units{05}{05}{05}
+
+@34.48
+{0a}Can form Rattan Armor units{05}{05}{05}
+
+@34.49
+{0a}Cannot form Rattan Armor units{05}{05}{05}
+
+@34.50
+{0a}Can form Cavalry units{05}{05}{05}
+
+@34.51
+{0a}Cannot form Cavalry units{05}{05}{05}
+
+@34.52
+{0a}Can form Heavy Cavalry units{05}{05}{05}
+
+@34.53
+{0a}Cannot form Heavy Cavalry units{05}{05}{05}
+
+@34.54
+{0a}Can form Crossbow units{05}{05}{05}
+
+@34.55
+{0a}Cannot form Crossbow units{05}{05}{05}
+
+@34.56
+{0a}Can form Tower units{05}{05}{05}
+
+@34.57
+{0a}Cannot form Tower units{05}{05}{05}
+
+@34.58
+{0a}Can form Catapult units{05}{05}{05}
+
+@34.59
+{0a}Cannot form Catapult units{05}{05}{05}
+
+@34.60
+{0a}Can form Elephant units{05}{05}{05}
+
+@34.61
+{0a}Cannot form Elephant units{05}{05}{05}
+
+@34.62
+{0a}Ordinary city{05}{05}{05}
+
+@34.63
+{0a}Metropolis{05}{05}{05}
+
+@34.64
+{0a}Ranch city{05}{05}{05}
+
+@34.65
+{0a}Academy city{05}{05}{05}
+
+@34.66
+{0a}Port city{05}{05}{05}
+
+@34.67
+{0a}Merchant resident{05}{05}{05}
+
+@34.68
+{0a}Merchant visiting{05}{05}{05}
+
+@34.69
+{0a}Bounty{05}{05}{05}
+
+@34.70
+{0a}Plague{05}{05}{05}
+
+@34.71
+{0a}Locusts{05}{05}{05}
+
+@34.72
+{0a}Typhoon{05}{05}{05}
+
+@34.73
+{0a}Flood{05}{05}{05}
+
+@34.74
+{0a}Blizzard{05}{05}{05}
+
+@34.75
+{0a}Ore{05}{05}{05}
+
+@34.76
+{0a}Lumber{05}{05}{05}
+
+@34.77
+{0a}Horse{05}{05}{05}
+
+@34.78
+{0a}Leather{05}{05}{05}
+
+@34.79
+{0a}Rattan{05}{05}{05}
+
+@34.80
+{0a}Sulfur{05}{05}{05}
+
+@34.81
+{0a}Nitrate{05}{05}{05}
+
+@34.82
+{0a}No product{05}{05}{05}
+
+@34.83
+Choose an heir.{05}{05}{05}
+
+@34.84
+Recommend an officer as heir to {02}{01}f.{05}{05}{05}
+
+@34.85
+Name an officer as heir.{05}{05}{05}
+
+@34.86
+Choose the enemy unit to attack.{05}{05}{05}
+
+@34.87
+Choose the unit to set "%s".{05}{05}{05}
+
+@34.88
+Select the city to retreat to.{05}{05}{05}
+
+@34.89
+{0a}Choose Forward assault{05}{05}{05}
+
+@34.90
+{0a}Choose Flank left{05}{05}{05}
+
+@34.91
+{0a}Choose Flank right{05}{05}{05}
+
+@34.92
+{0a}Choose Surround{05}{05}{05}
+
+@34.93
+{0a}Intercept in the field; units can be deployed.{05}{05}{05}
+
+@34.94
+{0a}Surprise attack in the field.{05}{05}{05}
+
+@34.95
+{0a}Do not intercept; hold the castle.{05}{05}{05}
+
+@34.96
+Morale change on success +/-40. Valid for 15 turns.{05}{05}{05}
+
+@34.97
+Morale change on success +/-60. Valid for 20 turns.{05}{05}{05}
+
+@34.98
+Morale change on success +/-60. Valid for 20 turns.{05}{05}{05}
+
+@34.99
+Morale change on success +/-80. Valid for 25 turns.{05}{05}{05}
+
+@34.100
+Field battle; units can be deployed. Defender's starting Morale 100.{05}{05}{05}
+
+@34.101
+Field battle; Morale change on success/failure +/-40. Attacker's tactic has no effect.{05}{05}{05}
+
+@34.102
+No field battle; go straight to the siege. Defender's starting Morale 100.{05}{05}{05}
+
+@34.103
+{0a}Set traps{05}{05}{05}
+
+@34.104
+{0a}Choose plots{05}{05}{05}
+
+@34.105
+{0a}End battle planning{05}{05}{05}
+
+@34.106
+{0a}Show info for all{05}{05}{05}
+
+@34.107
+{0a}Show info for our army{05}{05}{05}
+
+@34.108
+{0a}Show unit info{05}{05}{05}
+
+@34.109
+Choose a city for %s.{05}{05}{05}
+

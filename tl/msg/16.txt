@@ -1,0 +1,189 @@
+@16.0
+{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{d8}{02}{01}{02}{02}{J16001}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=5{06}&{02}{02}k{04}=7{06}&{02}{d8}{02}{01}{02}{02}{J16001}{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{02}k{04}=6{06}&{02}{d8}{02}{01}{02}{02}{J16001}{05}{05}{05}{05}{05}{04}{02}{02}{82}{04}{7d}{02}{01}{82}{03}+%1000{J16001}{05}{05}{05}{01}S{02}{ca}%2Forgive me for calling unannounced, and pardon any rudeness. I am {02}{01}f.{05}{05}{05}I have long heard your name. I am {02}{01}f.{05}{05}{05}
+
+@16.1
+{01}S{02}{ca}%2I am {02}{01}f. Forgive me for calling unannounced, and pardon any rudeness.{05}{05}{05}I am {02}{01}f. Forgive me for calling unannounced, and pardon any rudeness.{05}{05}{05}
+
+@16.2
+{05}{05}{04}{02}{01}{7f}{04}<{02}{02}{7f}{06}&{02}{d8}{02}{01}{02}{02}{J16003}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=5{06}&{02}{02}k{04}=7{06}&{02}{d8}{02}{01}{02}{02}{J16003}{05}{05}{05}{05}{05}{04}{02}{01}k{04}!8{06}&{02}{02}k{04}=6{06}&{02}{d8}{02}{01}{02}{02}{J16003}{05}{05}{05}{05}{05}{04}{02}{02}{82}{04}{7d}{02}{01}{82}{03}+%1000{J16003}{05}{05}{05}{05}{05}{04}{02}{d8}{02}{01}{02}{02}{06}&{02}{01}y{04}{7d}%51{06}&{02}{c9}%50{02}{02}f, my lord, we serve the same ruler. No need for ceremony.{05}{05}{05}{05}{05}{04}{02}{01}y{04}{7d}%51So you are Lord {02}{02}f. I am {02}{01}f.{05}{05}{05}So you are Lord {02}{02}f.{05}{05}{05}
+
+@16.3
+Ah! Lord {02}{02}f, thank you for coming so far.{05}{05}{05}
+
+@16.4
+{05}{05}{04}{02}{d8}{02}{01}{02}{02}From now on, let us encourage each other.{05}{05}{05}{05}{05}{04}{02}{02}{82}{04}{7d}%3000{J16005}{05}{05}{05}Lord {02}{02}f, I look forward to your guidance.{05}{05}{05}
+
+@16.5
+{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{06}&{02}{02}p{04}{7d}{02}{01}p{03}+%10So long as I can stand with the heroes of the realm, I will go anywhere.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}I have long heard of your might and have wished to meet you.{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{04}=0You are famed as a fine warrior. I am delighted to meet you.{05}{05}{05}{01}S{02}{ca}%2I have long heard your name and have wished to meet you.{05}{05}{05}So long as I can stand with the heroes of the realm, I will go anywhere.{05}{05}{05}
+
+@16.6
+{C0} has collapsed.{05}{05}{05}
+
+@16.8
+How is your health?{05}{05}{05}
+
+@16.9
+How is your health?{05}{05}{05}
+
+@16.10
+How is your health?{05}{05}{05}
+
+@16.12
+If you will trust me, I can cure you at once.{05}{05}{05}
+
+@16.13
+If you will trust me, I will heal you at once.{05}{05}{05}
+
+@16.15
+{05}{05}{04}{02}{01}{99}{04}{7d}%5Ah, you have come. I have not yet recovered. Thank you for visiting me. I am sorry I cannot rise to receive you.{05}{05}{05}{05}{05}{04}{02}{01}{99}{04}{7d}%2Thank you for coming all this way to visit me. I am truly humbled.{05}{05}{05}I am much better now. Please do not worry.{05}{05}{05}
+
+@16.16
+{05}{05}{04}{02}{01}{99}{04}{7d}%5I still cannot move freely.{05}{05}{05}{05}{05}{04}{02}{01}{99}{04}{7d}%2Thank you so much for coming all this way to see me.{05}{05}{05}I am much better now. Sorry to have troubled you.{05}{05}{05}
+
+@16.18
+So you are confident you can cure me! Please, I beg you!{05}{05}{05}
+
+@16.19
+So you are confident you can cure me! Quickly, please!{05}{05}{05}
+
+@16.21
+{05}{05}{04}{02}{02}{99}{04}{7d}%2This land cannot do without you. Take care of yourself and do not push too hard.{05}{05}{05}Is that so? Then my ministers and I can rest easy.{05}{05}{05}
+
+@16.22
+{05}{05}{04}{02}{02}{99}{04}{7d}%5Do not push yourself. Rest and get well.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%2{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81You look much better. I am relieved. Do not overdo it.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%2You look much better. I am relieved.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81There seems to be no need to worry. I am relieved.{05}{05}{05}There seems to be no need to worry.{05}{05}{05}
+
+@16.23
+{05}{05}{04}{02}{02}{99}{04}{7d}%5Do not worry about me. Do not overdo it. Rest and get well.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%2{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%81You look much better. I am relieved. Do not push yourself.{05}{05}{05}{05}{05}{04}{02}{02}{99}{04}{7d}%2You look much better. I am relieved.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%81There seems to be no need to worry. I am relieved.{05}{05}{05}There seems to be no need to worry.{05}{05}{05}
+
+@16.25
+As you command. I will see to it at once.{05}{05}{05}
+
+@16.26
+As you command. I will see to it at once.{05}{05}{05}
+
+@16.27
+{05}{05}{04}{02}{01}{99}{04}=%0{C0} has fully recovered.{05}{05}{05}{C0} has recovered.{05}{05}{05}
+
+@16.28
+{01}S{02}{ca}%2You came at the right time! I have something to tell you.{05}{05}{05}Today I would like to have a serious talk with you.{05}{05}{05}
+
+@16.29
+{01}S{02}{ca}%2Why so solemn? What is the matter?{05}{05}{05}What do you wish to tell me?{05}{05}{05}
+
+@16.30
+{05}{05}{04}{02}{01}k{04}=8{J16031}{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%91{06}&{02}{02}{b3}{06}&{02}{c9}%50If a peerless warrior like you joined us, our army would be unstoppable. Well? Will you lend your strength to my lord {02}{03}f?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{c9}%50It is a great waste for a brave warrior like you to go unused. Well? Will you serve my lord {02}{03}f?{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%91{06}&{02}{c9}%50If a brilliant strategist like you joined us, our army would be unstoppable. Well? Will you serve my lord {02}{03}f?{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%71{06}&{02}{c9}%50It is a great waste for a brave warrior like you to go unused. Well? Will you serve my lord {02}{03}f?{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%71{06}&{02}{c9}%50With a gifted statesman like you, our government would run far more smoothly. Well? Will you serve my lord {02}{03}f?{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%91{06}&{02}{c9}%50It is a great waste for one of the realm's finest to go unused. Well? Will you lend your strength to my lord {02}{03}f?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{04}=0{06}&{02}{c9}%50It is a great waste for a skilled warrior like you to go unused. Well? Will you lend your strength to my lord {02}{03}f?{05}{05}{05}{01}S{02}{ca}%2Well? Will you lend your strength to my lord {02}{03}f?{05}{05}{05}Well? Will you serve my lord {02}{03}f?{05}{05}{05}
+
+@16.31
+{05}{05}{04}{02}{02}p{04}{7d}%91{06}&{02}{02}{b3}{06}&{02}{c9}%50If a peerless warrior like you joined us, our army would be unstoppable. Well? Will you lend me your strength?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{c9}%50If a fierce warrior like you joined us, our army would be unstoppable. Well? Will you serve me?{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%91{06}&{02}{c9}%50With a brilliant strategist like you, our army would be unstoppable. Well? Will you lend me your strength?{05}{05}{05}{05}{05}{04}{02}{02}s{04}{7d}%71{06}&{02}{c9}%50It is a great waste for a wise and resourceful man like you to go unused. Well? Will you serve me?{05}{05}{05}{05}{05}{04}{02}{02}v{04}{7d}%71{06}&{02}{c9}%50With a gifted statesman like you, our government would run far more smoothly. Well? Will you serve me?{05}{05}{05}{05}{05}{04}{02}{02}y{04}{7d}%91{06}&{02}{c9}%50With one of the realm's finest like you under my banner, I would be far more confident. Well? Will you lend me your strength?{05}{05}{05}{05}{05}{04}{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{04}=0{06}&{02}{c9}%50It is a great waste for a skilled warrior like you to go unused. Well? Will you serve me?{05}{05}{05}{01}S{02}{ca}%2Well? Will you serve me?{05}{05}{05}Well? Will you lend me your strength?{05}{05}{05}
+
+@16.32
+{05}{05}{04}{02}{01}k{04}=8{J16033}{05}{05}{05}Accept {C0}'s invitation and serve {C1}?{05}{05}{05}
+
+@16.33
+Accept {C0}'s invitation?{05}{05}{05}
+
+@16.34
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8{J16035}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{J16036}{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{02}{06}|{02}{e3}{02}{01}{02}{02}{04}{7d}%21{J16036}{05}{05}{05}{01}S{02}{ca}%2I hear you are a famous reader of faces. What do you see in mine?{05}{05}{05}I hear you like to judge people. What do you make of my face?{05}{05}{05}
+
+@16.35
+{01}S{02}{ca}%2Will you read my face? Do not hold back. Speak frankly.{05}{05}{05}Please read my face. Do not hold back. Speak frankly.{05}{05}{05}
+
+@16.36
+{01}S{02}{ca}%2Will you read my face? Do not hold back. Speak frankly.{05}{05}{05}Please read my face. Do not hold back. Speak frankly.{05}{05}{05}
+
+@16.37
+{05}{05}{04}{02}{02}d{04}=271{06}&{02}{01}{f1}{04}=0You would be an able minister in times of peace, and a cunning hero in times of chaos.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=271{06}&{02}{01}{f2}{04}=0You would be an able minister in times of peace, and a cunning hero in times of chaos.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=271{06}&{02}{01}{f3}{04}=0You would be an able minister in times of peace, and a cunning hero in times of chaos.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=271{06}&{02}{01}{f4}{04}=0You would be an able minister in times of peace, and a cunning hero in times of chaos.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=288Hmm... You could be called the fierce tiger of Jiangdong.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=233{06}&{02}{02}k{04}=4...A dragon lying at the bottom of the water. Given the chance, you will surely soar. Your future is beyond measure.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=438{06}&{02}{02}k{04}=4...A fledgling phoenix. Given the chance, you will surely soar. Your future is beyond measure.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=498{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{04}=0You have the talent to aid a king. Should you meet a wise lord, your talents will be put to full use.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=210{06}&{02}{02}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{04}=0You have the talent to aid a king. Should you meet a wise lord, your talents will be put to full use.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=515Lu Bu among men, Red Hare among horses. The Flying General's fine looks need no comment.{05}{05}{05}{05}{05}{04}{02}{02}k{04}=4{J16038}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=5{J16039}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=7{J16040}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=6{J16041}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J16042}{05}{05}{05}
+
+@16.38
+{05}{05}{04}{02}{02}{93}{04}{7b}%5{06}&{02}{c9}%50Whoever you serve, your deeds will have their flaws. Never forget to reflect on yourself.{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7d}%11{06}&{02}{c9}%50You are honorable by nature. You can follow a great lord, or rule over others.{05}{05}{05}{05}{05}{04}{02}{02}{94}{04}{7b}%5{06}&{02}{c9}%50You are loyal by nature. You can follow a great lord, or rule over others.{05}{05}{05}{05}{05}{04}{02}{02}{94}{04}{7d}%11{06}&{02}{c9}%50Your heart is full of sincerity, but at the wrong time, so much passion can easily bring disaster.{05}{05}{05}{J16043}{05}{05}{05}
+
+@16.39
+{05}{05}{04}{02}{02}{93}{04}{7b}%5{06}&{02}{c9}%50Whoever you serve, your deeds will have their flaws. Never forget to reflect on yourself.{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7d}%11{06}&{02}{c9}%50You are honorable by nature. In times of chaos, honor is a weapon, but a dangerous one.{05}{05}{05}{05}{05}{04}{02}{02}{94}{04}{7b}%5{06}&{02}{02}|{04}{7d}%91{06}&{02}{c9}%50You are loyal by nature. Serve your lord faithfully and you will surely win fame.{05}{05}{05}{05}{05}{04}{02}{02}{94}{04}{7d}%11{06}&{02}{c9}%50Your heart is full of sincerity, but at the wrong time, so much passion can easily bring disaster.{05}{05}{05}{J16043}{05}{05}{05}
+
+@16.42
+{05}{05}{04}{02}{02}{93}{04}{7b}%5{06}&{02}{c9}%50Without honor, you will never win loyal vassals. Never forget to reflect on yourself.{05}{05}{05}{05}{05}{04}{02}{02}{93}{04}{7d}%11{06}&{02}{c9}%50You are honorable by nature. Hold fast to that, and vassals will flock to you.{05}{05}{05}{05}{05}{04}{02}{02}{94}{04}{7b}%5{06}&{02}{c9}%50You are loyal by nature. To rule in times of chaos, you need that strong will.{05}{05}{05}{05}{05}{04}{02}{02}{94}{04}{7d}%11{06}&{02}{c9}%50You have a lively nature. Your passion can stir thousands to follow you.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{06}&{02}{01}s{04}{7d}%71{06}&{02}{c9}%50You are calm and never vain of your talents. Listen humbly to all opinions and you will never lose.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}s{04}{7d}%51{06}&{02}{02}s{04}{7b}%70{06}&{02}{c9}%50Once you study the art of war, you will be decisive, calm and quick to adapt.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}s{04}{7b}%50{06}&{02}{c9}%50You are extraordinarily brave and judge calmly. Learn the art of war, and no one will stand against you.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}p{04}{7d}%81{06}&{02}{01}s{04}{7d}%81{06}&{02}{c9}%50Clever, calm and decisive: you have all it takes to be a general.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}{b3}{04}=0{06}&{02}{01}s{04}{7d}%91{06}&{02}{c9}%50Clever and calm. With a warrior to give orders on the field, you will never lose.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}{b3}{04}=0{06}&{02}{02}s{04}{7d}%81{06}&{02}{c9}%50Clever and calm. True strength is not only bravery, but wisdom too!{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}v{04}{7d}%81{06}&{02}{c9}%50Talented and calm. Leave military matters to your vassals and handle the government yourself.{05}{05}{05}{05}{05}{04}{02}{02}{96}{04}{7d}%5{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{01}s{04}{7d}%71{06}&{02}{c9}%50You are hot-tempered, but if you learn to master your feelings with wit, you will never lose.{05}{05}{05}{05}{05}{04}{02}{02}{96}{04}{7d}%5{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}s{04}{7d}%51{06}&{02}{02}s{04}{7b}%70{06}&{02}{c9}%50Brave but rash: that is your flaw. Learn the art of war and it becomes a strength.{05}{05}{05}{05}{05}{04}{02}{02}{96}{04}{7d}%5{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}s{04}{7b}%50{06}&{02}{c9}%50Courage without wisdom will bring regret too late.{05}{05}{05}{J16044}{05}{05}{05}
+
+@16.43
+{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}p{04}{7d}%81{06}&{02}{02}{b3}{06}&{02}{01}s{04}{7d}%71{06}&{02}{c9}%50Calm and never vain of his talents. As the leader of an army, his talent has come into its own.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}s{04}{7d}%51{06}&{02}{02}s{04}{7b}%70{06}&{02}{c9}%50Learn the art of war, and you will be more decisive and calm, and able to adapt to anything.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}s{04}{7b}%50{06}&{02}{c9}%50Because he knows the art of war, his courage and calm judgment come into full play.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}p{04}{7d}%81{06}&{02}{01}s{04}{7d}%81{06}&{02}{c9}%50Clever, calm and decisive: you have the makings of a commander.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}{b3}{04}=0{06}&{02}{01}s{04}{7d}%91{06}&{02}{c9}%50Clever and calm. If you build up your strength, you will achieve even more.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}{b3}{04}=0{06}&{02}{02}s{04}{7d}%81{06}&{02}{c9}%50Clever and calm. True strength is not only bravery, but wisdom too!{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}v{04}{7d}%81{06}&{02}{c9}%50Talented and calm. As he manages the government, his talent has come into its own.{05}{05}{05}{05}{05}{04}{02}{02}{96}{04}{7d}%5{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{01}s{04}{7d}%71{06}&{02}{c9}%50You are hot-tempered, but master your temper with wit and you will win glory in battle.{05}{05}{05}{05}{05}{04}{02}{02}{96}{04}{7d}%5{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}s{04}{7d}%51{06}&{02}{02}s{04}{7b}%70{06}&{02}{c9}%50Brave but rash: that is your flaw. Learn the art of war and you will be calmer.{05}{05}{05}{05}{05}{04}{02}{02}{96}{04}{7d}%5{06}&{02}{02}p{04}{7d}%71{06}&{02}{02}{b3}{06}&{02}{02}s{04}{7b}%50{06}&{02}{c9}%50Courage without wisdom will not do! Attack with strength alone and the foe will exploit it.{05}{05}{05}{J16044}{05}{05}{05}
+
+@16.44
+{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}{96}{04}{7d}%5Bold yet careful. Once you gain power, you will do well in action or at rest.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7d}%5{06}&{02}{02}{96}{04}{7b}%4I believe you are by nature fond of calm, not action.{05}{05}{05}{05}{05}{04}{02}{02}{95}{04}{7b}%4{06}&{02}{02}{96}{04}{7d}%5I believe you are by nature fond of action, not calm.{05}{05}{05}I believe your talents would flourish in a time of peace, but in times of chaos they are of little use.{05}{05}{05}
+
+@16.45
+{05}{05}{04}{02}{01}d{04}=271{06}&{02}{01}{f1}{04}=0Ha ha ha, a cunning hero in times of chaos... Well said.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=271{06}&{02}{01}{f2}{04}=0Ha ha ha, a cunning hero in times of chaos... Well said.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=271{06}&{02}{01}{f3}{04}=0Ha ha ha, a cunning hero in times of chaos... Well said.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=271{06}&{02}{01}{f4}{04}=0Ha ha ha, a cunning hero in times of chaos... Well said.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=288A fierce tiger... I see.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=233{06}&{02}{01}k{04}=4Ha ha, for now let us call it a Sleeping Dragon.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=438{06}&{02}{01}k{04}=4...I see. A fledgling phoenix!{05}{05}{05}{05}{05}{04}{02}{01}d{04}=498{06}&{02}{01}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{04}=0A great lord? ...I see.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=210{06}&{02}{01}k{04}!8{06}&{02}{d8}{02}{01}{02}{02}{04}=0A great lord? ...I see.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=515{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{02}k{04}=8Most grateful. Leave all military matters to Lu Bu.{05}{05}{05}{05}{05}{04}{02}{01}d{04}=515Ha! No warrior can beat Lu Bu.{05}{05}{05}{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8I see... So that is how it is.{05}{05}{05}{01}S{02}{ca}%2I see... So that is how it is.{05}{05}{05}I see... I will keep your words in mind.{05}{05}{05}
+
+@16.47
+{01}S{02}{ca}%2Welcome. Unfortunately I am alone, so I cannot entertain you properly.{05}{05}{05}Welcome. I feel weak all over. Forgive me for letting you see me like this.{05}{05}{05}
+
+@16.48
+{01}S{02}{ca}%2Welcome. Unfortunately I am alone and cannot entertain you properly. Please make yourself at home.{05}{05}{05}Welcome. I am not feeling well. Forgive me for receiving you so untidily.{05}{05}{05}
+
+@16.50
+{01}S{02}{ca}%2Not at all, please do not mind.{05}{05}{05}Not at all. I am the one who came uninvited. It is I who should ask your pardon!{05}{05}{05}
+
+@16.51
+{01}S{02}{ca}%2Not at all, think nothing of it.{05}{05}{05}Not at all. I am the one who came uninvited. It is I who should ask your pardon!{05}{05}{05}
+
+@16.53
+{01}S{02}{ca}%2Is that so? Forgive me.{05}{05}{05}I am relieved to hear you say so.{05}{05}{05}
+
+@16.54
+{01}S{02}{ca}%2Is that so? I am very sorry.{05}{05}{05}I am relieved to hear you say so.{05}{05}{05}
+
+@16.55
+{02}{01}f has let down his guard. Nothing would stand in the way of an assassination now. Carry it out?{05}{05}{05}
+
+@16.57
+{05}{05}{04}{02}{01}{f6}{J16059}{05}{05}{05}{01}S{02}{ca}%2Prepare yourself!{05}{05}{05}Today I will take your life.{05}{05}{05}
+
+@16.58
+{05}{05}{04}{02}{01}{f6}{J16059}{05}{05}{05}{01}S{02}{ca}%2{02}{02}f! Prepare yourself!{05}{05}{05}{02}{02}f! Your life is mine!{05}{05}{05}
+
+@16.59
+{01}S{02}{ca}%2Prepare yourself!{05}{05}{05}Your life is mine!{05}{05}{05}
+
+@16.60
+Ah! (scream)...{05}{05}{05}
+
+@16.61
+The assassination of {02}{01}f succeeded.{05}{05}{05}
+
+@16.63
+What are you doing! Have you gone mad!?{05}{05}{05}
+
+@16.64
+{05}{05}{04}{02}{01}{f6}{J16065}{05}{05}{05}{01}S{02}{ca}%2What are you doing! Are you mad!?{05}{05}{05}What are you doing! Have you lost your senses!{05}{05}{05}
+
+@16.65
+{01}S{02}{ca}%2What are you doing! Have you gone mad!{05}{05}{05}What are you doing! Have you lost your mind!{05}{05}{05}
+
+@16.66
+{05}{05}{04}{02}{01}{f5}Damn!{05}{05}{05}No!{05}{05}{05}
+
+@16.67
+{05}{05}{04}{02}{01}{b1}{06}|{02}{01}{b3}{J16068}{05}{05}{05}{01}S{02}{ca}%2An assassin! Get him, get him!!{05}{05}{05}Who goes there! Who are you!!{05}{05}{05}
+
+@16.68
+{01}S{02}{ca}%2Fool! You think you can kill {02}{01}f!!{05}{05}{05}With so little skill, you could never kill {02}{01}f!{05}{05}{05}
+
+@16.69
+{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%50Hmph...{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{c9}%50Hmph...{05}{05}{05}{01}S{02}{ca}%2Curse it... Why did I fail!{05}{05}{05}It is hopeless.{05}{05}{05}
+
+@16.70
+The assassination failed.{05}{05}{05}
+
+@16.71
+{02}{01}f was caught and beheaded as a warning to others.{05}{05}{05}
+
+@16.72
+{02}{01}f escaped and went into hiding in the hills.{05}{05}{05}
+
+@16.74
+{01}S{02}{ca}%2Eh? What is wrong?{05}{05}{05}Hm? Why the long face? What is the matter?{05}{05}{05}
+
+@16.75
+{01}S{02}{ca}%2Hm? What is wrong?{05}{05}{05}Hm? Why the long face? What is the matter?{05}{05}{05}
+
+@16.76
+{05}{05}{04}{02}{01}o{04}<{02}{02}o{06}&{02}{ce}{02}{01}{02}{02}{06}&{02}{d8}{02}{01}{02}{02}{06}&{02}{01}k{04}=8N-no, nothing.{05}{05}{05}{01}S{02}{ca}%2No, nothing at all. I am just a little tired.{05}{05}{05}N-no, nothing at all.{05}{05}{05}
+

@@ -1,0 +1,261 @@
+@5.1
+{05}{05}{04}{02}{cc}{02}{01}{02}{02}{J13}{05}{05}{05}{05}{05}{04}{02}{cd}{02}{01}{02}{02}{J14}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{06}&{02}{d8}{02}{01}{02}{02}{02}{02}f{05}{05}{05}Lord {02}{02}f{05}{05}{05}
+
+@5.3
+{05}{05}{04}{02}{cc}{02}{01}{02}{03}{06}&{02}{01}o{04}<{02}{03}o{06}&{02}{03}{f6}Mother{05}{05}{05}{05}{05}{04}{02}{cc}{02}{01}{02}{03}{06}&{02}{01}o{04}<{02}{03}o{06}&{02}{03}{f5}Father{05}{05}{05}{05}{05}{04}{02}{ce}{02}{01}{02}{03}{06}&{02}{01}o{04}{7d}{02}{03}o{02}{03}f{05}{05}{05}{02}{03}f{05}{05}{05}
+
+@5.4
+{02}{01}f, I have come with a message today. {02}{02}f wishes to appoint you, {02}{01}f, as Tactician.{05}{05}{05}
+
+@5.5
+{C0} asks you to become Tactician. Accept?{05}{05}{05}
+
+@5.6
+{01}S{02}{ca}%3Unworthy as I am, I accept the post of Tactician.{05}{05}{05}What an honor! Please tell my lord I accept.{05}{05}{05}I gladly accept.{05}{05}{05}
+
+@5.7
+{01}S{02}{ca}%3Such an important post is too much for me.{05}{05}{05}I am truly sorry, but I cannot accept yet.{05}{05}{05}With my meager talent I could never bear the duty of Tactician. I must firmly decline.{05}{05}{05}
+
+@5.8
+{01}S{02}{ca}%2Understood. I will tell {02}{01}f so.{05}{05}{05}What a pity. I will have to tell {02}{01}f so.{05}{05}{05}
+
+@5.9
+{01}S{02}{ca}%5{C5000}, I want you as my Tactician and my right hand.{05}{05}{05}{C5000}, stay by my side and give me your counsel.{05}{05}{05}{C5000}, as Tactician you will be my eyes and ears.{05}{05}{05}{C5000}, become my Tactician and assist me.{05}{05}{05}The post of Tactician is yours alone. Will you be my Tactician?{05}{05}{05}
+
+@5.10
+{01}S{02}{ca}%5What virtue have I to deserve this? You flatter me.{05}{05}{05}Such high regard for {02}{01}f... I am most grateful.{05}{05}{05}You flatter me... I, {02}{01}f, am moved to tears.{05}{05}{05}I never expected such praise from you. What a surprise.{05}{05}{05}You praise me too highly. How could I refuse?{05}{05}{05}
+
+@5.11
+{01}S{02}{ca}%3Good. I entrust you with the seal. Do not fail my hopes.{05}{05}{05}Hmm. From today you are Tactician. It is all up to you.{05}{05}{05}Good. Take this seal. I hope you prove an outstanding Tactician.{05}{05}{05}
+
+@5.12
+{01}S{02}{ca}%7I swear I will not fail your hopes.{05}{05}{05}I will assist you with all my strength.{05}{05}{05}I will work hard and live up to your hopes.{05}{05}{05}Rest easy. I will strive to devise good plans.{05}{05}{05}Rest assured, I will do my best to assist you.{05}{05}{05}I will give my all to help you rule the realm.{05}{05}{05}Rest assured. I will play my part as Tactician and not disappoint.{05}{05}{05}
+
+@5.13
+{01}S{02}{ca}%3{C5000}, I appoint you Tactician of our force.{05}{05}{05}{C5000}, I want you to serve as Tactician, my right hand.{05}{05}{05}{C5000}, from now on stay by my side and devise plans for me.{05}{05}{05}
+
+@5.14
+{05}{05}{04}{02}{01}{df}{04}=0{J5015}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{J5016}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=1{J5017}{05}{05}{05}{01}S{02}{ca}%6I accept. I will serve you well, even if it costs my life.{05}{05}{05}Understood. I will strive to live up to your hopes.{05}{05}{05}Rest assured, I will do my best to come up with good plans.{05}{05}{05}Rest assured, I will give my all to assist you.{05}{05}{05}Understood. I will spare no effort to help you win the realm.{05}{05}{05}Rest assured. As your Tactician, I will not fail you.{05}{05}{05}
+
+@5.15
+{01}S{02}{ca}%4If you command it, I will see it through.{05}{05}{05}What a bother. But it cannot be helped. I will do what I can.{05}{05}{05}An order is an order. I will do my best.{05}{05}{05}I have no interest in it, but very well. I accept the post.{05}{05}{05}
+
+@5.16
+{01}S{02}{ca}%4What an honor! Now I am more eager than ever.{05}{05}{05}Thank you! I will serve you even more loyally.{05}{05}{05}Thank you so much! I will work all the harder.{05}{05}{05}I am truly grateful. I will never forget your kindness.{05}{05}{05}
+
+@5.17
+{01}S{02}{ca}%4Let us work together to make the people's lives better.{05}{05}{05}I will do my best to assist you and put the people first.{05}{05}{05}Thank you. Consult me on anything at all.{05}{05}{05}What an honor. From now on, ask me about any matter, great or small.{05}{05}{05}
+
+@5.18
+{05}{05}{04}{02}{01}{df}{04}=0{06}&{02}{c9}%80{J5019}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{06}&{02}{c9}%60{J5020}{05}{05}{05}{05}{05}{04}{02}{01}s{04}<{02}{03}s{06}&{02}{01}{93}{04}{7d}%6{J5021}{05}{05}{05}{05}{05}{04}{02}{01}s{04}<{02}{03}s{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51{J5021}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%60{J5020}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{e3}{02}{01}{02}{03}{04}{7b}%20{06}&{02}{c9}%30{J5020}{05}{05}{05}{05}{05}{04}{02}{03}n{04}<%2{06}&{02}{01}n{04}>{02}{03}n{J5022}{05}{05}{05}{01}S{02}{ca}%3I feel uneasy. What can my lord be thinking?{05}{05}{05}I have a small doubt. What are you thinking?{05}{05}{05}So I, {02}{01}f, am of no use...{05}{05}{05}
+
+@5.19
+{05}{05}{04}{02}{01}{f6}Well, that is a relief.{05}{05}{05}Ah, a weight off my shoulders...{05}{05}{05}
+
+@5.20
+{05}{05}{04}{02}{01}o{04}>{02}{03}o{03}+%30Hmm... To think I would be replaced by a youngster like {02}{03}f.{05}{05}{05}{05}{05}{04}{02}{03}o{04}>{02}{01}o{03}+%30Ah, to think I would lose my post to an old fogey like {02}{03}f.{05}{05}{05}{01}S{02}{ca}%3Curses... Am I worse than {02}{03}f...?{05}{05}{05}Why! What have I done wrong!{05}{05}{05}Ah, to think {02}{03}f would take my post.{05}{05}{05}
+
+@5.21
+{01}S{02}{ca}%4{C5002} will surely serve you even better than I did.{05}{05}{05}{C5002} is able. I can rest easy now.{05}{05}{05}{C5002} is a good choice. For your sake, it is only right.{05}{05}{05}{C5002} is ten times more able than I. That is who should be Tactician.{05}{05}{05}
+
+@5.22
+{05}{05}{04}{02}{01}n{04}>%8My lord seems to think little of old retainers like us...{05}{05}{05}{01}S{02}{ca}%3Why does my lord favor such a newcomer...?{05}{05}{05}So easily replaced by a newcomer... I am no longer wanted...{05}{05}{05}My lord trusts newcomers too much...{05}{05}{05}
+
+@5.23
+{05}{05}{04}{02}{d9}{02}{02}{J5024}{05}{05}{05}{05}{05}{04}{02}{03}{91}Appointed {02}{01}f as Tactician.{05}{05}{05}{02}{01}f was appointed Tactician.{05}{05}{05}
+
+@5.24
+{05}{05}{04}{02}{03}{91}Appointed {02}{01}f as Tactician in place of {02}{02}f.{05}{05}{05}{02}{01}f replaced {02}{02}f as Tactician.{05}{05}{05}
+
+@5.25
+{02}{01}f, I have come with a message today. {02}{02}f wishes to appoint you, {02}{01}f, as Prefect of {02}=e.{05}{05}{05}
+
+@5.26
+{C0} asks you to become Prefect of {02}=e. Accept?{05}{05}{05}
+
+@5.27
+I accept the post of Prefect of {02}=e.{05}{05}{05}
+
+@5.28
+{01}S{02}{ca}%4Such a heavy burden is beyond me.{05}{05}{05}I am truly sorry, but I cannot accept so great a duty as Prefect of {02}=e.{05}{05}{05}I am not up to being Prefect of {02}=e. I firmly decline.{05}{05}{05}Thank you, but for now I wish to focus on my own training.{05}{05}{05}
+
+@5.29
+{01}S{02}{ca}%2Understood. I will tell {02}{01}f so.{05}{05}{05}A great pity. I will have to tell {02}{01}f so.{05}{05}{05}
+
+@5.30
+{01}S{02}{ca}%5{C5000}, I want you to be Prefect of {02}=e and my right hand.{05}{05}{05}{C5000}, become Prefect of {02}=e and do something for the realm.{05}{05}{05}{C5000}, become Prefect of {02}=e and show me your talent.{05}{05}{05}{C5000}, become Prefect of {02}=e and govern the area well.{05}{05}{05}No one but you can govern {02}=e well. Become its Prefect.{05}{05}{05}
+
+@5.31
+{05}{05}{04}{02}=s{04}>%80{06}&{02}{c9}%60{J5032}{05}{05}{05}{05}{05}{04}{02}=o{04}>%700{06}&{02}{c9}%60{J5032}{05}{05}{05}{05}{05}{04}{02}=q{04}>%700{06}&{02}{c9}%60{J5032}{05}{05}{05}{01}S{02}{ca}%4Unworthy as I am, I am deeply grateful.{05}{05}{05}That you would trust {02}{01}f so... What an honor.{05}{05}{05}With such praise from you, how could I refuse?{05}{05}{05}Wherever you send me, I will go.{05}{05}{05}
+
+@5.32
+{01}S{02}{ca}%3I too have thought about governing {02}=e as Prefect.{05}{05}{05}Thank you... I never thought I would become Prefect of {02}=e.{05}{05}{05}To think I would be made Prefect of {02}=e! I am deeply grateful.{05}{05}{05}
+
+@5.33
+{01}S{02}{ca}%4Good. I leave {02}=e to you. Do not fail my hopes.{05}{05}{05}Hmm. From today you are Prefect. It is up to you.{05}{05}{05}Good. I grant you the seal. I hope to see fine work from you.{05}{05}{05}Hmm. Then I appoint you Prefect of {02}=e.{05}{05}{05}
+
+@5.34
+{01}S{02}{ca}%4I swear I will not fail your hopes.{05}{05}{05}From now on, I will be a good Prefect of {02}=e.{05}{05}{05}I accept the seal of Prefect of {02}=e.{05}{05}{05}I accept the post of Prefect of {02}=e.{05}{05}{05}
+
+@5.35
+{01}S{02}{ca}%5{C5000}, I appoint you Prefect of {02}=e.{05}{05}{05}{C5000}, I want you to take the post of Prefect of {02}=e.{05}{05}{05}{C5000}, be Prefect of {02}=e and lay the foundations of our state.{05}{05}{05}{C5000}, be Prefect of {02}=e and show me what you can do.{05}{05}{05}{C5000}, be Prefect of {02}=e and govern the area.{05}{05}{05}
+
+@5.36
+{05}{05}{04}{02}{01}{df}{04}=0{J5015}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{J5040}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=1{J5041}{05}{05}{05}{05}{05}{04}{02}{01}v{04}>%80{06}&{02}{c9}%60{J5041}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J5040}{05}{05}{05}{05}{05}{04}{02}=s{04}>%80{06}&{02}{c9}%60{J5037}{05}{05}{05}{05}{05}{04}{02}=o{04}>%700{06}&{02}{c9}%60{J5038}{05}{05}{05}{05}{05}{04}{02}=q{04}>%700{06}&{02}{c9}%60{J5039}{05}{05}{05}{01}S{02}{ca}%3I humbly obey. From now on I am Prefect of {02}=e.{05}{05}{05}I accept the seal of Prefect of {02}=e.{05}{05}{05}I accept the post of Prefect of {02}=e.{05}{05}{05}
+
+@5.37
+{01}S{02}{ca}%2{02}=e is safe and its people love you. I gladly accept.{05}{05}{05}To be Prefect of a city as safe as {02}=e... I am truly grateful.{05}{05}{05}
+
+@5.38
+{01}S{02}{ca}%2The land of {02}=e is fertile. I gladly accept the post.{05}{05}{05}I hear farming thrives in {02}=e... I gladly accept.{05}{05}{05}
+
+@5.39
+{01}S{02}{ca}%2{02}=e is a lively city. I gladly accept the post.{05}{05}{05}I hear commerce thrives in {02}=e... I gladly accept.{05}{05}{05}
+
+@5.40
+{05}{05}{04}{02}{01}n{04}>%8{06}&{02}{c9}%70Oh, wonderful! At last I am a Prefect too.{05}{05}{05}{01}S{02}{ca}%5Thank you so much. Leave {02}=e to me.{05}{05}{05}Oh, me, Prefect of {02}=e! Thank you!{05}{05}{05}Rest easy. I will govern {02}=e well.{05}{05}{05}Oh, to think you would entrust {02}=e to me!{05}{05}{05}You entrust {02}=e to me? Thank you!{05}{05}{05}
+
+@5.41
+{05}{05}{04}{02}=s{04}<%50{06}&{02}{c9}%60{J5042}{05}{05}{05}{05}{05}{04}{02}=p{04}>{02}=o{03}+%100{06}&{02}{c9}%30{J5043}{05}{05}{05}{05}{05}{04}{02}=r{04}>{02}=q{03}+%100{06}&{02}{c9}%30{J5044}{05}{05}{05}{01}S{02}{ca}%3Me, Prefect of {02}=e? I will not fail your hopes.{05}{05}{05}I accept. From now on I will be a good Prefect, for the people's sake.{05}{05}{05}Understood. I will govern diligently so the people may live happily.{05}{05}{05}
+
+@5.42
+{01}S{02}{ca}%2I accept. First of all, I must restore order in {02}=e.{05}{05}{05}I accept. I will start by restoring the safety of {02}=e.{05}{05}{05}
+
+@5.43
+{01}S{02}{ca}%2I accept. From now on I will put all my effort into cultivating {02}=e.{05}{05}{05}Very well. I will start by cultivating the land of {02}=e.{05}{05}{05}
+
+@5.44
+{01}S{02}{ca}%2I accept. From now on I will work on the commerce of {02}=e.{05}{05}{05}Rest easy. I intend to develop commerce in {02}=e.{05}{05}{05}
+
+@5.45
+{05}{05}{04}{02}{01}p{04}>%70{J5046}{05}{05}{05}{05}{05}{04}{02}{01}v{04}>%70{J5046}{05}{05}{05}{05}{05}{04}{02}{01}s{04}>%70{J5046}{05}{05}{05}{05}{05}{04}{02}{01}y{04}>%70{J5046}{05}{05}{05}{01}S{02}{ca}%3What sort of person is the new Prefect? Everyone is uneasy. Please put our minds at rest.{05}{05}{05}{02}{01}f, we leave {02}=e in your hands.{05}{05}{05}The people of {02}=e all welcome {02}{01}f.{05}{05}{05}
+
+@5.46
+{01}S{02}{ca}%3We hear {02}{01}f is very able, so we all came to welcome you.{05}{05}{05}{02}{01}f has come. Now {02}=e can rest easy.{05}{05}{05}We have long awaited the day {02}{01}f would become Prefect of {02}=e.{05}{05}{05}
+
+@5.47
+{05}{05}{04}{02}{01}{df}{04}=0{06}&{02}{c9}%80{J5019}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{06}&{02}{c9}%70{J5048}{05}{05}{05}{05}{05}{04}{02}{01}|{04}<%70{06}&{02}{01}{93}{04}{7b}%10{06}&{02}{c9}%60{J5048}{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%60{J5048}{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{e3}{02}{01}{02}{03}{04}{7b}%20{06}&{02}{c9}%30{J5048}{05}{05}{05}{05}{05}{04}{02}{01}v{04}<{02}{03}v{06}&{02}{01}{93}{04}{7d}%6{J5049}{05}{05}{05}{05}{05}{04}{02}{01}v{04}<{02}{03}v{06}&{02}{e3}{02}{01}{02}{02}{04}{7d}%51{J5049}{05}{05}{05}{01}S{02}{ca}%4You must have your reasons.{05}{05}{05}There must be something behind this.{05}{05}{05}If you so order, it cannot be helped...{05}{05}{05}I, {02}{01}f, am good for nothing...{05}{05}{05}
+
+@5.48
+{01}S{02}{ca}%4Sigh... Am I worse than {02}{03}f...?{05}{05}{05}Why? What have I done wrong!{05}{05}{05}Sigh... To think {02}{03}f would take my place as Prefect!{05}{05}{05}Sigh... If I stay here, I will never be Prefect.{05}{05}{05}
+
+@5.49
+{01}S{02}{ca}%3{C5002} is fit to be Prefect. Anyone can see that.{05}{05}{05}In everyone's eyes, {C5002} is the right choice for Prefect.{05}{05}{05}For {C5002}, I gladly give up the post of Prefect.{05}{05}{05}
+
+@5.50
+{05}{05}{04}{02}{01}v{04}>%70{06}&{02}{01}v{04}>{02}{02}v{03}+%20{J5051}{05}{05}{05}{05}{05}{04}{02}{01}s{04}>%70{06}&{02}{01}s{04}>{02}{02}s{03}+%20{J5051}{05}{05}{05}{05}{05}{04}{02}{01}y{04}>%70{06}&{02}{01}y{04}>{02}{02}y{03}+%20{J5051}{05}{05}{05}{05}{05}{04}{02}{02}v{04}>%70{06}&{02}{02}v{04}>{02}{01}v{03}+%20{J5052}{05}{05}{05}{05}{05}{04}{02}{02}s{04}>%70{06}&{02}{02}s{04}>{02}{01}s{03}+%20{J5052}{05}{05}{05}{05}{05}{04}{02}{02}y{04}>%70{06}&{02}{02}y{04}>{02}{01}y{03}+%20{J5052}{05}{05}{05}{01}S{02}{ca}%3What sort of person will the new Prefect be? I hope a good one.{05}{05}{05}What sort of person is {02}{02}f? I hope a good one.{05}{05}{05}What sort of person is {02}{02}f? Can they govern {02}=e well?{05}{05}{05}
+
+@5.51
+{01}S{02}{ca}%3{02}{01}f has gone to {02}=e... What will become of us now?{05}{05}{05}The new Prefect is far worse than {02}{01}f.{05}{05}{05}{02}{01}f is no longer Prefect of {02}=e. What a great pity.{05}{05}{05}
+
+@5.52
+{01}S{02}{ca}%3The new Prefect, {02}{02}f, seems remarkable. There is hope now.{05}{05}{05}We can safely leave {02}=e to {02}{02}f.{05}{05}{05}The new Prefect {02}{02}f seems better than the last. {02}=e will change now.{05}{05}{05}
+
+@5.53
+{05}{05}{04}{02}{d9}{02}{02}{J5054}{05}{05}{05}{05}{05}{04}{02}{03}{91}Appointed {02}{01}f as Prefect of {02}=e.{05}{05}{05}{02}{01}f was appointed Prefect of {02}=e.{05}{05}{05}
+
+@5.54
+{05}{05}{04}{02}{03}{91}Appointed {02}{01}f as Prefect of {02}=e in place of {02}{02}f.{05}{05}{05}{02}{02}f replaced {02}{01}f as Prefect of {02}=e.{05}{05}{05}
+
+@5.55
+{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7d}%51{06}&{02}{01}{93}{04}{7d}%6{J5056}{05}{05}{05}{05}{05}{04}{02}{02}{df}{04}=6{J5057}{05}{05}{05}{05}{05}{04}{02}{02}{df}{04}=0{J5057}{05}{05}{05}{01}S{02}{ca}%2{C29}, there is no place for you in our camp anymore. Here is money for the road. Leave my lands at once.{05}{05}{05}{C29}, our camp no longer needs you. I have prepared money for the road. Leave my lands, quickly.{05}{05}{05}
+
+@5.56
+{C29}, thank you for your work. But there is no longer a place for you in my force. Forgive me, {02}{02}f, but I must dismiss you.{05}{05}{05}
+
+@5.57
+{C29}, I can no longer tolerate you. Our state does not need you. Leave here at once.{05}{05}{05}
+
+@5.58
+{05}{05}{04}{02}{01}|{04}{7b}%71{06}&{02}{c9}%60I have no wish to serve you any longer, {C11}.{05}{05}{05}{05}{05}{04}{02}{e3}{02}{01}{02}{02}{04}{7b}%20{06}&{02}{c9}%60It seems {C25} and I do not get along. Then I take my leave.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7b}%5{06}&{02}{c9}%30Curse you, {C29}! I will not forget this humiliation.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30I am sorry I was of no help to {C25}. I will step down and watch how things go.{05}{05}{05}{05}{05}{04}{02}{01}{93}{04}{7d}%11{06}&{02}{c9}%30Am I really so useless? A pity, but it cannot be helped.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7b}%5{06}&{02}{c9}%30Am I so useless? A pity, but it cannot be helped.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%40{C11}, one day I will stand as your equal. No, above you.{05}{05}{05}{05}{05}{04}{02}{01}{94}{04}{7d}%11{06}&{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30...{C11}, you had better not regret this.{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%30Are you unhappy with me? Tell me why.{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7b}%4{06}&{02}{c9}%20So suddenly? I do not understand what this is about...{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30Wh-What! What have I done wrong?{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}{7b}%4{06}&{02}{c9}%20So suddenly? I do not understand what this is about...{05}{05}{05}{01}S{02}{ca}%4Please hear me out, {C25}, I beg you!{05}{05}{05}Please wait, {C25}. Hear me out.{05}{05}{05}Tell me why you treat me like this!{05}{05}{05}Why? Have I done something wrong?{05}{05}{05}
+
+@5.59
+{05}{05}{04}{02}{01}{91}Dismissed these officers:{0a}%s{05}{05}{05}These officers were dismissed:{0a}%s{05}{05}{05}
+
+@5.60
+{01}S{02}{ca}%3{C11}, I am raising your wages.{05}{05}{05}{C11}, for your loyalty, I will raise your wages.{05}{05}{05}You have always been loyal. I will raise your wages.{05}{05}{05}
+
+@5.61
+{05}{05}{04}{02}{01}{df}{04}=6{J5062}{05}{05}{05}{01}S{02}{ca}%5Thank you for your concern. I will work even harder.{05}{05}{05}To think you care for me so much...{05}{05}{05}Such concern for me... I must work hard so as not to fail you, {C11}.{05}{05}{05}What an honor. I will be more loyal than ever.{05}{05}{05}In serving you, {C11}, I have found the right master.{05}{05}{05}
+
+@5.62
+{01}S{02}{ca}%4What an honor! Now I am more eager than ever.{05}{05}{05}Thank you! I will serve you even more loyally.{05}{05}{05}Oh, a raise! I am truly grateful. I will work even harder.{05}{05}{05}Thank you so much! I will keep working hard to earn another raise.{05}{05}{05}
+
+@5.63
+{05}{05}{04}{02}{1f}f{04}=1{06}&{02}{01}{b3}{06}&{02}{c9}%50{J5064}{05}{05}{05}{01}S{02}{ca}%3{C11}, I give you "{02}{1f}e".{05}{05}{05}{C11}, for your constant loyalty, I give you "{02}{1f}e".{05}{05}{05}{C11}, accept this "{02}{1f}e".{05}{05}{05}
+
+@5.64
+A weapon shows its worth only in the hands of an officer like you. Take "{02}{1f}e".{05}{05}{05}
+
+@5.65
+{05}{05}{04}{02}{1f}d{04}=0{06}&{02}{c9}%80{J5068}{05}{05}{05}{05}{05}{04}{02}{01}d{04}!22{06}&{02}{1f}d{04}=5{06}&{02}{c9}%80{J5069}{05}{05}{05}{05}{05}{04}{02}{1f}f{04}=1{06}&{02}{c9}%50{J5070}{05}{05}{05}{05}{05}{04}{02}{1f}f{04}=0{06}&{02}{c9}%30{J5071}{05}{05}{05}{05}{05}{04}{02}{01}{df}{04}=6{J5066}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J5067}{05}{05}{05}{05}{05}{04}{02}{01}p{04}>%80{06}&{02}{c9}%60{J5067}{05}{05}{05}{01}S{02}{ca}%3Thank you, my lord. I will work harder and not fail your hopes.{05}{05}{05}To think you care for me so much...{05}{05}{05}Such concern for me... I must work hard and not fail your hopes.{05}{05}{05}
+
+@5.66
+{01}S{02}{ca}%3What an honor! Now I am more eager than ever.{05}{05}{05}Thank you! I will serve you with even greater devotion.{05}{05}{05}Oh, such a fine thing... Thank you! I will work even harder and not fail your hopes.{05}{05}{05}
+
+@5.67
+{01}S{02}{ca}%4What an honor! Now I am a tiger with wings. Leave anything to me.{05}{05}{05}What an honor. I will not fail the high hopes you have in me.{05}{05}{05}What an honor! I will bring out the best in "{02}{1f}e".{05}{05}{05}You give me "{02}{1f}e"! What an honor.{05}{05}{05}
+
+@5.68
+Red Hare, the horse that runs a thousand li a day... Such a fine steed! I do not know how to thank you.{05}{05}{05}
+
+@5.69
+Is this not the Seven Star Sword, Lord Wang Yun's heirloom? To think you would give me such a treasure.{05}{05}{05}
+
+@5.70
+{01}S{02}{ca}%4In the next battle, I will take many enemy officers' heads.{05}{05}{05}With this, I will never lose a duel.{05}{05}{05}I have long wished I could wield a weapon like this.{05}{05}{05}In the next battle, I will make it rain blood.{05}{05}{05}
+
+@5.71
+{05}{05}{04}{02}{01}{b3}{06}&{02}{c9}%20Now that I have this fine steed, I must become a great general worthy of it.{05}{05}{05}{05}{05}{04}{02}{01}{b1}{06}&{02}{c9}%20Now that I have this fine steed, I must become a great general worthy of it.{05}{05}{05}{01}S{02}{ca}%2With this horse, I can ride through an army of a million as if it were empty.{05}{05}{05}With this horse, I will win many honors in battle.{05}{05}{05}
+
+@5.72
+{01}S{02}{ca}%3{C11}, you have no need of {02}{1f}e.{05}{05}{05}{C11}, you cannot make use of "{02}{1f}e".{05}{05}{05}You are not worthy of "{02}{1f}e".{05}{05}{05}
+
+@5.73
+{05}{05}{04}{02}{01}{df}{04}=6{J5074}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J5075}{05}{05}{05}{05}{05}{04}{02}{01}p{04}>%80{06}&{02}{c9}%60{J5075}{05}{05}{05}{01}S{02}{ca}%4Ah, {C11}, why do you treat me like this?{05}{05}{05}{C11}, there is no reason for this. You cannot do this...{05}{05}{05}Sigh... I was always loyal, and this is my reward.{05}{05}{05}This is so unreasonable...{05}{05}{05}
+
+@5.74
+{01}S{02}{ca}%2Ah, {C11}, are you turning away from me?{05}{05}{05}I have always used "{02}{1f}e" so well. {C11}, do you not know that...?{05}{05}{05}
+
+@5.75
+{01}S{02}{ca}%2Ah, to take away "{02}{1f}e", which I have always cherished... This is unjust.{05}{05}{05}Who but me can make use of "{02}{1f}e"?{05}{05}{05}
+
+@5.76
+Announcing the policy for {02}=e.{05}{05}{05}
+
+@5.77
+{05}{05}{04}{02}{01}d{04}={02}{02}d{02}=e's policy is "%s".{05}{05}{05}{02}=e's policy is set to "%s". {C11}, do your best.{05}{05}{05}
+
+@5.78
+{05}{05}{04}{02}={82}{04}=4{J5079}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{02}=e's policy is set to "%s".{05}{05}{05}{02}=e's policy is set to "%s". {C11}, do your best.{05}{05}{05}
+
+@5.79
+{05}{05}{04}{02}{01}d{04}={02}{02}d{02}=e's policy is set to "%s". The goal is to attack {02}>e.{05}{05}{05}{02}=e's policy is set to "%s", with the goal of attacking {02}>e. {C11}, do your best.{05}{05}{05}
+
+@5.80
+{05}{05}{04}{02}={82}{04}=1{J5081}{05}{05}{05}{05}{05}{04}{02}={82}{04}=2{J5082}{05}{05}{05}{05}{05}{04}{02}={82}{04}=3{J5083}{05}{05}{05}{05}{05}{04}{02}={82}{04}=4{J5084}{05}{05}{05}{05}{05}{04}{02}={82}{04}=5{J5085}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{02}=e's policy is set to "%s". Act as you each see fit.{05}{05}{05}My lord leaves the policy of {02}=e to me, {02}{01}f, to decide!{05}{05}{05}
+
+@5.81
+{05}{05}{04}{02}{01}k{04}=8{02}=e's policy is set to "%s". Put all effort into land and commerce.{05}{05}{05}My lord orders us to develop land and commerce in {02}=e.{05}{05}{05}
+
+@5.82
+{05}{05}{04}{02}{01}k{04}=8{02}=e's policy is set to "%s". Put all effort into Tech.{05}{05}{05}My lord orders us to develop Tech in {02}=e.{05}{05}{05}
+
+@5.83
+{05}{05}{04}{02}{01}k{04}=8{02}=e's policy is set to "%s". Put all effort into repairing the walls and drilling the troops.{05}{05}{05}My lord orders us to repair the walls and drill the troops in {02}=e.{05}{05}{05}
+
+@5.84
+{05}{05}{04}{02}{01}k{04}=8{02}=e's policy is set to "%s". Drill the troops and prepare to march.{05}{05}{05}My lord orders us to drill the troops in {02}=e and prepare to march.{05}{05}{05}
+
+@5.85
+{05}{05}{04}{02}{01}k{04}=8{02}=e's policy is set to "%s". Act with caution when there are no orders.{05}{05}{05}My lord orders us in {02}=e to act with caution when there are no orders.{05}{05}{05}
+
+@5.86
+{05}{05}{04}{02}={82}{04}=1{J5081}{05}{05}{05}{05}{05}{04}{02}={82}{04}=2{J5082}{05}{05}{05}{05}{05}{04}{02}={82}{04}=3{J5087}{05}{05}{05}{05}{05}{04}{02}={82}{04}=4{J5088}{05}{05}{05}{05}{05}{04}{02}={82}{04}=5{J5085}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{02}=e's policy is set to "%s". You may act as you each see fit.{05}{05}{05}My lord leaves the policy of {02}=e to me, {02}{01}f, to decide.{05}{05}{05}
+
+@5.87
+{05}{05}{04}{02}{01}k{04}=8{02}=e's policy is set to "%s". Put all effort into repairing the walls and drilling the troops.{05}{05}{05}My lord orders us to repair the walls and drill the troops in {02}=e.{05}{05}{05}
+
+@5.88
+{05}{05}{04}{02}{01}k{04}=8{02}=e's policy is set to "%s". Drill the troops and prepare to attack {02}>e.{05}{05}{05}My lord orders us to drill the troops in {02}=e and prepare to attack {02}>e.{05}{05}{05}
+

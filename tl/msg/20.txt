@@ -1,0 +1,507 @@
+@20.0
+{02}{01}f is in confusion.{05}{05}{05}
+
+@20.1
+End {02}{01}f's action?{05}{05}{05}
+
+@20.2
+{02}{01}f's army is snared and cannot move.{05}{05}{05}
+
+@20.3
+{02}{01}f's mobility is now %d.{05}{05}{05}
+
+@20.4
+{02}{01}f's army is in confusion.{05}{05}{05}
+
+@20.5
+Hmph, to think I would be taken prisoner... Alas, all is lost.{05}{05}{05}
+
+@20.6
+{02}{01}f was captured by {02}{02}f.{05}{05}{05}
+
+@20.7
+{02}{01}f released all captured officers.{05}{05}{05}
+
+@20.8
+Who'd have thought my troops were so useless... No choice. Retreat!{05}{05}{05}
+
+@20.9
+{02}{01}f retreated to {02}=e.{05}{05}{05}
+
+@20.10
+{05}{05}{04}{02}{01}{96}{04}{7d}%5{06}&{02}{c9}%30Taking blows without striking back? Where is {02}{01}f's honor! Men, counterattack!{05}{05}{05}{01}S{02}{ca}%2You wretch, {02}{02}f! We strike back too!{05}{05}{05}Have no fear, men! I'll loose arrows too and shoot {02}{02}f down!{05}{05}{05}
+
+@20.11
+{01}S{02}{ca}%3We, we can't hold them. Let's fall back for now.{05}{05}{05}Hmm... we're being pushed back. Let's withdraw for now and evade the enemy's charge.{05}{05}{05}Hmph, {02}{02}f strikes hard. Men, fall back!{05}{05}{05}
+
+@20.12
+{01}S{02}{ca}%4Traitor {02}{02}f, come out and fight me one on one to the death!{05}{05}{05}{02}{02}f, unless you want to be called a coward, come out and face me!{05}{05}{05}I've no time for nobodies. {02}{02}f! Cross blades with me!{05}{05}{05}If you think yourself a hero, face me one on one!{05}{05}{05}
+
+@20.13
+Lord {02}{02}f, {02}{01}f challenges you to a duel. Will you accept?{05}{05}{05}
+
+@20.14
+{01}S{02}{ca}%3Good! I accept.{05}{05}{05}This fight rests on {02}{01}f.{05}{05}{05}Oh, you dare fight me? You have nerve.{05}{05}{05}
+
+@20.15
+{02}{01}f accepts the duel alone.{05}{05}{05}
+
+@20.16
+{01}S{02}{ca}%4Enough of your arrogance! You won't leave here alive!{05}{05}{05}Just what I wanted! I'll have your head!{05}{05}{05}You know nothing of your limits! You'll reap what you sow!{05}{05}{05}Stop your bragging! You'll regret challenging me!{05}{05}{05}
+
+@20.17
+{02}{01}f accepted the duel without permission.{05}{05}{05}
+
+@20.18
+{01}S{02}{ca}%3Ah! Our men are in disarray! I must fight.{05}{05}{05}The army is in disarray, I can't command it... I have no choice but to fight.{05}{05}{05}Hmph, it's come to this... This is the only way to turn the tide.{05}{05}{05}
+
+@20.19
+{02}{01}f is forced to accept.{05}{05}{05}
+
+@20.20
+{05}{05}{04}{02}{01}{95}{04}>%5{06}&{02}{c9}%50{J20021}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}<%4{06}&{02}{c9}%50Duel you? I'd need more lives than I have. Some other time.{05}{05}{05}{01}S{02}{ca}%2I have no time to fight you.{05}{05}{05}You're no match for me. Send someone else.{05}{05}{05}
+
+@20.21
+{01}S{02}{ca}%2You lack experience. A general's duty is first to lead the troops.{05}{05}{05}A general must not rush out lightly.{05}{05}{05}
+
+@20.22
+{02}{01}f refuses the duel.{05}{05}{05}
+
+@20.23
+{01}S{02}{ca}%2{02}{02}f, too simple! You think you've beaten {02}{01}f?!{05}{05}{05}Hahaha, don't waste your effort... This is how fire attacks are done. Watch closely!{05}{05}{05}
+
+@20.24
+{01}S{02}{ca}%2How can there be fire here! That {02}{02}f used fire!{05}{05}{05}Whoa, fire at our feet! Who'd have thought he'd use fire...{05}{05}{05}
+
+@20.25
+{01}S{02}{ca}%3What's going on? Nothing caught!{05}{05}{05}Blast, the fire didn't catch.{05}{05}{05}Hmm... why didn't the fire catch?{05}{05}{05}
+
+@20.26
+{01}S{02}{ca}%3Hahaha... {02}{02}f, do you even know how to light a fire?{05}{05}{05}Hahaha! A fire that small couldn't boil water!{05}{05}{05}Hahaha! Guarding against fire is basic for us. {02}{02}f, that was too simple.{05}{05}{05}
+
+@20.27
+{01}S{02}{ca}%3The fire is lit. Now we wait for it to spread.{05}{05}{05}It caught, it caught! The fire is growing.{05}{05}{05}Good, all goes well. Let it burn.{05}{05}{05}
+
+@20.28
+{01}S{02}{ca}%3Whoa, fire at our feet! Who'd have thought {02}{02}f would use fire!{05}{05}{05}N-no! We're surrounded by fire!{05}{05}{05}Whoa, fire at our feet! At this rate our losses will be heavy...{05}{05}{05}
+
+@20.29
+Trying to sow confusion?! Too early for that! I'll show {02}{02}f confusion.{05}{05}{05}
+
+@20.30
+{01}S{02}{ca}%2Our troops are in confusion! He used confusion too! That {02}{02}f is a pest!{05}{05}{05}Our soldiers confused?! How did we fall for confusion ourselves?{05}{05}{05}
+
+@20.31
+{01}S{02}{ca}%3Hahaha, {02}{02}f, a petty trick like that can't confuse my troops.{05}{05}{05}Hahaha, wasted effort! We're not so foolish as to fall into confusion over that.{05}{05}{05}Hahaha, you think our army is so easily confused?{05}{05}{05}
+
+@20.32
+{01}S{02}{ca}%2Hmm... how could they be confused so easily!{05}{05}{05}{02}{02}f is as good as they say. He calmed his troops, and our plot to confuse them failed.{05}{05}{05}
+
+@20.33
+{05}{05}{04}{02}{01}k{04}=8{06}&{02}{c9}%50{J20034}{05}{05}{05}{01}S{02}{ca}%2Good, they're confused. Attack {02}{02}f while we can.{05}{05}{05}Good, it worked! Their soldiers are confused! Attack with all we have!{05}{05}{05}
+
+@20.34
+Their resolve is shaken; they're no match for us! Attack {02}{02}f now!{05}{05}{05}
+
+@20.35
+{05}{05}{04}{02}{01}s{04}{7b}%60{06}&{02}{c9}%20{02}{02}f, you villain! You've thrown us into confusion. How low!{05}{05}{05}{01}S{02}{ca}%2N-no! We're in confusion! We fell for the enemy's scheme...{05}{05}{05}The soldiers are confused. We can't fight...{05}{05}{05}
+
+@20.36
+{05}{05}{04}{02}{01}{f5}{06}&{02}{01}o{04}>%45{06}&{02}{c9}%30I'm not so old I can't tell friend from foe!{05}{05}{05}{01}S{02}{ca}%3Hahaha, {02}{02}f, a petty plot like that won't fool me!{05}{05}{05}Hahaha, wasted effort. I'm not so foolish as to fall for such a petty plot.{05}{05}{05}Hahaha, you think our army is so easily fooled?{05}{05}{05}
+
+@20.37
+{01}S{02}{ca}%2Hmm... why won't they fall for it?{05}{05}{05}How could {02}{02}f fall for such a petty trick?{05}{05}{05}
+
+@20.38
+{05}{05}{04}{02}{01}s{04}>%90{06}&{02}{c9}%50Argh, no! What have I done...{05}{05}{05}{05}{05}{05}{01}S{02}{ca}%3How could we fall for this! Fighting each other! We've been tricked... Blast!{05}{05}{05}How painful! Fooled by such a plot!{05}{05}{05}No! Why are we attacking our own men!{05}{05}{05}
+
+@20.39
+{01}S{02}{ca}%2Good, it worked! They fell right into my plot!{05}{05}{05}Fighting among themselves, the fools! They must be blind.{05}{05}{05}
+
+@20.40
+{01}S{02}{ca}%2Hahaha, don't waste your effort. I am your nemesis!{05}{05}{05}{02}{02}f, did you think you need not guard against {02}{01}f?!{05}{05}{05}
+
+@20.41
+{01}S{02}{ca}%2N-no! I've been snared myself.{05}{05}{05}I meant to stop the enemy, but my own unit got snared instead.{05}{05}{05}
+
+@20.42
+{01}S{02}{ca}%3Hahaha, don't waste your effort. Stop us? Too early for that!{05}{05}{05}Hahaha! No one can stop our advance.{05}{05}{05}Trying to stop our army? Wasted effort, {02}{02}f!{05}{05}{05}
+
+@20.43
+{01}S{02}{ca}%2Hmm... is there no easier way to snare the enemy?{05}{05}{05}{02}{02}f is as good as they say. We failed to snare him.{05}{05}{05}
+
+@20.44
+{01}S{02}{ca}%3Good, it worked! {02}{02}f, I'll leave you stuck and fretting!{05}{05}{05}Good, it worked! {02}{02}f, you won't be able to do a thing.{05}{05}{05}Good, it's going well! They won't move for a while now.{05}{05}{05}
+
+@20.45
+{01}S{02}{ca}%3Hmm... we can't move at all...{05}{05}{05}Stop our advance? Don't even think it, {02}{02}f!{05}{05}{05}N-no! We're completely snared.{05}{05}{05}
+
+@20.47
+{05}{05}{04}{02}{01}{f5}{06}&{02}{02}{f1}{06}&{02}{c9}%30Deceiving Heaven above, harrying the people below, what kind of emperor is that! Shameless!!{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{02}d{04}=15{06}&{02}{c9}%30Yuan Shu, I won't fight a monkey-faced man like you. Go back to the hills and scratch yourself.{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{02}d{04}=493{06}&{02}{c9}%30Liu Bei, you hypocrite! Are those big ears just for show? Can't you hear everyone laughing at you?{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{02}d{04}=271{06}&{02}{c9}%30Cao Cao, you traitor, son of a eunuch! You still dream of holding power?{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{02}d{04}=515{06}&{02}{c9}%30Lu Bu really is a fool. All brawn, no brains.{05}{05}{05}{05}{05}{04}{02}{02}{f6}{06}&{02}{02}s{04}>%75{06}&{02}{c9}%30That witch! Who knows how many men she has seduced with her looks.{05}{05}{05}{05}{05}{04}{02}{01}o{04}>%30{03}+{02}{02}o{06}&{02}{02}{f6}{06}&{02}{c9}%30{02}{02}f, this is no place for a little girl. Off you go!{05}{05}{05}{05}{05}{04}{02}{02}o{04}>%30{03}+{02}{01}o{06}&{02}{c9}%30You old relic, {02}{02}f, you amount to nothing. Go home and rest.{05}{05}{05}{J20048}{05}{05}{05}
+
+@20.48
+{01}S{02}{ca}%3You're not worth my time. Dealing with you would be child's play.{05}{05}{05}You're no match for me. Send someone else!{05}{05}{05}{02}{02}f? Never heard the name. Must be a nobody!{05}{05}{05}
+
+@20.50
+{05}{05}{04}{02}{02}{f1}{06}&{02}{c9}%30Shameless false emperor!{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{02}d{04}=15{06}&{02}{c9}%30What did you say, you brat? Your true colors are showing.{05}{05}{05}{05}{05}{04}{02}{02}d{04}=493{06}&{02}{c9}%30You hypocrite! "Shameless" was coined for you.{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{02}d{04}=271{06}&{02}{c9}%30What did you say? Shameless spawn of a eunuch! You bought your rank with gold, didn't you?{05}{05}{05}{05}{05}{04}{02}{02}d{04}=515{06}&{02}{c9}%30Hahaha, how hilarious. A fool like you has no right to call others stupid.{05}{05}{05}{05}{05}{04}{02}{02}{f6}{06}&{02}{02}s{04}>%75{06}&{02}{c9}%30Shameless woman, your true colors are showing.{05}{05}{05}{05}{05}{04}{02}{02}{f6}{06}&{02}{02}o{04}>%40{06}&{02}{c9}%30All talk, old woman. Mind the wrinkles round your mouth don't get deeper.{05}{05}{05}{05}{05}{04}{02}{01}o{04}>%30{03}+{02}{02}o{06}&{02}{02}{f6}How hilarious. A little girl like you should be playing house.{05}{05}{05}{05}{05}{04}{02}{02}o{04}>%30{03}+{02}{01}oYou old relic, {02}{02}f, you amount to nothing. Go home and rest.{05}{05}{05}{J20051}{05}{05}{05}
+
+@20.51
+{01}S{02}{ca}%3How hilarious. What can you do besides talk big?{05}{05}{05}...{02}{02}f, don't make me laugh. Stop daydreaming.{05}{05}{05}I, {02}{01}f, won't fall for such bait so easily. {02}{02}f, you fool!{05}{05}{05}
+
+@20.52
+{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%50Hmph, stop your bragging...!{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5N-no. I...!{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{01}o{04}>%30{03}+{02}{02}o{06}&{02}{02}{f6}What! You little brat. I could kick you aside with one foot.{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{02}{f6}{06}&{02}{c9}%30What did you say, you hag?!!{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{02}{f5}{06}&{02}{c9}%30What did you say, you punk?!!{05}{05}{05}{01}S{02}{ca}%3Wh-why you! Don't get carried away.{05}{05}{05}What, what did you say? Your words go too far.{05}{05}{05}What! You have no right to talk to me like that.{05}{05}{05}
+
+@20.53
+{01}S{02}{ca}%3Don't waste your effort. Lure me out? I saw through your tricks long ago.{05}{05}{05}Trying to provoke me is wasted effort.{05}{05}{05}Trying to lure me? I won't fall for it, {02}{02}f.{05}{05}{05}
+
+@20.54
+{01}S{02}{ca}%2{02}{02}f is as good as they say. Not provoked at all.{05}{05}{05}Hmm... not provoked, then.{05}{05}{05}
+
+@20.55
+{05}{05}{04}{02}{01}{95}{04}{7d}%5{06}&{02}{c9}%50Hmph... stop your bragging...!{05}{05}{05}{05}{05}{04}{02}{01}{95}{04}{7d}%5N-no! I...!{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{01}o{04}>%30{03}+{02}{02}o{06}&{02}{02}{f6}What! Just a little brat. Will someone chase her off for me?{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{02}{f6}{06}&{02}{c9}%30Hmph, you wench!{05}{05}{05}{05}{05}{04}{02}{01}{f5}{06}&{02}{02}{f5}{06}&{02}{c9}%30Curse you, punk!{05}{05}{05}{01}S{02}{ca}%4Wh-why you! Don't get carried away.{05}{05}{05}What, what did you say? Your words go too far.{05}{05}{05}What! You have no right to talk to me like that.{05}{05}{05}How annoying!{05}{05}{05}
+
+@20.56
+{01}S{02}{ca}%3Hahaha! He took the bait. That {02}{02}f is so naive.{05}{05}{05}Good! That {02}{02}f fell for it completely.{05}{05}{05}Hahaha! Completely taken in by the taunts.{05}{05}{05}
+
+@20.57
+{01}S{02}{ca}%2Hmm... we can't put out the fire.{05}{05}{05}Hmm... why won't the fire go out?{05}{05}{05}
+
+@20.58
+{01}S{02}{ca}%2Good, the fire is out!{05}{05}{05}Good, we doused the fire!{05}{05}{05}
+
+@20.59
+Men, advance with care and search for traps as you go.{05}{05}{05}
+
+@20.60
+{01}S{02}{ca}%2A trap! Remove it at once.{05}{05}{05}A trap! Ha, did you think I'd fall into such a thing?{05}{05}{05}
+
+@20.61
+{05}{05}{04}{02}{01}{f6}{05}{05}{05}{05}{05}{05}
+
+@20.62
+Hmm... my instinct says there may be traps near here... Nothing found?{05}{05}{05}
+
+@20.63
+Reports say there are no traps in the area we searched.{05}{05}{05}
+
+@20.64
+Hmm... the ambush failed.{05}{05}{05}
+
+@20.65
+Good, well hidden!{05}{05}{05}
+
+@20.66
+{C11}, as we agreed, now is the time for you to serve our side.{05}{05}{05}
+
+@20.67
+{02}{01}f of {02})e's army offers to defect. Will you take him into {02})e's army?{05}{05}{05}
+
+@20.68
+{05}{05}{04}{02}{02}k{04}=8{J20069}{05}{05}{05}The timing is bad now. Please wait a little longer.{05}{05}{05}
+
+@20.69
+{C11}, forgive me. Please wait a little longer.{05}{05}{05}
+
+@20.70
+{05}{05}{04}{02}{02}k{04}=8{J20071}{05}{05}{05}{C11}, let me lend you a hand!{05}{05}{05}
+
+@20.71
+{01}S{02}{ca}%2{C11}, let me lend you a hand!{05}{05}{05}I have long awaited this moment. Let me serve you, {C11}.{05}{05}{05}
+
+@20.72
+The turncoat {02}{02}f has gone over to {02})e's army.{05}{05}{05}
+
+@20.73
+{01}S{02}{ca}%2{02}{02}f has defected! Then the enemy surely knows where our ambush lies.{05}{05}{05}With {02}{02}f gone over to the enemy, our ambush is pointless.{05}{05}{05}
+
+@20.74
+Now is the time to signal our people inside {02}{02}f's army!{05}{05}{05}
+
+@20.75
+{01}S{02}{ca}%3Hahaha, wasted effort! Our army is not foolish enough to fall for such a plot.{05}{05}{05}Too simple, {02}{02}f! Not one of our men would go over to the enemy.{05}{05}{05}Hahaha, curse you! Did you think I wouldn't notice your spies?!{05}{05}{05}
+
+@20.76
+{01}S{02}{ca}%3Hmm... have the agents we sent been rooted out?{05}{05}{05}Hmm... it wasn't so easy after all.{05}{05}{05}{02}{02}f is as good as they say. Their resolve held; this plot won't work.{05}{05}{05}
+
+@20.77
+{05}{05}{04}{02}{01}s{04}{7b}%60{06}&{02}{c9}%20{02}{02}f, how low of you! Sending spies!{05}{05}{05}{01}S{02}{ca}%2Stay calm! If we fall into disorder, we play right into the enemy's hands.{05}{05}{05}Hmm, what on earth is going on?!{05}{05}{05}
+
+@20.78
+{01}S{02}{ca}%3Good, it worked! Attack {02}{02}f now!{05}{05}{05}Hahaha! I can just picture {02}{02}f's terrified face.{05}{05}{05}Hmm, that went smoothly.{05}{05}{05}
+
+@20.79
+{02})e's agents inside the enemy urged soldiers to desert {02}{02}f's army.{05}{05}{05}
+
+@20.80
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J20081}{05}{05}{05}{C11}, let me help you steady the troops.{05}{05}{05}
+
+@20.81
+We must steady the soldiers' shaken resolve. Everyone, stay calm.{05}{05}{05}
+
+@20.82
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J20083}{05}{05}{05}{01}S{02}{ca}%3No good... Hold on a little longer.{05}{05}{05}It's having no effect. The troops are more shaken than I thought.{05}{05}{05}Forgive me. I can't steady the troops on my own.{05}{05}{05}
+
+@20.83
+No good... The troops are more shaken than I thought.{05}{05}{05}
+
+@20.84
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J20085}{05}{05}{05}{01}S{02}{ca}%3Reports say the troops are steady again.{05}{05}{05}They seem to have come to their senses.{05}{05}{05}The troops are steady. Back into the fight with all we have.{05}{05}{05}
+
+@20.85
+Good, the troops' resolve is steady at last.{05}{05}{05}
+
+@20.86
+{01}S{02}{ca}%2Thanks to you, {C11}, I have command of my army again.{05}{05}{05}I'm deeply grateful! At last I can direct my troops freely.{05}{05}{05}
+
+@20.87
+Lord {02}{01}f, %d soldiers couldn't keep up with the forced march and fell behind!{05}{05}{05}
+
+@20.88
+Lord {02}{01}f, no soldiers fell behind.{05}{05}{05}
+
+@20.89
+Now the walls can hold out a while longer.{05}{05}{05}
+
+@20.90
+{02}=e's Defense rose by %d to %d.{05}{05}{05}
+
+@20.91
+{01}S{02}{ca}%2Reports say nearly everyone is wounded. Can someone treat them?{05}{05}{05}Tend to the unit's wounded!{05}{05}{05}
+
+@20.92
+{01}S{02}{ca}%2{C11}, your unit has heavy losses too. Let someone treat them.{05}{05}{05}Where are the wounded? Let me treat the wounded in your unit, {C11}.{05}{05}{05}
+
+@20.93
+{01}S{02}{ca}%2Good, the soldiers' wounds have healed.{05}{05}{05}The soldiers' wounds seem to be healed.{05}{05}{05}
+
+@20.94
+{01}S{02}{ca}%2I am most grateful, {C11}!{05}{05}{05}Thanks to you, {C11}, the wounded have fully recovered!{05}{05}{05}
+
+@20.95
+Who knows what may happen,
+
+@20.96
+So let us divine with the Book of Changes... Hmm, ha!{05}{05}{05}
+
+@20.97
+Ill fortune hangs over {02}{02}f's kin. When the bad news comes, {02}{02}f will surely withdraw at once.{05}{05}{05}
+
+@20.98
+{01}S{02}{ca}%2Bad news of my kin? I'm too busy with the war. Later.{05}{05}{05}Bad news of my kin? Never mind that.{05}{05}{05}
+
+@20.99
+Bad news of kin? That means nothing to a heartless man like {02}{02}f.{05}{05}{05}
+
+@20.100
+{01}S{02}{ca}%2Bad news of my kin? This is serious. I must hurry back.{05}{05}{05}What, is it true?! ...No choice. We withdraw.{05}{05}{05}
+
+@20.101
+{01}S{02}{ca}%2The divination was spot on! {02}{02}f really withdrew.{05}{05}{05}{02}{02}f withdrew as foretold. The divination was right indeed.{05}{05}{05}
+
+@20.102
+{02}{02}f withdrew.{05}{05}{05}
+
+@20.103
+{01}S{02}{ca}%2The signs say fire will break out in {02})e's camp.{05}{05}{05}By the signs, fire looms in the enemy camp...{05}{05}{05}
+
+@20.104
+{02})e's army's food seems to have caught fire.{05}{05}{05}
+
+@20.105
+A blade threatens {02}{02}f... An assassin will strike.{05}{05}{05}
+
+@20.106
+{02}{02}f is badly wounded.{05}{05}{05}
+
+@20.107
+{05}{05}{04}{02}{01}k{04}=8{J20108}{05}{05}{05}A most auspicious sign! Tell everyone to fight bravely!{05}{05}{05}
+
+@20.108
+This battle is most auspicious! Tell everyone to take heart and fight bravely.{05}{05}{05}
+
+@20.109
+{02})e's army's Morale rose!{05}{05}{05}
+
+@20.110
+What, an ill omen for this battle... I hope it won't hurt the troops' morale.{05}{05}{05}
+
+@20.111
+{02})e's army's Morale fell!{05}{05}{05}
+
+@20.112
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J20115}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J20113}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J20114}{05}{05}{05}{C11}, the signs say your fatigue will lift. The fruit of your daily efforts.{05}{05}{05}
+
+@20.113
+{C11}, the signs say your fatigue will lift. The fruit of your daily efforts, surely.{05}{05}{05}
+
+@20.114
+The signs say {02}{02}f's fatigue will lift. The fruit of daily efforts.{05}{05}{05}
+
+@20.115
+The signs say my fatigue will lift. The fruit of my daily efforts.{05}{05}{05}
+
+@20.116
+{02}{02}f's strength has recovered.{05}{05}{05}
+
+@20.117
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J20120}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J20118}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J20119}{05}{05}{05}Hmm, {C11}, I sense a strong life force in you. You will soon recover.{05}{05}{05}
+
+@20.118
+{C11}, I sense a strong life force in you. You will recover before long.{05}{05}{05}
+
+@20.119
+Hmm, I sense a strong life force in {02}{02}f. Strength should return soon.{05}{05}{05}
+
+@20.120
+Hmm, I sense a strong life force within me. I will recover before long.{05}{05}{05}
+
+@20.121
+{02}{02}f has recovered and is in good health.{05}{05}{05}
+
+@20.122
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J20123}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J20124}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J20125}{05}{05}{05}A person's talent runs deep. {C11}, let me awaken your hidden abilities.{05}{05}{05}
+
+@20.123
+A person's potential runs deep. My hidden abilities seem to have awakened.{05}{05}{05}
+
+@20.124
+A person's potential runs deep. {C11}, let me awaken your hidden abilities.{05}{05}{05}
+
+@20.125
+A person's potential runs deep. Let me awaken {02}{02}f's hidden abilities.{05}{05}{05}
+
+@20.126
+{02}{02}f's %s rose by 1!{05}{05}{05}
+
+@20.127
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J20130}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J20128}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J20129}{05}{05}{05}{C11}, I divined your lifespan. It has grown longer.{05}{05}{05}
+
+@20.128
+{C11}, I divined your lifespan and found it has grown longer.{05}{05}{05}
+
+@20.129
+I divined {02}{02}f's lifespan and found it has grown longer.{05}{05}{05}
+
+@20.130
+I divined my own lifespan and found it has grown longer.{05}{05}{05}
+
+@20.131
+{02}{02}f's lifespan seems to have grown longer.{05}{05}{05}
+
+@20.132
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J20135}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J20133}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J20134}{05}{05}{05}{C11}, the reading shows your lifespan... has grown shorter. I am sorry. It is Heaven's will.{05}{05}{05}
+
+@20.133
+{C11}, the reading shows your lifespan... has grown shorter. I am sorry. It is Heaven's will.{05}{05}{05}
+
+@20.134
+The reading shows {02}{02}f's lifespan... has grown shorter. A pity, but it is Heaven's will.{05}{05}{05}
+
+@20.135
+The reading shows my lifespan... has grown shorter. A pity, but it is Heaven's will.{05}{05}{05}
+
+@20.136
+{02}{02}f's lifespan seems to have grown shorter.{05}{05}{05}
+
+@20.137
+Let lightning strike {02}{02}f! Let him learn what power is.{05}{05}{05}
+
+@20.138
+{02}{02}f's unit was struck by lightning.{05}{05}{05}
+
+@20.139
+The reading foretells disaster on the water: enemy units afloat will be swallowed by the waves...{05}{05}{05}
+
+@20.140
+Many in the units on the water drowned.{05}{05}{05}
+
+@20.141
+Signs of a great fire toward the castle... A fire will break out inside...{05}{05}{05}
+
+@20.142
+The castle's Defense fell.{05}{05}{05}
+
+@20.143
+Oh, the weather has changed... Weather: %s. Wind: now %s.{05}{05}{05}
+
+@20.144
+The weather and wind have changed!{05}{05}{05}
+
+@20.145
+Summon that sacred beast?{05}{05}{05}
+
+@20.146
+Summon {02}{1f}e?{05}{05}{05}
+
+@20.147
+{02}{1f}e, sacred beast of the heavens, grant us your power!{05}{05}{05}
+
+@20.148
+There is little I can do to help in this situation...{05}{05}{05}
+
+@20.149
+That is all I can do for now. Farewell...{05}{05}{05}
+
+@20.150
+%d enemy units were struck by lightning and suffered losses.{05}{05}{05}
+
+@20.151
+Our units are back to normal.{05}{05}{05}
+
+@20.152
+Our units' strength increased.{05}{05}{05}
+
+@20.153
+Our officers' health and strength recovered, and the wounded healed.{05}{05}{05}
+
+@20.154
+Enemy units were struck by fire and suffered losses.{05}{05}{05}
+
+@20.155
+Something strange happened to each unit.{05}{05}{05}
+
+@20.156
+All the ground fit for an ambush is taken? Then an ambush is pointless now.{05}{05}{05}
+
+@20.157
+{01}S{02}{ca}%4I've been waiting for you, {02}{02}f. Beware!{05}{05}{05}Show yourselves! That'll stun the enemy!{05}{05}{05}Where are you looking, {02}{02}f! I'm right here.{05}{05}{05}All that waiting in ambush paid off. Attack with all we have!{05}{05}{05}
+
+@20.158
+{01}S{02}{ca}%3Wh-what! An ambush in a place like this!{05}{05}{05}N-no, an enemy ambush!{05}{05}{05}Whoa! An ambush?!{05}{05}{05}
+
+@20.159
+Hm?! Isn't that the enemy over there?{05}{05}{05}
+
+@20.160
+Blast, we've been spotted. The ambush is pointless now.{05}{05}{05}
+
+@20.161
+{01}S{02}{ca}%3{02}{02}f! Know the situation before you move.{05}{05}{05}Reckless fool, are you trying to die?!{05}{05}{05}Thought you'd catch my unit off guard? Idiot! Everyone, intercept!{05}{05}{05}
+
+@20.162
+{05}{05}{04}{02}{01}{f5}{05}{05}{05}{05}{05}{05}
+
+@20.163
+{05}{05}{04}{02}{01}{f5}{05}{05}{05}{05}{05}{05}
+
+@20.164
+{01}S{02}{ca}%3Blast, the enemy!{05}{05}{05}Ah, enemy soldiers! Don't panic!{05}{05}{05}Whoa, I didn't expect the enemy!{05}{05}{05}
+
+@20.165
+{01}S{02}{ca}%2Good, we've reached the stronghold. Now we can cut the enemy's supply line.{05}{05}{05}If we keep holding this stronghold, we can cut the attackers' supply line.{05}{05}{05}
+
+@20.167
+{01}S{02}{ca}%3{C11}, let's attack {02}{03}f from both sides!{05}{05}{05}{C11}, I leave the support to you. Let's crush {02}{03}f in one stroke!{05}{05}{05}{C11}, let's crush {02}{03}f in one stroke.{05}{05}{05}
+
+@20.168
+{01}S{02}{ca}%3Right, {C11}, let's attack {02}{03}f from both sides!{05}{05}{05}{C11}, I leave the support to you. Attack {02}{03}f with all we have.{05}{05}{05}{C11}, let's smash {02}{03}f and his men in one stroke!{05}{05}{05}
+
+@20.170
+{01}S{02}{ca}%2Rest easy, {C11}!{05}{05}{05}{C11}! That rabble? I can crush them easily.{05}{05}{05}
+
+@20.171
+{01}S{02}{ca}%2Rest easy, {C11}!{05}{05}{05}Understood, {C11}. Charge!{05}{05}{05}
+
+@20.172
+{01}S{02}{ca}%2Surrounding me is no use.{05}{05}{05}Surrounding me won't work.{05}{05}{05}
+

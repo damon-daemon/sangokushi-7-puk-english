@@ -1,0 +1,624 @@
+@48.0
+Lord {02}{01}f, to attract able followers one needs rank and renown. Gaining the title of {02}Ge would do no harm. What do you think?{05}{05}{05}
+
+@48.1
+{C11}, I wish to make my mark on the world. What must I do?{05}{05}{05}
+
+@48.2
+I think a title granted by the Emperor would be a fine thing.{05}{05}{05}
+
+@48.3
+Aim to gain the title of {02}Ge. The deadline is %d, Month %d, in %d months. Is that all right?{05}{05}{05}
+
+@48.4
+{05}{05}{04}{02}{d7}{04}{7b}%6Not aiming for the title of {02}Ge. No goal will be set until Month 7. Is that all right?{05}{05}{05}Not aiming for the title of {02}Ge. No goal will be set until Month 1 next year. Is that all right?{05}{05}{05}
+
+@48.5
+{05}{05}{04}{02}{d9}{02}{02}{J48006}{05}{05}{05}{01}S{02}{ca}%2We have no need of titles and such for now.{05}{05}{05}Now we should pursue real national strength, not the fame of titles.{05}{05}{05}
+
+@48.6
+I have no need of {02}Ge or the like.{05}{05}{05}
+
+@48.7
+{01}S{02}{ca}%2That is a pity.{05}{05}{05}I only said it for your future...{05}{05}{05}
+
+@48.8
+{05}{05}{04}{02}{d9}{02}{02}{J48009}{05}{05}{05}What matters most now is to strive for the title of {02}Ge.{05}{05}{05}
+
+@48.9
+I must gain the title of {02}Ge.{05}{05}{05}
+
+@48.10
+%d, Month %d: Gained the title of {02}Ge.{05}{05}{05}
+
+@48.11
+{05}{05}{04}{02}Gd{04}>{02}Hd{J48012}{05}{05}{05}Now that I hold the title of {02}Ge, I must carry myself with matching dignity.{05}{05}{05}
+
+@48.12
+Rising from {02}Ge to the higher rank of {02}He is a remarkable achievement. From now on, I must show the dignity befitting a {02}He.{05}{05}{05}
+
+@48.13
+{05}{05}{04}{02}Gd{04}>{02}Hd{J48014}{05}{05}{05}I am truly glad to have become {02}Ge.{05}{05}{05}
+
+@48.14
+I am truly glad to have risen from {02}Ge to the higher rank of {02}He.{05}{05}{05}
+
+@48.15
+{05}{05}{04}{02}Gd{04}>{02}Hd{J48016}{05}{05}{05}First, I must show the dignity of a {02}Ge.{05}{05}{05}
+
+@48.16
+My audiences with the Emperor were worth it. Now I shall see that my followers also gain the post of {02}3e General.{05}{05}{05}
+
+@48.17
+The deadline of %d, Month %d passed without gaining the title of {02}Ge.{05}{05}{05}
+
+@48.18
+I wanted the title of {02}Ge no matter what...{05}{05}{05}
+
+@48.19
+{05}{05}{04}{02}Hd{04}=%255{J48020}{05}{05}{05}Did I not try hard enough?{05}{05}{05}
+
+@48.20
+Perhaps it was my everyday conduct...{05}{05}{05}
+
+@48.21
+{05}{05}{04}{02}Hd{04}=%255{J48022}{05}{05}{05}{C11}, a title better suited to you than {02}Ge awaits. Forget it for now!{05}{05}{05}
+
+@48.22
+Most regrettable.{05}{05}{05}
+
+@48.23
+%d, Month %d: The goal became void: no longer with the force.{05}{05}{05}
+
+@48.24
+%d, Month %d: The goal became void: allegiance changed.{05}{05}{05}
+
+@48.25
+Lord {02}{01}f, to unify the realm we also need material strength. How about acquiring {02}{1f}e? I think it will be useful later.{05}{05}{05}
+
+@48.26
+Lord {02}{01}f, forgive me. To unify the realm we also need material strength. How about securing %s? I think it will be useful later.{05}{05}{05}
+
+@48.27
+{05}{05}{04}{02}{1f}d{04}=54{J48028}{05}{05}{05}{C11}, what do you think our army lacks now?{05}{05}{05}
+
+@48.28
+{C11}, what do you think I need to make my mark on the world?{05}{05}{05}
+
+@48.29
+{05}{05}{04}{02}{1f}d{04}=54{J48030}{05}{05}{05}Forgive my boldness, but how about acquiring {02}{1f}e?{05}{05}{05}
+
+@48.30
+{C11}, about {02}{1f}e... Please be sure to obtain {02}{1f}e.{05}{05}{05}
+
+@48.31
+{C11}, do you think our army lacks anything at present?{05}{05}{05}
+
+@48.32
+Do you think we must secure %s from now on?{05}{05}{05}
+
+@48.33
+Aim to collect "{02}{1f}e". The deadline is %d, Month %d, in about %d months. Is that all right?{05}{05}{05}
+
+@48.34
+Aim to collect "%s". The deadline is %d, Month %d, in about %d months. Is that all right?{05}{05}{05}
+
+@48.35
+{05}{05}{04}{02}{d7}{04}{7b}%6Not aiming to collect "{02}{1f}e". No goal will be set until Month 7. Is that all right?{05}{05}{05}Not aiming to collect "{02}{1f}e". No goal will be set until Month 1 next year. Is that all right?{05}{05}{05}
+
+@48.36
+{05}{05}{04}{02}{d7}{04}{7b}%6Not aiming to collect "%s". No goal will be set until Month 7. Is that all right?{05}{05}{05}Not aiming to collect "%s". No goal will be set until Month 1 next year. Is that all right?{05}{05}{05}
+
+@48.37
+{05}{05}{04}{02}{d9}{02}{02}{J48038}{05}{05}{05}{01}S{02}{ca}%2We have no need of {02}{1f}e for now.{05}{05}{05}Rather than seek {02}{1f}e, we should do other things first.{05}{05}{05}
+
+@48.38
+{01}S{02}{ca}%2We have no need of {02}{1f}e for now.{05}{05}{05}I have no need of {02}{1f}e.{05}{05}{05}
+
+@48.39
+{01}S{02}{ca}%2That is a pity.{05}{05}{05}I only said it out of concern for your future...{05}{05}{05}
+
+@48.40
+{05}{05}{04}{02}{d9}{02}{02}{J48041}{05}{05}{05}{01}S{02}{ca}%2We have no need of %s for now.{05}{05}{05}Rather than collect %s, we should do other things first.{05}{05}{05}
+
+@48.41
+{01}S{02}{ca}%2We have no need of %s for now.{05}{05}{05}I have no need of %s.{05}{05}{05}
+
+@48.42
+{01}S{02}{ca}%2That is a pity.{05}{05}{05}I only said it out of concern for your future...{05}{05}{05}
+
+@48.43
+{05}{05}{04}{02}{d9}{02}{02}{J48044}{05}{05}{05}I shall obtain {02}{1f}e no matter what.{05}{05}{05}
+
+@48.44
+My goal is to obtain {02}{1f}e.{05}{05}{05}
+
+@48.45
+{05}{05}{04}{02}{d9}{02}{02}{J48046}{05}{05}{05}I shall spare no effort to collect %s.{05}{05}{05}
+
+@48.46
+I shall collect %s and prepare for the near future.{05}{05}{05}
+
+@48.47
+%d, Month %d: The goal of collecting "{02}{1f}e" was achieved.{05}{05}{05}
+
+@48.48
+%d, Month %d: The goal of collecting "%s" was achieved.{05}{05}{05}
+
+@48.49
+{05}{05}{04}{02}{1f}d{04}=54{J48050}{05}{05}{05}So this is {02}{1f}e? The closer I look, the more I see its worth.{05}{05}{05}
+
+@48.50
+Now that {02}{1f}e is in my hands, I fear nothing.{05}{05}{05}
+
+@48.51
+Let the %s we worked so hard to collect serve the state well.{05}{05}{05}
+
+@48.52
+{05}{05}{04}{02}{1f}d{04}=54{J48053}{05}{05}{05}So this is {02}{1f}e? The more I look at it, the more I see its worth.{05}{05}{05}
+
+@48.53
+Now that {02}{1f}e is mine, the hardship was worth it.{05}{05}{05}
+
+@48.54
+{05}{05}{04}{02}{1f}d{04}=54{J48055}{05}{05}{05}{C11}, please make good use of {02}{1f}e!{05}{05}{05}
+
+@48.55
+{01}S{02}{ca}%2{C11}, please make good use of {02}{1f}e!{05}{05}{05}Do not hand {02}{1f}e to others lightly.{05}{05}{05}
+
+@48.56
+What do you plan to do with the %s you worked so hard to collect?{05}{05}{05}
+
+@48.57
+If you give them to your officers, their loyalty to you will never waver, {C11}!{05}{05}{05}
+
+@48.58
+The deadline of %d, Month %d passed without collecting "{02}{1f}e".{05}{05}{05}
+
+@48.59
+The deadline of %d, Month %d passed without collecting "%s".{05}{05}{05}
+
+@48.60
+{05}{05}{04}{02}{1f}d{04}=54{J48061}{05}{05}{05}Did we not try hard enough to obtain {02}{1f}e?{05}{05}{05}
+
+@48.61
+I wanted {02}{1f}e no matter what. What a pity.{05}{05}{05}
+
+@48.62
+Did we not try hard enough to collect %s?{05}{05}{05}
+
+@48.63
+Did we not try hard enough to obtain {02}{1f}e?{05}{05}{05}I wanted {02}{1f}e no matter what. What a pity.{05}{05}{05}
+
+@48.64
+{01}S{02}{ca}%2A pity, but it cannot be helped. Forget it for now!{05}{05}{05}There are more important things to do, so it cannot be helped!{05}{05}{05}
+
+@48.65
+{01}S{02}{ca}%2Did we not try hard enough to collect %s?{05}{05}{05}Who knew %s would be so hard to get... A pity.{05}{05}{05}
+
+@48.66
+{01}S{02}{ca}%2A pity, but it cannot be helped. Forget it!{05}{05}{05}We have more important things to do, so it cannot be helped!{05}{05}{05}
+
+@48.67
+%d, Month %d: The goal became void: no longer with the force.{05}{05}{05}
+
+@48.68
+%d, Month %d: The goal became void: allegiance changed.{05}{05}{05}
+
+@48.69
+{02}{01}f, I think this is a good time to learn the %s skill. What do you say?{05}{05}{05}
+
+@48.70
+{C11}, what do you think I need now?{05}{05}{05}
+
+@48.71
+How about learning the %s skill?{05}{05}{05}
+
+@48.72
+I intend to entrust you with great duties, {C11}. First, learn the %s skill.{05}{05}{05}
+
+@48.73
+Aim to learn the skill "%s". The deadline is %d, Month %d, in about %d months. Is that all right?{05}{05}{05}
+
+@48.74
+{05}{05}{04}{02}{d7}{04}{7b}%6Not aiming to learn the skill "%s". No goal will be set until Month 7. Is that all right?{05}{05}{05}Not aiming to learn the skill "%s". No goal will be set until Month 1 next year. Is that all right?{05}{05}{05}
+
+@48.75
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J48076}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J48077}{05}{05}{05}There is no need for skills like %s.{05}{05}{05}
+
+@48.76
+{01}S{02}{ca}%2I have no need for the %s skill.{05}{05}{05}Rather than spend time learning %s, let us do more important things!{05}{05}{05}
+
+@48.77
+{01}S{02}{ca}%2Forgive me, I am not in the mood.{05}{05}{05}I am confident in myself even without the %s skill.{05}{05}{05}
+
+@48.78
+{05}{05}{04}{02}{02}k{04}=8{J48079}{05}{05}{05}{01}S{02}{ca}%2Is that so? A pity.{05}{05}{05}Very well, do as you see fit!{05}{05}{05}
+
+@48.79
+{01}S{02}{ca}%2That was rude of me. Forgive me.{05}{05}{05}That is a pity.{05}{05}{05}
+
+@48.80
+{05}{05}{04}{02}{d9}{02}{02}{06}&{02}{01}k{04}=8{J48081}{05}{05}{05}{05}{05}{04}{02}{d9}{02}{02}{J48082}{05}{05}{05}Let us aim to learn the %s skill.{05}{05}{05}
+
+@48.81
+{01}S{02}{ca}%2Train yourself for the future!{05}{05}{05}Understood. I shall learn the %s skill to prepare for the future.{05}{05}{05}
+
+@48.82
+{01}S{02}{ca}%2Understood. I will surely learn the %s skill.{05}{05}{05}Understood. I will surely learn the %s skill and be of use.{05}{05}{05}
+
+@48.83
+%d, Month %d: The skill "%s" was learned.{05}{05}{05}
+
+@48.84
+At last I have learned the %s skill.{05}{05}{05}
+
+@48.85
+Congratulations on learning %s, {C11}.{05}{05}{05}
+
+@48.86
+Yes, I mean to put this skill to good use from now on.{05}{05}{05}
+
+@48.87
+{C11}, I have returned, having learned the %s skill.{05}{05}{05}
+
+@48.88
+{C11}, splendid! You have succeeded. Now put what you have learned to full use.{05}{05}{05}
+
+@48.89
+%d, Month %d: The skill "%s" was not learned by the deadline.{05}{05}{05}
+
+@48.90
+Did I not try hard enough to learn the %s skill?{05}{05}{05}
+
+@48.91
+{C11}, this time it is truly a pity.{05}{05}{05}
+
+@48.92
+A pity, but it cannot be helped.{05}{05}{05}
+
+@48.93
+{C11}, I failed to learn the %s skill. Forgive me.{05}{05}{05}
+
+@48.94
+A pity, but never mind. I hope you will try harder from now on.{05}{05}{05}
+
+@48.95
+%d, Month %d: The goal became void: no longer with the force.{05}{05}{05}
+
+@48.96
+%d, Month %d: The goal became void: allegiance changed.{05}{05}{05}
+
+@48.97
+{05}{05}{04}{02}{db}{02}){J48098}{05}{05}{05}For now, we should watch our surroundings and build our strength. No particular goal is to be set.{05}{05}{05}
+
+@48.98
+For now, we should guard against {02})e and build our strength. No particular goal is to be set.{05}{05}{05}
+
+@48.99
+{05}{05}{04}{02}{db}{02}){06}&{02}{02}k{04}=8{J48102}{05}{05}{05}{05}{05}{04}{02}{db}{02}){J48101}{05}{05}{05}{05}{05}{04}{02}{02}k{04}=8{J48100}{05}{05}{05}{C11}, I have no goal for you at present. Do as you see fit.{05}{05}{05}
+
+@48.100
+{C11}, I have no goal to propose at present.{05}{05}{05}
+
+@48.101
+{C11}, I have no goal for you now. Just keep an eye on {02})e.{05}{05}{05}
+
+@48.102
+{C11}, we must watch {02})e, but for now I think it is best to wait and see.{05}{05}{05}
+
+@48.103
+{05}{05}{04}{02}{db}{02}){06}&{02}{01}k{04}=8{J48106}{05}{05}{05}{05}{05}{04}{02}{db}{02}){J48105}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J48104}{05}{05}{05}Understood. Leave everything to me!{05}{05}{05}
+
+@48.104
+Then for now, I shall act as I see fit.{05}{05}{05}
+
+@48.105
+Understood. Leave it all to me!{05}{05}{05}
+
+@48.106
+Then for now, I shall do as I see fit.{05}{05}{05}
+
+@48.107
+{05}{05}{04}{02}{d7}{04}{7b}%6{02}{01}f set no goal, so there is no goal until Month 7.{05}{05}{05}{02}{01}f set no goal, so there is no goal until Month 1 next year.{05}{05}{05}
+
+@48.108
+Just how skilled are my officers? I must see for myself!{05}{05}{05}
+
+@48.109
+Then why not gather the strong in one place and let them test their skills? Shall we hold a Tournament?{05}{05}{05}
+
+@48.110
+{C11}, gather brave warriors from all over and prepare a Tournament.{05}{05}{05}
+
+@48.111
+Aim to hold a Tournament. The deadline is %d, Month %d, %d months in all. Is that all right?{05}{05}{05}
+
+@48.112
+{05}{05}{04}{02}{d7}{04}{7b}%6Not aiming to hold a Tournament. No goal will be set until Month 7. Is that all right?{05}{05}{05}Not aiming to hold a Tournament. No goal will be set until Month 1 next year. Is that all right?{05}{05}{05}
+
+@48.113
+{05}{05}{04}{02}{01}k{04}=8{J48114}{05}{05}{05}{01}S{02}{ca}%2{C11}, our camp has no time to hold a Tournament.{05}{05}{05}A Tournament is not worth holding.{05}{05}{05}
+
+@48.114
+It would mean nothing now. There is no need to hold one.{05}{05}{05}
+
+@48.115
+{05}{05}{04}{02}{01}k{04}=8{J48116}{05}{05}{05}{01}S{02}{ca}%2That is a pity.{05}{05}{05}I think a little festivity is needed at times...{05}{05}{05}
+
+@48.116
+{01}S{02}{ca}%2That is a pity.{05}{05}{05}{C11}, a little festivity is needed at times!{05}{05}{05}
+
+@48.117
+{05}{05}{04}{02}{01}k{04}=8{J48118}{05}{05}{05}Understood. I will work to hold a Tournament.{05}{05}{05}
+
+@48.118
+My goal is to hold a Tournament.{05}{05}{05}
+
+@48.119
+%d, Month %d: A Tournament was held.{05}{05}{05}
+
+@48.120
+{C11}, many masters worthy of the Tournament gathered. Congratulations!{05}{05}{05}
+
+@48.121
+Yes! I could see the fruits of daily training. I am well pleased.{05}{05}{05}
+
+@48.122
+{C11}, the Tournament, with its many masters, has ended successfully.{05}{05}{05}
+
+@48.123
+{C11}, thank you for your efforts.{05}{05}{05}
+
+@48.124
+%d, Month %d: No Tournament had been held by the deadline.{05}{05}{05}
+
+@48.125
+The Tournament will not be held now. We must rethink how we run our cities and rebuild our force...{05}{05}{05}
+
+@48.126
+{C11}, I could not gather any entrants. Forgive me.{05}{05}{05}
+
+@48.127
+A pity, but it cannot be helped. I still count on your help!{05}{05}{05}
+
+@48.128
+{C11}, it was beyond my power. Forgive me.{05}{05}{05}
+
+@48.129
+A pity, but it cannot be helped. I still count on your help!{05}{05}{05}
+
+@48.130
+%d, Month %d: The Tournament was called off, so the goal was not achieved.{05}{05}{05}
+
+@48.131
+{C11}, forgive me, the Tournament cannot be held. But your efforts were not wasted. I still count on your help!{05}{05}{05}
+
+@48.132
+%d, Month %d: A Tournament was held with the help of other officers.{05}{05}{05}
+
+@48.133
+{01}S{02}{ca}%2The Tournament showed the brave in action and was well worthwhile. But {C11}, you hardly stood out.{05}{05}{05}The Tournament ended well. But {C11}, what did you do?{05}{05}{05}
+
+@48.134
+{01}S{02}{ca}%2I was of no help at all. How shameful.{05}{05}{05}I failed your hopes. Forgive me.{05}{05}{05}
+
+@48.135
+{01}S{02}{ca}%2A pity. I hope you will try harder, {C11}.{05}{05}{05}Was I wrong about you, {C11}?{05}{05}{05}
+
+@48.136
+%d, Month %d: The goal became void: no longer with the force.{05}{05}{05}
+
+@48.137
+%d, Month %d: The goal became void: allegiance changed.{05}{05}{05}
+
+@48.138
+{C11}, I wish to gather brave warriors and hold a Tournament. Enter it too, show your skill, and win a prize!{05}{05}{05}
+
+@48.139
+Aim to win a prize at the Tournament. The deadline is %d, Month %d, %d months in all. Is that all right?{05}{05}{05}
+
+@48.140
+{05}{05}{04}{02}{d7}{04}{7b}%6Not aiming to win a prize at the Tournament. No goal will be set until Month 7. Is that all right?{05}{05}{05}Not aiming to win a prize at the Tournament. No goal will be set until Month 1 next year. Is that all right?{05}{05}{05}
+
+@48.141
+{01}S{02}{ca}%2Winning a prize is beyond me. Please decline for me!{05}{05}{05}My ability falls short. Let me train instead!{05}{05}{05}
+
+@48.142
+{01}S{02}{ca}%2I had high hopes for you, but... what a pity.{05}{05}{05}Someone like you, lacking confidence? I misjudged you.{05}{05}{05}
+
+@48.143
+{01}S{02}{ca}%2I will win a prize, and my valor will shake the realm!{05}{05}{05}Understood. I will do my best not to fail your hopes.{05}{05}{05}
+
+@48.144
+%d, Month %d: A prize was won at the Tournament.{05}{05}{05}
+
+@48.145
+{01}S{02}{ca}%2{C11}, you won a prize as you wished. Congratulations!{05}{05}{05}Well done, {C11}. I was not wrong about you.{05}{05}{05}
+
+@48.146
+{01}S{02}{ca}%2Your praise is more than I deserve. I shall give my all from now on.{05}{05}{05}It is all thanks to you, {C11}. I shall strive even harder.{05}{05}{05}
+
+@48.147
+%d, Month %d: No Tournament was held, so the goal was not achieved.{05}{05}{05}
+
+@48.148
+{C11}, circumstances do not permit a Tournament. But your efforts were not in vain. I still count on your help!{05}{05}{05}
+
+@48.149
+%d, Month %d: Did not take part in the Tournament, so the goal was not achieved.{05}{05}{05}
+
+@48.150
+{01}S{02}{ca}%2It is a shame you did not attend the Tournament.{05}{05}{05}{C11}, you failed my hopes. A pity.{05}{05}{05}
+
+@48.151
+{01}S{02}{ca}%2Forgive me. Next time I will attend and show you results.{05}{05}{05}How embarrassing.{05}{05}{05}
+
+@48.152
+%d, Month %d: No prize was won at the Tournament.{05}{05}{05}
+
+@48.153
+{01}S{02}{ca}%2My ability fell short and I won no prize. Forgive me. I will work twice as hard.{05}{05}{05}{C11}, I failed your hopes. Forgive me.{05}{05}{05}
+
+@48.154
+{01}S{02}{ca}%2A pity you did not take first place! We look to your future efforts!{05}{05}{05}Let bygones be bygones! Work hard from now on!{05}{05}{05}
+
+@48.155
+%d, Month %d: The goal became void: no longer with the force.{05}{05}{05}
+
+@48.156
+%d, Month %d: The goal became void: allegiance changed.{05}{05}{05}
+
+@48.157
+%d, Month %d: Became a liege, so the goal became void.{05}{05}{05}
+
+@48.158
+How many of my officers have a gift for poetry? I want to see for myself.{05}{05}{05}
+
+@48.159
+Then why not gather our clever officers to compete in talent? Shall we hold a Poetry Contest?{05}{05}{05}
+
+@48.160
+{C11}, please gather talented poets from all over and prepare a Poetry Contest.{05}{05}{05}
+
+@48.161
+Aim to hold a Poetry Contest. The deadline is %d, Month %d, %d months in all. Is that all right?{05}{05}{05}
+
+@48.162
+{05}{05}{04}{02}{d7}{04}{7b}%6Not aiming to hold a Poetry Contest. No goal will be set until Month 7. Is that all right?{05}{05}{05}Not aiming to hold a Poetry Contest. No goal will be set until Month 1 next year. Is that all right?{05}{05}{05}
+
+@48.163
+{05}{05}{04}{02}{01}k{04}=8{J48164}{05}{05}{05}{01}S{02}{ca}%2{C11}, our camp has no leisure for a Poetry Contest.{05}{05}{05}A Poetry Contest is not worth holding.{05}{05}{05}
+
+@48.164
+Holding one now would mean nothing. There is no need for it.{05}{05}{05}
+
+@48.165
+{05}{05}{04}{02}{01}k{04}=8{J48166}{05}{05}{05}{01}S{02}{ca}%2That is a pity.{05}{05}{05}A little entertainment is needed at times!{05}{05}{05}
+
+@48.166
+{01}S{02}{ca}%2That is a pity.{05}{05}{05}{C11}, a little entertainment is needed at times!{05}{05}{05}
+
+@48.167
+{05}{05}{04}{02}{01}k{04}=8{J48168}{05}{05}{05}Understood. I will do my best to hold a Poetry Contest.{05}{05}{05}
+
+@48.168
+My goal is to hold a Poetry Contest.{05}{05}{05}
+
+@48.169
+%d, Month %d: A Poetry Contest was held.{05}{05}{05}
+
+@48.170
+{C11}, a Poetry Contest in this age of war was a rare and splendid event.{05}{05}{05}
+
+@48.171
+{01}S{02}{ca}%2Yes, I saw talents seldom seen. I am well satisfied.{05}{05}{05}Such brilliant talent should serve the prosperity of the state.{05}{05}{05}
+
+@48.172
+{01}S{02}{ca}%2{C11}, the Poetry Contest enriched the soul, and it has ended well.{05}{05}{05}{C11}, men of letters gathered for the Poetry Contest.{05}{05}{05}
+
+@48.173
+{C11}, thank you for your efforts.{05}{05}{05}
+
+@48.174
+%d, Month %d: No Poetry Contest had been held by the deadline.{05}{05}{05}
+
+@48.175
+A Poetry Contest is no longer worth holding. We must rethink how we run our cities and rebuild our force...{05}{05}{05}
+
+@48.176
+{C11}, I could not gather any entrants. Forgive me.{05}{05}{05}
+
+@48.177
+A pity, but it cannot be helped. I will still need your help!{05}{05}{05}
+
+@48.178
+{C11}, it was beyond my ability. Forgive me.{05}{05}{05}
+
+@48.179
+A pity, but it cannot be helped. I still ask for your help!{05}{05}{05}
+
+@48.180
+%d, Month %d: The Poetry Contest was called off, so the goal was not achieved.{05}{05}{05}
+
+@48.181
+{C11}, forgive me, the Poetry Contest cannot be held. But your efforts were not wasted. I still ask for your help!{05}{05}{05}
+
+@48.182
+%d, Month %d: A Poetry Contest was held with the help of other officers.{05}{05}{05}
+
+@48.183
+{01}S{02}{ca}%2The Poetry Contest showed the wit of wise men and was well worthwhile. But {C11}, this was not your moment to shine.{05}{05}{05}The Poetry Contest ended well, but {C11}, what did you do?{05}{05}{05}
+
+@48.184
+{01}S{02}{ca}%2I did nothing at all. How embarrassing.{05}{05}{05}I failed your hopes. Forgive me.{05}{05}{05}
+
+@48.185
+{01}S{02}{ca}%2A pity. I hope you keep trying, {C11}.{05}{05}{05}Was I wrong to entrust this to you, {C11}?{05}{05}{05}
+
+@48.186
+%d, Month %d: The goal became void: no longer with the force.{05}{05}{05}
+
+@48.187
+%d, Month %d: The goal became void: allegiance changed.{05}{05}{05}
+
+@48.188
+{C11}, I wish to gather talented poets and hold a Poetry Contest. Enter it, show your talent, and win for me!{05}{05}{05}
+
+@48.189
+Aim to win a prize at the Poetry Contest. The deadline is %d, Month %d, %d months in all. Is that all right?{05}{05}{05}
+
+@48.190
+{05}{05}{04}{02}{d7}{04}{7b}%6Not aiming to win a prize at the Poetry Contest. No goal will be set until Month 7. Is that all right?{05}{05}{05}Not aiming to win a prize at the Poetry Contest. No goal will be set until Month 1 next year. Is that all right?{05}{05}{05}
+
+@48.191
+{01}S{02}{ca}%2Winning a prize is beyond me. Please decline for me!{05}{05}{05}My ability falls short. Let me train instead!{05}{05}{05}
+
+@48.192
+{01}S{02}{ca}%2I had high hopes for you, but... what a pity.{05}{05}{05}Someone like you, lacking confidence? I misjudged you.{05}{05}{05}
+
+@48.193
+{01}S{02}{ca}%2I will win the contest and make you see me anew!{05}{05}{05}Understood. I will do my best not to fail your hopes.{05}{05}{05}
+
+@48.194
+%d, Month %d: Took first place at the Poetry Contest.{05}{05}{05}
+
+@48.195
+{01}S{02}{ca}%2{C11}, you won a prize as you wished. Congratulations!{05}{05}{05}Well done, {C11}. I was right about you after all.{05}{05}{05}
+
+@48.196
+{01}S{02}{ca}%2Your praise is more than I deserve. I shall give my all from now on.{05}{05}{05}It is all thanks to you, {C11}. I shall give my all from now on.{05}{05}{05}
+
+@48.197
+%d, Month %d: No Poetry Contest was held, so the goal was not achieved.{05}{05}{05}
+
+@48.198
+{C11}, circumstances do not permit a Poetry Contest. But your efforts were not in vain. I still count on your help!{05}{05}{05}
+
+@48.199
+%d, Month %d: Did not take part in the Poetry Contest, so the goal was not achieved.{05}{05}{05}
+
+@48.200
+{01}S{02}{ca}%2It is a shame you did not attend the Poetry Contest.{05}{05}{05}{C11}, you failed my hopes. A pity.{05}{05}{05}
+
+@48.201
+{01}S{02}{ca}%2Forgive me. Next time I will attend and show you results.{05}{05}{05}How embarrassing.{05}{05}{05}
+
+@48.202
+%d, Month %d: No prize was won at the Poetry Contest.{05}{05}{05}
+
+@48.203
+{01}S{02}{ca}%2My ability fell short and I won no prize. Forgive me. I will work twice as hard.{05}{05}{05}{C11}, I failed your hopes. Forgive me.{05}{05}{05}
+
+@48.204
+{01}S{02}{ca}%2It cannot be helped. The judges can be fickle! Just try harder from now on!{05}{05}{05}What is past is settled. Let us work harder from now on!{05}{05}{05}
+
+@48.205
+%d, Month %d: The goal became void: no longer with the force.{05}{05}{05}
+
+@48.206
+%d, Month %d: The goal became void: allegiance changed.{05}{05}{05}
+
+@48.207
+%d, Month %d: Became a liege, so the goal became void.{05}{05}{05}
+

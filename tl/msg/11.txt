@@ -1,0 +1,102 @@
+@11.0
+{05}{05}{04}{02}{02}k{04}=8{C11}, please help me develop the city's commerce and make it thrive.{05}{05}{05}{01}S{02}{ca}%3{C11}, please help me develop the city's commerce.{05}{05}{05}{C11}, so the people may live in plenty, will you help develop commerce?{05}{05}{05}To raise our income, {C11}, please help me develop commerce.{05}{05}{05}
+
+@11.1
+{C11002} asks to carry out Commerce. Approve?{05}{05}{05}
+
+@11.2
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@11.3
+{05}{05}{04}{02}{01}k{04}=8A fine idea. Leave the rest to me.{05}{05}{05}{05}{05}{04}{02}{01}v{04}>%85{06}&{02}{c9}%60{J11004}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J11005}{05}{05}{05}{01}S{02}{ca}%4Rest assured.{05}{05}{05}Very well. For the people of {02}=e, I will do my best.{05}{05}{05}For the people's sake, I will take on any task.{05}{05}{05}Since you ask it yourself, {C11}, I have no reason to refuse!{05}{05}{05}
+
+@11.4
+{01}S{02}{ca}%3Rest assured.{05}{05}{05}Rest assured. This is what I do best.{05}{05}{05}Rest assured. I will show you what I can do.{05}{05}{05}
+
+@11.5
+{01}S{02}{ca}%3Rest assured.{05}{05}{05}That is easily done.{05}{05}{05}Rest assured. For the people of {02}=e, I will work hard.{05}{05}{05}
+
+@11.6
+{05}{05}{04}{02}=q{04}{7d}%800{06}&{02}{c9}%60{02}=e already has thriving commerce. There's no need for me to step in.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J11007}{05}{05}{05}{05}{05}{04}{02}{01}v{04}<%40{J11008}{05}{05}{05}{01}S{02}{ca}%5I'm truly sorry, but I must decline.{05}{05}{05}I refuse. I see no need for it now.{05}{05}{05}I'm truly sorry, but I have other duties and simply can't spare the time.{05}{05}{05}I'm truly sorry to disappoint you this time.{05}{05}{05}Forgive me this time. I won't disappoint you next time.{05}{05}{05}
+
+@11.7
+{01}S{02}{ca}%2Kind of you to ask, but I'm busy. Please find someone else.{05}{05}{05}Not now.{05}{05}{05}
+
+@11.8
+{01}S{02}{ca}%4I'm truly sorry, but I'm not used to dealing with merchants.{05}{05}{05}I'm truly sorry, but I'm not suited to domestic affairs.{05}{05}{05}I'm truly sorry, but I have other duties and can't spare the time.{05}{05}{05}I'm truly sorry to disappoint you this time.{05}{05}{05}
+
+@11.9
+{05}{05}{04}{02}{02}k{04}=8{J11010}{05}{05}{05}{05}{05}{04}{02}=q{04}{7d}%800No choice, then. I had hoped to ask you, {C11}...{05}{05}{05}{01}S{02}{ca}%3What a great pity.{05}{05}{05}Then I'll ask you another time.{05}{05}{05}I see. It can't be helped. I'll find someone else.{05}{05}{05}
+
+@11.10
+{01}S{02}{ca}%3Forgive me for meddling.{05}{05}{05}My apologies.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@11.11
+{05}{05}{04}{02}{e2}{02}{01}{02}={04}>%50{J11012}{05}{05}{05}{01}S{02}{ca}%2For our customers' sake, we'll work hard.{05}{05}{05}Let's try small margins and big sales first. Customers should like that.{05}{05}{05}
+
+@11.12
+{01}S{02}{ca}%4Then this month we'll hold a special morning market to liven things up.{05}{05}{05}Out of respect for {02}{01}f, we won't fuss too much over profit.{05}{05}{05}To repay {02}{01}f's constant kindness, we'll do our best.{05}{05}{05}For {02}{01}f, we merchants will gladly work together.{05}{05}{05}
+
+@11.13
+{05}{05}{04}{02}=q{04}>%600{J11015}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{J11014}{05}{05}{05}{01}S{02}{ca}%2There are more shops than before, and it's much livelier.{05}{05}{05}With more shops, income will rise too.{05}{05}{05}
+
+@11.14
+{01}S{02}{ca}%2Thanks to everyone, there are more shops and it's much livelier than before.{05}{05}{05}There are more shops, and income has risen too.{05}{05}{05}
+
+@11.15
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J11016}{05}{05}{05}{01}S{02}{ca}%2There are many more shops, and income has risen.{05}{05}{05}With more shops, income should rise as well!{05}{05}{05}
+
+@11.16
+{01}S{02}{ca}%2Thanks to everyone's help, there are many more shops and income has risen.{05}{05}{05}Well done, all. Many more shops, and income has risen greatly.{05}{05}{05}
+
+@11.17
+{05}{05}{04}{02}{02}k{04}=8{C11}, would you help me improve the city's safety?{05}{05}{05}{01}S{02}{ca}%3{C11}, please help me strengthen the city's safety.{05}{05}{05}{C11}, so the people may live in peace, would you lend me a hand?{05}{05}{05}Safety is poor at the moment. {C11}, will you help me improve it?{05}{05}{05}
+
+@11.18
+{C11019} asks to carry out Safety. Approve?{05}{05}{05}
+
+@11.19
+{05}{05}{04}{02}{01}k{04}=7Prefect {C0}{05}{05}{05}{05}{05}{04}{02}{01}k{04}=6Tactician {C0}{05}{05}{05}{C0}{05}{05}{05}
+
+@11.20
+{05}{05}{04}{02}{01}k{04}=8A fine idea. Leave the rest to me!{05}{05}{05}{05}{05}{04}{02}{01}v{04}>%85{06}&{02}{c9}%60{J11021}{05}{05}{05}{05}{05}{04}{02}{01}{96}{04}>%4{06}&{02}{c9}%60{J11022}{05}{05}{05}{01}S{02}{ca}%4Rest assured.{05}{05}{05}Very well. For the people of {02}=e, I will do my best.{05}{05}{05}I'll gladly do anything for the people.{05}{05}{05}You ask it yourself, {C11}. I won't refuse.{05}{05}{05}
+
+@11.21
+{01}S{02}{ca}%3Rest assured.{05}{05}{05}Rest assured. This is what I do best.{05}{05}{05}Rest assured. Watch and see what I can do!{05}{05}{05}
+
+@11.22
+{01}S{02}{ca}%3Rest assured.{05}{05}{05}That is easily done.{05}{05}{05}Rest assured. For the people of {02}=e, I will work hard.{05}{05}{05}
+
+@11.23
+{05}{05}{04}{02}=s{04}{7d}%80{06}&{02}{c9}%60{02}=e is already safe. There's no need for me to step in.{05}{05}{05}{05}{05}{04}{02}{01}k{04}=8{J11024}{05}{05}{05}{05}{05}{04}{02}{01}v{04}<%40{06}&{02}{c9}%60{J11025}{05}{05}{05}{01}S{02}{ca}%5I'm truly sorry, but I cannot agree to this.{05}{05}{05}I refuse. I see no need for it now.{05}{05}{05}I'm truly sorry, but I have other duties and can't spare the time.{05}{05}{05}I'm truly sorry to disappoint you this time.{05}{05}{05}I can't help this time, but I won't disappoint you next time.{05}{05}{05}
+
+@11.24
+{01}S{02}{ca}%2Kind of you to ask, but I'm busy. Please find someone else.{05}{05}{05}Not now.{05}{05}{05}
+
+@11.25
+{01}S{02}{ca}%4I'm truly sorry, but I'm not good at this kind of work.{05}{05}{05}I'm truly sorry, but I'm not suited to domestic work.{05}{05}{05}I'm truly sorry, but I have other duties and can't spare the time.{05}{05}{05}I'm truly sorry to disappoint you this time.{05}{05}{05}
+
+@11.26
+{05}{05}{04}{02}{02}k{04}=8{J11027}{05}{05}{05}{05}{05}{04}{02}=s{04}{7d}%80No choice, then. I had hoped to ask you, {C11}...{05}{05}{05}{01}S{02}{ca}%3What a pity.{05}{05}{05}Then I'll ask you another time.{05}{05}{05}I see. It can't be helped. I'll find someone else.{05}{05}{05}
+
+@11.27
+{01}S{02}{ca}%3I asked too much. Forgive me.{05}{05}{05}My apologies.{05}{05}{05}I did not think it through.{05}{05}{05}
+
+@11.28
+{05}{05}{04}{02}{e2}{02}{01}{02}={04}>%50{J11029}{05}{05}{05}{01}S{02}{ca}%2If it's for better safety, we'll gladly help too.{05}{05}{05}Let's split up and patrol the city first!{05}{05}{05}
+
+@11.29
+{01}S{02}{ca}%4For {02}{01}f, we'll step up patrols in the city and restore order.{05}{05}{05}For {02}{01}f, we'll catch every outlaw in {02}=e.{05}{05}{05}{02}{01}f always looks after us, so we'll give it our all too.{05}{05}{05}If it's for {02}{01}f, we'll gladly do our part.{05}{05}{05}
+
+@11.30
+{05}{05}{04}{02}=s{04}>%60{J11032}{05}{05}{05}{05}{05}{04}{02}{01}d{04}={02}{02}d{J11031}{05}{05}{05}{01}S{02}{ca}%2The city is much safer than before.{05}{05}{05}Safety seems better than before.{05}{05}{05}
+
+@11.31
+{01}S{02}{ca}%2Well done, all. The city is much safer than before.{05}{05}{05}Well done. Thanks to you, the city is much safer than before.{05}{05}{05}
+
+@11.32
+{05}{05}{04}{02}{01}d{04}={02}{02}d{J11033}{05}{05}{05}{01}S{02}{ca}%2The city is much safer than before.{05}{05}{05}Safety has become quite good.{05}{05}{05}
+
+@11.33
+{01}S{02}{ca}%2Well done, all. Thanks to you, the city is much safer than before.{05}{05}{05}Thanks to everyone, safety keeps getting better.{05}{05}{05}
+

@@ -1,0 +1,513 @@
+@33.0
+Raise the Wages of your officers to raise their Loyalty.{05}{05}{05}
+
+@33.1
+Select officers whose Wages to raise (max. 10) (candidates: %d){0a}Select officers{05}{05}{05}
+
+@33.2
+Select officers whose Wages to raise (max. 10).{05}{05}{05}
+
+@33.3
+Appoint a Tactician{05}{05}{05}
+
+@33.4
+Select the officer to appoint as Tactician (candidates: %d){0a}Select Tactician{05}{05}{05}
+
+@33.5
+Select the officer to appoint as Tactician.{05}{05}{05}
+
+@33.6
+Appoint a Prefect{05}{05}{05}
+
+@33.7
+Select the city to appoint a Prefect to (candidates: %d){0a}Select the city to govern{05}{05}{05}
+
+@33.8
+Select the officer to appoint as Prefect (candidates: %d){0a}Select Prefect{05}{05}{05}
+
+@33.9
+Select the city to appoint a Prefect to.{05}{05}{05}
+
+@33.10
+Select the officer to appoint as Prefect.{05}{05}{05}
+
+@33.11
+Appoint or remove generals.{05}{05}{05}
+
+@33.12
+Grant a General Rank. Choosing an officer who already holds one swaps the ranks.{0a}Appoint general{05}{05}{05}
+
+@33.13
+Take back a General Rank.{0a}Remove general{05}{05}{05}
+
+@33.14
+Select the General Rank to grant.{0a}Select General Rank{05}{05}{05}
+
+@33.15
+Select the officer to appoint or remove as general.{0a}Select officer{05}{05}{05}
+
+@33.16
+Set or change a city's Policy.{05}{05}{05}
+
+@33.17
+Select the Policy of {02}=e.{0a}Change Policy{05}{05}{05}
+
+@33.18
+Select the city to attack or use plots against. Needs Defense or Military Policy (candidates: %d){0a}Select the target city.{05}{05}{05}
+
+@33.19
+Sort by city.{0a}Sort by city{05}{05}{05}
+
+@33.20
+Sort by policy.{0a}Sort by policy{05}{05}{05}
+
+@33.21
+Sort by target city.{0a}Sort by target city{05}{05}{05}
+
+@33.22
+Select the city that {02}=e will attack or use plots against.{05}{05}{05}
+
+@33.23
+Grant one of your items to an officer.{05}{05}{05}
+
+@33.24
+Select the officer to grant an item to (candidates: %d){0a}Select the officer to grant to{05}{05}{05}
+
+@33.25
+Select the item to grant (candidates: %d){0a}Select the item to grant{05}{05}{05}
+
+@33.26
+Select the officer to grant an item to.{05}{05}{05}
+
+@33.27
+Select the item to grant to the officer.{05}{05}{05}
+
+@33.28
+Confiscate an item from an officer.{05}{05}{05}
+
+@33.29
+Select the item to confiscate (candidates: %d){0a}Select the item to confiscate{05}{05}{05}
+
+@33.30
+Select the item to confiscate.{05}{05}{05}
+
+@33.31
+Dismiss an officer, who becomes a Ronin.{05}{05}{05}
+
+@33.32
+Select officers to dismiss (max. 10) (candidates: %d){0a}Select officers to dismiss.{05}{05}{05}
+
+@33.33
+Select officers to dismiss (max. 10).{05}{05}{05}
+
+@33.34
+Buy items from a merchant.{05}{05}{05}
+
+@33.35
+Sell items to a merchant.{05}{05}{05}
+
+@33.36
+Select the item to sell (candidates: %d){0a}Select the item to sell{05}{05}{05}
+
+@33.37
+Select the item to sell to the merchant.{05}{05}{05}
+
+@33.38
+Donate money to the city.{05}{05}{05}
+
+@33.39
+Enter the amount of money to donate.{0a}Enter the amount to donate{05}{05}{05}
+
+@33.40
+Take city gold as the ruler's own Money.{05}{05}{05}
+
+@33.41
+Enter the amount of money to withdraw.{0a}Enter the amount to withdraw{05}{05}{05}
+
+@33.42
+Send a letter to another officer to improve Friendship.{05}{05}{05}
+
+@33.43
+Select the officer to send a letter to (candidates: %d){0a}Select the recipient.{05}{05}{05}
+
+@33.44
+Select the officer to send a letter to.{05}{05}{05}
+
+@33.45
+Give money to another officer to improve Friendship.{05}{05}{05}
+
+@33.46
+Select the officer to give money to (candidates: %d){0a}Select the recipient.{05}{05}{05}
+
+@33.47
+Select the officer to give money to.{05}{05}{05}
+
+@33.48
+Visit another officer to improve Friendship.{05}{05}{05}
+
+@33.49
+Select the officer to visit (candidates: %d){0a}Select the officer to visit{05}{05}{05}
+
+@33.50
+Select the officer to visit.{05}{05}{05}
+
+@33.51
+Train to raise your own abilities.{05}{05}{05}
+
+@33.52
+Select the officer to learn from (candidates: %d){0a}Select the officer to learn from.{05}{05}{05}
+
+@33.53
+Train WAR.{0a}Train WAR{05}{05}{05}
+
+@33.54
+Train INT.{0a}Train INT{05}{05}{05}
+
+@33.55
+Train POL.{0a}Train POL{05}{05}{05}
+
+@33.56
+Train CHA.{0a}Train CHA{05}{05}{05}
+
+@33.57
+Select the officer to learn from.{05}{05}{05}
+
+@33.58
+Patrol the city to raise the people's Trust.{05}{05}{05}
+
+@33.59
+Explore the city to look for Ronin.{05}{05}{05}
+
+@33.60
+Select the city to explore (candidates: %d).{0a}Select the city to explore{05}{05}{05}
+
+@33.61
+Select the city to explore.{05}{05}{05}
+
+@33.62
+Urge your ruler to hire a Ronin or an officer of another force.{05}{05}{05}
+
+@33.63
+Select the officer to recommend (candidates: %d){0a}Select the officer to recommend{05}{05}{05}
+
+@33.64
+Select the officer to recommend.{05}{05}{05}
+
+@33.65
+Give up your current Status and become a Ronin.{05}{05}{05}
+
+@33.66
+Rebel in {02}=e and become a ruler.{05}{05}{05}
+
+@33.67
+Raise an uprising in {02}=e and become a ruler.{05}{05}{05}
+
+@33.68
+Select the Ronin to recruit (candidates: %d).{0a}Select the officer to recruit{05}{05}{05}
+
+@33.69
+Select the Ronin to recruit.{05}{05}{05}
+
+@33.70
+Become an Officer and serve the force ruling your city.{05}{05}{05}
+
+@33.71
+Declare independence in {02}=e and become a ruler.{05}{05}{05}
+
+@33.72
+Select the Ronin to recruit (candidates: %d).{0a}Select the officer to recruit{05}{05}{05}
+
+@33.73
+Select the Ronin to recruit.{05}{05}{05}
+
+@33.74
+Defect to another force, taking the city with you.{05}{05}{05}
+
+@33.75
+Select the force to defect to (candidates: %d).{0a}Select the force to defect to{05}{05}{05}
+
+@33.76
+Select the force to defect to.{05}{05}{05}
+
+@33.77
+{0a}Cancel{05}{05}{05}
+
+@33.78
+Field. Set a fire trap. On grass, forest, hills, bridges (Plot points %d){0a}On grass, forest, hills, bridges (Plot points %d){05}{05}{05}
+
+@33.79
+Field. Set a flood trap. On rivers, shallows, bridges (Plot points %d){0a}On rivers, shallows, bridges (Plot points %d){05}{05}{05}
+
+@33.80
+Field. Set a rockfall trap. Possible on hills (Plot points %d){0a}Possible on hill terrain (Plot points %d){05}{05}{05}
+
+@33.81
+Field. Set a pit trap. On roads, plains, grass (Plot points %d){0a}On roads, plains, grass (Plot points %d){05}{05}{05}
+
+@33.82
+Field. Set a poison trap. In marshes, shallows (Plot points %d){0a}In marshes, shallows (Plot points %d){05}{05}{05}
+
+@33.83
+Field, atk/def. Traps several enemy units (Plot points %d){0a}Traps several enemy units{05}{05}{05}
+
+@33.84
+Field, atk/def. Raises all our units' mobility (Plot points %d){0a}Raises the mobility of all our units{05}{05}{05}
+
+@33.85
+Any battle, atk/def. Forces one enemy unit to retreat (Plot points %d){0a}Forces one enemy unit to retreat{05}{05}{05}
+
+@33.86
+Any battle, atk/def. Lowers enemy Morale (Plot points %d){0a}Lowers enemy Morale{05}{05}{05}
+
+@33.87
+Any battle, atk/def. Raises our Morale, restores our units (Plot points %d){0a}Raises our Morale{05}{05}{05}
+
+@33.88
+Any battle, atk/def. Heals all our units' wounded (Plot points %d){0a}Heals the wounded of all our units{05}{05}{05}
+
+@33.89
+Any battle, atk/def. Changes the weather (Plot points %d){0a}Changes the weather{05}{05}{05}
+
+@33.90
+Any battle, atk/def. Changes the wind direction (Plot points %d){0a}Changes the wind direction{05}{05}{05}
+
+@33.91
+Any battle, atk/def. Strikes units with lightning (Plot points %d){0a}Strikes units with lightning{05}{05}{05}
+
+@33.92
+Any battle, atk/def. Demon illusions confuse several enemy units (Plot points %d){0a}Confuses several enemy units{05}{05}{05}
+
+@33.93
+Any battle, atk/def. Sends enemy allied reinforcements home (Plot points %d){0a}Forces enemy allied reinforcements to retreat{05}{05}{05}
+
+@33.94
+Any battle, atk/def. Our reinforcements arrive early (Plot points %d){0a}Our reinforcements arrive next turn{05}{05}{05}
+
+@33.95
+Any battle, atk/def. Gives an enemy officer a mortal illness (Plot points %d){0a}Brings an enemy officer near death{05}{05}{05}
+
+@33.96
+Any battle, atk/def. Raises all our units' plot points (Plot points %d){0a}Raises the plot points of all our units{05}{05}{05}
+
+@33.97
+Any battle, def. A Han truce edict makes the attacker retreat (Plot points %d){0a}Makes the attacker retreat{05}{05}{05}
+
+@33.98
+Siege, atk. Dig a tunnel to collapse the walls and lower the city's Defense (Plot points %d){0a}Lowers the city's Defense{05}{05}{05}
+
+@33.99
+Siege, atk. Port cities only. Lowers Defense and defender Morale (Plot points %d){0a}Lowers city Defense and defender Morale{05}{05}{05}
+
+@33.100
+Siege, atk. Makes the people revolt: defender loses troops, Morale (Plot points %d){0a}Lowers the defender's troops and Morale{05}{05}{05}
+
+@33.101
+Siege, atk. Plunders gold and food, lowering city values (Plot points %d){0a}Adds gold and food to the city that marched{05}{05}{05}
+
+@33.102
+Siege, atk. Strikes through a tunnel at several enemy units (Plot points %d){0a}Attacks several enemy units{05}{05}{05}
+
+@33.103
+Siege, atk. Lowers city Defense unnoticed, with no counterattack (Plot points %d){0a}Lowers city Defense without a counterattack{05}{05}{05}
+
+@33.104
+Siege, def. Lowers the attacker's Morale and turns left (Plot points %d){0a}Lowers the attacker's Morale and remaining turns{05}{05}{05}
+
+@33.105
+Siege, def. Spreads false reports to make the attacker retreat (Plot points %d){0a}Makes the attacker retreat{05}{05}{05}
+
+@33.106
+Siege, def. Burns attacker food, lowers its Morale (Plot points %d){0a}Lowers the attacker's food and Morale{05}{05}{05}
+
+@33.107
+Siege, def. Hits several attacking units with no counterattack (Plot points %d){0a}Attacks several enemy units without a counterattack{05}{05}{05}
+
+@33.108
+Siege, def. Spends food to conscript, adding troops for the defender (Plot points %d){0a}Adds troops for the defender{05}{05}{05}
+
+@33.109
+Siege, atk/def. All enemy units attack each other (Plot points %d){0a}Makes all enemy units attack one another{05}{05}{05}
+
+@33.110
+{0a}Change the weather to "Clear"{05}{05}{05}
+
+@33.111
+{0a}Change the weather to "Cloudy"{05}{05}{05}
+
+@33.112
+{0a}Change the weather to "Rain"{05}{05}{05}
+
+@33.113
+{0a}Change the weather to "Storm"{05}{05}{05}
+
+@33.114
+{0a}Change the weather to "Snow"{05}{05}{05}
+
+@33.115
+{0a}Change the wind to "North"{05}{05}{05}
+
+@33.116
+{0a}Change the wind to "Northeast"{05}{05}{05}
+
+@33.117
+{0a}Change the wind to "East"{05}{05}{05}
+
+@33.118
+{0a}Change the wind to "Southeast"{05}{05}{05}
+
+@33.119
+{0a}Change the wind to "South"{05}{05}{05}
+
+@33.120
+{0a}Change the wind to "Southwest"{05}{05}{05}
+
+@33.121
+{0a}Change the wind to "West"{05}{05}{05}
+
+@33.122
+{0a}Change the wind to "Northwest"{05}{05}{05}
+
+@33.123
+{0a}Change the wind to "No wind"{05}{05}{05}
+
+@33.124
+{0a}Set a fire (%d){05}{05}{05}
+
+@33.125
+{0a}Leave enemy units unable to act (%d){05}{05}{05}
+
+@33.126
+{0a}Make enemy units attack one another (%d){05}{05}{05}
+
+@33.127
+{0a}Leave enemy units unable to move (%d){05}{05}{05}
+
+@33.128
+{0a}Provoke an enemy unit (%d){05}{05}{05}
+
+@33.129
+{0a}Put out nearby fires (%d){05}{05}{05}
+
+@33.130
+{0a}Move while searching for traps (%d){05}{05}{05}
+
+@33.131
+{0a}Lie in ambush (%d){05}{05}{05}
+
+@33.132
+{0a}Make a won-over enemy officer turn coat in battle (%d){05}{05}{05}
+
+@33.133
+{0a}Confuse an enemy unit your spies have infiltrated (%d){05}{05}{05}
+
+@33.134
+{0a}Restore our units' condition (%d){05}{05}{05}
+
+@33.135
+{0a}Raise mobility (%d){05}{05}{05}
+
+@33.136
+{0a}Raise the city's Defense (%d){05}{05}{05}
+
+@33.137
+{0a}Heal all wounded troops (%d){05}{05}{05}
+
+@33.138
+{0a}Cause strange events by divination (%d){05}{05}{05}
+
+@33.139
+{0a}Summon a Sacred Beast (%d){05}{05}{05}
+
+@33.140
+{0a}Summon the Yellow Dragon (%d){05}{05}{05}
+
+@33.141
+{0a}Summon the Qilin (%d){05}{05}{05}
+
+@33.142
+{0a}Summon the Phoenix (%d){05}{05}{05}
+
+@33.143
+{0a}Summon the Roc (%d){05}{05}{05}
+
+@33.144
+{0a}Use a plot{05}{05}{05}
+
+@33.145
+{0a}Put the unit on standby{05}{05}{05}
+
+@33.146
+{0a}Retreat from the battlefield{05}{05}{05}
+
+@33.147
+{0a}Use a plot{05}{05}{05}
+
+@33.148
+{0a}Give orders to delegated units{05}{05}{05}
+
+@33.149
+{0a}Delegated units act{05}{05}{05}
+
+@33.150
+{0a}Occupy a stronghold{05}{05}{05}
+
+@33.151
+{0a}Attack one enemy unit in melee{05}{05}{05}
+
+@33.152
+{0a}Attack one enemy unit with arrows{05}{05}{05}
+
+@33.153
+{0a}Attack one enemy unit with fire arrows{05}{05}{05}
+
+@33.154
+{0a}Attack several units with arrows{05}{05}{05}
+
+@33.155
+{0a}Charge one enemy unit{05}{05}{05}
+
+@33.156
+{0a}Challenge to a duel{05}{05}{05}
+
+@33.157
+{0a}All units attack together{05}{05}{05}
+
+@33.158
+{0a}All units attack the gate{05}{05}{05}
+
+@33.159
+{0a}Order a plot{05}{05}{05}
+
+@33.160
+{0a}Units act one by one{05}{05}{05}
+
+@33.161
+{0a}All units stand by{05}{05}{05}
+
+@33.162
+{0a}All units retreat{05}{05}{05}
+
+@33.163
+{0a}Attack one enemy unit{05}{05}{05}
+
+@33.164
+{0a}Challenge to a duel{05}{05}{05}
+
+@33.165
+{0a}Lower the city's Defense{05}{05}{05}
+
+@33.166
+{0a}Carry out a plot{05}{05}{05}
+
+@33.167
+{0a}Unit stands by{05}{05}{05}
+
+@33.168
+{0a}Unit leaves the battlefield{05}{05}{05}
+
+@33.169
+{0a}Remove traps set on the battlefield{05}{05}{05}
+
+@33.170
+{0a}Finish setting traps{05}{05}{05}
+

@@ -46,7 +46,8 @@ contain the game or any of its data — you need the game on Steam.
   strategy-screen panels, date and season tiles, battle planning and battle screens, map icons,
   the historical battle titles — redrawn at build time with an English font
 - English text drawn in Arial with word wrap; long names are condensed to fit their boxes
-- **The opening and ending movies can be skipped** with a left click, Esc, Space or Enter
+- **The opening movie is turned off**; the ending movie can be skipped with a left click, Esc,
+  Space or Enter
 
 Long labels are abbreviated where the game's boxes are too small.
 
@@ -56,9 +57,9 @@ The patch is two files that go into the game folder:
 
 - `koeicda.dll` — replaces Koei's small CD-audio DLL (which is kept as `koeicda_orig.dll`
   and still used). The game loads it at start; it translates and word-wraps text as the game
-  draws it, applies the English program strings and layout changes in memory, and makes the
-  movies skippable. **San7WPK.exe is never changed** — not on disk, and its copy protection is
-  left alone.
+  draws it, applies the English program strings and layout changes in memory, turns off the
+  opening movie and makes the ending skippable. **San7WPK.exe is never changed** — not on
+  disk, and its copy protection is left alone.
 - `SAN7EN.PAK` — the changes to the game's data files (messages, biographies, graphics) as
   differences against the Steam files. On the first start the DLL checks the original files
   and writes the English copies into a folder `english\`; the game's own files stay untouched.
@@ -80,6 +81,26 @@ made for: run Steam's "Verify integrity of game files", then do steps 2 and 3 ag
 
 To uninstall: delete `koeicda.dll`, `SAN7EN.PAK` and the `english` folder, and rename
 `koeicda_orig.dll` back to `koeicda.dll` (or use "Verify integrity of game files").
+
+### Linux and Steam Deck (Proton)
+
+The patch works under Proton as it is: no launch option is needed.
+
+**Sharper picture with gamescope (recommended on a desktop).** The game draws a 1024x768
+window, which Proton's default scaling blurs.
+[gamescope](https://github.com/ValveSoftware/gamescope) can scale it up by whole pixels,
+fullscreen. In Steam: right-click the game > Properties > General > **Launch Options**:
+
+```
+gamescope -w 1024 -h 768 -W 5120 -H 2160 -f -S integer -- %command%
+```
+
+- `-W` / `-H` = your screen's resolution (e.g. `-W 1920 -H 1080`, `-W 2560 -H 1440`,
+  `-W 3840 -H 2160`).
+- `-w 1024 -h 768` = the game's size.
+- `-S integer` keeps the pixels square and sharp.
+
+On a Steam Deck in Game Mode, gamescope already runs: no launch option is needed.
 
 ## Building from source
 
@@ -114,7 +135,7 @@ python -m venv .venv
 | `tools/exestr.py`, `exepatch.py`, `patchgen.py` | Program strings and layout changes -> runtime patches in the DLL |
 | `tools/s7img.py`, `s7gfx.py`, `s7moji.py`, `imgops.py` | Game graphics: read, redraw with English, battle title strips |
 | `tools/s7pak.py` | Data file differences -> `SAN7EN.PAK` |
-| `hook/` | The DLL: text hook and word wrap (`hook.c`), runtime program patches (`exepatch.c`), English data files (`datafiles.c`), skippable movies (`movie.c`) |
+| `hook/` | The DLL: text hook and word wrap (`hook.c`), runtime program patches (`exepatch.c`), English data files (`datafiles.c`), no opening movie, skippable ending (`movie.c`) |
 
 ## Known issues
 

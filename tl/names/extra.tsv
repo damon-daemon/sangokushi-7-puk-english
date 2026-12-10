@@ -28,3 +28,13 @@
 
 # Whole-string fixes (no game text): empty army slot "－－－－" + " army" -> "----"
 －－－－ army	----	U
+# Event characters the EXE names itself: the game's name setter (0x4842d0) takes at most 4 bytes, so these
+# stay Chinese in the EXE (tl/exestr.txt "-") and are translated when drawn.
+虎	Tiger
+使者	Envoy
+兵卒	Soldier
+武將	Officer
+百姓	Commoner
+童子	Child
+北斗	Northern Dipper
+南斗	Southern Dipper

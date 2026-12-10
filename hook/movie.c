@@ -1,4 +1,4 @@
-/* Skippable movies. San7WPK.exe plays opening.avi / ending.avi with MCI (avivideo): MCI_OPEN with the
+/* No opening movie, skippable ending. San7WPK.exe plays opening.avi / ending.avi with MCI (avivideo): MCI_OPEN with the
    file name, MCI_PLAY with MCI_NOTIFY (callback = the movie window), and goes on when that window gets
    MM_MCINOTIFY(MCI_NOTIFY_SUCCESSFUL, device) (handler 0x511440). The game has no skip key: its
    WH_GETMESSAGE hook only forwards mouse messages from the video window.
@@ -8,7 +8,9 @@
    work from the thread that opened the device) stops the device, seeks it to the end and plays from
    there with MCI_NOTIFY, so the game gets a real end-of-movie notification. (A posted notification alone is not enough: the movie
    window's parent then rewinds and replays it, WM_COMMAND code 7 via 0x511240 -> 0x511360.) (The key must first be seen up after the play
-   started, and is acted on when released, so the click does not also go to the title screen.) */
+   started, and is acted on when released, so the click does not also go to the title screen.)
+   The opening movie (opening.avi) is not shown at all: its MCI_PLAY (from the game thread) first
+   seeks the device to the end, so the play ends at once with the normal notification. */
 typedef unsigned int u32;
 typedef unsigned short u16;
 typedef void *HANDLE;
@@ -34,13 +36,15 @@ void hook_note(const char *s, u32 a, u32 b);
 #define MCI_WAIT 2
 #define MCI_SEEK_TO_END 0x200
 #define MCI_NOTIFY 1
+#define MCI_FROM 4
+#define MCI_TO 8
 #define MCI_OPEN_ELEMENT 0x200
 #define MCI_OPEN_TYPE_ID 0x1000
 #define MCI_OPEN_ELEMENT_ID 0x800
 
 u32 (WINAPI *o_mciSendCommandA)(u32, u32, u32, u32);
 
-static volatile u32 avi_dev, play_dev, callback, skip_dev;
+static volatile u32 avi_dev, play_dev, callback, skip_dev, opening_dev;
 static volatile int thread_up;
 
 static int is_avi(const char *s)
@@ -48,6 +52,14 @@ static int is_avi(const char *s)
     const char *e = 0;
     for (; *s; s++) if (*s == '.') e = s;
     return e && (e[1] | 32) == 'a' && (e[2] | 32) == 'v' && (e[3] | 32) == 'i' && !e[4];
+}
+
+static int is_opening(const char *s)
+{
+    const char *b = s, *t = "opening.avi";
+    for (; *s; s++) if (*s == '\\' || *s == '/' || *s == ':') b = s + 1;
+    for (; *t; b++, t++) if ((*b | 32) != *t) return 0;
+    return !*b;
 }
 
 static int ours_in_front(void)
@@ -114,12 +126,26 @@ long WINAPI h_DispatchMessageA(const void *m)
 
 u32 WINAPI h_mciSendCommandA(u32 dev, u32 msg, u32 flags, u32 parms)
 {
-    u32 r = o_mciSendCommandA(dev, msg, flags, parms);
     u32 *p = (u32 *)parms;
+    if (msg == MCI_PLAY && dev && dev == opening_dev && (flags & MCI_NOTIFY)) {
+        u32 none[3] = {0, 0, 0};
+        u32 r1 = o_mciSendCommandA(dev, MCI_SEEK, MCI_SEEK_TO_END | MCI_WAIT, (u32)none);
+        u32 r2 = o_mciSendCommandA(dev, msg, flags & ~(u32)(MCI_FROM | MCI_TO), parms);
+        hook_note("opening movie left out: seek/play", r1, r2);
+        return r2;
+    }
+    u32 r = o_mciSendCommandA(dev, msg, flags, parms);
     if (r) return r;
-    if (msg == MCI_OPEN && p && (flags & MCI_OPEN_ELEMENT) && !(flags & MCI_OPEN_ELEMENT_ID)
-            && p[3] && is_avi((const char *)p[3])) {
-        avi_dev = (u16)p[1];                        /* MCI_OPEN_PARMS.wDeviceID */
+    if (msg == MCI_OPEN && p) {
+        u32 id = (u16)p[1];                         /* MCI_OPEN_PARMS.wDeviceID */
+        if ((flags & MCI_OPEN_ELEMENT) && !(flags & MCI_OPEN_ELEMENT_ID) && p[3]
+                && is_avi((const char *)p[3])) {
+            avi_dev = id;
+            opening_dev = is_opening((const char *)p[3]) ? id : 0;
+        } else if (id == avi_dev || id == opening_dev || id == play_dev) {
+            /* another file (a BGM WAV) got a movie's freed device ID: forget the movie */
+            avi_dev = opening_dev = play_dev = 0;
+        }
     } else if (msg == MCI_PLAY && dev && dev == avi_dev && p && (flags & MCI_NOTIFY)) {
         callback = p[0];                            /* MCI_PLAY_PARMS.dwCallback */
         play_dev = dev;
@@ -127,9 +153,14 @@ u32 WINAPI h_mciSendCommandA(u32 dev, u32 msg, u32 flags, u32 parms)
             thread_up = 1;
             CreateThread(0, 0, watch, 0, 0, 0);
         }
-    } else if ((msg == MCI_CLOSE || msg == MCI_STOP) && dev && dev == play_dev) {
+    } else if (msg == MCI_STOP && dev && dev == play_dev) {
         play_dev = 0;
-        if (msg == MCI_CLOSE) avi_dev = 0;
+    } else if (msg == MCI_CLOSE && dev && (dev == 0xffff /* MCI_ALL_DEVICE_ID */ || dev == avi_dev
+            || dev == opening_dev || dev == play_dev)) {
+        /* (also after a skip or a left-out opening, where play_dev is already 0: a stale avi_dev
+           made a later BGM WAV that got the same device ID "skippable", so clicks restarted the music) */
+        play_dev = 0;
+        avi_dev = opening_dev = 0;
     }
     return r;
 }

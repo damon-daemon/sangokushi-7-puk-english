@@ -32,7 +32,14 @@ step 2 and 3 again (Steam puts the original koeicda.dll back).
 
 To uninstall: delete koeicda.dll, SAN7EN.PAK and the "english" folder, and
 rename koeicda_orig.dll back to koeicda.dll (or delete it too and let Steam's
-"Verify integrity of game files" restore the original)."""
+"Verify integrity of game files" restore the original).
+
+Linux (Proton): no launch option is needed. For a sharper fullscreen picture
+use gamescope with integer scaling: Steam > right-click the game > Properties >
+General > Launch Options:
+  gamescope -w 1024 -h 768 -W 5120 -H 2160 -f -S integer -- %command%
+(-W/-H = your screen's resolution, e.g. -W 1920 -H 1080.) On a Steam Deck in
+Game Mode gamescope already runs: nothing to set."""
 
 
 def section(md, name):

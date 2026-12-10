@@ -12,11 +12,11 @@
 73e5ac	Disaster
 73e5b4	Domestic
 73e974	Child Emperor
-73e97c	Soldier
-73e984	Officer
-73e98c	Envoy
-73e994	Child
-73e99c	Commoner
+73e97c	-
+73e984	-
+73e98c	-
+73e994	-
+73e99c	-
 73e9a4	New Emperor
 73e9ac	Emperor
 73f1b0	Version
@@ -159,7 +159,7 @@
 74a550	All cities
 74a55c	Port cities
 74a568	-
-74bd54	Diao Chan
+74bd54	-
 74db64	City
 74db6c	Name
 74db74	No.
@@ -242,7 +242,7 @@
 74de4c	Dislike period
 74de58	Money
 74de60	Surname
-74de64	Tiger
+74de64	-
 74de68	Disliked officer
 74de74	Fame
 74de7c	Title
@@ -697,7 +697,7 @@
 7588d0	Round 1, match 3
 7588dc	Round 1, match 2
 7588e8	Round 1, match 1
-759010	Emperor Xian
+759010	-
 7593ec	Watch
 7593f4	Skip
 7593fc	Enter
@@ -723,8 +723,8 @@
 759a0c	-
 759a10	-
 759a14	-
-759bd4	Southern Dipper
-759bdc	Northern Dipper
+759bd4	-
+759bdc	-
 759cc4	Suppress
 759ccc	Persuade (needs %d Food)
 759ce0	You fought with great courage.

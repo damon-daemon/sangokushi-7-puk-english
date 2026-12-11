@@ -5,14 +5,15 @@
                                        build/SAN7EN.PAK (diffs of the changed data files: the DLL
                                        writes the patched copies to english/ at game start)
   install.py --restore [STEAM_FOLDER]  put the clean files from orig/ back, remove koeicda_orig.dll,
-                                       SAN7EN.PAK and english/
+                                       SAN7EN.PAK, english/ and San7WPK_LauncherLOC.dll (the launcher's
+                                       English resources, written by the DLL at game start)
   install.py --log on|off [FOLDER]     create/remove TEXTLOG.TXT (the hook's text log)
 
 Never run while the game is running. Steam's "Verify integrity of game files" also restores."""
 import hashlib, os, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import paths  # noqa: E402
+import launcher, paths  # noqa: E402
 
 ORIG_DLL_SHA1 = '2166b81b279eac5d9e99f960a9850a6cf8f75e94'
 
@@ -37,6 +38,10 @@ def install(steam):
     print('installed koeicda.dll (original kept as koeicda_orig.dll)')
     shutil.copyfile(os.path.join(paths.BUILD, 'SAN7EN.PAK'), os.path.join(steam, 'SAN7EN.PAK'))
     shutil.rmtree(os.path.join(steam, 'english'), ignore_errors=True)
+    exe = open(paths.orig('San7WPK_Launcher.exe'), 'rb').read()      # the launcher's English resource DLL: the same
+    with open(os.path.join(steam, 'San7WPK_LauncherLOC.dll'), 'wb') as f:   # bytes our DLL writes at game start
+        f.write(launcher.build(exe, launcher.load_tl(os.path.join(paths.TL, 'launcher.tsv'))))
+    print('installed San7WPK_LauncherLOC.dll')
     print('installed SAN7EN.PAK')
 
 
@@ -48,7 +53,7 @@ def restore(steam):
             shutil.copyfile(os.path.join(paths.ORIG, f), p)
             print('restored', os.path.basename(p))
     kept = os.path.join(steam, 'koeicda_orig.dll')
-    for f in (kept, os.path.join(steam, 'SAN7EN.PAK')):
+    for f in (kept, os.path.join(steam, 'SAN7EN.PAK'), os.path.join(steam, 'San7WPK_LauncherLOC.dll')):
         if os.path.exists(f):
             os.remove(f)
     shutil.rmtree(os.path.join(steam, 'english'), ignore_errors=True)

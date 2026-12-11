@@ -14,7 +14,7 @@ import os, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import hashlib  # noqa: E402
-import names, paths, patchgen, s7gfx, s7moji, s7pak, tl  # noqa: E402
+import launcher, names, paths, patchgen, s7gfx, s7moji, s7pak, tl  # noqa: E402
 
 
 def main():
@@ -56,6 +56,8 @@ def pack():
         new = open(os.path.join(data, f), 'rb').read()
         if new != open(paths.orig(f), 'rb').read():
             files.append((f, new))
+    exe = open(paths.orig(s7pak.source(s7pak.LAUNCHER)), 'rb').read()     # Steam's launcher: English resource DLL
+    files.append((s7pak.LAUNCHER, launcher.build(exe, launcher.load_tl(os.path.join(paths.TL, 'launcher.tsv')))))
     print('SAN7EN.PAK: %d changed data files' % len(files))
     s7pak.make(os.path.join(paths.BUILD, 'SAN7EN.PAK'), files)
 

@@ -24,15 +24,16 @@ INSTALL = r"""For the Steam release "Romance of the Three Kingdoms VII with Powe
 3. Copy koeicda.dll and SAN7EN.PAK from this zip into the game folder.
 4. Start the game from Steam as usual. On the first start the patch writes the
    translated data files into a new folder "english" inside the game folder;
-   the game's own files and San7WPK.exe are not changed.
+   the game's own files and San7WPK.exe are not changed. Steam's launcher
+   window (the one with the start button) is English from the second start on.
 
 If the game still shows Chinese text, the game files differ from the version
 the patch was made for: run Steam's "Verify integrity of game files", then do
 step 2 and 3 again (Steam puts the original koeicda.dll back).
 
-To uninstall: delete koeicda.dll, SAN7EN.PAK and the "english" folder, and
-rename koeicda_orig.dll back to koeicda.dll (or delete it too and let Steam's
-"Verify integrity of game files" restore the original).
+To uninstall: delete koeicda.dll, SAN7EN.PAK, San7WPK_LauncherLOC.dll and the
+"english" folder, and rename koeicda_orig.dll back to koeicda.dll (or delete
+it too and let Steam's "Verify integrity of game files" restore the original).
 
 Linux (Proton): no launch option is needed. For a sharper fullscreen picture
 use gamescope with integer scaling: Steam > right-click the game > Properties >
@@ -70,7 +71,7 @@ def main():
         if not os.path.exists(p):
             sys.exit('missing %s (run tools/build.py first)' % p)
     for nm, osz, ocrc, nsz, ncrc, ops in s7pak.read(pak):          # pack made against these orig/ files
-        old = open(paths.orig(nm), 'rb').read()
+        old = open(paths.orig(s7pak.source(nm)), 'rb').read()
         if len(old) != osz or s7pak.crc(old) != ocrc:
             sys.exit('SAN7EN.PAK entry %s does not match orig/ (rebuild)' % nm)
     rp = os.path.join(paths.ROOT, 'README.md')

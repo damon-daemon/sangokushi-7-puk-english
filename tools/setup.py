@@ -27,7 +27,7 @@ def sha1(path):
 def wanted(name):
     n = name.lower()
     return ((n.endswith('.s7') and not n.startswith('d_save')) or n.endswith('.dll') or n.endswith('.tte')
-            or n == 'san7wpk.exe')
+            or n in ('san7wpk.exe', 'san7wpk_launcher.exe'))
 
 
 def write_manifest(steam):

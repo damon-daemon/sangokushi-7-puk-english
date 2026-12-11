@@ -123,12 +123,22 @@ def steam_name(name):
     return name
 
 
+LAUNCHER = '@LAUNCHER'                   # entry made from Steam's launcher EXE; the DLL writes it to OUT_NAME
+SRC_NAME = {LAUNCHER: 'San7WPK_Launcher.exe'}
+OUT_NAME = {LAUNCHER: 'San7WPK_LauncherLOC.dll'}
+
+
+def source(name):
+    """The file an entry is a diff against."""
+    return SRC_NAME.get(name, name)
+
+
 def make(out, files):
     """files: [(name, new bytes)] -> pack at out."""
     ents, blobs = [], []
     off = 12 + ENTRY.size * len(files)
     for name, new in files:
-        old = open(paths.orig(name), 'rb').read()
+        old = open(paths.orig(source(name)), 'rb').read()
         ops = diff(old, new)
         assert apply(old, ops) == new
         nm = steam_name(name).encode()
@@ -164,11 +174,11 @@ def main(argv):
         os.makedirs(argv[3], exist_ok=True)
         have = {f.lower(): f for f in os.listdir(argv[2])}
         for nm, osz, ocrc, nsz, ncrc, ops in read(argv[1]):
-            old = open(os.path.join(argv[2], have[nm.lower()]), 'rb').read()
+            old = open(os.path.join(argv[2], have[source(nm).lower()]), 'rb').read()
             assert len(old) == osz and crc(old) == ocrc, nm + ': not the expected original'
             new = apply(old, ops)
             assert len(new) == nsz and crc(new) == ncrc
-            open(os.path.join(argv[3], nm), 'wb').write(new)
+            open(os.path.join(argv[3], OUT_NAME.get(nm, nm)), 'wb').write(new)
             print('ok', nm)
     else:
         sys.exit(__doc__)

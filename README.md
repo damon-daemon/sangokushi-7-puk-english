@@ -45,6 +45,7 @@ contain the game or any of its data — you need the game on Steam.
 - Graphics: title screen and menus, scenario list, command dialogs and their title tags, the
   strategy-screen panels, date and season tiles, battle planning and battle screens, map icons,
   the historical battle titles — redrawn at build time with an English font
+- Steam's launcher window (the window before the game: buttons, title, messages)
 - English text drawn in Arial with word wrap; long names are condensed to fit their boxes
 - **The opening movie is turned off**; the ending movie can be skipped with a left click, Esc,
   Space or Enter
@@ -63,6 +64,8 @@ The patch is two files that go into the game folder:
 - `SAN7EN.PAK` — the changes to the game's data files (messages, biographies, graphics) as
   differences against the Steam files. On the first start the DLL checks the original files
   and writes the English copies into a folder `english\`; the game's own files stay untouched.
+  It also writes `San7WPK_LauncherLOC.dll`, a resource file with the launcher's English buttons
+  and texts that the launcher (a separate program) picks up by itself at its next start.
 
 ## Installing (players)
 
@@ -79,8 +82,8 @@ Linux / Steam Deck with Proton.
 If the game still shows Chinese text, your game files differ from the version the patch was
 made for: run Steam's "Verify integrity of game files", then do steps 2 and 3 again.
 
-To uninstall: delete `koeicda.dll`, `SAN7EN.PAK` and the `english` folder, and rename
-`koeicda_orig.dll` back to `koeicda.dll` (or use "Verify integrity of game files").
+To uninstall: delete `koeicda.dll`, `SAN7EN.PAK`, `San7WPK_LauncherLOC.dll` and the `english`
+folder, and rename `koeicda_orig.dll` back to `koeicda.dll`.
 
 ### Linux and Steam Deck (Proton)
 
@@ -134,11 +137,15 @@ python -m venv .venv
 | `tools/names.py` | Name tables -> the DLL's name dictionary |
 | `tools/exestr.py`, `exepatch.py`, `patchgen.py` | Program strings and layout changes -> runtime patches in the DLL |
 | `tools/s7img.py`, `s7gfx.py`, `s7moji.py`, `imgops.py` | Game graphics: read, redraw with English, battle title strips |
+| `tools/launcher.py`, `tl/launcher.tsv` | Steam's launcher window: English resource DLL (buttons redrawn, texts) |
 | `tools/s7pak.py` | Data file differences -> `SAN7EN.PAK` |
 | `hook/` | The DLL: text hook and word wrap (`hook.c`), runtime program patches (`exepatch.c`), English data files (`datafiles.c`), no opening movie, skippable ending (`movie.c`) |
 
 ## Known issues
 
+- Steam's launcher window turns English from the second start on (the patch writes the launcher's
+  English resources the first time the game itself runs): on the very first start the top button
+  (開始遊戲) starts the game.
 - Some labels are squeezed to fit narrow boxes, and many are abbreviated; the map markers use
   two-letter abbreviations (Or = ore, Lu = lumber, Ho = horses, Le = leather, Ra = rattan,
   Su = sulfur, Ni = nitrate).

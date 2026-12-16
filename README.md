@@ -150,6 +150,8 @@ python -m venv .venv
   two-letter abbreviations (Or = ore, Lu = lumber, Ho = horses, Le = leather, Ra = rattan,
   Su = sulfur, Ni = nitrate).
 - Tested under Proton on Linux; Windows has not been tested yet.
+- v0.9.4 fixes a font leak that could crash the game on Windows after a long session (found in the
+  VIII translation, where it crashed battles).
 
 Bug reports with a screenshot and where it happened are welcome.
 
